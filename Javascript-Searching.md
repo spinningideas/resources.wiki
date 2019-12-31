@@ -6,10 +6,10 @@ If have an array of objects, and you need to find some specific object inside th
 
 ```
 var objArray = [
-    { id: 0, name: 'Object 0', otherProp: 321 },
-    { id: 1, name: 'O1', otherProp: 648 },
-    { id: 2, name: 'Another Object', otherProp: 850 },
-    { id: 3, name: 'Almost There', otherProp: 46 },
+    { id: 0, name: 'Any Value', otherProp: 321 },
+    { id: 1, name: 'Big value', otherProp: 623},
+    { id: 2, name: 'Small Object', otherProp: 850 },
+    { id: 3, name: 'Smaller Value', otherProp: 33},
     { id: 4, name: 'Last Obj', otherProp: 1233 }
 ];
 ```
