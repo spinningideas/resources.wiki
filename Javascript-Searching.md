@@ -38,10 +38,29 @@ OR
 let results = findObjectByKey(data, 'name', 'Obj');
 ```
 
-## More Advanced Implementation (using array of searchable property "keys")
+## More Advanced Implementation
+
+The implementation below uses array of searchable property "keys" and paginates the results
 
 ```
-					results.push(data[i]);
+export const searchAndPaginate = (searchValue, searchProps, data, pageNumber, pageSize)=> {
+
+	pageNumber = Math.abs(parseInt(pageNumber));
+	pageNumber = pageNumber > 0 ? pageNumber - 1 :pageNumber;
+	pageSize = parseInt(pageSize);
+	pageSize = pageSize < 1 ? 1 : pageSize;
+	searchValue = searchValue.toLowerCase();
+
+	let results = [];
+	if(data && data.length){
+		for(let i=0, l=data.length; i<l; i++) {
+			for(let p = 0, lp=searchProps.length; p < lp; p++) {
+				let searchProp = searchProps[p];
+				let dataSearchVal = data[i][searchProp];
+				if(dataSearchVal && dataSearchVal.length > 0) {
+					dataSearchVal = dataSearchVal.toLowerCase();
+					if(dataSearchVal.indexOf(searchValue) > 0) {
+						results.push(data[i]);
 					}			
 				}
 			} 
