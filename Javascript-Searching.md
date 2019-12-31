@@ -5,7 +5,7 @@ If have an array of objects, and you need to find some specific object inside th
 ## Example Data
 
 ```
-var objArray = [
+var data = [
     { id: 0, name: 'Any Value', otherProp: 321 },
     { id: 1, name: 'Big value', otherProp: 623},
     { id: 2, name: 'Small Object', otherProp: 850 },
@@ -17,10 +17,10 @@ var objArray = [
 ## Implementation
 
 ```
-function findObjectByKey(array, key, value) {
-    for (var i = 0; i < array.length; i++) {
-        if (array[i][key] === value) {
-            return array[i];
+function findObjectByKey(data, key, value) {
+    for (var i = 0; i < data.length; i++) {
+        if (data[i][key] === value) {
+            return data[i];
         }
     }
     return null;
@@ -30,6 +30,11 @@ function findObjectByKey(array, key, value) {
 ## Usage
 
 ```
-var obj = findObjectByKey(objArray, 'id', 3);
+let results = findObjectByKey(data, 'id', 3);
+```
+OR
+
+```
+let results = findObjectByKey(data, 'name', 'Obj');
 ```
 
