@@ -1,4 +1,4 @@
-If have an array of objects, and you need to find some specific object inside this array based on some property of the object. There are A LOT of ways of achieving this - below are some approaches that can be used.
+If you have an array of objects and you need to find some specific objects inside this array based on some property of the object. There are A LOT of ways of achieving this - below are some approaches that can be used.
 
 # Vanilla JavaScript
 
@@ -14,7 +14,7 @@ var data = [
 ];
 ```
 
-## Implementation
+## Simple Implementation (using single property "key")
 
 ```
 function findObjectByKey(data, key, value) {
@@ -36,5 +36,23 @@ OR
 
 ```
 let results = findObjectByKey(data, 'name', 'Obj');
+```
+
+## More Advanced Implementation (using array of searchable property "keys")
+
+```
+					results.push(data[i]);
+					}			
+				}
+			} 
+		}
+		// paginate
+		return [...(results.filter((value, n) => {
+			return (n >= (pageNumber * pageSize)) && (n < ((pageNumber+1) * pageSize))
+		}))]
+	} else{
+		return results;
+	}
+}
 ```
 
