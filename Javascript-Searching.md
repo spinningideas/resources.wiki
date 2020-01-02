@@ -17,28 +17,30 @@ var data = [
 ## Simple Implementation (using single property "key")
 
 ```
-function findObjectByKey(data, key, value) {
+export const search(data, searchProp, searchValue) {
+    let results = [];
+    searchValue = searchValue ? searchValue.toLowerCase() : '';
     for (var i = 0; i < data.length; i++) {
-        if (data[i][key] === value) {
-            return data[i];
+        if (data[i][searchProp] && data[i][searchProp].length > 0 && data[i][searchProp].toLowerCase() === searchValue) {
+            results.push(data[i]);
         }
     }
-    return null;
+    return results;
 }
 ```
 
 ## Usage
 
 ```
-let results = findObjectByKey(data, 'id', 3);
+let results = search(data, 'id', 3);
 ```
 OR
 
 ```
-let results = findObjectByKey(data, 'name', 'Obj');
+let results = search(data, 'name', 'Obj');
 ```
 
-## More Advanced Implementation
+## More Advanced Implementation (Pagination and Search Multiple Props)
 
 The implementation below uses array of searchable property "keys" and paginates the results
 
@@ -59,7 +61,7 @@ export const searchAndPaginate = (searchValue, searchProps, data, pageNumber, pa
 				let dataSearchVal = data[i][searchProp];
 				if(dataSearchVal && dataSearchVal.length > 0) {
 					dataSearchVal = dataSearchVal.toLowerCase();
-					if(dataSearchVal.indexOf(searchValue) > 0) {
+					if(dataSearchVal.indexOf(searchValue) > -1) {
 						results.push(data[i]);
 					}			
 				}
