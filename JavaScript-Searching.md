@@ -10,7 +10,7 @@ var data = [
     { id: 1, name: 'Big value', otherProp: 623},
     { id: 2, name: 'Small Object', otherProp: 850 },
     { id: 3, name: 'Smaller Value', otherProp: 33},
-    { id: 4, name: 'Last Obj', otherProp: 1233 }
+    { id: 4, name: 'Last Obj 2', otherProp: 444 }
 ];
 ```
 
@@ -77,3 +77,13 @@ export const searchAndPaginate = (searchValue, searchProps, data, pageNumber, pa
 }
 ```
 
+### Usage
+
+```
+let results = searchAndPaginate (data, ['name'], 'Small', 1, 10);
+```
+OR
+
+```
+let results = searchAndPaginate (data, ['name', 'otherProp'], '2', 1, 10);
+```
