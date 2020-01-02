@@ -21,6 +21,9 @@ When passing data between JavaScript to JSON files do not use single quotes in J
 
 ### ESLint Rules
 
+The eslint: quotes rule can require the use of double quotes (default), single quotes, or backticks whenever possible.
+The quotes rule can also enforce one type of quote except when the string contains a quote character that would have to be escaped otherwise.
+
 https://eslint.org/docs/2.0.0/rules/quotes
 
 ## Cons for double quote usage
