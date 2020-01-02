@@ -87,3 +87,7 @@ OR
 ```
 let results = searchAndPaginate (data, ['name', 'otherProp'], '2', 1, 10);
 ```
+
+## Even More Advanced Implementations
+
+- https://fusejs.io/
