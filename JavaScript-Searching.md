@@ -14,7 +14,7 @@ var data = [
 ];
 ```
 
-### Simple Implementation (using single property "key")
+## Simple Implementation (using single property "key")
 
 ```
 export const search(data, searchProp, searchValue) {
