@@ -21,7 +21,7 @@ export const search(data, searchProp, searchValue) {
     let results = [];
     searchValue = searchValue ? searchValue.toLowerCase() : '';
     for (var i = 0; i < data.length; i++) {
-        if (data[i][searchProp] && data[i][searchProp].length > 0 && data[i][searchProp].toLowerCase() === searchValue) {
+        if (data[i][searchProp] && data[i][searchProp].length > 0 && data[i][searchProp].toLowerCase().indexOf(searchValue) > -1) {
             results.push(data[i]);
         }
     }
