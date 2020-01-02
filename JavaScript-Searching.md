@@ -1,8 +1,8 @@
-If you have an array of objects and you need to find some specific objects inside this array based on some property of the object. There are A LOT of ways of achieving this - below are some approaches that can be used.
+# JavaScript Searching
 
-# Vanilla JavaScript
+If you have an array of JSON objects and you need to find some specific objects inside this array based on some property of the object. There are A LOT of ways of achieving this - below are some approaches that can be used.
 
-## Example Data
+### Example Data
 
 ```
 var data = [
@@ -14,7 +14,7 @@ var data = [
 ];
 ```
 
-## Simple Implementation (using single property "key")
+### Simple Implementation (using single property "key")
 
 ```
 export const search(data, searchProp, searchValue) {
@@ -29,7 +29,7 @@ export const search(data, searchProp, searchValue) {
 }
 ```
 
-## Usage
+### Usage
 
 ```
 let results = search(data, 'id', 3);
