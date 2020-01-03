@@ -6,11 +6,11 @@ If you need to enable searching an array of JSON objects and you need to find so
 
 ```
 var data = [
-    { id: 0, name: 'Any Value', otherProp: 321 },
-    { id: 1, name: 'Big value', otherProp: 623},
-    { id: 2, name: 'Small Object', otherProp: 850 },
-    { id: 3, name: 'Smaller Value', otherProp: 33},
-    { id: 4, name: 'Last Obj 2', otherProp: 444 }
+    { id: 0, name: "Any Value", otherProp: 321 },
+    { id: 1, name: "Big value", otherProp: 623},
+    { id: 2, name: "Small Object", otherProp: 850 },
+    { id: 3, name: "Smaller Value", otherProp: 33},
+    { id: 4, name: "Last Obj 2", otherProp: 444 }
 ];
 ```
 
@@ -40,12 +40,12 @@ function search(data, searchProp, searchValue) {
 ### Usage
 
 ```
-let results = search(data, 'id', 3);
+let results = search(data, "id", 3);
 ```
 OR
 
 ```
-let results = search(data, 'name', 'Obj');
+let results = search(data, "name", "Obj");
 ```
 
 https://codesandbox.io/embed/eager-babbage-t8qg0?fontsize=14&hidenavigation=1&theme=dark
@@ -97,12 +97,12 @@ function searchAndPaginate(
 ### Usage
 
 ```
-let results = searchAndPaginate (data, ['name'], 'Small', 1, 10);
+let results = searchAndPaginate (data, ["name"], "Small", 1, 10);
 ```
 OR
 
 ```
-let results = searchAndPaginate (data, ['name', 'otherProp'], '2', 1, 10);
+let results = searchAndPaginate (data, ["name", "otherProp"], "2", 1, 10);
 ```
 
 https://codesandbox.io/embed/divine-hill-9yyvd?fontsize=14&hidenavigation=1&theme=dark
