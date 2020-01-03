@@ -17,15 +17,23 @@ var data = [
 ## Simple Implementation (using single property "key")
 
 ```
-export const search(data, searchProp, searchValue) {
-    let results = [];
-    searchValue = searchValue ? searchValue.toLowerCase() : '';
-    for (var i = 0; i < data.length; i++) {
-        if (data[i][searchProp] && data[i][searchProp].length > 0 && data[i][searchProp].toLowerCase().indexOf(searchValue) > -1) {
-            results.push(data[i]);
-        }
+function search(data, searchProp, searchValue) {
+  let results = [];
+  if (isNaN(searchValue)) {
+    searchValue = searchValue ? searchValue.toString().toLowerCase() : "";
+  }
+  for (var i = 0; i < data.length; i++) {
+    if (
+      data[i][searchProp] &&
+      data[i][searchProp]
+        .toString()
+        .toLowerCase()
+        .indexOf(searchValue) > -1
+    ) {
+      results.push(data[i]);
     }
-    return results;
+  }
+  return results;
 }
 ```
 
@@ -39,6 +47,8 @@ OR
 ```
 let results = search(data, 'name', 'Obj');
 ```
+
+https://codesandbox.io/embed/eager-babbage-t8qg0?fontsize=14&hidenavigation=1&theme=dark
 
 ## More Advanced Implementation (Pagination and Search Multiple Props)
 
