@@ -48,7 +48,7 @@ OR
 let results = search(data, 'name', 'Obj');
 ```
 
-https://codesandbox.io/s/eager-babbage-t8qg0?fontsize=14&hidenavigation=1&theme=dark
+https://codesandbox.io/embed/eager-babbage-t8qg0?fontsize=14&hidenavigation=1&theme=dark
 
 ## More Advanced Implementation (Pagination and Search Multiple Props)
 
