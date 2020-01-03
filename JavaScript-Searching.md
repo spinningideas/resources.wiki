@@ -1,6 +1,6 @@
 # JavaScript Searching
 
-If you have an array of JSON objects and you need to find some specific objects inside this array based on some property of the object. There are A LOT of ways of achieving this - below are some approaches that can be used.
+If you need to enable searching an array of JSON objects and you need to find some specific objects inside this array based on a value of one or more properties of the object (there are A LOT of ways of achieving this) below are some approaches that can be used.
 
 ### Example Data
 
