@@ -55,35 +55,42 @@ https://codesandbox.io/embed/eager-babbage-t8qg0?fontsize=14&hidenavigation=1&th
 The implementation below uses array of searchable property "keys" and paginates the results
 
 ```
-export const searchAndPaginate = (searchValue, searchProps, data, pageNumber, pageSize)=> {
+function searchAndPaginate(
+  searchValue,
+  searchProps,
+  data,
+  pageNumber,
+  pageSize
+) {
+  pageNumber = Math.abs(parseInt(pageNumber));
+  pageNumber = pageNumber > 0 ? pageNumber - 1 : pageNumber;
+  pageSize = parseInt(pageSize);
+  pageSize = pageSize < 1 ? 1 : pageSize;
+  searchValue = searchValue.toLowerCase();
 
-	pageNumber = Math.abs(parseInt(pageNumber));
-	pageNumber = pageNumber > 0 ? pageNumber - 1 :pageNumber;
-	pageSize = parseInt(pageSize);
-	pageSize = pageSize < 1 ? 1 : pageSize;
-	searchValue = searchValue.toLowerCase();
-
-	let results = [];
-	if(data && data.length){
-		for(let i=0, l=data.length; i<l; i++) {
-			for(let p = 0, lp=searchProps.length; p < lp; p++) {
-				let searchProp = searchProps[p];
-				let dataSearchVal = data[i][searchProp];
-				if(dataSearchVal && dataSearchVal.length > 0) {
-					dataSearchVal = dataSearchVal.toLowerCase();
-					if(dataSearchVal.indexOf(searchValue) > -1) {
-						results.push(data[i]);
-					}			
-				}
-			} 
-		}
-		// paginate
-		return [...(results.filter((value, n) => {
-			return (n >= (pageNumber * pageSize)) && (n < ((pageNumber+1) * pageSize))
-		}))]
-	} else{
-		return results;
-	}
+  let results = [];
+  if (data && data.length) {
+    for (let i = 0, l = data.length; i < l; i++) {
+      for (let p = 0, lp = searchProps.length; p < lp; p++) {
+        let searchProp = searchProps[p];
+        let dataSearchVal = data[i][searchProp];
+        if (dataSearchVal && dataSearchVal.length > 0) {
+          dataSearchVal = dataSearchVal.toLowerCase();
+          if (dataSearchVal.indexOf(searchValue) > -1) {
+            results.push(data[i]);
+          }
+        }
+      }
+    }
+    // paginate
+    return [
+      ...results.filter((value, n) => {
+        return n >= pageNumber * pageSize && n < (pageNumber + 1) * pageSize;
+      })
+    ];
+  } else {
+    return results;
+  }
 }
 ```
 
@@ -97,6 +104,8 @@ OR
 ```
 let results = searchAndPaginate (data, ['name', 'otherProp'], '2', 1, 10);
 ```
+
+https://codesandbox.io/embed/divine-hill-9yyvd?fontsize=14&hidenavigation=1&theme=dark
 
 ## Even More Advanced Implementations
 
