@@ -22,6 +22,12 @@ https://blog.usejournal.com/folder-structure-in-react-apps-c2ae8974d21f
 
 ## Server
 
+ - routes - handles enabling routes that map to given manager methods and enabling authentication
+ - managers - contains entity or model managers that handle mapping and using models and repositories to interact with db, also contain/encapsulate business logic
+ - models - contains POJO [Plain Old JavaScript Object](https://masteringjs.io/tutorials/fundamentals/pojo) with conditional attribution depending on use of ORM
+ - repositories - contains code to interact with db
+ - database - contains code to connect to db
+
 ### Node
 
 
