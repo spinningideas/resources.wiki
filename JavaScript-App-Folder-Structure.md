@@ -4,6 +4,8 @@ Below are thoughts on structuring folders for non-trivial JavaScript Application
 
 If your project only has a front end or only has a back end then you do not need folders at top level separating the two otherwise it can be good practice to create two top level folders, one for "client" or front end apps, and one for "server" or backend APIs that your front end needs to call to.
 
+![ApplicationArchitecture-MediumLevel-SPA](https://user-images.githubusercontent.com/4528333/71771710-190b5c80-2efd-11ea-9906-01bf96cc607a.jpg)
+
 ## Client
 
 Here is non-framework specific structure
