@@ -10,11 +10,11 @@ If your project only has a front end or only has a back end then you do not need
 
 Here is non-framework specific structure
 
- - components
- - pages
- - public
- - routes
- - services
+ - components - contains code in form of components for given framework in use that are referenced by page components
+ - pages - contains components that are routed to that act as controllers to present views via referenced child components
+ - public - contains assets such as images and css
+ - routes - contains routing rules to translate requests by browser to page components
+ - services - contains code to communicate with backend services (either internal or external REST APIs)
 
 ### React
 
