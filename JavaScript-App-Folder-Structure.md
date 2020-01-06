@@ -31,5 +31,7 @@ https://blog.usejournal.com/folder-structure-in-react-apps-c2ae8974d21f
 ### Node
 
 
+## Other Approaches 
 
+- https://blog.usejournal.com/how-i-structure-my-react-apps-86e897054593
 
