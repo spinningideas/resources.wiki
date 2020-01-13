@@ -27,6 +27,7 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://geojson-maps.ash.ms/
 - https://github.com/tmcw/awesome-geojson#data
 - https://exploratory.io/map
+- https://data.world/datasets/geodata
 
 ### Continents/Countries
 
