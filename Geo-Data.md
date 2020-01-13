@@ -25,3 +25,10 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 ## Data Sets
 
 - https://github.com/tmcw/awesome-geojson#data
+
+### Zip Codes
+
+- https://github.com/OpenDataDE/State-zip-code-GeoJSON
+
+
+
