@@ -31,7 +31,7 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 ### Continents/Countries
 
 - https://github.com/johan/world.geo.json/blob/master/countries.geo.json - (low res)
-
+- https://github.com/stefanocudini/geojson-resources/blob/master/world.json - (low res - 224k)
 - https://github.com/datasets/geo-countries/blob/master/data/countries.geojson (high res - 23 MB)
 
 ### Zip Codes
