@@ -2,7 +2,7 @@ Below is information on Geography related tools and datasets to aid efforts to p
 
 ## Accuracy
 
-Remove meaningless precision from your GeoJSON. If your coordinates go out to 7+ digits, you are probably misrepresenting your data. Most scenarios in which GeoJSON is useful (i.e. web-related applications) do not require survey-grade precision, and a higher value is placed on a compact file size. Trimming the precision of coordinates can greatly reduce file size, while removing the appearance of fake high precision.
+Most scenarios in which GeoJSON is useful (i.e. web-related applications) do not require survey-grade precision (eg 7+ digits). Trimming the precision of coordinates can greatly reduce file size, while removing the appearance of fake high precision.
 
 https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude/8674#8674
 
