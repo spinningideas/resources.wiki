@@ -24,6 +24,7 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 
 ## Data Sets
 
+- http://geojson.xyz/
 - https://geojson-maps.ash.ms/
 - https://github.com/tmcw/awesome-geojson#data
 - https://exploratory.io/map
