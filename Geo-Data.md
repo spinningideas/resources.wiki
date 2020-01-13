@@ -36,6 +36,11 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://github.com/stefanocudini/geojson-resources/blob/master/world.json - (low res - 224k)
 - https://github.com/datasets/geo-countries/blob/master/data/countries.geojson (high res - 23 MB)
 
+### States/Provines
+
+- http://geojson.io/#map=3/52.19/-119.38 (US States)
+
+
 ### Zip Codes
 
 - https://github.com/OpenDataDE/State-zip-code-GeoJSON
