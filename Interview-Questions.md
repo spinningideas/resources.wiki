@@ -2,6 +2,10 @@
 
 - https://www.reddit.com/r/javascript/comments/enom4g/askjs_whats_your_favorite_nodejs_interview/
 
+## General Questions
+
+- "How would you approach building ______?"
+- "Can you describe big O notation and how to classify a given implementation or functions efficiency?"
 
 ## Specific Questions
 
