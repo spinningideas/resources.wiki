@@ -1,5 +1,21 @@
 Below is information on Geography related tools and datasets to aid efforts to produce solutions that have some form of map or geography related aspect
 
+## Accuracy
+
+https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude/8674#8674
+
+| decimal places | degrees | distance |
+|---|---|---|
+| 0  | 1.0  | 111&nbsp;km  |
+| 1 | 0.1 |  11.1&nbsp;km  |
+| 2 | 0.01 | 1.11&nbsp;km  |
+| 3 |  0.001 |  111 m |
+| 4 |  0.0001 |  11.1 m |
+| 5 | 0.00001 |  1.11 m |
+| 6 | 0.000001 |  0.111 m |
+| 7 |  0.000001 |  1.11&nbsp;cm |
+| 8 | 0.00000001 | 1.11&nbsp;mm  |
+
 ## Tools
 
 - https://github.com/tmcw/awesome-geojson
