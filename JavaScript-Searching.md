@@ -22,7 +22,7 @@ function search(data, searchProp, searchValue) {
   if (isNaN(searchValue)) {
     searchValue = searchValue ? searchValue.toString().toLowerCase() : "";
   }
-  for (var i = 0; i < data.length; i++) {
+  for (var i = 0, dl=data.length; i < dl; i++) {
     if (
       data[i][searchProp] &&
       data[i][searchProp]
