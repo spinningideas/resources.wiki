@@ -3,8 +3,8 @@ Below are resources for programming specific information  - this list was inspir
 # General Development
 
 - https://github.com/sindresorhus/awesome
-- https://github.com/ossu/computer-science#core-theory
-- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md
+- [Core Concepts/Theory](https://github.com/ossu/computer-science#core-theory)
+- [Free Books](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md)
 - [Effectiveness](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 - [YDNI - You Dont Need It](https://github.com/you-dont-need/You-Dont-Need.com)
 
