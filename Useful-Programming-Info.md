@@ -1,4 +1,4 @@
-Below are resources for programming specific information 
+Below are resources for programming specific information  - this list was inspired by https://www.youtube.com/watch?v=G45WzgJITjw&t=256s
 
 # General Development
 
