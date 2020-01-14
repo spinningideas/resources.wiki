@@ -1,3 +1,7 @@
+## Preparation
+
+- https://github.com/yangshun/tech-interview-handbook
+
 ## Node
 
 - https://www.reddit.com/r/javascript/comments/enom4g/askjs_whats_your_favorite_nodejs_interview/
