@@ -49,6 +49,8 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 
 ### Countries
 
+ See https://gis.stackexchange.com/questions/1047/seeking-full-list-of-iso-alpha-2-and-iso-alpha-3-country-codes
+
 - https://github.com/johan/world.geo.json/blob/master/countries.geo.json - (low res)
 - https://github.com/stefanocudini/geojson-resources/blob/master/world.json - (low res - 224k)
 - https://github.com/datasets/geo-countries/blob/master/data/countries.geojson (high res - 23 MB)
