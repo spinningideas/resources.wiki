@@ -2,6 +2,14 @@ The following information below captures the operating systems, devices, and bro
 
 # Viewports
 
+|--|--|--|--|--|
+|Viewport|Mode|WidthRange|HeightRange|PrimaryDevices|
+|Mobile|Portrait|||IPhone|
+|Mobile|Landscape||||
+|Tablet|Portrait||||
+|Tablet|Landscape||||
+|Desktop|Landscape||||
+
 ## Mobile
 
 ## Tablet
@@ -13,3 +21,7 @@ The following information below captures the operating systems, devices, and bro
 ## IOS
 
 ### IPhone
+
+|--|--|--|--|
+|Device|Mode|Width|Height|
+|||||
