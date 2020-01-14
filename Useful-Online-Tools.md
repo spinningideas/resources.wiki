@@ -1,6 +1,7 @@
 ## Dev Tools:
 
 - https://github.com/ripienaar/free-for-dev
+- https://free-for.dev/#/
 
 ## Courses:
 
