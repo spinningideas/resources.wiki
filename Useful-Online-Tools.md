@@ -198,7 +198,7 @@ https://github.com/ripienaar/free-for-dev
 
 *   [ifixit](https://ifixit.com)
 
-## General:<
+## General:
 
 *   [wikipedia](https://wikipedia.com)
 
