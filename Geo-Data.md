@@ -56,12 +56,23 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 
 - https://github.com/OpenDataDE/State-zip-code-GeoJSON
 
+### Global Cities
 
-### Cities in each country
+There are about 100 cities in the world with more than 500k inhabitants:
 
-- https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places.geojson
+- X-Large 2.5M+ (21)
+- Large 1M - 2.5M (32)
+- Medium 500K - 1M (47)
+- Small 50K - 500K (???)
 
-- https://public.opendatasoft.com/explore/dataset/1000-largest-us-cities-by-population-with-geographic-coordinates/table/?sort=-rank
+There are more than 4000 cities with more than 100k inhabitants:
+
+- https://brilliantmaps.com/4037-100000-person-cities/
+- http://fingolas.carto.com/viz/5b9a0e5c-ba27-11e4-9fc4-0e0c41326911/public_map
+- https://datahub.io/core/world-cities
+- https://github.com/lutangar/cities.json
+
+Here are maps of these cities
 
 - https://public.opendatasoft.com/explore/dataset/worldcitiespop/api/?disjunctive.country
 
@@ -69,5 +80,24 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 
 - http://download.geonames.org/export/dump/
 
+- https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places.geojson
+
+- https://public.opendatasoft.com/explore/dataset/1000-largest-us-cities-by-population-with-geographic-coordinates/table/?sort=-rank
+
+### United States Cities/Geographies
+
+- https://www.data.gov/open-gov/
+ 
+- https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population
+
+- [Wikipedia REST API Example for Chicago](https://en.wikipedia.org/api/rest_v1/page/summary/Chicago)
+ 
+- https://simplemaps.com/data/us-cities
+ 
+- https://www.biggestuscities.com/
+  
+- https://catalog.data.gov/dataset
+
+-  https://github.com/uscensusbureau/citysdk
 
 
