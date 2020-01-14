@@ -5,13 +5,17 @@ Below are resources for programming specific information  - this list was inspir
 - https://github.com/sindresorhus/awesome
 - https://github.com/ossu/computer-science#core-theory
 - https://dev.to/mfarajewicz/6-github-repos-for-instant-knowledge-boost-3mo0
-- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md 
+- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md
 - [Effectiveness](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 - [YDNI - You Dont Need It](https://github.com/you-dont-need/You-Dont-Need.com)
 
 # APIs
 
 - https://github.com/public-apis/public-apis
+
+# JavaScript
+
+- [Algorithms/Data Structures](https://github.com/lydiahallie/algo-data-structures)
 
 # Front End
 
