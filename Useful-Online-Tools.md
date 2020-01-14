@@ -1,3 +1,7 @@
+## Dev Tools:
+
+https://github.com/ripienaar/free-for-dev
+
 ## Courses:
 
 *   [Khan Academy](https://www.khanacademy.org)
