@@ -32,6 +32,11 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://exploratory.io/map
 - https://data.world/datasets/geodata
 - https://datahub.io/collections/geojson
+- https://www.geonames.org/datasources/
+- http://world.bymap.org/
+- https://www.citypopulation.de/
+- https://catalog.data.gov/dataset?res_format=GeoJSON
+- http://freegisdata.rtwilson.com/ 
 
 ### Continents
 
@@ -48,9 +53,13 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://github.com/annexare/Countries/blob/master/data/countries.json
 - https://github.com/mledoze/countries/tree/master/data
 
-### States/Provines
+### States/Provinces
 
 - http://geojson.io/#map=3/52.19/-119.38 (US States)
+- https://gist.github.com/mindplay-dk/4755200
+- https://github.com/substack/provinces/blob/master/provinces.json
+- https://en.wikipedia.org/wiki/ISO_3166-2
+- https://www.in.gov/dor/files/4163-foreign-state-province-codes.pdf
 
 ### Zip Codes
 
