@@ -24,7 +24,7 @@
 
 *   [The Great Courses Plus](https://www.thegreatcoursesplus.com)
 
-##YouTube:
+## YouTube:
 
 *   [Kurzgesagt](https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q)
 
