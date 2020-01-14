@@ -1,234 +1,235 @@
 ## Dev Tools:
 
-https://github.com/ripienaar/free-for-dev
+- https://github.com/ripienaar/free-for-dev
+- https://www.youtube.com/watch?v=G45WzgJITjw&t=256s
 
 ## Courses:
 
-*   [Khan Academy](https://www.khanacademy.org)
+- [Khan Academy](https://www.khanacademy.org)
 
-*   [Edspira](https://www.edspira.com)
+- [Edspira](https://www.edspira.com)
 
-*   [Edx](https://www.edx.org)
+- [Edx](https://www.edx.org)
 
-*   [Open Learn](https://www.open.edu/openlearn/)
+- [Open Learn](https://www.open.edu/openlearn/)
 
-*   [MIT Open Course Ware](https://ocw.mit.edu/index.htm)
+- [MIT Open Course Ware](https://ocw.mit.edu/index.htm)
 
-*   [Coursera](https://www.coursera.org)
+- [Coursera](https://www.coursera.org)
 
-*   [Lynda](https://www.lynda.com)
+- [Lynda](https://www.lynda.com)
 
-*   [Udacity](https://www.udacity.com)
+- [Udacity](https://www.udacity.com)
 
-*   [Udemy](https://www.udemy.com)
+- [Udemy](https://www.udemy.com)
 
-*   [Skillshare](https://www.skillshare.com)
+- [Skillshare](https://www.skillshare.com)
 
-*   [My Mobile UNI](http://mymobileuni.com/MyMobileUni/index.php)
+- [My Mobile UNI](http://mymobileuni.com/MyMobileUni/index.php)
 
-*   [The Great Courses Plus](https://www.thegreatcoursesplus.com)
+- [The Great Courses Plus](https://www.thegreatcoursesplus.com)
 
 ## YouTube:
 
-*   [Kurzgesagt](https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q)
+- [Kurzgesagt](https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q)
 
-*   [Crash Course](https://www.youtube.com/user/crashcourse)
+- [Crash Course](https://www.youtube.com/user/crashcourse)
 
-*   [Ted Ed](https://www.youtube.com/user/TEDEducation)
+- [Ted Ed](https://www.youtube.com/user/TEDEducation)
 
-*   [ASAP Science](https://www.youtube.com/user/AsapSCIENCE)
+- [ASAP Science](https://www.youtube.com/user/AsapSCIENCE)
 
-*   [VSauce](https://www.youtube.com/user/Vsauce)
+- [VSauce](https://www.youtube.com/user/Vsauce)
 
-*   [CGP Grey](https://www.youtube.com/user/CGPGrey)
+- [CGP Grey](https://www.youtube.com/user/CGPGrey)
 
-*   [Veritasium](https://www.youtube.com/user/1veritasium)
+- [Veritasium](https://www.youtube.com/user/1veritasium)
 
-*   [Big think](https://www.youtube.com/user/bigthink)
+- [Big think](https://www.youtube.com/user/bigthink)
 
-*   [SciShow](https://www.youtube.com/user/scishow)
+- [SciShow](https://www.youtube.com/user/scishow)
 
-*   [Astrum](https://www.youtube.com/user/astrumspace)
+- [Astrum](https://www.youtube.com/user/astrumspace)
 
-*   [Epipheo](https://www.youtube.com/user/epipheo)
+- [Epipheo](https://www.youtube.com/user/epipheo)
 
-*   [Minutephysics](https://www.youtube.com/user/minutephysics)
+- [Minutephysics](https://www.youtube.com/user/minutephysics)
 
-*   [Numberphile](https://www.youtube.com/user/numberphile)
+- [Numberphile](https://www.youtube.com/user/numberphile)
 
-*   [Animal Planet](https://www.youtube.com/user/AnimalPlanetTV)
+- [Animal Planet](https://www.youtube.com/user/AnimalPlanetTV)
 
-*   [Origin Of Everything](https://www.youtube.com/channel/UCiB8h9jD2Mlxx96ZFnGDSJw)
+- [Origin Of Everything](https://www.youtube.com/channel/UCiB8h9jD2Mlxx96ZFnGDSJw)
 
-*   [Science Channel](https://www.youtube.com/user/ScienceChannel)
+- [Science Channel](https://www.youtube.com/user/ScienceChannel)
 
-*   [PBS Space Time](https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g)
+- [PBS Space Time](https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g)
 
-*   [Aspect Equity](https://www.youtube.com/channel/UCkTeuPqfcjLOjXeXVnFbrlg)
+- [Aspect Equity](https://www.youtube.com/channel/UCkTeuPqfcjLOjXeXVnFbrlg)
 
-*   [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
+- [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 
-*   [Physics Girl](https://www.youtube.com/user/physicswoman)
+- [Physics Girl](https://www.youtube.com/user/physicswoman)
 
-*   [It’s Okay To Be Smart](https://www.youtube.com/user/itsokaytobesmart)
+- [It’s Okay To Be Smart](https://www.youtube.com/user/itsokaytobesmart)
 
-*   [MindYourDecisions](https://www.youtube.com/user/MindYourDecisions)
+- [MindYourDecisions](https://www.youtube.com/user/MindYourDecisions)
 
-*   [Atlas Pro](https://www.youtube.com/channel/UCz1oFxMrgrQ82-276UCOU9w)
+- [Atlas Pro](https://www.youtube.com/channel/UCz1oFxMrgrQ82-276UCOU9w)
 
-*   [NancyPi](https://www.youtube.com/channel/UCRGXV1QlxZ8aucmE45tRx8w)
+- [NancyPi](https://www.youtube.com/channel/UCRGXV1QlxZ8aucmE45tRx8w)
 
-*   [National Geographic](https://www.youtube.com/user/NationalGeographic)
+- [National Geographic](https://www.youtube.com/user/NationalGeographic)
 
-*   [Looking Glass Universe](https://www.youtube.com/user/LookingGlassUniverse)
+- [Looking Glass Universe](https://www.youtube.com/user/LookingGlassUniverse)
 
 ## Language Learning:
 
-*   [Livemocha](https://Livemocha.co)
+- [Livemocha](https://Livemocha.co)
 
-*   [clozemaster](https://clozemaster.com)
+- [clozemaster](https://clozemaster.com)
 
-*   [duolingo](https://duolingo.com)
+- [duolingo](https://duolingo.com)
 
-*   [memrise](https://memrise.com)
+- [memrise](https://memrise.com)
 
-*   [busuu](https://busuu.com)
+- [busuu](https://busuu.com)
 
-*   [mangolanguages](https://mangolanguages.com)
+- [mangolanguages](https://mangolanguages.com)
 
-*   [babbel](https://babbel.com)
+- [babbel](https://babbel.com)
 
-*   [Livinglanguage](https://Livinglanguage.com)
+- [Livinglanguage](https://Livinglanguage.com)
 
-*   [fluentu](https://fluentu.com)
+- [fluentu](https://fluentu.com)
 
-*   [verbling](https://verbling.com)
+- [verbling](https://verbling.com)
 
 ## Programming:
 
-*   [freecodecamp](https://freecodecamp.org)
+- [freecodecamp](https://freecodecamp.org)
 
-*   [theodinproject](https://theodinproject.com)
+- [theodinproject](https://theodinproject.com)
 
-*   [w3schools](https://w3schools.com)
+- [w3schools](https://w3schools.com)
 
-*   [html](https://html.net)
+- [html](https://html.net)
 
-*   [htmldog](https://htmldog.com)
+- [htmldog](https://htmldog.com)
 
-*   [sololearn](https://sololearn.com)
+- [sololearn](https://sololearn.com)
 
-*   [rubymonk](https://rubymonk.com)
+- [rubymonk](https://rubymonk.com)
 
-*   [stackoverflow](https://stackoverflow.com)
+- [stackoverflow](https://stackoverflow.com)
 
-*   [stackexchange](https://stackexchange.com)
+- [stackexchange](https://stackexchange.com)
 
-*   [codewars](https://codewars.com)
+- [codewars](https://codewars.com)
 
-*   [tutorialspoint](https://tutorialspoint.com)
+- [tutorialspoint](https://tutorialspoint.com)
 
-*   [Leetcode.com](https://Leetcode.com)
+- [Leetcode.com](https://Leetcode.com)
 
-*   [raywenderlich](https://raywenderlich.com)
+- [raywenderlich](https://raywenderlich.com)
 
-*   [codecademy](https://codecademy.com)
+- [codecademy](https://codecademy.com)
 
-*   [cybrary](https://cybrary.it)
+- [cybrary](https://cybrary.it)
 
-*   [pluralsight](https://pluralsight.com)
+- [pluralsight](https://pluralsight.com)
 
-*   [teamtreehouse](https://teamtreehouse.com)
+- [teamtreehouse](https://teamtreehouse.com)
 
 ## Books:
 
-*   [bbc.com/bitesize](https://bbc.com/bitesize)
+- [bbc.com/bitesize](https://bbc.com/bitesize)
 
-*   [openstax](https://openstax.org)
+- [openstax](https://openstax.org)
 
-*   [pdfdrive](https://pdfdrive.com)
+- [pdfdrive](https://pdfdrive.com)
 
-*   [thoughtAudio](https://thoughtAudio.com)
+- [thoughtAudio](https://thoughtAudio.com)
 
-*   [Librivox](https://Librivox.org)
+- [Librivox](https://Librivox.org)
 
-*   [gutenberg](https://gutenberg.org)
+- [gutenberg](https://gutenberg.org)
 
-*   [poemhunter](https://poemhunter.com)
+- [poemhunter](https://poemhunter.com)
 
-*   [bartleby](https://bartleby.com)
+- [bartleby](https://bartleby.com)
 
-*   [libgen.io](https://libgen.io)
+- [libgen.io](https://libgen.io)
 
-*   [sci-hub.tw](https://sci-hub.tw)
+- [sci-hub.tw](https://sci-hub.tw)
 
 ## Music:
 
-*   [justinguitar](https://justinguitar.com)
+- [justinguitar](https://justinguitar.com)
 
-*   [teoria](https://teoria.com)
+- [teoria](https://teoria.com)
 
-*   [lightnote](https://lightnote.co)
+- [lightnote](https://lightnote.co)
 
-*   [songsterr](https://songsterr.com)
+- [songsterr](https://songsterr.com)
 
-*   [musictheory](https://musictheory.net)
+- [musictheory](https://musictheory.net)
 
-*   [shedthemusic](https://shedthemusic.com)
+- [shedthemusic](https://shedthemusic.com)
 
-*   [jwpepper](https://jwpepper.com)
+- [jwpepper](https://jwpepper.com)
 
-*   [playgroundsessions](https://playgroundsessions.com)
+- [playgroundsessions](https://playgroundsessions.com)
 
-## DIY/How-to<
+## DIY/How-to
 
-*   [instructables](https://instructables.com)
+- [instructables](https://instructables.com)
 
-*   [wikihow](https://wikihow.com)
+- [wikihow](https://wikihow.com)
 
-*   [howstuffworks](https://howstuffworks.com)
+- [howstuffworks](https://howstuffworks.com)
 
-*   [makezine](https://makezine.com)
+- [makezine](https://makezine.com)
 
-*   [howcast](https://howcast.com)
+- [howcast](https://howcast.com)
 
-*   [getideas](https://getideas.io)
+- [getideas](https://getideas.io)
 
-*   [familyhandyman](https://familyhandyman.com)
+- [familyhandyman](https://familyhandyman.com)
 
-*   [ifixit](https://ifixit.com)
+- [ifixit](https://ifixit.com)
 
 ## General:
 
-*   [wikipedia](https://wikipedia.com)
+- [wikipedia](https://wikipedia.com)
 
-*   [catalogueoflife](https://catalogueoflife.org)
+- [catalogueoflife](https://catalogueoflife.org)
 
-*   [archive](https://archive.org)
+- [archive](https://archive.org)
 
-*   [studysmarter.de/en](https://studysmarter.de/en)
+- [studysmarter.de/en](https://studysmarter.de/en)
 
-*   [wiktionary](https://wiktionary.org)
+- [wiktionary](https://wiktionary.org)
 
-*   [lichess](https://lichess.org)
+- [lichess](https://lichess.org)
 
-*   [explorabl.es](https://explorabl.es)
+- [explorabl.es](https://explorabl.es)
 
-*   [mathispower4u](https://mathispower4u.com)
+- [mathispower4u](https://mathispower4u.com)
 
-*   [tutorial.math.lamar](https://tutorial.math.lamar.edu)
+- [tutorial.math.lamar](https://tutorial.math.lamar.edu)
 
-*   [openculture](https://openculture.com)
+- [openculture](https://openculture.com)
 
-*   [skepticalscience](https://skepticalscience.com)
+- [skepticalscience](https://skepticalscience.com)
 
-*   [nowiknow](https://nowiknow.com)
+- [nowiknow](https://nowiknow.com)
 
-*   [drawabox](https://drawabox.com)
+- [drawabox](https://drawabox.com)
 
-*   [modernstates](https://modernstates.org)
+- [modernstates](https://modernstates.org)
 
-*   [plato.stanford](https://plato.stanford.edu)
+- [plato.stanford](https://plato.stanford.edu)
 
-*   [etymonline](https://etymonline.com)
+- [etymonline](https://etymonline.com)
 
