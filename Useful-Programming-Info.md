@@ -16,6 +16,7 @@ Below are resources for programming specific information  - this list was inspir
 # JavaScript
 
 - [Algorithms/Data Structures](https://github.com/lydiahallie/algo-data-structures)
+- [More Algorithms/Data Structures](https://github.com/trekhleb/javascript-algorithms)
 
 # Front End
 
