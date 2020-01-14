@@ -12,11 +12,14 @@ https://github.com/EbookFoundation/free-programming-books/blob/master/free-progr
 
 # JavaScript
 
-- https://stackblitz.com/edit/typescript-3s5atn
+- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-playgrounds.md#javascript
 
-- https://codesandbox.io/
-
-- https://jsfiddle.net/
+* [CodePen](https://codepen.io)
+* [CodeSandbox.io](https://codesandbox.io) (_React_)
+* [JSBin](http://jsbin.com)
+* [JSFiddle](http://jsfiddle.net)
+* [Plunker](http://plnkr.co)
+* [Sololearn](https://code.sololearn.com/#html)
 
 # React
 
