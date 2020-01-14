@@ -5,6 +5,7 @@ Below are resources for programming specific information
 - https://github.com/sindresorhus/awesome
 - https://github.com/ossu/computer-science#core-theory
 - https://dev.to/mfarajewicz/6-github-repos-for-instant-knowledge-boost-3mo0
+- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#nodejs
 
 # APIs
 
