@@ -46,26 +46,6 @@
 - [Wes Boss](https://www.youtube.com/channel/UCoebwHSTvwalADTJhps0emA)
 - [LearnCode.academy](https://www.youtube.com/channel/UCVTlvUkGslCV_h-nSAId8Sw)
 
-### Just Good
-
-- [Data Is Beautiful](https://www.youtube.com/channel/UCkWbqlDAyJh2n8DN5X6NZyg)
-- [Big think](https://www.youtube.com/user/bigthink)
-- [Epipheo](https://www.youtube.com/user/epipheo)
-- [PBS Space Time](https://www.youtube.com/channel/UC7_gcs09iThXybpVgjHZ_7g)
-
-## Language Learning:
-
-- [Livemocha](https://Livemocha.co)
-- [clozemaster](https://clozemaster.com)
-- [duolingo](https://duolingo.com)
-- [memrise](https://memrise.com)
-- [busuu](https://busuu.com)
-- [mangolanguages](https://mangolanguages.com)
-- [babbel](https://babbel.com)
-- [Livinglanguage](https://Livinglanguage.com)
-- [fluentu](https://fluentu.com)
-- [verbling](https://verbling.com)
-
 ## Programming:
 
 - [freecodecamp](https://freecodecamp.org)
@@ -86,46 +66,5 @@
 - [pluralsight](https://pluralsight.com)
 - [teamtreehouse](https://teamtreehouse.com)
 
-## Books:
 
-- [bbc.com/bitesize](https://bbc.com/bitesize)
-- [openstax](https://openstax.org)
-- [pdfdrive](https://pdfdrive.com)
-- [thoughtAudio](https://thoughtAudio.com)
-- [Librivox](https://Librivox.org)
-- [gutenberg](https://gutenberg.org)
-- [poemhunter](https://poemhunter.com)
-- [bartleby](https://bartleby.com)
-- [libgen.io](https://libgen.io)
-- [sci-hub.tw](https://sci-hub.tw)
-
-## Music:
-
-- [justinguitar](https://justinguitar.com)
-- [teoria](https://teoria.com)
-- [lightnote](https://lightnote.co)
-- [songsterr](https://songsterr.com)
-- [musictheory](https://musictheory.net)
-- [shedthemusic](https://shedthemusic.com)
-- [jwpepper](https://jwpepper.com)
-- [playgroundsessions](https://playgroundsessions.com)
-
-## General:
-
-- [wikipedia](https://wikipedia.com)
-- [catalogueoflife](https://catalogueoflife.org)
-- [archive](https://archive.org)
-- [studysmarter.de/en](https://studysmarter.de/en)
-- [wiktionary](https://wiktionary.org)
-- [lichess](https://lichess.org)
-- [explorabl.es](https://explorabl.es)
-- [mathispower4u](https://mathispower4u.com)
-- [tutorial.math.lamar](https://tutorial.math.lamar.edu)
-- [openculture](https://openculture.com)
-- [skepticalscience](https://skepticalscience.com)
-- [nowiknow](https://nowiknow.com)
-- [drawabox](https://drawabox.com)
-- [modernstates](https://modernstates.org)
-- [plato.stanford](https://plato.stanford.edu)
-- [etymonline](https://etymonline.com)
 
