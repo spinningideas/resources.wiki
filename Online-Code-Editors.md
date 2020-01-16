@@ -7,17 +7,16 @@ https://github.com/EbookFoundation/free-programming-books/blob/master/free-progr
 
 # CSharp/.Net
 
-- https://repl.it/languages/csharp
-
-- https://dotnetfiddle.net/
+* https://repl.it/languages/csharp
+* https://dotnetfiddle.net/
 
 # Typescript
 
-- https://stackblitz.com/edit/typescript-3s5atn
+* https://stackblitz.com/edit/typescript-3s5atn
 
 # JavaScript
 
-- https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-playgrounds.md#javascript
+* https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-playgrounds.md#javascript
 
 * [CodePen](https://codepen.io)
 * [CodeSandbox.io](https://codesandbox.io) (_React_)
@@ -28,5 +27,6 @@ https://github.com/EbookFoundation/free-programming-books/blob/master/free-progr
 
 # React
 
--  https://stackblitz.com/edit/react-teuhff
+* https://stackblitz.com/edit/react-teuhff
+* https://codesandbox.io/s/reactbasic-emxuz
 
