@@ -21,6 +21,22 @@
 
 ## Specific Questions
 
-### 1) Create a page that asks user for value and lets them know if its an odd value or not:
+1) Create a page that asks user for value and lets them know if its an odd value or not:
 
-https://codesandbox.io/s/basicjavascriptdomexample-6i49y
+Results: https://codesandbox.io/s/basicjavascriptdomexample-6i49y
+
+2) Create user edit screen: 
+ 
+Create a screen that allows editing a single user where user property passed into screen in contains {firstname, lastname, email}
+
+      1. Add textboxes to edit first/last/email data.
+
+      2. Add save/cancel buttons.
+
+      3. Save button should be disabled if any field is empty or data is unchanged.
+
+      4. Cancel button should revert any changes made.
+
+      5. Save button should console.log updated user object and allow saving if any of the values are empty. 
+
+Results: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
