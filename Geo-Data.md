@@ -23,6 +23,8 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://github.com/tmcw/awesome-geojson
 - http://geojson.tools/
 - http://geojson.io/
+- https://mapshaper.org/ (good editor)
+- https://mapbox.com (awesome editor and data set management - has paid element)
 
 ## Data Sets
 
