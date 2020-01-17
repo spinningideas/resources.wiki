@@ -28,17 +28,23 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 
 NOTE: The data linked to below may be inaccurate, incomplete, or just plain wrong. As always, critically examine the data you are using, look at what organisation produced it and what agenda they may have, and beware that there are disputes over some of the data (particularly country boundaries).
 
+### Open Source
+
 - http://geojson.xyz/
+- https://www.naturalearthdata.com/downloads/110m-physical-vectors/
 - https://geojson-maps.ash.ms/
 - https://github.com/tmcw/awesome-geojson#data
-- https://exploratory.io/map
-- https://data.world/datasets/geodata
-- https://datahub.io/collections/geojson
-- https://www.geonames.org/datasources/
-- http://world.bymap.org/
-- https://www.citypopulation.de/
-- https://catalog.data.gov/dataset?res_format=GeoJSON
 - http://freegisdata.rtwilson.com/ 
+- https://www.citypopulation.de/ - great source of data (see also http://world.bymap.org/)
+- https://catalog.data.gov/dataset?res_format=GeoJSON
+- https://www.geonames.org/datasources/ (good list of data sources)
+
+### Commercial
+
+- https://data.world/datasets/geodata
+- https://exploratory.io/map
+- https://simplemaps.com/data
+- https://datahub.io/collections/geojson
 
 ### Continents
 
