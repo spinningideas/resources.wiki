@@ -19,6 +19,8 @@
 
 - https://github.com/lydiahallie/javascript-questions
 
+- [70+ JavaScript quiz questions with explanation](http://quiz.typeofnan.dev/)
+
 ## Front End Question
 
 - https://github.com/yangshun/front-end-interview-handbook
