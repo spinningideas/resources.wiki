@@ -13,6 +13,10 @@
 
 ## Javascript
 
+- "Show how you would swap the values of two variables."
+- "Write a function that reverses the words of a sentence. Ex: "live eat play" -> "play eat live". Punctuation can be ignored."
+- "Design and implement a stack WITHOUT using Array.push() and Array.pop(). Implement the different methods: push, pop & length."
+
 - https://github.com/lydiahallie/javascript-questions
 
 ## Front End Question
