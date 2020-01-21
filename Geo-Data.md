@@ -26,6 +26,10 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://mapshaper.org/ (good editor)
 - https://mapbox.com (awesome editor and data set management - has paid element)
 
+## Geo Coding
+
+- https://www.latlong.net/
+
 ## Data Sets
 
 NOTE: The data linked to below may be inaccurate, incomplete, or just plain wrong. As always, critically examine the data you are using, look at what organisation produced it and what agenda they may have, and beware that there are disputes over some of the data (particularly country boundaries).
