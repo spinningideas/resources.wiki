@@ -12,6 +12,13 @@
 - https://reactlibraries.com/
 - https://reactnicedates.hernansartorio.com/
 
+### Starter Kits
+
+- https://github.com/baoduy/React-MaterialUI-Starter-Kit
+- https://github.com/viveknaragude/React-Redux-material-ui-Starter-Kit
+- https://github.com/adeelibr/react-starter-kit
+- https://github.com/vishalanandl177/React-Material-UI-Starter
+
 ## Angular
 
 ## Vue
