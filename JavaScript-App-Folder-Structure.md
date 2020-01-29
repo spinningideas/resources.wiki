@@ -34,4 +34,5 @@ https://blog.usejournal.com/folder-structure-in-react-apps-c2ae8974d21f
 ## Other Approaches 
 
 - https://blog.usejournal.com/how-i-structure-my-react-apps-86e897054593
+- https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications-f3e35ad0a145
 
