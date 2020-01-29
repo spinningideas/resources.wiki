@@ -9,7 +9,7 @@ https://www.cmswire.com/web-cms/13-headless-cmss-to-put-on-your-radar/
 - Cosmic JS- https://www.cosmicjs.com/knowledge-base/angularjs-cms & https://www.cosmicjs.com/pricing
 - [Storyblok](https://www.storyblok.com) - https://www.storyblok.com/tp/add-a-headless-cms-to-angular-in-5-minutes - $7
 per user/month
-- Strapi(https://strapi.io/) - free but must install and setup node app
+- [Strapi](https://strapi.io/) - free but must install and setup node app
 
 ### More Options
 
