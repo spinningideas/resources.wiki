@@ -17,7 +17,7 @@ https://www.cmswire.com/web-cms/13-headless-cmss-to-put-on-your-radar/
 - Craft CMS
 - Zesty.io
 - https://www.datocms.com/cms/angular/
-- Directus
+- [Directus](https://directus.io/) - free but need to install and host: https://marketplace.digitalocean.com/apps/directus-1?utm_medium=email&utm_source=do_newsletter&utm_campaign=01292020
 - [Storyblok](https://www.storyblok.com) - https://www.storyblok.com/tp/add-a-headless-cms-to-angular-in-5-minutes - $7
 per user/month
 - GraphQL CMS
