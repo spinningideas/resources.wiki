@@ -9,17 +9,18 @@ https://www.cmswire.com/web-cms/13-headless-cmss-to-put-on-your-radar/
 - Cosmic JS- https://www.cosmicjs.com/knowledge-base/angularjs-cms & https://www.cosmicjs.com/pricing
 - [Storyblok](https://www.storyblok.com) - https://www.storyblok.com/tp/add-a-headless-cms-to-angular-in-5-minutes - $7
 per user/month
+- Strapi(https://strapi.io/) - free but must install and setup node app
 
 ### More Options
 
 - [flamelink](https://flamelink.io/pricing) - $25/mo, free one user small plan
-- Butter CMS - https://buttercms.com/angular-cms/
+- [Butter CMS](https://buttercms.com/) - https://buttercms.com/angular-cms/ - $40/mo on upwards
 - [Contentstack](https://www.contentstack.com/pricing) - $3,500/month, 14 day trial
-- dotCMS
-- Mura
-- Cloud CMS
-- Cockpit CMS
-- Core dna
+- [dotCMS](https://dotcms.com/download/) - need to install and get key...not free
+- [Mura](https://www.getmura.com/) - no pricing...must contact?
+- [Cloud CMS](https://www.cloudcms.com/pricing.html) - $200/mo or more
+- [Cockpit CMS](https://getcockpit.com/) - free but need to install
+- [Core dna](https://www.coredna.com/pricing) - $1,250/mo per site
 - [Craft CMS](https://craftcms.com/pricing) - free starter plan to $299 per project
 - https://www.datocms.com/cms/angular/
 - [Directus](https://directus.io/) - free but need to install and host: https://marketplace.digitalocean.com/apps/directus-1?utm_medium=email&utm_source=do_newsletter&utm_campaign=01292020
@@ -29,7 +30,6 @@ per user/month
 - [Prismic.io](https://prismic.io/)
 - Sanity
 - [Scrivito](https://www.scrivito.com/)
-- Strapi
 - Superdesk
 - https://typo3.org/
 - [Zesty.io](https://www.zesty.io/pricing/) - $50/mo +
