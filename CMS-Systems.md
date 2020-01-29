@@ -20,7 +20,7 @@ per user/month
 - Cloud CMS
 - Cockpit CMS
 - Core dna
-- Craft CMS
+- [Craft CMS](https://craftcms.com/pricing) - free starter plan to $299 per project
 - https://www.datocms.com/cms/angular/
 - [Directus](https://directus.io/) - free but need to install and host: https://marketplace.digitalocean.com/apps/directus-1?utm_medium=email&utm_source=do_newsletter&utm_campaign=01292020
 - [GraphQL CMS](https://graphcms.com/) - Free to $39/mo +
