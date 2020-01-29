@@ -4,10 +4,10 @@
 https://www.cmswire.com/web-cms/13-headless-cmss-to-put-on-your-radar/
 
 ### Options
-- https://flamelink.io/pricing
+- [flamelink](https://flamelink.io/pricing) - $25/mo, free one user small plan
 - Butter CMS - https://buttercms.com/angular-cms/
-- Contentstack - $3,500/month
-- Contentful
+- [Contentstack](https://www.contentstack.com/pricing) - $3,500/month, 14 day trial
+- [Contentful](https://www.contentful.com/) - free microspace, $39/month+
 - dotCMS
 - Mura
 - Cloud CMS
