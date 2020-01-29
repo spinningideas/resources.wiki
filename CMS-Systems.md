@@ -18,7 +18,8 @@ https://www.cmswire.com/web-cms/13-headless-cmss-to-put-on-your-radar/
 - Zesty.io
 - https://www.datocms.com/cms/angular/
 - Directus
-- Storyblok - https://www.storyblok.com/tp/add-a-headless-cms-to-angular-in-5-minutes
+- [Storyblok](https://www.storyblok.com) - https://www.storyblok.com/tp/add-a-headless-cms-to-angular-in-5-minutes - $7
+per user/month
 - GraphQL CMS
 - Gentics Mesh
 - Kentico Cloud
