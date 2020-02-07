@@ -3,6 +3,8 @@
 - https://github.com/yangshun/tech-interview-handbook
 - http://cs-playground-react.surge.sh/
 - https://www.pramp.com
+- [Facebook](https://medium.com/javascript-in-plain-english/facebook-on-site-technical-interview-1264cacad263)
+- [Microsoft](https://medium.com/javascript-in-plain-english/microsoft-online-assessment-questions-js-f68ecdb6e927)
 
 ## Node
 
