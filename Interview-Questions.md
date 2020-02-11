@@ -1,12 +1,18 @@
 ## Preparation
 
 - https://leetcode.com/
-- https://www.hackerrank.com/challenges/a-very-big-sum/problem
+- https://www.hackerrank.com/challenges/
+- https://practice.geeksforgeeks.org/
+- https://www.lintcode.com/
 - https://github.com/yangshun/tech-interview-handbook
 - http://cs-playground-react.surge.sh/
 - https://www.pramp.com
-- [Facebook](https://medium.com/javascript-in-plain-english/facebook-on-site-technical-interview-1264cacad263) and https://www.facebook.com/careers/swe-prep-techscreen
+- [Facebook](https://www.facebook.com/careers/swe-prep-techscreen)
 - [Microsoft](https://medium.com/javascript-in-plain-english/microsoft-online-assessment-questions-js-f68ecdb6e927)
+
+## Tips
+
+- https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f
 
 ## Node
 
@@ -24,8 +30,8 @@
 - "Design and implement a stack WITHOUT using Array.push() and Array.pop(). Implement the different methods: push, pop & length."
 
 - https://github.com/lydiahallie/javascript-questions
-
 - [70+ JavaScript quiz questions with explanation](http://quiz.typeofnan.dev/)
+- https://medium.com/javascript-in-plain-english/facebook-on-site-technical-interview-1264cacad263
 
 ## Front End Question
 
