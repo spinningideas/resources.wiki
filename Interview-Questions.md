@@ -15,7 +15,7 @@
 ## General Questions
 
 - "How would you approach building ______?"
-- "Can you describe big O notation and how to classify a given implementation or functions efficiency?"
+- "Can you describe big O notation and how to classify a given implementation or functions efficiency?" - See https://www.youtube.com/watch?v=v4cd1O4zkGw
 
 ## Javascript
 
