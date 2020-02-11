@@ -1,7 +1,3 @@
-Interview Coding Examples
-
-Note: These examples assume you have knowledge in coding but not necessarily knowledge of
-binary trees, sorting algorithms, or related concepts.
 
 # Topic 1 | Arrays & Strings
 - [A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum/problem) 
