@@ -14,14 +14,14 @@
 
 - https://medium.com/@XiaohanZeng/i-interviewed-at-five-top-companies-in-silicon-valley-in-five-days-and-luckily-got-five-job-offers-25178cf74e0f
 
-## Node
-
-- https://www.reddit.com/r/javascript/comments/enom4g/askjs_whats_your_favorite_nodejs_interview/
-
 ## General Questions
 
 - "How would you approach building ______?"
 - "Can you describe big O notation and how to classify a given implementation or functions efficiency?" - See https://www.youtube.com/watch?v=v4cd1O4zkGw
+
+## Node
+
+- https://www.reddit.com/r/javascript/comments/enom4g/askjs_whats_your_favorite_nodejs_interview/
 
 ## Javascript
 
