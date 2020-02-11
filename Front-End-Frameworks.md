@@ -5,6 +5,10 @@
 
 ## React
 
+### Made With
+
+- https://madewithreact.com/
+
 ### Links/Resources
 
 - [UI Kits](https://dev.to/kayis/react-ui-kits-3fm2)
@@ -21,6 +25,15 @@
 
 ## Angular
 
+### Made With
+
+- https://www.madewithangular.com/
+- https://github.com/kubernetes/dashboard
+
 ## Vue
+
+### Made With
+
+- https://madewithvuejs.com/
 
 ## Svelte
