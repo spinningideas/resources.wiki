@@ -1,6 +1,7 @@
 ## Preparation
 
 - https://leetcode.com/
+- https://www.hackerrank.com/challenges/a-very-big-sum/problem
 - https://github.com/yangshun/tech-interview-handbook
 - http://cs-playground-react.surge.sh/
 - https://www.pramp.com
