@@ -47,5 +47,7 @@ Refresher: https://www.youtube.com/watch?v=KEEKn7Me-ms
 ## Exercises
  - [Fibonacci Numbers](https://www.hackerrank.com/challenges/functional-programming-warmups-in-recursion---fibonacci-numbers/problem)
 
-# Solutions: All solutions are available in this public repository: https://github.com/lolapriego/
+# Solutions: 
+
+All solutions are available in this public repository: https://github.com/lolapriego/
 coursework
