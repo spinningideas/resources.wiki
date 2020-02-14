@@ -25,14 +25,21 @@
 
 ## Javascript
 
-- "Show how you would swap the values of two variables."
-- "Write a function that reverses the words of a sentence. Ex: "live eat play" -> "play eat live". Punctuation can be ignored."
-- "Design and implement a stack WITHOUT using Array.push() and Array.pop(). Implement the different methods: push, pop & length."
-
 - https://github.com/lydiahallie/javascript-questions
 - [70+ JavaScript quiz questions with explanation](http://quiz.typeofnan.dev/)
 - https://medium.com/javascript-in-plain-english/facebook-on-site-technical-interview-1264cacad263
 
+### Easy
+
+- "Show how you would swap the values of two variables."
+- "Write a function that reverses the words of a sentence. Ex: "live eat play" -> "play eat live". Punctuation can be ignored."
+
+### More Difficult
+
+- Implement Stack  "Design and implement a stack WITHOUT using Array.push() and Array.pop(). Implement the different methods: push, pop & length."
+
+- Implement Purchasing Options (SubSet of Sums)
+ 
 ## Front End Question
 
 - https://github.com/yangshun/front-end-interview-handbook
@@ -57,4 +64,11 @@ Create a screen that allows editing a single user where user property passed int
 
       5. Save button should console.log updated user object and allow saving if any of the values are empty. 
 
-Results: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
+One Solution: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
+
+
+3) Implement Purchasing Options (SubSet of Sums)
+
+"given a list of menu items and a budge amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
+ 
+One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
