@@ -9,6 +9,8 @@
 - https://www.pramp.com
 - [Facebook](https://www.facebook.com/careers/swe-prep-techscreen)
 - [Microsoft](https://medium.com/javascript-in-plain-english/microsoft-online-assessment-questions-js-f68ecdb6e927)
+- [Google](https://medium.com/javascript-in-plain-english/interviewing-at-google-javascript-assessment-questions-f9bf0c0df157)
+
 
 ## Tips
 
@@ -18,6 +20,7 @@
 
 - "How would you approach building ______?"
 - "Can you describe big O notation and how to classify a given implementation or functions efficiency?" - See https://www.youtube.com/watch?v=v4cd1O4zkGw
+- "How would you go about creating a search capability for small data sets from various screens that need to search local data sets (eg search my contacts or order history)?"
 
 ## Node
 
@@ -46,11 +49,11 @@
 
 ## Specific Questions
 
-1) Create a page that asks user for value and lets them know if its an odd value or not:
+### 1) Create a page that asks user for value and lets them know if its an odd value or not:
 
 Results: https://codesandbox.io/s/basicjavascriptdomexample-6i49y
 
-2) Create user edit screen: 
+### 2) Create user edit screen: 
  
 Create a screen that allows editing a single user where user property passed into screen in contains {firstname, lastname, email}
 
@@ -66,8 +69,7 @@ Create a screen that allows editing a single user where user property passed int
 
 One Solution: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
 
-
-3) Implement Purchasing Options (SubSet of Sums)
+### 3) Implement Purchasing Options (SubSet of Sums)
 
 "given a list of menu items and a budge amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
  
