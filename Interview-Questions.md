@@ -74,3 +74,10 @@ One Solution: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
 "given a list of menu items and a budge amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
  
 One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
+
+### 4) Implement Basic Client Side Search
+
+Create an implementation that takes 1) an array of JSON objects and 2) a set of properties to search and 3) search term and returns collection of results whose properties have values that contain given search term. Search should be case insensitive and match on values that contain any part of the input search term.
+
+Solutions: https://github.com/spinningideas/resources/wiki/JavaScript-Searching
+
