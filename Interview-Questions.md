@@ -55,7 +55,9 @@ Results: https://codesandbox.io/s/basicjavascriptdomexample-6i49y
 
 ### 2) Create user edit screen: 
  
-Create a screen that allows editing a single user where user property passed into screen in contains {firstname, lastname, email}
+"Create a screen that allows editing a single user where user property passed into screen in contains {firstname, lastname, email}"
+
+Requirements:
 
       1. Add textboxes to edit first/last/email data.
 
@@ -71,13 +73,13 @@ One Solution: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
 
 ### 3) Implement Purchasing Options (SubSet of Sums)
 
-"given a list of menu items and a budge amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
+"Given a list of menu items with name and price and a budget amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
  
 One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
 
 ### 4) Implement Basic Client Side Search
 
-Create an implementation that takes 1) an array of JSON objects and 2) a set of properties to search and 3) search term and returns collection of results whose properties have values that contain given search term. Search should be case insensitive and match on values that contain any part of the input search term.
+"Create an implementation that takes 1) an array of JSON objects and 2) a set of properties to search and 3) search term and returns collection of results whose properties have values that contain given search term. Search should be case insensitive and match on values that contain any part of the input search term."
 
 Solutions: https://github.com/spinningideas/resources/wiki/JavaScript-Searching
 
