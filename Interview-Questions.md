@@ -73,7 +73,7 @@ One Solution: https://codesandbox.io/s/reactbasicinterviewexample-3drnz
 
 ### 3) Implement Purchasing Options (SubSet of Sums)
 
-"Given a list of menu items with name and price and a budget amount that you have to spend implement a solution to returns ALL the possible menu item combinations that can be purchased with a given target budget"
+"Given a list of menu items that each have a name and price, and a budget amount that you have to spend, implement a solution to return ALL the possible menu item combinations that can be purchased with a given target budget"
  
 One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
 
