@@ -51,7 +51,7 @@
 
 ### 1) Create a page that asks user for value and lets them know if its an odd value or not:
 
-Results: https://codesandbox.io/s/basicjavascriptdomexample-6i49y
+One Solution: https://codesandbox.io/s/basicjavascriptdomexample-6i49y
 
 ### 2) Create user edit screen: 
  
@@ -79,7 +79,7 @@ One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
 
 ### 4) Implement Basic Client Side Search
 
-"Create an implementation that takes 1) an array of JSON objects and 2) a set of properties to search and 3) search term and returns collection of results whose properties have values that contain given search term. Search should be case insensitive and match on values that contain any part of the input search term."
+"Create an implementation that takes 1) an array of JSON objects and 2) a set of properties to search and 3) search term and returns collection of results whose properties have values that contain given search term. Search should be case insensitive and match on values that contain the input search term."
 
 Solutions: https://github.com/spinningideas/resources/wiki/JavaScript-Searching
 
