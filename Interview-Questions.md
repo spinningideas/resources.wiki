@@ -94,6 +94,8 @@ result should be: { b: 1, a: 3, n: 2, s: 1}
 
 ### 6) Implement  function that determines true/false if given string is a palindrome
 
+https://www.freecodecamp.org/news/two-ways-to-check-for-palindromes-in-javascript-64fea8191fd7/
+
 - palindrome(“race car”) should return true
 - palindrome(“not a palindrome”) should return false
 - palindrome(“A man, a plan, a canal. Panama”) should return true
