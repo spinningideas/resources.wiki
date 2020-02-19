@@ -84,3 +84,11 @@ One Solution: https://codesandbox.io/s/example-coding-subsetsum-complex-fcmnx
 
 Solutions: https://github.com/spinningideas/resources/wiki/JavaScript-Searching
 
+### 5) Implement string character occurrence analysis
+
+Create a function with a string as an argument, make it return results that specify amount of times each letter occurs in the string sorted by its original order
+
+example: word is "bananas"
+
+result should be: { b: 1, a: 3, n: 2, s: 1}
+
