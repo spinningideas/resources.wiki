@@ -5,6 +5,7 @@
 - https://flywaydb.org/
 - Visual Studio DB Projects - https://visualstudio.microsoft.com/vs/features/ssdt/
 - Azure Data Studio - https://docs.microsoft.com/en-us/sql/azure-data-studio/what-is?view=sql-server-ver15
+- Red Gate - https://www.red-gate.com/products/
 
 # Best Practices
 
