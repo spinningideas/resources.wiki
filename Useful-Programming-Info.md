@@ -8,6 +8,10 @@ Below are resources for programming specific information  - this list was inspir
 - [Effectiveness](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 - [YDNI - You Dont Need It](https://github.com/you-dont-need/You-Dont-Need.com)
 
+# YouTube Channels
+
+- https://github.com/ErikCH/DevYouTubeList
+
 # APIs
 
 - https://github.com/public-apis/public-apis
