@@ -7,6 +7,10 @@ Below are various resources related to gitflow
 - https://leanpub.com/git-flow/read
 - https://dev.to/heratpatel/git-flow-a-successful-git-branching-model-1j6f
 
+# Approach Utilizing Master, Dev/Sprint, Features, and Release Branching
+
+- https://github.com/spinningideas/cicd/blob/master/CICD_BranchMergeStrategy-MasterWithDevFeaturesReleases.pdf
+
 # Feature Branches
 
  - https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
