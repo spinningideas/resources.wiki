@@ -17,7 +17,6 @@ Below are various resources related to gitflow
 
 ```
 git clone -branch **development** https://github.com//YOUR-REPOSITORY
-
 ```
 
 3. Create feature branch from development or master branch depending on agreed upon flow
