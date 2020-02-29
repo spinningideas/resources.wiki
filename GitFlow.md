@@ -17,7 +17,7 @@ Below are various resources related to gitflow
 
 ## Steps
 
-1. Pull down the remote repository using git clone command where <github_repo_url> is your project repository on github (eg https://github.com//YOUR-REPOSITORY). See steps: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository. Note that you probably only need to clone the branch you are using as starting point (eg **development** branch) 
+1. Pull down the remote repository using git clone command where <github_repo_url> is your project repository on github (eg https://github.com/YOUR-REPOSITORY). See steps: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository. Note that you probably only need to clone the branch you are using as starting point (eg **development** branch) 
 
 ```
 git clone -branch **development** https://github.com//YOUR-REPOSITORY
@@ -28,7 +28,7 @@ git clone -branch **development** https://github.com//YOUR-REPOSITORY
 git checkout -b "feature/your-feature"
 ```
 
-4. After finish feature. we need to push to feature branch
+4. After finish feature push feature branch to remote
 ```
 git push origin feature/your-feature
 ```
