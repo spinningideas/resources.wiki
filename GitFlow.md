@@ -13,19 +13,14 @@ Below are various resources related to gitflow
 
 ## Steps
 
-1. Pull down the project with git. then add remote with our repository on github with command git remote add origin <repo_github> where <repo_github> is your project repository on github.
+1. Pull down the remote repository using git clone command where <github_repo_url> is your project repository on github (eg https://github.com//YOUR-REPOSITORY). See steps: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository. Note that you probably only need to clone the branch you are using as starting point (eg **development** branch) 
 
 ```
-git remote add origin git@github.com:klogic/git-release.git
-git push origin master
+git clone -branch **development** https://github.com//YOUR-REPOSITORY
+
 ```
 
-2. Create Develop branch
-```
-git checkout -b develop
-```
-
-3. Create feature branch
+3. Create feature branch from development or master branch depending on agreed upon flow
 ```
 git checkout -b "feature/your-feature"
 ```
