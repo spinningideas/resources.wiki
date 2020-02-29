@@ -23,19 +23,19 @@ Below are various resources related to gitflow
 git clone -branch **development** https://github.com//YOUR-REPOSITORY
 ```
 
-3. Create feature branch from development or master branch depending on agreed upon flow
+2. Create feature branch from development or master branch depending on agreed upon flow
 ```
 git checkout -b "feature/your-feature"
 ```
 
-4. After finish feature push feature branch to remote
+3. After finish feature push feature branch to remote
 ```
 git push origin feature/your-feature
 ```
 
-5. Create pull request (PR) on github which will enable review and merge to development branch. See steps here: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request
+4. Create pull request (PR) on github which will enable review and merge to development branch. See steps here: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request
 
-6. After your feature branch is merged to develop branch then you can delete branch on remote repository and local repository once you are sure you no longer need it.
+5. After your feature branch is merged to develop branch then you can delete feature branches on remote repository and local repository once you are sure you no longer need it.
 
 ```
 git push origin feature/your-feature --delete // delete remote branch
