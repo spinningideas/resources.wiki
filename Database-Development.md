@@ -4,9 +4,9 @@
 - https://github.com/chucknorris/roundhouse
 - [Fluent Migrations - .net](https://fluentmigrator.github.io/)
 - https://flywaydb.org/
-- [Visual Studio DB Projects (SSDT)] (https://visualstudio.microsoft.com/vs/features/ssdt/)
+- [Visual Studio DB Projects (SSDT)](https://visualstudio.microsoft.com/vs/features/ssdt/)
 - [Azure Data Studio](https://docs.microsoft.com/en-us/sql/azure-data-studio/what-is?view=sql-server-ver15)
-- [Red Gate] (https://www.red-gate.com/products/)
+- [Red Gate](https://www.red-gate.com/products/)
 - [ApexSQL source control](https://www.apexsql.com/solutions/sql-server-source-control.aspx)
 - [DBmaestro](https://www.dbmaestro.com/)
 - [dbForge Source Control](https://www.devart.com/dbforge/sql/source-control/)
