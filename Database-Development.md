@@ -13,7 +13,7 @@
 
 ## Tool Comparisons
 
-- [Red Gate vs SSDT] - (https://www.brentozar.com/archive/2018/12/comparison-review-microsoft-ssdt-vs-red-gate-sql-source-control/)
+- [Red Gate vs SSDT](https://www.brentozar.com/archive/2018/12/comparison-review-microsoft-ssdt-vs-red-gate-sql-source-control/)
 
 # Best Practices
 
