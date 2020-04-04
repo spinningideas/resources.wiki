@@ -46,6 +46,8 @@
 ### UI Kits
 
 - https://vuetifyjs.com/en/
+- https://quasar.dev/
+- https://element.eleme.io/#/en-US
 
 ### Made With
 
