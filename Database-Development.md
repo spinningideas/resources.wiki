@@ -1,6 +1,12 @@
 
 # Tools
 
+## Design
+
+- https://dbschema.com/
+
+## Development
+
 - https://github.com/chucknorris/roundhouse
 - [Fluent Migrations - .net](https://fluentmigrator.github.io/)
 - https://flywaydb.org/
@@ -14,6 +20,12 @@
 ## Tool Comparisons
 
 - [Red Gate vs SSDT](https://www.brentozar.com/archive/2018/12/comparison-review-microsoft-ssdt-vs-red-gate-sql-source-control/)
+
+# Coding Standards
+
+# Backend/Database
+
+- https://ovid.github.io/articles/database-design-standards.html
 
 # Best Practices
 
