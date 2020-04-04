@@ -23,8 +23,6 @@
 
 # Coding Standards
 
-# Backend/Database
-
 - https://ovid.github.io/articles/database-design-standards.html
 
 # Best Practices
