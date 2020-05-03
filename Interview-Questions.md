@@ -99,3 +99,12 @@ https://www.freecodecamp.org/news/two-ways-to-check-for-palindromes-in-javascrip
 - palindrome(“race car”) should return true
 - palindrome(“not a palindrome”) should return false
 - palindrome(“A man, a plan, a canal. Panama”) should return true
+
+## Back End Questions
+
+### Database/TSQL
+
+- https://quip.com/2gwZArKuWk7W
+
+
+
