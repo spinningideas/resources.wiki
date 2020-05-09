@@ -47,6 +47,7 @@
 ## Front End Question
 
 - https://github.com/yangshun/front-end-interview-handbook
+- [Angular](https://itnext.io/prepare-your-angular-interview-with-this-quick-and-complete-outline-1e9b5d761166)
 
 ## Specific Questions
 
