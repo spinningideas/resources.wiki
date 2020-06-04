@@ -1,0 +1,3 @@
+## Free APIs
+
+- https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
