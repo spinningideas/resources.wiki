@@ -43,6 +43,14 @@
 
 ## Vue
 
+## Starter Kits
+
+- https://awesome-vue.js.org/components-and-libraries/scaffold.html
+
+### Playgrounds
+
+- https://codesandbox.io/s/github/blacksonic/vue-3-playground?file=/README.md
+
 ### UI Kits
 
 - https://vuetifyjs.com/en/
