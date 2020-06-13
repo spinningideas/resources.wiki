@@ -35,6 +35,9 @@
 ### Starter Kits
 
 - https://github.com/ngx-rocket/starter-kit
+- https://github.com/tomastrajan/angular-ngrx-material-starter
+- https://github.com/xmlking/ngx-starter-kit
+- https://github.com/xmlking/connect4
 
 ### UI Kits
 
@@ -63,14 +66,12 @@
 - https://quasar.dev/
 - https://element.eleme.io/#/en-US
 
-
 ## Svelte
 
 - https://svelte-community.netlify.app/
-
 
 ### Made With
 
 - https://madewithvuejs.com/
 
-## Svelte
+
