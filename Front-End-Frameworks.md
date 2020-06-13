@@ -9,6 +9,8 @@
 
 - https://material-ui.com/
 - https://www.muicss.com/docs/v1/react/introduction
+- https://developer.microsoft.com/en-us/fluentui#/get-started/web
+- https://www.codeinwp.com/blog/react-ui-component-libraries-frameworks/
 
 ### Made With
 
@@ -29,6 +31,10 @@
 - https://github.com/vishalanandl177/React-Material-UI-Starter
 
 ## Angular
+
+### Starter Kits
+
+- https://github.com/ngx-rocket/starter-kit
 
 ### UI Kits
 
@@ -56,6 +62,12 @@
 - https://vuetifyjs.com/en/
 - https://quasar.dev/
 - https://element.eleme.io/#/en-US
+
+
+## Svelte
+
+- https://svelte-community.netlify.app/
+
 
 ### Made With
 
