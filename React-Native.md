@@ -2,5 +2,10 @@
 
 ## Starter Kits
 
-- https://medium.com/better-programming/best-react-native-templates-of-2020-98cecec1003b
+- https://nativebase.io/
+- https://expo.io/
+- https://galio.io/
+- https://github.com/ueno-llc/react-native-starter
+- https://github.com/infinitered/ignite?
 - https://github.com/flatlogic/react-native-starter
+- https://github.com/creativetimofficial/argon-react-native
