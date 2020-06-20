@@ -9,6 +9,14 @@
 
 - https://www.freecodecamp.org/news/react-native-firebase-tutorial/
 
+## Sample Apps
+
+- https://reactnativeexample.com/a-snackbar-component-for-react-native/
+- https://github.com/ReactNativeNews/React-Native-Apps
+- https://github.com/ReactNativeSchool/react-native-timer
+- https://github.com/ReactNativeSchool/react-native-calculator
+- https://github.com/gantman/nicornot
+
 ## Starter Kits
 
 - https://github.com/ueno-llc/react-native-starter
