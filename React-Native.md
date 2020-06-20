@@ -17,6 +17,8 @@
 - https://github.com/ReactNativeSchool/react-native-calculator
 - https://github.com/gantman/nicornot
 
+https://github.com/SKempin/Lyrics-King-React-Native
+
 ## Starter Kits
 
 - https://github.com/ueno-llc/react-native-starter
