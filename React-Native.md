@@ -1,3 +1,11 @@
+## Setup
+
+https://reactnative.dev/docs/environment-setup
+
+Things to check:
+
+- JAVA_HOME environment variable
+- ANDROID_HOME environment variable
 
 ## Helpful Frameworks
 
@@ -11,13 +19,13 @@
 
 ## Sample Apps
 
+- https://github.com/bradtraversy/react_native_shopping_list
 - https://reactnativeexample.com/a-snackbar-component-for-react-native/
 - https://github.com/ReactNativeNews/React-Native-Apps
 - https://github.com/ReactNativeSchool/react-native-timer
 - https://github.com/ReactNativeSchool/react-native-calculator
 - https://github.com/gantman/nicornot
-
-https://github.com/SKempin/Lyrics-King-React-Native
+- https://github.com/SKempin/Lyrics-King-React-Native
 
 ## Starter Kits
 
