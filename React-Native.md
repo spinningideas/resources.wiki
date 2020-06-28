@@ -17,6 +17,14 @@ Things to check:
 
 - https://www.freecodecamp.org/news/react-native-firebase-tutorial/
 
+## UI Kits
+
+- https://react-native-elements.github.io/react-native-elements/
+
+## Icons
+
+- https://github.com/oblador/react-native-vector-icons
+
 ## Sample Apps
 
 - https://github.com/bradtraversy/react_native_shopping_list
