@@ -13,6 +13,10 @@ Things to check:
 - https://galio.io/
 - https://nativebase.io/
 
+## Project Structure
+
+- https://medium.com/fantageek/how-to-structure-your-project-and-manage-static-resources-in-react-native-6f4cfc947d92
+
 ## Tutorials
 
 - https://www.freecodecamp.org/news/react-native-firebase-tutorial/
