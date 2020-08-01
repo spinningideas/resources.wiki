@@ -105,7 +105,7 @@ OR
 let results = searchAndPaginate (data, ["name", "otherProp"], "2", 1, 10);
 ```
 
-https://codesandbox.io/embed/divine-hill-9yyvd?fontsize=14&hidenavigation=1&theme=dark
+https://codesandbox.io/s/basicvanillajavascriptsearchpaginated-pjb6f
 
 ## Even More Advanced Implementations
 
