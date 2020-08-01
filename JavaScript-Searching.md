@@ -111,3 +111,4 @@ https://codesandbox.io/embed/divine-hill-9yyvd?fontsize=14&hidenavigation=1&them
 
 - https://fusejs.io/
 - fuzzy - https://github.com/geojson-xyz/geojson-xyz/blob/master/lib/fuzzy.js
+- https://lunrjs.com/
