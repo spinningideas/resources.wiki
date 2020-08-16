@@ -56,7 +56,7 @@ Here is more about BDD with Specflow with Full .NET 4.7 framework
 - [Understanding Appium](https://www.youtube.com/watch?v=jKT6QNXl7fM&amp;list=PL6tu16kXT9PrwN6kbGvGt3hbrmE9nPgro)
 - [Appium with C#](https://www.youtube.com/watch?v=LCSHUO_xn6Y&amp;list=PL6tu16kXT9PqkI3M8alhdJBeh9-i7srt_)
 - [Appium with Java](https://www.youtube.com/watch?v=HwcJhUVbkfk&amp;list=PL6tu16kXT9PqE5Z05cqs-nnnBaVhNDP5z)
-- [Appium with C# (Advanced)](https://www.youtube.com/watch?v=tr_4HLYCyfs&amp;list=PL6tu16kXT9PqEHCwx3QXaNpFn9wt8I8-4)
+- [Appium with C#](Advanced)](https://www.youtube.com/watch?v=tr_4HLYCyfs&amp;list=PL6tu16kXT9PqEHCwx3QXaNpFn9wt8I8-4)
 - [Appium Framework development](https://www.youtube.com/watch?v=v-xjS6NijCQ&amp;list=PL6tu16kXT9PpePM_yt5Hg-AQqe7_ftH87)
 - [Mobile Automation testing with Xamarin.UITesting](https://www.youtube.com/watch?v=3x7chLZv-UY&amp;list=PL6tu16kXT9PrMxnBCfaw-24nVNoY-SZ9U)
 - [Android automation with Robotium](https://www.youtube.com/watch?v=KNjZ-eR00GA&amp;list=PL6tu16kXT9Pr8HFB2Cmne0RxwcyM6qB8e)
