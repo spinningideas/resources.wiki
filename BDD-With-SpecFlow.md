@@ -1,6 +1,8 @@
 Behavioral Driven Development using Specflow with .NET Core 3.1 support
 
-https://www.youtube.com/watch?v=O5oHiBD5Lvk
+- https://dzone.com/articles/top-selenium-c-automation-testing-frameworks-for-2
+
+- https://www.youtube.com/watch?v=O5oHiBD5Lvk
 
 Here is more about BDD with Specflow with Full .NET 4.7 framework  
 
