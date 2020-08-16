@@ -17,8 +17,8 @@ Here is more about BDD with Specflow with Full .NET 4.7 framework
 
 ## Selenium and Java
 
-- [Cucumber with Selenium (cucumber focused)](https://www.youtube.com/playlist?list=PL6tu16kXT9PpteusHGISu_lHcV6MbBtA6)
-- [Cucumber with Selenium  https://www.youtube.com/playlist?list=PL6tu16kXT9Pqr70SZlwcmTSAfOw_0Qj3R)
+- [Cucumber with Selenium](cucumber focused)](https://www.youtube.com/playlist?list=PL6tu16kXT9PpteusHGISu_lHcV6MbBtA6)
+- [Cucumber with Selenium](https://www.youtube.com/playlist?list=PL6tu16kXT9Pqr70SZlwcmTSAfOw_0Qj3R)
 - [Cucumber 4 Upgrade](https://www.youtube.com/playlist?list=PL6tu16kXT9PoT4gRr5F00r1lPaTszk_-q)
 - [Selenium Grid](https://www.youtube.com/playlist?list=PL6tu16kXT9Po4YMQz_uEd5FN4V3UyAZi6)
 - [Selenium framework development](https://www.youtube.com/playlist?list=PL6tu16kXT9Prgk2f37ozqcdZac9pSATf6)
