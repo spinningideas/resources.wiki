@@ -12,6 +12,7 @@
 ### Made With
 
 - https://madewithreact.com/
+- https://maxrozen.com/examples-of-large-production-grade-open-source-react-apps/
 
 ### Links/Resources
 
