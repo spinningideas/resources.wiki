@@ -1,6 +1,12 @@
 
 ## General
 
+* Hacking, The Art of Exploitation - Jon Erickson
+
+* Rework - Jason Fried and David Heinemeier Hansson
+
+* [The Laws of Simplicity](https://medium.com/@yingyingzux/the-laws-of-simplicity-john-maeda-fff929abda59) - John Maeda - http://lawsofsimplicity.com/
+
 * [Waltzing with Bears: Managine Risk on Software Projects - Tom DeMarco and Timothy R. Lister](https://www.amazon.com/Waltzing-Bears-Managing-Software-Projects/dp/0932633609#:~:text=In%20Waltzing%20with%20Bears%2C%20Tom,identify%20and%20embrace%20worthwhile%20risks.&text=vulnerable%20to%20risk.-,Since%20greater%20risks%20bring%20greater%20rewards%2C%20a%20company%20that%20runs,behind%20its%20more%20adventurous%20competition.)
 
 * Peopleware: Productive Projects and Teams - Tom Demarco
