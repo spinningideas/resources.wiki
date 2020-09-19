@@ -4,8 +4,9 @@ Below are various coding standards for different languages and frameworks
 
 - https://github.com/justinamiller/Coding-Standards
 
-# Backend/Database
+# Database
 
+- https://www.sqlstyle.guide/
 - https://ovid.github.io/articles/database-design-standards.html
 
 # Front End
