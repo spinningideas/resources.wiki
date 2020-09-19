@@ -17,6 +17,11 @@
 - https://www.codeinwp.com/blog/react-ui-component-libraries-frameworks/
 - https://maxrozen.com/guide-to-component-ui-libraries-react/
 
+### Example Apps
+
+- https://github.com/JL978/spotify-clone-client
+- https://preview-firebase.reactmilkshake.com/
+
 ### Made With
 
 - https://madewithreact.com/
