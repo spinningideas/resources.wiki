@@ -19,6 +19,8 @@
 
 * Agile Manifesto and SOLID principles - Robert C. Martin (Uncle Bob)
 
+* [The Clean Coder](https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers-ebook/dp/B0050JLC9Y)
+
 * Hacking, The Art of Exploitation - Jon Erickson
 
 ## Architecture/Design
