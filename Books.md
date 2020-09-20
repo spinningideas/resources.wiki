@@ -41,7 +41,9 @@
 
 * [Domain Driven Design](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215)
 
-* [Microsoft .NET - Architecting Applications for the Enterprise ](https://www.amazon.com/Microsoft-NET-Architecting-Applications-Enterprise/dp/0735685355)
+### Other
+
+* [Microsoft .NET - Architecting Applications for the Enterprise - Esposito Dino](https://www.amazon.com/Microsoft-NET-Architecting-Applications-Enterprise/dp/0735685355)
 
 ### Misc
 
