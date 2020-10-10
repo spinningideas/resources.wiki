@@ -10,5 +10,18 @@
 - [LinkedIn](https://linkedin.com/): Best for Connecting Directly With Recruiters
 - [LinkUp](https://www.linkup.com/): Best for Up-to-Date Listings
 - [Scouted](https://scouted.io/): Best for Recent College Grad
+- [Ziprecruiter](https://www.ziprecruiter.com/): Good for tech related Jobs
+- [job.com](https://www.job.com/) : Uses AI and blockchain technology to connect job seekers and companies through a fully automated process
+- [Google for Jobs](https://www.google.com/search?q=reactjs+jobs+near+me): Use Google to find jobs directly
+- [Dice](https://www.dice.com/) : One of the largest and best-known boards for jobs in technology and IT
+- [CareerBuilder](https://www.careerbuilder.com/) : Biggest and longest-lived job boards on the internet
+- [Hired](https://hired.com/): Recruiters reach out to tech professionals based on their profiles on this site. Even better for job seekers: Salary info is disclosed upfront.
+- [We Work Remotely](https://weworkremotely.com/) : Focus on remote work for those wanting to work from anywhere.
+
+
+## Lists
+
+- https://www.thebalancecareers.com/top-best-job-websites-2064080
+- https://www.roberthalf.com/blog/job-market/10-best-job-search-websites
 
 
