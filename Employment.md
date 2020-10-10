@@ -24,4 +24,8 @@
 - https://www.thebalancecareers.com/top-best-job-websites-2064080
 - https://www.roberthalf.com/blog/job-market/10-best-job-search-websites
 
+## Freelance/Remote
+
+- https://github.com/spinningideas/resources/wiki/Freelance
+
 
