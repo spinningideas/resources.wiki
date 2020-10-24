@@ -85,6 +85,30 @@ https://www.freecodecamp.org/news/two-ways-to-check-for-palindromes-in-javascrip
 - palindrome(“not a palindrome”) should return false
 - palindrome(“A man, a plan, a canal. Panama”) should return true
 
+### 7) Confirm understanding of IIFE and setTimeout
+
+What would the console display if this code was run?
+
+```
+(function(w) {
+  console.log('STEP: 1');
+})(window);
+
+setTimeout(function() {
+  console.log('STEP: 2');
+}, 0);
+
+console.log('STEP: 3');
+```
+
+ANS: 
+
+```
+'STEP: 1'
+'STEP: 3'
+'STEP: 2'
+```
+
 ## Back End Questions
 
 ### Database/TSQL
