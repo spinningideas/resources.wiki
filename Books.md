@@ -15,11 +15,9 @@
 
 * Hacking, The Art of Exploitation - Jon Erickson
 
-* [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/) - Gregor Hohpe, Bobby Woolf
-
-* [Refactoring to Patterns](https://www.amazon.com/Refactoring-Patterns-Joshua-Kerievsky/dp/0321213351) - Joshua Kerievsky
-
 * [Code Complete 2](https://www.amazon.com/gp/product/0735619670/) - Steve McConnell 
+
+* [Righting Software - Juval Löwy](https://www.amazon.com/Righting-Software-Juval-L%C3%B6wy/dp/0136524036/)
 
 ## Projects/Process
 
@@ -30,6 +28,14 @@
 * Peopleware: Productive Projects and Teams - Tom Demarco
 
 * Slack: Getting Past Burnout, Busywork, and the Myth of Total Efficiency - Tom DeMarco
+
+## Patterns
+
+* [Head First Design Patterns - Eric Freeman & Elisabeth Robson](https://www.amazon.com/Head-First-Design-Patterns-Brain-Friendly/dp/0596007124)
+
+* [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/) - Gregor Hohpe, Bobby Woolf
+
+* [Refactoring to Patterns](https://www.amazon.com/Refactoring-Patterns-Joshua-Kerievsky/dp/0321213351) - Joshua Kerievsky
 
 ## Architecture/Design
 
@@ -54,10 +60,6 @@
 * [Microsoft .NET - Architecting Applications for the Enterprise - Esposito Dino](https://www.amazon.com/Microsoft-NET-Architecting-Applications-Enterprise/dp/0735685355)
 
 ### Misc
-
-* [Righting Software - Juval Löwy](https://www.amazon.com/Righting-Software-Juval-L%C3%B6wy/dp/0136524036/)
-
-* [Head First Design Patterns - Eric Freeman & Elisabeth Robson](https://www.amazon.com/Head-First-Design-Patterns-Brain-Friendly/dp/0596007124)
 
 * [Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems - Martin Kleppmann](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321)
 
