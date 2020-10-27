@@ -15,6 +15,12 @@
 
 * Hacking, The Art of Exploitation - Jon Erickson
 
+* [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/) - Gregor Hohpe, Bobby Woolf
+
+* [Refactoring to Patterns](https://www.amazon.com/Refactoring-Patterns-Joshua-Kerievsky/dp/0321213351) - Joshua Kerievsky
+
+* [Code Complete 2](https://www.amazon.com/gp/product/0735619670/) - Steve McConnell 
+
 ## Projects/Process
 
 * Rework - Jason Fried and David Heinemeier Hansson
