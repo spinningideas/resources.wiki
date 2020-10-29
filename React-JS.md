@@ -21,6 +21,9 @@
 
 - https://github.com/JL978/spotify-clone-client
 - https://preview-firebase.reactmilkshake.com/
+- https://github.com/oldboyxx/jira_clone
+- https://github.com/roballsopp/vtt-creator
+- https://github.com/gothinkster/realworld
 
 ### Made With
 
