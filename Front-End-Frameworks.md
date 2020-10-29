@@ -1,6 +1,8 @@
 
 ## General
 
+- https://devquarterly.com/report/q2_2020/web/frontend
+
 - https://github.com/tastejs/todomvc
 
 ## React
