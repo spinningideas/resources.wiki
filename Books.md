@@ -19,6 +19,12 @@
 
 * [Righting Software - Juval Löwy](https://www.amazon.com/Righting-Software-Juval-L%C3%B6wy/dp/0136524036/)
 
+* [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/)
+
+* [Predictably Irrational](https://www.amazon.com/Predictably-Irrational-Revised-Expanded-Decisions/dp/0061353248/)
+
+* [Creativity, Inc](https://www.amazon.com/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0812993012/)
+
 ## Projects/Process
 
 * Rework - Jason Fried and David Heinemeier Hansson
