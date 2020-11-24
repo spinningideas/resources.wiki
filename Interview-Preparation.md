@@ -1,12 +1,17 @@
 ## Preparation
 
+### Great
+
+- https://github.com/yangshun/tech-interview-handbook
 - https://www.freecodecamp.org/news/the-definitive-javascript-handbook-for-a-developer-interview-44ffc6aeb54e/
+
+### Good
+
 - https://www.interviewbit.com/practice/
 - https://leetcode.com/
 - https://www.hackerrank.com/challenges/
 - https://practice.geeksforgeeks.org/
 - https://www.lintcode.com/
-- https://github.com/yangshun/tech-interview-handbook
 - http://cs-playground-react.surge.sh/
 - https://www.pramp.com
 - [Facebook](https://www.facebook.com/careers/swe-prep-techscreen)
