@@ -3,6 +3,7 @@
 ### Great
 
 - https://github.com/yangshun/tech-interview-handbook
+- https://github.com/lydiahallie/javascript-questions
 - https://www.freecodecamp.org/news/the-definitive-javascript-handbook-for-a-developer-interview-44ffc6aeb54e/
 
 ### Good
