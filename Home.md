@@ -9,5 +9,7 @@ Welcome to the resources wiki!
 
 ## Other Resource Pages: 
 
- - https://jsarray.com/?js
+- [Awesome List](https://github.com/sindresorhus/awesome)
+- [Amazing Developers On YouTube](https://github.com/ErikCH/DevYouTubeList)
+- https://jsarray.com/?js
 
