@@ -22,6 +22,7 @@ Build native applications for Windows, Linux, and Mac using JavaScript and your 
 ## Made with Electron
 
 - https://github.com/sindresorhus/awesome-electron#apps
+- https://github.com/ytmdesktop/ytmdesktop
 
 ## Electron Boilerplates/starter kits
 
