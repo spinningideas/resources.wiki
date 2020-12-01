@@ -44,3 +44,18 @@ Build native applications for Windows, Linux, and Mac using JavaScript and your 
 ## Electron with Angular
 
 https://medium.com/free-code-camp/creating-an-electron-app-using-angular-and-sqlite3-24ca7d892810
+
+# Packaging Applications
+
+## electron-builder
+
+- https://www.electron.build/configuration/win - use target "portable" or https://github.com/Squirrel/Squirrel.Windows
+
+## electron-forge
+
+https://github.com/electron-userland/electron-forge
+
+## boxedapppacker
+
+- https://www.boxedapp.com/boxedapppacker/usecases/pack_electron_app_into_single_exe.html
+
