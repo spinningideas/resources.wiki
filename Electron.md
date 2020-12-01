@@ -25,7 +25,7 @@ Build native applications for Windows, Linux, and Mac using JavaScript and your 
 
 ## Electron Boilerplates/starter kits
 
--https://github.com/sindresorhus/awesome-electron#boilerplates
+- https://github.com/sindresorhus/awesome-electron#boilerplates
 
 ## Electron with React
 
