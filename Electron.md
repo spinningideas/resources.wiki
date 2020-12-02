@@ -18,6 +18,7 @@ Build native applications for Windows, Linux, and Mac using JavaScript and your 
 - https://levelup.gitconnected.com/how-to-make-a-windows-app-with-react-and-electron-fad5294fae5c
 - https://medium.com/shipmnts/why-not-to-build-an-electron-app-92b2f5a99d33
 - https://itnext.io/develop-a-cross-platform-desktop-application-with-electron-forge-react-webpack-typescript-ac2c7452b71f
+- https://medium.com/querypie/electron-web-app-made-with-react-layout-antd-customization-890ac7db6cfe
 
 ## Made with Electron
 
