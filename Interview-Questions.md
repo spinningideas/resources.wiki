@@ -109,6 +109,54 @@ ANS:
 'STEP: 2'
 ```
 
+
+### 8) In TypeScript:
+Show how you would swap the values of two variables.
+
+```
+let x = 1;
+let y = 2;
+let z = 0;
+z=y
+y=x
+x=z
+```
+
+### 9) In TypeScript:
+
+Write a function that reverses the words of a sentence. Ex: "bob likes dogs" -> "dogs likes bob". Punctuation can be ignored.
+
+ANS: 
+
+```
+var val = "bob likes dogs" 
+var data = val.split(' ');
+var results = []
+for(let i = data.length; i < 0; i--){
+    results.push(data[i]);
+}  
+
+return results.join(' ');
+```
+
+### 9) In TypeScript:
+
+Design and implement a stack. Implement the different methods: push, pop & length. Do not simply use Array.push() and Array.pop()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Back End Questions
 
 ### Database/TSQL
