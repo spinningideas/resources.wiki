@@ -20,7 +20,8 @@
 - [CareerBuilder](https://www.careerbuilder.com/) : Biggest and longest-lived job boards on the internet
 - [Hired](https://hired.com/): Recruiters reach out to tech professionals based on their profiles on this site. Even better for job seekers: Salary info is disclosed upfront.
 - [We Work Remotely](https://weworkremotely.com/) : Focus on remote work for those wanting to work from anywhere.
-
+- [Good&Co](https://good.co/) : Search for jobs and apply for them directly from the Good&Co app after you take psychology-backed personality quizzes to create a customized search for you
+- [Planted](https://www.planted.com/) : Get a daily batch of curated jobs and as you apply for jobs, the platform learns from your activity, and then uses that data to serve up even more targeted job recommendations.
 
 ## Lists
 
