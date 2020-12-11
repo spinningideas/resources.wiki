@@ -21,3 +21,5 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 - https://www.dlighthouse.co/2020/02/creating-tensorflowjs-reactjs-js-app.html
 
 - https://github.com/drginm/real-estate-tensorflow 
+
+- https://github.com/princefishthrower/react-speech-recognition-example
