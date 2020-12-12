@@ -55,7 +55,10 @@ https://medium.com/free-code-camp/creating-an-electron-app-using-angular-and-sql
 
 ## electron-forge
 
-https://github.com/electron-userland/electron-forge
+Electron Forge unifies the existing (and well maintained) build tools for Electron development into a simple, easy to use package so that anyone can jump right in to Electron development. It provides templates for different Electron projects such as React and Angular
+
+- https://www.electronforge.io/
+- https://github.com/electron-userland/electron-forge#getting-started
 
 ## boxedapppacker
 
