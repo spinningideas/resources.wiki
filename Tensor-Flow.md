@@ -10,6 +10,7 @@
 - https://www.youtube.com/watch?v=N2DdsIe7TL0&list=PLCrXLkoWFdir9ir7GTiLhKVZse_ESWGvQ&index=8&t=63s
 - https://www.dlighthouse.co/2019/04/tensorflow-keras-predict-house-prices-1-4.html
 - https://blog.logrocket.com/tensorflow-js-an-intro-and-analysis-with-use-cases-8e1f9a973183/
+- https://neptune.ai/blog/deep-dive-into-ml-models-in-production-using-tfx-and-kubeflow
 
 ## Keras
 
