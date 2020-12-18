@@ -1,0 +1,26 @@
+
+## Use Cases for Machine Learning Techniques
+
+### Regression / Estimation​
+The Regression / Estimation technique is used for predicting a continuous value. For example, predicting things like the price of a house based on its characteristics, or to estimate the Co2 emission from a car’s engine. 
+
+### Classification
+A classification technique is used for predicting the class or category of a case, for example, if a cell is benign or malignant, or whether or not a customer will churn.
+
+### Clustering
+Clustering groups of similar cases, for example, can find similar patients or can be used for customer segmentation in the banking field.
+
+### Associations
+Association technique is used for finding items or events that often co-occur, for example, grocery items that are usually bought together by a particular customer
+
+### Anomaly Detection
+Anomaly detection is used to discover abnormal and unusual cases, for example, it is used for credit card fraud detection.
+
+### Sequence Mining or Prediction
+Sequence mining is used for predicting the next event, for instance, the click stream in websites.
+
+### Dimension Reduction
+Dimension reduction is used to reduce the size of data.
+
+### Recommendation Systems
+Classify people’s preferences using others who have similar tastes, and recommend new items to them, such as books or movies.
