@@ -28,3 +28,7 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 - https://github.com/princefishthrower/react-speech-recognition-example
 
 - https://rubikscode.net/2019/03/18/introduction-to-tensorflow-js-with-real-world-example/
+
+## Libraries
+
+- [ReactTensorFlow](https://github.com/joshuaellis/react-tensorflow)
