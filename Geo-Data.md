@@ -45,6 +45,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 - https://www.citypopulation.de/ - great source of data (see also http://world.bymap.org/)
 - https://catalog.data.gov/dataset?res_format=GeoJSON
 - https://www.geonames.org/datasources/ (good list of data sources)
+- https://github.com/factbook/factbook.json - published by the Central Intelligence Agency (CIA) offers free country profiles in the public domain
 
 ### Commercial
 
