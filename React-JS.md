@@ -45,4 +45,11 @@
 - https://github.com/adeelibr/react-starter-kit
 - https://github.com/vishalanandl177/React-Material-UI-Starter
 
+### Authentication
+
+#### Auth Providers
+
+- https://marmelab.com/react-admin/Authentication.html
+
+
 
