@@ -2,6 +2,9 @@
 
 ![](https://user-images.githubusercontent.com/4528333/93000105-4c1ddb00-f4e3-11ea-87a9-dff5c8f9cd4c.png)
 
+![](https://user-images.githubusercontent.com/4528333/103388093-7f9d6900-4ac4-11eb-8d82-c32fa37a6f3e.png)
+
+
 ## Getting Started
 
 - https://medium.com/imaginelearning/building-a-react-application-ec8cbf6b8694
