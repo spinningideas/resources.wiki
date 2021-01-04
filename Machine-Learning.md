@@ -30,15 +30,14 @@ Classify people’s preferences using others who have similar tastes, and recomm
 ### PyTorch
 
 - https://pytorch.org/
-
-https://github.com/spinningideas/resources/wiki/PyTorch
-
+- https://github.com/spinningideas/resources/wiki/PyTorch
 
 ### TensorFlow
 
 - https://www.tensorflow.org/
+- https://github.com/spinningideas/resources/wiki/Tensor-Flow
 
-### Python
+### Python Libraries
 
 #### Scikit-Learn
 
