@@ -27,6 +27,17 @@ Classify people’s preferences using others who have similar tastes, and recomm
 
 ## Libraries for Machine Learning
 
+### PyTorch
+
+- https://pytorch.org/
+
+https://github.com/spinningideas/resources/wiki/PyTorch
+
+
+### TensorFlow
+
+- https://www.tensorflow.org/
+
 ### Python
 
 #### Scikit-Learn
