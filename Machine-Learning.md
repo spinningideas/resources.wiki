@@ -53,3 +53,15 @@ Numpy package is a math library to work with N-dimensional arrays in Python. It 
 
 Library for data visualization and making graphs and plots including 2D plotting as well as 3D plotting.
 
+
+## Education and Learning Resources
+
+- https://atcold.github.io/pytorch-Deep-Learning/
+- [dive into deep learning](https://d2l.ai/index.html)
+- https://www.deeplearningbook.org/
+- [Andrew Ng's courses](https://www.coursera.org/instructor/andrewng)
+- http://neuralnetworksanddeeplearning.com 
+- [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
+- [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
+- [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
+
