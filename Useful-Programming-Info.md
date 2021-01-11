@@ -10,7 +10,7 @@ Below are resources for programming specific information  - this list was inspir
 
 # YouTube Channels
 
-- https://github.com/ErikCH/DevYouTubeList
+- https://github.com/spinningideas/resources/wiki/YouTube-Channels
 
 # APIs
 
