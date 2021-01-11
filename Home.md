@@ -1,4 +1,4 @@
-Welcome to the resources wiki!
+See list of pages for full list of wiki resources wiki
 
 ## Wiki Pages: 
 
