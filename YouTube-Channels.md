@@ -28,7 +28,7 @@
 - [Mirko Nasato](https://www.youtube.com/channel/UC6nvw2BnNYSKQoffXQtxICQ)
 - [Wes Boss](https://www.youtube.com/channel/UCoebwHSTvwalADTJhps0emA)
 - [LearnCode.academy](https://www.youtube.com/channel/UCVTlvUkGslCV_h-nSAId8Sw)
-- [The Net Ninja] (https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg)
+- [The Net Ninja](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg)
 - [Siraj Raval](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A)
 - [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
 - [The Coding Train](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
