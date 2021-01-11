@@ -25,6 +25,10 @@ Dimension reduction is used to reduce the size of data.
 ### Recommendation Systems
 Classify people’s preferences using others who have similar tastes, and recommend new items to them, such as books or movies.
 
+## General Notes
+
+https://github.com/ahkarami/MyGeneralProgrammingNotes
+
 ## Libraries for Machine Learning
 
 ### PyTorch
@@ -36,6 +40,10 @@ Classify people’s preferences using others who have similar tastes, and recomm
 
 - https://www.tensorflow.org/
 - https://github.com/spinningideas/resources/wiki/Tensor-Flow
+
+### ONNX.js
+
+- https://github.com/microsoft/onnxjs
 
 ### Python Libraries
 
@@ -53,7 +61,6 @@ Numpy package is a math library to work with N-dimensional arrays in Python. It 
 
 Library for data visualization and making graphs and plots including 2D plotting as well as 3D plotting.
 
-
 ## Education and Learning Resources
 
 - https://atcold.github.io/pytorch-Deep-Learning/
@@ -64,4 +71,23 @@ Library for data visualization and making graphs and plots including 2D plotting
 - [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
+
+### Books
+
+- https://github.com/ahkarami/Great-Deep-Learning-Books
+- https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
+
+## Examples
+
+### PyTorch
+
+- https://github.com/search?q=react+pytorch
+- [React, PyTorch, Netlify](https://github.com/ahmedbesbes/cartoonify)
+- https://github.com/Yolantele/pytorch-react-classifier
+
+## Hosting
+
+- https://github.com/ahkarami/Deep-Learning-in-Production
+
+
 
