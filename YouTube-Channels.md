@@ -1,6 +1,7 @@
 ## Lists
 
 - https://github.com/ErikCH/DevYouTubeList
+- https://www.freecodecamp.org/news/want-amazing-free-coding-tutorials-subscribe-to-these-youtube-channels-b91f154db543/
 
 ### Design
 
@@ -27,6 +28,10 @@
 - [Mirko Nasato](https://www.youtube.com/channel/UC6nvw2BnNYSKQoffXQtxICQ)
 - [Wes Boss](https://www.youtube.com/channel/UCoebwHSTvwalADTJhps0emA)
 - [LearnCode.academy](https://www.youtube.com/channel/UCVTlvUkGslCV_h-nSAId8Sw)
+- [The Net Ninja] (https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg)
+- [Siraj Raval](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A)
+- [CS Dojo](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
+- [The Coding Train](https://www.youtube.com/channel/UCvjgXvBlbQiydffZU7m1_aw)
 
 ## Programming:
 
@@ -47,4 +52,9 @@
 - [cybrary](https://cybrary.it)
 - [pluralsight](https://pluralsight.com)
 - [teamtreehouse](https://teamtreehouse.com)
+
+### Python
+
+- [sentdex](https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ)
+
 
