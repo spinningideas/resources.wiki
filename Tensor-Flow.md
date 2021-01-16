@@ -4,6 +4,7 @@
 - https://www.tensorflow.org/js/
 - https://github.com/tensorflow/tfjs
 - https://www.tensorflow.org/js/demos
+- https://github.com/joshuaellis/react-tensorflow
 
 # Intros
 
@@ -19,16 +20,12 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 # Example Apps
 
 - https://github.com/tensorflow/tfjs-examples
-
 - https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
-
 - https://www.dlighthouse.co/2020/02/creating-tensorflowjs-reactjs-js-app.html
-
-- https://github.com/drginm/real-estate-tensorflow 
-
+- https://github.com/drginm/real-estate-tensorflow
 - https://github.com/princefishthrower/react-speech-recognition-example
-
 - https://rubikscode.net/2019/03/18/introduction-to-tensorflow-js-with-real-world-example/
+- https://github.com/joshuaellis/react-tensorflow
 
 ## Libraries
 
