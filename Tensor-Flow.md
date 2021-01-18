@@ -20,13 +20,23 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 # Example Apps
 
 - https://github.com/tensorflow/tfjs-examples
-- https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
 - https://www.dlighthouse.co/2020/02/creating-tensorflowjs-reactjs-js-app.html
 - https://github.com/drginm/real-estate-tensorflow
 - https://github.com/princefishthrower/react-speech-recognition-example
 - https://rubikscode.net/2019/03/18/introduction-to-tensorflow-js-with-real-world-example/
 - https://github.com/joshuaellis/react-tensorflow
-- https://towardsdatascience.com/how-to-use-tensorflow-js-in-react-js-sentimental-analysis-59c538c07256 - Good
+
+### Audio
+
+- https://www.loginradius.com/blog/async/quick-look-at-react-speech-recognition/ + https://github.com/princefishthrower/react-speech-recognition-example
+
+### Vision
+
+- - https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
+
+## Sentiment 
+
+- https://towardsdatascience.com/how-to-use-tensorflow-js-in-react-js-sentimental-analysis-59c538c07256 + https://github.com/manfye/tfjs-react
 
 ### Chatbots
 - https://www.codeproject.com/Articles/5282694/AI-Chatbots-With-TensorFlow-js-Creating-a-Movie-Di
