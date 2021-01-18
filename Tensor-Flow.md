@@ -26,6 +26,12 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 - https://github.com/princefishthrower/react-speech-recognition-example
 - https://rubikscode.net/2019/03/18/introduction-to-tensorflow-js-with-real-world-example/
 - https://github.com/joshuaellis/react-tensorflow
+- https://towardsdatascience.com/how-to-use-tensorflow-js-in-react-js-sentimental-analysis-59c538c07256 - Good
+
+### Chatbots
+- https://www.codeproject.com/Articles/5282694/AI-Chatbots-With-TensorFlow-js-Creating-a-Movie-Di
+- https://github.com/Machine-Learning-Tokyo/seq2seq_bot
+- https://github.com/the-new-sky/Wisty.js
 
 ## Libraries
 
