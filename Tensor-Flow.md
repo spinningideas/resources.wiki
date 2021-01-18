@@ -33,6 +33,10 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 - https://github.com/Machine-Learning-Tokyo/seq2seq_bot
 - https://github.com/the-new-sky/Wisty.js
 
+### Voice
+
+- https://github.com/CorentinJ/Real-Time-Voice-Cloning + https://github.com/CorentinJ/Real-Time-Voice-Cloning/issues/364
+
 ## Libraries
 
 - [ReactTensorFlow](https://github.com/joshuaellis/react-tensorflow)
