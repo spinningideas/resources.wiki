@@ -34,7 +34,7 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 
 - - https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
 
-## Sentiment 
+### Sentiment 
 
 - https://towardsdatascience.com/how-to-use-tensorflow-js-in-react-js-sentimental-analysis-59c538c07256 + https://github.com/manfye/tfjs-react
 
@@ -46,6 +46,10 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 ### Voice
 
 - https://github.com/CorentinJ/Real-Time-Voice-Cloning + https://github.com/CorentinJ/Real-Time-Voice-Cloning/issues/364
+
+## Loading Models
+
+- https://towardsdatascience.com/loading-models-into-tensorflow-js-using-react-js-f3e118ee4a59
 
 ## Libraries
 
