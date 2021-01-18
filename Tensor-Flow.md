@@ -4,7 +4,11 @@
 - https://www.tensorflow.org/js/
 - https://github.com/tensorflow/tfjs
 - https://www.tensorflow.org/js/demos
-- https://github.com/joshuaellis/react-tensorflow
+
+# Integrations
+
+## React
+- https://github.com/joshuaellis/react-tensorflow - set of hooks to more easily integrate tensorflow into react apps
 
 # Intros
 
