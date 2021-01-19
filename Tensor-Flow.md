@@ -4,6 +4,10 @@
 - https://www.tensorflow.org/js/
 - https://github.com/tensorflow/tfjs
 - https://www.tensorflow.org/js/demos
+
+# Models
+
+- https://github.com/tensorflow/tfjs-models
 - https://tfhub.dev/
 
 # Introductory Articles/Videos
