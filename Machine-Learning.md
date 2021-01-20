@@ -29,6 +29,10 @@ Classify people’s preferences using others who have similar tastes, and recomm
 
 https://github.com/ahkarami/MyGeneralProgrammingNotes
 
+## Models By Domain
+
+- https://github.com/nicknochnack/machine-learning-by-industry
+
 ## Libraries for Machine Learning
 
 ### PyTorch
