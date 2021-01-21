@@ -57,4 +57,8 @@
 
 - [sentdex](https://www.youtube.com/channel/UCfzlCWGWYyIQ0aLC5w48gBQ)
 
+### Backend, Protocols, Networking, Database Channels
+
+- https://www.youtube.com/watch?v=eusHw-mUa8Y&t=2s
+
 
