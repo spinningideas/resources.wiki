@@ -1,6 +1,15 @@
 
 - https://pytorch.org/
 
+## Tutorials
+
+- https://github.com/bentrevett/pytorch-image-classification
+- https://www.pluralsight.com/guides/image-classification-with-pytorch
+- https://www.analyticsvidhya.com/blog/2020/07/how-to-train-an-image-classification-model-in-pytorch-and-tensorflow/
+- https://lionbridge.ai/articles/end-to-end-multiclass-image-classification-using-pytorch-and-transfer-learning/
+- https://curiousily.com/posts/transfer-learning-for-image-classification-using-torchvision-pytorch-and-python/
+- https://github.com/terryz1/Image_Classification_App
+
 ## Example Apps
 
 ###  Multi-Label Image Classifier using PyTorch, Flask, ReactJS
