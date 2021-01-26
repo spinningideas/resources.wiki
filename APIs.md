@@ -6,3 +6,7 @@
 
 - https://github.com/public-apis/public-apis
 - https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
+
+## Design
+
+- https://github.com/spinningideas/architecture/wiki/REST-API-Design
