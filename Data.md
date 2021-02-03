@@ -1,0 +1,13 @@
+Various Data Sets
+
+# General
+
+- https://datasetsearch.research.google.com/
+
+# Geography
+
+- https://github.com/spinningideas/resources/wiki/Geo-Data#data-sets
+
+# Machine Learning
+
+- https://paperswithcode.com/datasets
