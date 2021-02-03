@@ -42,9 +42,12 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 
 - https://www.loginradius.com/blog/async/quick-look-at-react-speech-recognition/ + https://github.com/princefishthrower/react-speech-recognition-example
 
-### Vision
+### Vision/Object Detection
 
-- - https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
+- https://github.com/nicknochnack/ReactComputerVisionTemplate && https://github.com/nicknochnack/RealTimeObjectDetectionTFJSReact
+- https://github.com/tensorflow/tfjs/blob/master/tfjs-automl/demo/object_detection/index.js
+- https://github.com/webrtcHacks/facetouchmonitor/blob/master/detect.js
+- https://github.com/tensorflow/tfjs-models/tree/master/face-landmarks-detection
 
 ### Sentiment 
 
