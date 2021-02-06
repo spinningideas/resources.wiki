@@ -1,4 +1,9 @@
 
+## Free
+
+- https://github.com/EbookFoundation/free-programming-books
+- https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md
+
 ## General
 
 * https://mostrecommendedbooks.com/tobi-lutke-books/ 
