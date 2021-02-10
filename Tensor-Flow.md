@@ -48,12 +48,17 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 - https://github.com/tensorflow/tfjs/blob/master/tfjs-automl/demo/object_detection/index.js
 - https://github.com/webrtcHacks/facetouchmonitor/blob/master/detect.js
 - https://github.com/tensorflow/tfjs-models/tree/master/face-landmarks-detection
+- https://medium.com/swlh/image-object-detection-tensorflow-2-object-detection-api-af7244d4c34e
+- https://towardsdatascience.com/real-time-mobile-video-object-detection-using-tensorflow-a75fa0c5859d
+- https://towardsdatascience.com/how-to-build-a-custom-object-detector-classifier-using-tensorflow-object-detection-api-811b7bcd31c4
+
 
 ### Sentiment 
 
 - https://towardsdatascience.com/how-to-use-tensorflow-js-in-react-js-sentimental-analysis-59c538c07256 + https://github.com/manfye/tfjs-react
 
 ### Chatbots
+
 - https://www.codeproject.com/Articles/5282694/AI-Chatbots-With-TensorFlow-js-Creating-a-Movie-Di
 - https://github.com/Machine-Learning-Tokyo/seq2seq_bot
 - https://github.com/the-new-sky/Wisty.js
@@ -61,6 +66,11 @@ https://machinelearningmastery.com/display-deep-learning-model-training-history-
 ### Voice
 
 - https://github.com/CorentinJ/Real-Time-Voice-Cloning + https://github.com/CorentinJ/Real-Time-Voice-Cloning/issues/364
+
+## Training Models
+
+- https://towardsdatascience.com/how-to-train-a-tensorflow-2-object-detection-model-25d4da64b817
+- https://towardsdatascience.com/how-to-build-an-amazing-music-recommendation-system-4cce2719a572 + https://github.com/AmolMavuduru/SpotifyRecommenderSystem
 
 ## Loading Models
 
