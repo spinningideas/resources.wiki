@@ -12,6 +12,10 @@
 
 ## Example Apps
 
+### pytorch implementation of 2 models: SSD-Resnet50 and SSDLite-MobilenetV2
+
+- https://github.com/uvipen/SSD-pytorch + https://youtu.be/Br0QiEuBMzU
+
 ###  Multi-Label Image Classifier using PyTorch, Flask, ReactJS
 
 - https://thevatsalsaglani.medium.com/training-and-deploying-a-multi-label-image-classifier-using-pytorch-flask-reactjs-and-firebase-28c6150c04c
