@@ -14,7 +14,7 @@ There are many ways to structure projects and thus its key to project success to
 
 Having a means to manage state at the top level of the application as well as down into pages and components is very important for any large scale application.
 
-Although, there are many options but Redux is still a very good and safe option to consider for large scale projects Redux ecosystem is also rich enough to cover most of your use-cases. Some libraries:
+Although, there are many options but Redux is still a good and safe option to consider for large scale projects as the Redux ecosystem is rich enough to cover most of your use-cases. Some libraries:
 
 - redux-persist : For persisting data locally
 - redux-thunk : For asynchronous operations
@@ -24,7 +24,7 @@ Although, there are many options but Redux is still a very good and safe option 
 
 ## 3. Routing
 
-Routing is an important concern and getting it right out of the gate with clear practices can help greatly.
+Routing is an important concern and getting it right out of the gate with clear practices can help greatly as these routing rules are embedded within the application and become difficult to manage if not encapsulated and clear.
 
 React does not provide an official library for routing on the client-side however some projects have floated to the top:
 
