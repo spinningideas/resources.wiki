@@ -2,6 +2,7 @@
 Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application with references to React based libraries for examples within a given item.
 
 [React JS App Notes](https://github.com/spinningideas/resources/wiki/React-JS)
+[Front End Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
 
 ## 1. Project Folder Structure
 
@@ -76,7 +77,15 @@ Fetching data from the remote server is one of the most common tasks for dynamic
 
 ##  9. Documentation
 
-For large projects documentation is very important. There are many libraries out there but a couple good options are:
+For large projects documentation is very important. The documentation can be for the project itself or can be for components and styles or can be coding standards
+
+### Coding Standards
+
+https://github.com/spinningideas/resources/wiki/Coding-Standards#javascript
+
+### UI Level
+
+There are many libraries out there but a couple good options are:
 
 - react-styleguidist
 - [storybook](https://storybook.js.org/docs/react/get-started/introduction)
@@ -145,3 +154,6 @@ Docker offers portability and efficiency. So consider having a docker setup insi
 ## 20. Build and Continuous Delivery (CICD/dev-ops)
 
 The critical piece of deploying and testing your application every time you deem necessary should be handled by a continuous delivery setup. Setting up and maintaining process early and well will help the overall success of the project.
+
+
+
