@@ -28,6 +28,8 @@ There are many options but Redux is still a good and safe option to consider for
 
 An alternative to use of Flux based Redux libraries can be use of Service pattern where you create simple javascript classes/functions for each service that themselves use some form of HttpClient to make outbound HTTP calls to APIs
 
+[Example](https://github.com/spinningideas/react-project-accelerator/blob/master/src/services/LocalizationService.js)
+
 ##  3. API Integrations/HTTP Calls
 
 Fetching data from the remote server is one of the most common tasks for dynamic react applications. 
@@ -48,13 +50,13 @@ Some helper libraries that go well with your react-router ecosystem:
 - history : Keep track of the history of navigated pages
 - connected-react-router : Helps to connect your route with the redux state.
 
-## 5. Form Handling
+## 5. Forms
 
 Forms are essential parts most applications and having clear practices/approaches to handling data within them in a clean way can be tricky.
 
 Some popular libraries:
 
-- formik
+- [formik](https://formik.org/)
 - react-hook-form
 
 These libraries will help eliminate the boilerplate logic from your components and provide validation and other styling features. 
@@ -92,12 +94,18 @@ There are many libraries out there but a couple good options are:
 
 If you have needs to support non-english speaking user base then you need to add multi-language support. It’s better to add it at the beginning of your project.
 
-The best option is to use react-i18next and i18next library.
+A good option is to use react-i18next and i18next library. Another approach is to use a basic service:
+
+- [Example Service](https://github.com/spinningideas/react-project-accelerator/blob/master/src/services/LocalizationService.js)
+-[Example Localized App](https://github.com/spinningideas/react-project-accelerator)
 
 ## 10. Animation Library
 
-Animation helps to look your application more responsive and fun to use. The proper amount of animation can make a big difference.
-But don’t overdo it! You can create your own animations or use powerful libraries like react-awesome-reveal , react-spring or react-transition-group .
+Animation done well can make the application more responsive, more enjoyable to use, and add a level of polish that helps it rise above the competition. You can create your own animations or use some of these libraries:
+
+- react-awesome-reveal
+- react-spring
+- react-transition-group.
 
 ## 11. EsLint and Prettier
 
