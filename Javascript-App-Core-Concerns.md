@@ -1,5 +1,7 @@
 
-Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application with references to React based libraries for examples and reference.
+Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application with references to React based libraries for examples within a given item.
+
+[React JS App Notes](https://github.com/spinningideas/resources/wiki/React-JS)
 
 ## 1. Project Folder Structure
 
