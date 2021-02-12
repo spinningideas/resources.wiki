@@ -120,10 +120,13 @@ It is often really helpful to track usage of an application and see what parts a
 
 ## 14. Testing
 
-Having a certain amount of test coverage for your application is very important.
-You should have a proper testing environment setup. You get that automatically with create-react-app . The most required libraries for me are
-react-testing-library : For testing react components
+Having test coverage of your application can be very helpful for a number of reasons.
 
+You should have a proper testing environment setup and that comes automatically with create-react-app. 
+
+Helpful librarie:
+
+- react-testing-library -  For testing react components
 - jest - For javascript unit testing
 - cypress - End to End testing
 
@@ -157,8 +160,9 @@ You can maintain separate environment files for that and add .env .env.qa, .env.
 
 ## 18. Containerization/Docker
 
-It’s not an essential part but it’s good to know how to dockerize your react application. You can get some real benefits from that.
-Docker offers portability and efficiency. So consider having a docker setup inside your project. You can read the following article to get a view of how to dockerize your react application efficiently
+Docker offers portability and efficiency and having it setup inside your project can speed development and deployment. The following article is a great overview of how to dockerize your react application efficiently:
+
+[How to Dockerize and Reduce Docker File Size](https://medium.com/javascript-in-plain-english/how-i-reduced-docker-image-size-from-1-43-gb-to-22-4-mb-84058d70574b)
 
 ## 19. Build and Continuous Delivery (CICD/dev-ops)
 
