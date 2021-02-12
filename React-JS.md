@@ -12,8 +12,12 @@
 ## UI Kits
 
 - https://material-ui.com/
-- https://www.muicss.com/docs/v1/react/introduction
-- https://developer.microsoft.com/en-us/fluentui#/get-started/web
+- [React Bootstrap](https://react-bootstrap.github.io/)
+- [Prime React](https://primefaces.org/primereact/)
+- [MUI React](https://www.muicss.com/docs/v1/react/introduction)
+- [Fluent UI](https://developer.microsoft.com/en-us/fluentui#/get-started/web)
+- [Semantic UI React](https://react.semantic-ui.com/)
+- [Shards React](https://designrevision.com/downloads/shards-react/)
 
 ### UI Kit Comparisions
 
