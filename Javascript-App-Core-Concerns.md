@@ -24,37 +24,42 @@ Although, there are many options but Redux is still a very good and safe option 
 
 ## 3. Routing
 
-React Doesn’t provide an official library for routing on the client-side. But react-router-dom is by far the go-to choice for most projects.
-react-router-dom
+Routing is an important concern and getting it right out of the gate with clear practices can help greatly.
+
+React does not provide an official library for routing on the client-side however some projects have floated to the top:
+
+- react-router-dom
 
 Also, there are some helper libraries that go well with your react-router ecosystem.
 
 history : Keep track of the history of navigated pages
 connected-react-router : Helps to connect your route with the redux state.
 
-## 4. Multiple Environment
+## 4. Multiple Environments
 
-Any large project will have multiple environments and you as a developer should know how to handle it. There can be multiple environments such as:
+Enabling multiple environments allows separation of efforts and QA/deployment of the application. Depending on needs you can have multiple environments such as:
 
 - development
+- qa
 - staging
 - production
 
-You should maintain separate environment files for that. You can add .env .env.development , .env.staging etc files for this purpose.
+You can maintain separate environment files for that and add .env .env.qa, .env.staging, .env.production etc files for this purpose.
 
 ## 5. Form Handling
 
-Forms are essential parts of almost any kind of web application and handling them manually in a clean way can be tricky.
-For enterprise-level applications, you can go with popular libraries like:
+Forms are essential parts most applications and having clear practices/approaches to handling data within them in a clean way can be tricky.
+
+Some popular libraries:
 
 - formik
 - react-hook-form
 
-They will take care of most of the boilerplate logic out of your component and provide validation and other cool features. 
+These libraries will help eliminate the boilerplate logic from your components and provide validation and other styling features. 
 
 ##  6. Styling
 
-You can use plain old css for your component, but in this modern age, you should use a sass setup for better styling.
+You can use basic css or for more dynamic css and use of variables you can use a sass setup for styling.
 
 - node-sass
 
@@ -77,7 +82,7 @@ Fetching data from the remote server is one of the most common tasks for dynamic
 
 ##  9. Documentation
 
-For large projects documentation is very important. The documentation can be for the project itself or can be for components and styles or can be coding standards
+Documentation can be very helpful for larger projects and aid those coming onboard or after development proceeds. The documentation can be for the project itself or can be for components and styles or can be coding standards
 
 ### Coding Standards
 
