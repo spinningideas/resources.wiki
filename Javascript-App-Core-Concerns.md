@@ -1,8 +1,8 @@
 
 Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application with references to React based libraries for examples within a given item.
 
-[React JS App Notes](https://github.com/spinningideas/resources/wiki/React-JS)
-[Front End Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
+- [React JS App Notes](https://github.com/spinningideas/resources/wiki/React-JS)
+- [Front End Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
 
 ## 1. Project Folder Structure
 
@@ -140,13 +140,13 @@ Some useful tools:
 - redux-devtools - get the most out of any react-redux-based project.
 - useredux-toolkit - can setup redux toolset for you
 
-## 18. Utility
+## 18. Shared Utilities
 
 For any project, we need smaller chunks of shared logic for things like date handling or string formatting and thus can leverage external libraries via adapters in utility library functions. Some external libraries are:
 
 date-fns : Date handling
 
-## 19. Docker
+## 19. Containerization/Docker
 
 It’s not an essential part but it’s good to know how to dockerize your react application. You can get some real benefits from that.
 Docker offers portability and efficiency. So consider having a docker setup inside your project. You can read the following article to get a view of how to dockerize your react application efficiently
@@ -154,6 +154,8 @@ Docker offers portability and efficiency. So consider having a docker setup insi
 ## 20. Build and Continuous Delivery (CICD/dev-ops)
 
 The critical piece of deploying and testing your application every time you deem necessary should be handled by a continuous delivery setup. Setting up and maintaining process early and well will help the overall success of the project.
+
+https://github.com/spinningideas/resources/wiki/CICD
 
 
 
