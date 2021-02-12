@@ -34,8 +34,15 @@ An alternative to use of Flux based Redux libraries can be use of Service patter
 
 Fetching data from the remote server is one of the most common tasks for dynamic react applications. 
 
-- axios
+- [axios](https://github.com/axios/axios)
+- https://github.com/simov/purest
+- [ky](https://github.com/sindresorhus/ky)
+- [got](https://github.com/sindresorhus/got)
 - react-query - more powerful library provides caching out of the box
+
+or roll your own [fetch based](https://github.github.io/fetch/) HttpClient and something like this:
+
+- [HttpClient](https://github.com/spinningideas/react-project-accelerator/blob/master/src/services/HttpClient.js)
 
 ## 4. Routing
 
