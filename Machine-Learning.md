@@ -35,7 +35,7 @@ https://github.com/ahkarami/MyGeneralProgrammingNotes
 
 ## Libraries for Machine Learning
 
-## AWS Rekognition
+### AWS Rekognition
 
 - https://aws.amazon.com/rekognition/
 - https://docs.aws.amazon.com/rekognition/latest/dg/detect-labels-console.html
