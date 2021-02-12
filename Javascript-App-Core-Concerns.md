@@ -1,5 +1,5 @@
 
-Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application with references to React based libraries for examples within a given item.
+Below are some essential things to keep in mind when building a new project or enhancing the functionality of any large scale application (with references to React based libraries for examples within a given item).
 
 - [React JS App Notes](https://github.com/spinningideas/resources/wiki/React-JS)
 - [Front End Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
@@ -14,7 +14,9 @@ There are many ways to structure projects and thus its key to project success to
 
 Having a means to manage state at the top level of the application as well as down into pages and components is very important for any large scale application.
 
-Although, there are many options but Redux is still a good and safe option to consider for large scale projects as the Redux ecosystem is rich enough to cover most of your use-cases. Some libraries:
+### Redux
+
+There are many options but Redux is still a good and safe option to consider for large scale projects as the Redux ecosystem is rich enough to cover most of your use-cases. Some libraries:
 
 - redux-persist : For persisting data locally
 - redux-thunk : For asynchronous operations
@@ -22,7 +24,18 @@ Although, there are many options but Redux is still a good and safe option to co
 - react-redux : Integration with React
 - redux-toolkit - a lot less verbose and clean
 
-## 3. Routing
+### Services
+
+An alternative to use of Flux based Redux libraries can be use of Service pattern where you create simple javascript classes/functions for each service that themselves use some form of HttpClient to make outbound HTTP calls to APIs
+
+##  3. API Integrations/HTTP Calls
+
+Fetching data from the remote server is one of the most common tasks for dynamic react applications. 
+
+- axios
+- react-query - more powerful library provides caching out of the box
+
+## 4. Routing
 
 Routing is an important concern and getting it right out of the gate with clear practices can help greatly as these routing rules are embedded within the application and become difficult to manage if not encapsulated and clear.
 
@@ -30,21 +43,10 @@ React does not provide an official library for routing on the client-side howeve
 
 - react-router-dom
 
-Also, there are some helper libraries that go well with your react-router ecosystem.
+Some helper libraries that go well with your react-router ecosystem:
 
-history : Keep track of the history of navigated pages
-connected-react-router : Helps to connect your route with the redux state.
-
-## 4. Multiple Environments
-
-Enabling multiple environments allows separation of efforts and QA/deployment of the application. Depending on needs you can have multiple environments such as:
-
-- development
-- qa
-- staging
-- production
-
-You can maintain separate environment files for that and add .env .env.qa, .env.staging, .env.production etc files for this purpose.
+- history : Keep track of the history of navigated pages
+- connected-react-router : Helps to connect your route with the redux state.
 
 ## 5. Form Handling
 
@@ -57,13 +59,13 @@ Some popular libraries:
 
 These libraries will help eliminate the boilerplate logic from your components and provide validation and other styling features. 
 
-##  6. Styling
+## 6. Styling
 
 You can use basic css or for more dynamic css and use of variables you can use a sass setup for styling.
 
 - node-sass
 
-##  7. UI Kit/ Library
+## 7. UI Kit/ Library
 
 If you are designing all of your components by hand then it’s not required. But it's not the case most of the time. So you should choose your component library wisely.
 
@@ -73,14 +75,7 @@ If you are designing all of your components by hand then it’s not required. Bu
 
 These are some of the options you should look out for. Also for some specific use-cases, you can choose other libraries like react-loader-spinner or react-spinner for loading animation. Or for the table react-table can be a powerful option to consider.
 
-##  8. API Integrations/HTTP Calls
-
-Fetching data from the remote server is one of the most common tasks for dynamic react applications. 
-
-- axios
-- react-query - more powerful library provides caching out of the box
-
-##  9. Documentation
+## 8. Documentation
 
 Documentation can be very helpful for larger projects and aid those coming onboard or after development proceeds. The documentation can be for the project itself or can be for components and styles or can be coding standards
 
@@ -95,37 +90,37 @@ There are many libraries out there but a couple good options are:
 - react-styleguidist
 - [storybook](https://storybook.js.org/docs/react/get-started/introduction)
 
-##  10. Multi-Language Support
+## 9. Multi-Language Support
 
 If you have needs to support non-english speaking user base then you need to add multi-language support. It’s better to add it at the beginning of your project.
 
 The best option is to use react-i18next and i18next library.
 
-##  11. Animation Library
+## 10. Animation Library
 
 Animation helps to look your application more responsive and fun to use. The proper amount of animation can make a big difference.
 But don’t overdo it! You can create your own animations or use powerful libraries like react-awesome-reveal , react-spring or react-transition-group .
 
-##  12. EsLint and Prettier
+## 11. EsLint and Prettier
 
 For large-scale projects getting all the developers to follow a consistent style of code can be tricky. You can take the help of two awesome libraries eslint and prettier.
 
 - EsLint - works as a linter and static type checker for your project
 - Prettier - helps to achieve consistent styling and spacing etc.
 
-##  14. Typescript
+## 12. Typescript
 
 There is some debate about use of typescript however with large code bases the benefits can outweigh the negatives and can boost productivity.
 
 If you are working on a javascript project now you can add typescript incrementally to your project as typescript is a superset of javascript.
 
-##  15. Analytics
+## 13. Analytics
 
 It is often really helpful to track usage of an application and see what parts are popular or may be experiencing low use and thus may have usability issues or bugs
 
 - react-ga - implementation for google analytics for react
 
-##  16. Testing
+## 14. Testing
 
 Having a certain amount of test coverage for your application is very important.
 You should have a proper testing environment setup. You get that automatically with create-react-app . The most required libraries for me are
@@ -134,7 +129,7 @@ react-testing-library : For testing react components
 - jest - For javascript unit testing
 - cypress - End to End testing
 
-##  17. React/Redux Dev Tools
+## 15. React/Redux Dev Tools
 
 Its really helpful to have development tools that can help you to debug your application faster and make the developer experience that much better.
 
@@ -145,18 +140,29 @@ Some useful tools:
 - redux-devtools - get the most out of any react-redux-based project.
 - useredux-toolkit - can setup redux toolset for you
 
-## 18. Shared Utilities
+## 16. Shared Utilities
 
 For any project, we need smaller chunks of shared logic for things like date handling or string formatting and thus can leverage external libraries via adapters in utility library functions. Some external libraries are:
 
 date-fns : Date handling
 
-## 19. Containerization/Docker
+## 17. Multiple Environments
+
+Enabling multiple environments allows separation of efforts and QA/deployment of the application. Depending on needs you can have multiple environments such as:
+
+- development
+- qa
+- staging
+- production
+
+You can maintain separate environment files for that and add .env .env.qa, .env.staging, .env.production etc files for this purpose.
+
+## 18. Containerization/Docker
 
 It’s not an essential part but it’s good to know how to dockerize your react application. You can get some real benefits from that.
 Docker offers portability and efficiency. So consider having a docker setup inside your project. You can read the following article to get a view of how to dockerize your react application efficiently
 
-## 20. Build and Continuous Delivery (CICD/dev-ops)
+## 19. Build and Continuous Delivery (CICD/dev-ops)
 
 The critical piece of deploying and testing your application every time you deem necessary should be handled by a continuous delivery setup. Setting up and maintaining process early and well will help the overall success of the project.
 
