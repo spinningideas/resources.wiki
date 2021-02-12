@@ -18,6 +18,7 @@
 - [Fluent UI](https://developer.microsoft.com/en-us/fluentui#/get-started/web)
 - [Semantic UI React](https://react.semantic-ui.com/)
 - [Shards React](https://designrevision.com/downloads/shards-react/)
+- [Ant Design React](https://ant.design/docs/react/introduce)
 
 ### UI Kit Comparisions
 
