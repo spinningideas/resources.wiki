@@ -5,6 +5,8 @@ Below are some essential things to keep in mind when building a new project or e
 
 There are many ways to structure projects and thus its key to project success to have a very clear get of guidelines that is intuitive to keep files organized and aid the team in effectively navigating through files as the project grows bigger.
 
+[See More](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
+
 ## 2. State Management
 
 Having a means to manage state at the top level of the application as well as down into pages and components is very important for any large scale application.
