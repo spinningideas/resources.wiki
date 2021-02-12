@@ -69,9 +69,7 @@ You can use basic css or for more dynamic css and use of variables you can use a
 
 If you are designing all of your components by hand then it’s not required. But it's not the case most of the time. So you should choose your component library wisely.
 
-- Material UI
-- Semantic UI
-- Ant Design
+- [React UI Kits](https://github.com/spinningideas/resources/wiki/React-JS#ui-kits)
 
 These are some of the options you should look out for. Also for some specific use-cases, you can choose other libraries like react-loader-spinner or react-spinner for loading animation. Or for the table react-table can be a powerful option to consider.
 
