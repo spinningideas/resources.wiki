@@ -110,15 +110,15 @@ For large-scale projects getting all the developers to follow a consistent style
 
 ##  14. Typescript
 
-Having a typescript setup can largely boost your and your team's productivity.
-It can take some time to get used to but for large projects, it’s a great investment. It can save a large amount of time in the future.
-Even if you are working on a javascript project now you can add typescript incrementally to your project as typescript is a superset of javascript.
+There is some debate about use of typescript however with large code bases the benefits can outweigh the negatives and can boost productivity.
+
+If you are working on a javascript project now you can add typescript incrementally to your project as typescript is a superset of javascript.
 
 ##  15. Analytics
 
-For enterprise applications analytics is one of the most important parts. You can track who is using and how they are using your application
+It is often really helpful to track usage of an application and see what parts are popular or may be experiencing low use and thus may have usability issues or bugs
 
-- react-ga - Official implementation for google analytics for react
+- react-ga - implementation for google analytics for react
 
 ##  16. Testing
 
