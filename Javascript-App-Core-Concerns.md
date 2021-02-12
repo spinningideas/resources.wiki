@@ -90,7 +90,7 @@ There are many libraries out there but a couple good options are:
 - react-styleguidist
 - [storybook](https://storybook.js.org/docs/react/get-started/introduction)
 
-## 9. Multi-Language Support
+## 9. Localization - Multi-Language Support
 
 If you have needs to support non-english speaking user base then you need to add multi-language support. It’s better to add it at the beginning of your project.
 
