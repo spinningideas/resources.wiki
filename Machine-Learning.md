@@ -35,6 +35,12 @@ https://github.com/ahkarami/MyGeneralProgrammingNotes
 
 ## Libraries for Machine Learning
 
+## AWS Rekognition
+
+- https://aws.amazon.com/rekognition/
+- https://docs.aws.amazon.com/rekognition/latest/dg/detect-labels-console.html
+- https://medium.com/zenofai/object-detection-in-react-native-app-using-aws-rekognition-ebd39b1270c2
+
 ### PyTorch
 
 - https://pytorch.org/
