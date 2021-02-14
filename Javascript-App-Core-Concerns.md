@@ -6,7 +6,7 @@ Below are some essential things to keep in mind when building a new project or e
 
 ## 1. Project Folder Structure
 
-There are many ways to structure projects and thus its key to project success to have a very clear get of guidelines that is intuitive to keep files organized and aid the team in effectively navigating through files as the project grows bigger.
+There are many ways to structure projects and thus its key to project success to have a very clear guidelines that are intuitive to keep files organized and aid the team in effectively navigating through files as the project grows bigger.
 
 [See More](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
 
@@ -184,6 +184,14 @@ Docker offers portability and efficiency and having it setup inside your project
 The critical piece of deploying and testing your application every time you deem necessary should be handled by a continuous delivery setup. Setting up and maintaining process early and well will help the overall success of the project.
 
 https://github.com/spinningideas/resources/wiki/CICD
+
+## 20. Source Code Protection
+
+At times you do not want anyone to be able to view and make sense of your source code. There are a number of ways to make source code less accessible.
+
+The first is to ensure no source maps are present.
+
+https://izhan-yameen25.medium.com/protect-your-react-js-source-code-in-production-build-e6b408003817
 
 
 
