@@ -134,7 +134,9 @@ const updateTheme =(theme)=>{
 
 ### Custom Hooks - Create your own
 
-You can pull in hooks from various sources or create your own as needed - below is an example of hook that provides the end users geo location data in the form of lat/lng and a status of
+You can pull in hooks from various sources or create your own as needed - below is an example of hook that provides the end users geo location data in the form of lat/lng and a boolean indicating whether their location could be determined via the built in browser capability
+
+#### Hook Definition
 
 ```
 const useGeolocation = () => {
@@ -158,7 +160,7 @@ const useGeolocation = () => {
 }
 ```
 
-#### Example Usage
+#### Hook Example Usage
 
 ```
 const { locationAvailable, latitude, longitude } = useGeolocation()
