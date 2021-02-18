@@ -86,7 +86,7 @@ useEffect (() => {
 
 Used to manage state shared between components or across the application (for example the application theme)
 
-### Define the Contenxt
+### Define the Context
 
 #### Declare instance
 
@@ -97,7 +97,7 @@ export const ThemeContext = createContext();
 #### Define Provider with any state
 
 ```
-import ThemeContext from 'contexts/ThemeContext;'
+import ThemeContext from 'contexts/ThemeContext';
 
 export const ThemeProvider = ({ children, initialTheme = 'light' }) => {
 const [theme, setTheme] = useState (initialTheme)
@@ -112,17 +112,17 @@ return (
 #### Reference the Provider in application
 
 ```
-import ThemeProvider from 'contexts/ThemeProvider;'
+import ThemeProvider from 'contexts/ThemeProvider';
 
 <ThemeProvider initialTheme="light">
   <app></app>
-</ThemeProvider >
+</ThemeProvider>
 ```
 
 #### Reference Provider in Components (to perhaps modify state or change the value of theme)
 
 ```
-import ThemeContext from 'contexts/ThemeContext;'
+import ThemeContext from 'contexts/ThemeContext';
 
 const themeContext= useContext(ThemeContext);
 
