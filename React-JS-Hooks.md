@@ -53,7 +53,7 @@ useEffect (() => {
 }, [])
 ```
 
-#### Execute only if value of "foo" changes (due to "foo" being in the dependency array)
+#### Execute once initially then again only if value of "foo" changes (due to "foo" being in the dependency array)
 
 ```
 useEffect (() => {
