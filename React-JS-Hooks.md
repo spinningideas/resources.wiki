@@ -14,7 +14,9 @@
 
 ## State Hooks
 
-### Local component state: useState
+Used for managing component state or data and two way binding of data to component markup
+
+### useState (Local component state)
 
 #### Declare state 
 
@@ -32,14 +34,14 @@ setValue ((value) => value)
 
 ```
 const [value, setValue] = useState (
-// Evaluated only at first rendering
+// Evaluated only at first rendering due to return of empty array
 () => computeValue ()
 ,[])
 ```
 
 ## Component Lifecycle Hooks
 
-Use for initializing state based on whether component has loaded
+Used for initializing state based on whether component has loaded or triggering side effects within component if state changes
 
 ### useEffect
 
