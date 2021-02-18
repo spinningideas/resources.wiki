@@ -39,7 +39,7 @@ const [value, setValue] = useState (
 ,[])
 ```
 
-## Component Lifecycle Hooks
+## Lifecycle Hooks
 
 Used for initializing state based on whether component has loaded or triggering side effects within component if state changes
 
@@ -69,3 +69,16 @@ useEffect (() => {
   return () => clearTimeout (timeout)
 }, [])
 ```
+
+#### Async Update state - call async based methods from useEffect 
+
+```
+useEffect (() => {
+  const issueSearchOnLoad = async () => {
+    let searchResults = await performSearch();
+    setState(searchResults);
+  }
+  issueSearchOnLoad();
+}, [])
+```
+
