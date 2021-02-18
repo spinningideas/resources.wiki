@@ -1,14 +1,14 @@
 # Rules For Hooks
 
-### Only can be used in functional components
+- Only can be used in functional components
 
-### Must be declared very top of component (on first lines)
+- Must be declared very top of component (on first lines)
 
-### Cannot return from component return before any hook definition
+- Cannot return from component return before any hook definition
 
-### Name of hook must start with "use"
+- Name of hook must start with "use"
 
-### Cannot have "if" statements in around hook execution (must always execute or use hook and not do so conditionally)
+- Cannot have "if" statements in around hook execution (must always execute or use hook and not do so conditionally)
 
 # Types of Hooks
 
