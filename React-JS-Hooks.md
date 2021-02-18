@@ -132,3 +132,36 @@ const updateTheme =(theme)=>{
 
 ```
 
+### Custom Hooks - Create your own
+
+You can pull in hooks from various sources or create your own as needed - below is an example of hook that provides the end users geo location data in the form of lat/lng and a status of
+
+```
+const useGeolocation = () => {
+  const [locationAvailable, setLocationAvailable] = useState (false)
+  const [latitude, setLatitude] = useState (undefined)
+  const [longitude, setLongitude] = useState (undefined)
+
+  useEffect (() => {
+    navigator.geolocation. getCurrentPosition (
+      (res) => {
+        locationAvailable(true)
+        setLatitude (res.coords.latitude)
+        setLongitude (res.coords.longitude)
+    },
+    (err) => {
+      locationAvailable(false)
+    })
+  }, [])
+
+  return { locationAvailable, latitude, longitude }
+}
+```
+
+#### Example Usage
+
+```
+const { locationAvailable, latitude, longitude } = useGeolocation()
+```
+
+
