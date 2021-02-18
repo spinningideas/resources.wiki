@@ -12,7 +12,7 @@
 
 # Types of Hooks
 
-## State Hooks
+## Component State Hooks
 
 Used for managing component state or data and two way binding of data to component markup
 
@@ -39,7 +39,7 @@ const [value, setValue] = useState (
 ,[])
 ```
 
-## Lifecycle Hooks
+## Component Lifecycle Hooks
 
 Used for initializing state based on whether component has loaded or triggering side effects within component if state changes
 
@@ -80,5 +80,55 @@ useEffect (() => {
   }
   issueSearchOnLoad();
 }, [])
+```
+
+## Context Hooks - Application State
+
+Used to manage state shared between components or across the application (for example the application theme)
+
+### Define the Contenxt
+
+#### Declare instance
+
+```
+export const ThemeContext = createContext();
+```
+
+#### Define Provider with any state
+
+```
+import ThemeContext from 'contexts/ThemeContext;'
+
+export const ThemeProvider = ({ children, initialTheme = 'light' }) => {
+const [theme, setTheme] = useState (initialTheme)
+return (
+  <ThemeContext.Provider value ={[theme, setTheme]}>
+    {children}
+  </ThemeContext.Provider>
+)
+}
+```
+
+#### Reference the Provider in application
+
+```
+import ThemeProvider from 'contexts/ThemeProvider;'
+
+<ThemeProvider initialTheme="light">
+  <app></app>
+</ThemeProvider >
+```
+
+#### Reference Provider in Components (to perhaps modify state or change the value of theme)
+
+```
+import ThemeContext from 'contexts/ThemeContext;'
+
+const themeContext= useContext(ThemeContext);
+
+const updateTheme =(theme)=>{
+  themeContext.setTheme(theme);
+}
+
 ```
 
