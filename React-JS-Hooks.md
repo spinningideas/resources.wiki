@@ -4,7 +4,7 @@
 
 - Must be declared very top of component (on first lines)
 
-- Cannot return from component return before any hook definition
+- Cannot return from component before any hook definition (eg cannot return render function before hooks)
 
 - Name of hook must start with "use"
 
