@@ -1,6 +1,6 @@
 # Rules For Hooks
 
-- Only can be used in functional components
+- Can only used in functional components
 
 - Must be declared very top of component (on first lines)
 
@@ -8,7 +8,7 @@
 
 - Name of hook must start with "use"
 
-- Cannot have "if" statements in around hook execution (must always execute or use hook and not do so conditionally)
+- Cannot have "if" statements in or around hook execution (must always execute or use hook and not do so conditionally)
 
 # Types of Hooks
 
@@ -130,6 +130,24 @@ const updateTheme =(theme)=>{
   themeContext.setTheme(theme);
 }
 
+```
+
+### Reference Hooks
+
+Used to store mutable reference to something in a given component that will persist for the full lifetime of the component. Useful for storing references to dom elements that need to be referred to and modified (eg get the width or height of div or focus a text input)
+
+#### Example
+
+```
+
+const domElementRef = useRef();
+
+const getDivHeight =()=> {
+  let height = domElementRef.current.clientHeight;
+}
+
+<div ref={domElementRef } />
+<button onClick={getDivHeight ()} />
 ```
 
 ### Custom Hooks - Create your own
