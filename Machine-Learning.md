@@ -112,6 +112,7 @@ Library for data visualization and making graphs and plots including 2D plotting
 - https://www.kaggle.com/neisse/scrapped-lyrics-from-6-genres
 - https://www.kaggle.com/uciml/msd-audio-features
 - https://www.kaggle.com/imsparsh/musicnet-dataset
+- https://www.kaggle.com/yamaerenay/spotify-dataset-19212020-160k-tracks
 
 
 
