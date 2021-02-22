@@ -99,5 +99,19 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 - https://github.com/ahkarami/Deep-Learning-in-Production
 
+## Data Sets
+
+- https://www.kaggle.com/datasets
+- https://pub.towardsai.net/best-datasets-for-machine-learning-data-science-computer-vision-nlp-ai-c9541058cf4f
+- https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research
+
+### Music
+
+- https://www.kaggle.com/datasets?search=music
+- https://www.kaggle.com/andradaolteanu/gtzan-dataset-music-genre-classification
+- https://www.kaggle.com/neisse/scrapped-lyrics-from-6-genres
+- https://www.kaggle.com/uciml/msd-audio-features
+- https://www.kaggle.com/imsparsh/musicnet-dataset
+
 
 
