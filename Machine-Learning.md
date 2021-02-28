@@ -116,6 +116,7 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 - [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs) + https://www.tensorflowtictactoe.co/
 - [Jupyter notebook](https://github.com/fcarsten/tic-tac-toe)
+- https://github.com/jamesq9/Tic-Tac-Toe-Machine-Learning-Using-Reinforcement-Learning
 
 ### PyTorch
 
