@@ -107,6 +107,11 @@ Library for data visualization and making graphs and plots including 2D plotting
 - https://github.com/mahowald/tictactoe
 - https://playtictactoe.org/
 
+#### Data
+
+- https://github.com/aaditkapoor/tic-tac-toe-ml-project/blob/master/data.csv
+- https://archive.ics.uci.edu/ml/machine-learning-databases/tic-tac-toe/
+
 #### PyTorch
 
 - [PyTorch DQN TicTacToe](https://mahowald.github.io/pytorch-dqn/)
