@@ -89,6 +89,35 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 ## Examples
 
+### Recommendation Engines
+
+- https://betterprogramming.pub/building-a-recommendation-engine-with-pytorch-d64be4856fe7
+
+### Tic Tac Toe
+
+- https://github.com/jamesq9/Tic-Tac-Toe-Machine-Learning-Using-Reinforcement-Learning
+- https://adamklecz.wordpress.com/2017/10/30/tic-tac-tensorflow/
+- [Google Colab Gist](https://gist.github.com/spinningideas/167374fd8edfbd1a01fb3f2461ce64d1)
+- https://github.com/mahowald/tictactoe
+- https://playtictactoe.org/
+
+#### PyTorch
+
+- [PyTorch TicTacToe](https://mahowald.github.io/pytorch-dqn/)
+- [PyTorch TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
+
+##### Tensorflow
+
+- [Tensorflow JS TicTacToe ](https://github.com/GantMan/tictactoe-ai-tfjs)
+- https://github.com/fcarsten/tic-tac-toe
+
+
+
+
+
+
+https://hub.gke2.mybinder.org/user/fcarsten-tic-tac-toe-c4s89xpu/tree
+
 ### PyTorch
 
 - https://github.com/search?q=react+pytorch
