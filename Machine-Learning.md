@@ -108,15 +108,8 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 ##### Tensorflow
 
-- [Tensorflow JS TicTacToe ](https://github.com/GantMan/tictactoe-ai-tfjs)
-- https://github.com/fcarsten/tic-tac-toe
-
-
-
-
-
-
-https://hub.gke2.mybinder.org/user/fcarsten-tic-tac-toe-c4s89xpu/tree
+- [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs)
+- [Jupyter notebook](https://github.com/fcarsten/tic-tac-toe)
 
 ### PyTorch
 
