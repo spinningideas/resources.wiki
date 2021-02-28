@@ -82,6 +82,12 @@ Library for data visualization and making graphs and plots including 2D plotting
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
 
+## Learning Workbenches
+
+### Google Colab
+
+- https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial
+
 ### Books
 
 - https://github.com/ahkarami/Great-Deep-Learning-Books
@@ -103,12 +109,12 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 #### PyTorch
 
-- [PyTorch TicTacToe](https://mahowald.github.io/pytorch-dqn/)
-- [PyTorch TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
+- [PyTorch DQN TicTacToe](https://mahowald.github.io/pytorch-dqn/)
+- [PyTorch Evolution Strategies TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
 
 ##### Tensorflow
 
-- [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs)
+- [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs) + https://www.tensorflowtictactoe.co/
 - [Jupyter notebook](https://github.com/fcarsten/tic-tac-toe)
 
 ### PyTorch
