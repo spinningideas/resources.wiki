@@ -33,10 +33,6 @@ Dimension reduction is used to reduce the size of data.
 
 Classify people’s preferences using others who have similar tastes, and recommend new items to them, such as books or movies.
 
-## General Notes
-
-https://github.com/ahkarami/MyGeneralProgrammingNotes
-
 ## Models By Domain
 
 - https://github.com/nicknochnack/machine-learning-by-industry
