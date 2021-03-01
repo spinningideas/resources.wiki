@@ -6,6 +6,7 @@
 ### Basic Intro
 
 - https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
+- https://pytorch.org/tutorials/
 - https://github.com/yunjey/pytorch-tutorial
 
 ### More Advanced
