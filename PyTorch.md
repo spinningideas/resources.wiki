@@ -3,6 +3,13 @@
 
 ## Tutorials
 
+### Basic Intro
+
+- https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
+- https://github.com/yunjey/pytorch-tutorial
+
+### More Advanced
+
 - https://github.com/bentrevett/pytorch-image-classification
 - https://www.pluralsight.com/guides/image-classification-with-pytorch
 - https://www.analyticsvidhya.com/blog/2020/07/how-to-train-an-image-classification-model-in-pytorch-and-tensorflow/
