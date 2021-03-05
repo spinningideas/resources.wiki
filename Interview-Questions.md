@@ -143,25 +143,18 @@ return results.join(' ');
 
 Design and implement a stack. Implement the different methods: push, pop & length. Do not simply use Array.push() and Array.pop()
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Back End Questions
 
 ### Database/TSQL
 
 - https://quip.com/2gwZArKuWk7W
 
+## General Interviewee Questions
+
+- "What would an average workday for this position look like?"
+
+- "What are the biggest challenges I’ll face in the first 90 days, and how will success be measured?"
+
+- "Is there anything about my background that makes you hesitant to move me forward in the interview process that I can address or elaborate on?"
 
 
