@@ -1,4 +1,28 @@
 
+## Basic Terms
+
+### Normalize 
+
+To normalize means to scale the data values into a [0,1] range. For example if you have a black and white image that you are trying to classify the only actual color is brightness (or a grayscale) and thus you may need to over-illuminate and make all images closer to white than they actually should be so that subsequent analysis is clearer. 
+
+### Gradient
+
+A gradient is an un-attached vector. It tells you where to move by how much. It just does not know what to move yet.
+
+### Loss Function 
+
+A loss function is a function which tells you how much the value you got by performing calculations on the input data differs from the expected value - the one you should have got. There are many types of loss functions.
+
+### Weights
+
+Each neuron in each layer of a neural network has a weight for each of the connections to every neuron in the next layer it is connected to (not every neuron from the previous layer is necessarily connected to every neuron on the next layer). A layer tensor could either refer to a) the tensor containing all the weights of the layer or b) the layer's activation map, which is the previous layer's outputs multiplied by their respective weights. Both are described in a form of a tensor, so a matrix really.
+
+### Tensor 
+
+A tensor is a generalization of vectors and matrices and is easily understood as a multidimensional array.
+
+- https://towardsdatascience.com/quick-ml-concepts-tensors-eb1330d7760f
+
 ## Use Cases for Machine Learning Techniques
 
 ### Regression / Estimation​
