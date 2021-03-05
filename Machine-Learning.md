@@ -3,7 +3,9 @@
 
 ### Normalize 
 
-To normalize means to scale the data values into a [0,1] range. For example if you have a black and white image that you are trying to classify the only actual color is brightness (or a grayscale) and thus you may need to over-illuminate and make all images closer to white than they actually should be so that subsequent analysis is clearer. 
+Normalize means to scale the data in a uniform way so it fits within a preferred range - usually between 0 and 1.
+
+For example if you have a black and white image that you are trying to classify the only actual color is brightness (or a grayscale) and thus you may need to over-illuminate and make all images closer to white than they actually should be so that subsequent analysis is clearer. 
 
 ### Gradient
 
