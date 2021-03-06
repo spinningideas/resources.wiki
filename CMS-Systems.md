@@ -14,6 +14,7 @@ per user/month
 
 ### More Options
 
+- https://payloadcms.com/
 - [flamelink](https://flamelink.io/pricing) - $25/mo, free one user small plan
 - [Butter CMS](https://buttercms.com/) - https://buttercms.com/angular-cms/ - $40/mo on upwards
 - [Contentstack](https://www.contentstack.com/pricing) - $3,500/month, 14 day trial
