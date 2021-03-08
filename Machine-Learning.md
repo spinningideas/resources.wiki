@@ -103,25 +103,17 @@ Library for data visualization and making graphs and plots including 2D plotting
 
 ## Education and Learning Resources
 
-- https://atcold.github.io/pytorch-Deep-Learning/
-- [dive into deep learning](https://d2l.ai/index.html)
-- https://www.deeplearningbook.org/
-- [Andrew Ng's courses](https://www.coursera.org/instructor/andrewng)
-- http://neuralnetworksanddeeplearning.com 
-- [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
-- [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
-- [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
+https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
+
+### Books
+
+https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path#machine-learning---books
 
 ## Learning Workbenches
 
 ### Google Colab
 
 - https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial
-
-### Books
-
-- https://github.com/ahkarami/Great-Deep-Learning-Books
-- https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
 
 ## Examples
 
