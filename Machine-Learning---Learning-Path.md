@@ -16,6 +16,7 @@
 - [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
+- https://www.fast.ai/
 
 ## Machine Learning - Books
 
