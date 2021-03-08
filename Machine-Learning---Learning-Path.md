@@ -7,7 +7,21 @@
 5. [Free Course](https://e2eml.school/how_neural_networks_work.html)
 
 
+## Education and Learning Resources
+
+- https://atcold.github.io/pytorch-Deep-Learning/
+- [dive into deep learning](https://d2l.ai/index.html)
+- https://www.deeplearningbook.org/
+- [Andrew Ng's courses](https://www.coursera.org/instructor/andrewng)
+- http://neuralnetworksanddeeplearning.com 
+- [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
+- [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
+- [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
+
+
 ## Machine Learning - Books
 
+- https://github.com/ahkarami/Great-Deep-Learning-Books
+- https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
 - https://github.com/changwookjun/StudyBook
 
