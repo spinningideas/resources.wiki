@@ -6,7 +6,6 @@
 4. Book: [Reinforcement Learning: An Introduction, by Richard S. Sutton and Andrew G. Barto](https://www.amazon.com/dp/0262193981/ref=cm_sw_em_r_mt_dp_10B6J4MDB7QE3YHBQF4X) 
 5. [Free Course](https://e2eml.school/how_neural_networks_work.html)
 
-
 ## Education and Learning Resources
 
 - https://atcold.github.io/pytorch-Deep-Learning/
@@ -18,10 +17,27 @@
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
 
-
 ## Machine Learning - Books
 
 - https://github.com/ahkarami/Great-Deep-Learning-Books
 - https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
 - https://github.com/changwookjun/StudyBook
+
+## Machine Learning - Get Started
+
+### Google Colab
+
+- https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial
+
+If you want to explore deep learning and need a platform to help you do it - this tutorial is exactly for you.
+
+In this tutorial you will learn:
+
+- Getting around in Google Colab
+- Installing python libraries in Colab
+- Downloading large datasets in Colab
+- Training a Deep learning model in Colab
+- Using TensorBoard in Colab
+
+
 
