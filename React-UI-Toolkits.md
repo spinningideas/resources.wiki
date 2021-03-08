@@ -16,3 +16,4 @@
 
 - https://www.codeinwp.com/blog/react-ui-component-libraries-frameworks/
 - https://maxrozen.com/guide-to-component-ui-libraries-react/
+- https://alto-palo.com/blogs/top-7-react-component-libraries-for-2021/
