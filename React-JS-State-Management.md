@@ -1,3 +1,8 @@
+## React Query
+
+- https://github.com/tannerlinsley/react-query
+- https://react-query.tanstack.com/
+- https://medium.com/habilelabs/react-query-a-state-management-library-for-react-applications-8df136077dcd
 
 ## Recoil
 
