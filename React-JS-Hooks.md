@@ -27,9 +27,9 @@ const [name, setValue] = useState ('defaultvalue')
 #### Update state 
 
 ```
-setValue ('upatedvalue')
-// or
-setValue ((value) => value)
+NOTE: Do not use setValue ('newvalue') as state updates are batched and multiple updates to the enabled/disabled state are made together, each update will rely on the correct previous state so that you always end up with the result you expect
+
+setValue ((value) => 'newvalue')
 ```
 
 ```
