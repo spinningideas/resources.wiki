@@ -50,7 +50,7 @@ DO THIS:
 setValue ((value) => 'newvalue')
 
 NOT THIS:
-setCounterValue(counterValue + 1)
+setValue ('newvalue')
 ```
 
 ## Component Lifecycle Hooks
