@@ -26,10 +26,17 @@ const [name, setValue] = useState ('defaultvalue')
 
 #### Update state 
 
-```
-NOTE: Do not use setValue ('newvalue') as state updates are batched and multiple updates to the enabled/disabled state are made together, each update will rely on the correct previous state so that you always end up with the result you expect
+If your new state relies on the value of the old state, you should always use a function as the argument. If you are setting a value that does not rely on the value of the old state, then you can use a value as the argument.
 
+NOTE: Do not use setValue ('newvalue') as state updates are batched and multiple updates to the enabled/disabled state are made together, each update will rely on the correct previous state so that you always end up with the result you expect.
+
+```
+DO THIS:
 setValue ((value) => 'newvalue')
+
+NOT THIS:
+setCounterValue(counterValue + 1)
+
 ```
 
 ```
