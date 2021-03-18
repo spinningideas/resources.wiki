@@ -6,6 +6,8 @@
 4. Book: [Reinforcement Learning: An Introduction, by Richard S. Sutton and Andrew G. Barto](https://www.amazon.com/dp/0262193981/ref=cm_sw_em_r_mt_dp_10B6J4MDB7QE3YHBQF4X) 
 5. [Free Course](https://e2eml.school/how_neural_networks_work.html)
 
+See also: https://github.com/louisfb01/start-machine-learning-in-2020
+
 ## Education and Learning Resources
 
 - https://atcold.github.io/pytorch-Deep-Learning/
