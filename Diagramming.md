@@ -12,3 +12,5 @@
 - https://whimsical.com/ 
 
 - https://www.gliffy.com/ - Has direct jira/confluence integration
+
+- https://www.omnigroup.com/omnigraffle/
