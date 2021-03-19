@@ -6,6 +6,7 @@ See also: https://github.com/spinningideas/resources/wiki/Useful-Programming-Inf
 
 - https://github.com/ripienaar/free-for-dev
 - https://free-for.dev/#/
+- https://github.com/sindresorhus/awesome
 
 ## Courses:
 
