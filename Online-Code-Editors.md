@@ -16,10 +16,9 @@ https://github.com/EbookFoundation/free-programming-books/blob/master/free-progr
 
 # JavaScript
 
+* https://stackblitz.com/edit/js
 * https://scotch.io/tutorials/7-javascript-playgrounds-to-use-in-2019
-
 * https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-playgrounds.md#javascript
-
 * https://playcode.io/
 * [CodePen](https://codepen.io)
 * [CodeSandbox.io](https://codesandbox.io) (_React_)
