@@ -1,3 +1,9 @@
+# General Discussion
+
+- https://bobbyhadz.com/blog/react-state-types
+- https://epicreact.dev/my-state-management-mistake
+
+
 ## React Query
 
 - https://github.com/tannerlinsley/react-query
