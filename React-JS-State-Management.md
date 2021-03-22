@@ -3,6 +3,14 @@
 - https://bobbyhadz.com/blog/react-state-types
 - https://epicreact.dev/my-state-management-mistake
 
+## Immer
+
+Immer is a tiny package that allows you to work with immutable state in a more convenient way. 
+
+If your state has nested objects and you need to ensure components re-render if lower levels of object graph are updated this package and be useful
+
+- https://github.com/immerjs/immer 
+- https://immerjs.github.io/immer/example-setstate
 
 ## React Query
 
