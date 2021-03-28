@@ -8,6 +8,8 @@ React Vector Maps
 
 https://react-vector-maps.netlify.app/maps
 
+https://mapsvg.com/maps
+
 ## react-dnd 
 
 Drap and Drop for React - https://react-dnd.github.io/react-dnd/docs/overview
