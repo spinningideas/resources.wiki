@@ -1,0 +1,37 @@
+# React Components 
+
+## react-dnd 
+
+Drap and Drop for React - https://react-dnd.github.io/react-dnd/docs/overview
+
+A set of React utilities to help you build complex drag and drop interfaces while keeping the components decoupled.
+
+## react-content-loader
+
+https://github.com/danilowoz/react-content-loader
+
+SVG powered component to easily create skeleton loadings(like Facebook’s card loading).
+
+Comes with many presets to use and you can use the create-content-loader to create your own loaders easily.
+
+Less than 2KB and 0 dependencies for the web version.
+ 
+## react-helmet 
+
+https://github.com/nfl/react-helmet
+
+Manage changes to the document head. Takes plain HTML tags and outputs plain HTML tags for valid tags: title, base, meta, link, etc.
+
+Supports server-side rendering.
+
+## react-threesixty
+
+Simplifies the creation of complex 360 and VR user interfaces which extends to desktops, mobile phones, and VR devices.
+
+https://github.com/ashivliving/react-threesixty
+
+## ractive-player
+
+Make interactive videos in React.
+
+https://github.com/ysulyma/ractive-player
