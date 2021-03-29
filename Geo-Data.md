@@ -26,6 +26,7 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - http://geojson.io/
 - https://mapshaper.org/ (good editor)
 - https://mapbox.com (awesome editor and data set management - has paid element)
+- https://mapsvg.com/maps
 
 ## Geo Coding
 
@@ -54,6 +55,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 - https://exploratory.io/map
 - https://simplemaps.com/data
 - https://datahub.io/collections/geojson
+- https://mapsvg.com/maps/usa-all-counties
 
 ### Continents
 
@@ -79,6 +81,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 - https://github.com/substack/provinces/blob/master/provinces.json
 - https://en.wikipedia.org/wiki/ISO_3166-2
 - https://www.in.gov/dor/files/4163-foreign-state-province-codes.pdf
+- https://mapsvg.com/maps/usa-all-counties
 
 ### Zip Codes
 
@@ -113,6 +116,8 @@ Here are maps of these cities
 - https://public.opendatasoft.com/explore/dataset/1000-largest-us-cities-by-population-with-geographic-coordinates/table/?sort=-rank
 
 ### United States Cities/Geographies
+
+- https://mapsvg.com/maps
 
 - https://www.data.gov/open-gov/
  
