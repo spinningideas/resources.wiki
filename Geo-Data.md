@@ -27,6 +27,7 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 - https://mapshaper.org/ (good editor)
 - https://mapbox.com (awesome editor and data set management - has paid element)
 - https://mapsvg.com/maps
+- https://geo-json.com/
 
 ## Geo Coding
 
