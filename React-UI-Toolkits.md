@@ -23,12 +23,13 @@
 - [Semantic UI React](https://react.semantic-ui.com/)
 - [Shards React](https://designrevision.com/downloads/shards-react/)
 - [Ant Design React](https://ant.design/docs/react/introduce)
-- [React Toolbox](http://react-toolbox.io/#/)
 - [Blueprint UI](https://blueprintjs.com/)
 - [Evergreen](https://evergreen.segment.com/)
-- [Carbon Design System](https://www.carbondesignsystem.com/developing/frameworks/react/)
+- [Carbon Design System - IBM](https://www.carbondesignsystem.com/developing/frameworks/react/)
 
+### Lightly Maintained/Deprecated
 
+- [React Toolbox](http://react-toolbox.io/#/)
 
 
 ### UI Kit Comparisions
