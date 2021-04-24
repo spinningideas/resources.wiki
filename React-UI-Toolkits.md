@@ -1,9 +1,24 @@
 ## React UI Toolkits
 
+### Material UI
+
 - https://material-ui.com/
-- [React Bootstrap](https://react-bootstrap.github.io/)
-- [Prime React](https://primefaces.org/primereact/)
+- [Devias Kit Paid](https://react-material-kit.devias.io/)
+- [Devias Kit Free](https://material-ui.com/store/items/devias-kit/)
 - [MUI React](https://www.muicss.com/docs/v1/react/introduction)
+
+### Bootstrap Based
+
+- [React Bootstrap](https://react-bootstrap.github.io/)
+
+### Tailwind CSS
+
+- [Tailwind React](https://emortlock.github.io/tailwind-react-ui/)
+- [Tailwind Headless UI](https://github.com/tailwindlabs/headlessui/)
+
+### Others
+
+- [Prime React](https://primefaces.org/primereact/)
 - [Fluent UI](https://developer.microsoft.com/en-us/fluentui#/get-started/web)
 - [Semantic UI React](https://react.semantic-ui.com/)
 - [Shards React](https://designrevision.com/downloads/shards-react/)
@@ -11,6 +26,10 @@
 - [React Toolbox](http://react-toolbox.io/#/)
 - [Blueprint UI](https://blueprintjs.com/)
 - [Evergreen](https://evergreen.segment.com/)
+- [Carbon Design System](https://www.carbondesignsystem.com/developing/frameworks/react/)
+
+
+
 
 ### UI Kit Comparisions
 
