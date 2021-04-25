@@ -13,8 +13,9 @@
 
 ### Tailwind CSS
 
-- [Tailwind React](https://emortlock.github.io/tailwind-react-ui/)
+
 - [Tailwind Headless UI](https://github.com/tailwindlabs/headlessui/) + https://headlessui.dev/
+- [Tailwind React](https://emortlock.github.io/tailwind-react-ui/) + https://github.com/emortlock/tailwind-react-ui - seems to be lightly maintained
 
 ### Others
 
