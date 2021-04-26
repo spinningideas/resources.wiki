@@ -18,6 +18,7 @@
 - [Tailwind Headless UI](https://github.com/tailwindlabs/headlessui/) + https://headlessui.dev/
 - [Tailwind React](https://emortlock.github.io/tailwind-react-ui/) + https://github.com/emortlock/tailwind-react-ui - seems to be lightly maintained
 - https://github.com/emortlock/tailwind-react-primitives
+- https://www.creative-tim.com/learning-lab/tailwind-starter-kit/documentation/download
 
 ### Others
 
