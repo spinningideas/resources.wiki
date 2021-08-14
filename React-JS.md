@@ -8,6 +8,10 @@
 
 - https://medium.com/imaginelearning/building-a-react-application-ec8cbf6b8694
 
+## Project Structure
+
+- https://github.com/alan2207/bulletproof-react/tree/master/src
+
 ## UI Kits
 
 https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
@@ -19,6 +23,7 @@ https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
 - https://github.com/oldboyxx/jira_clone
 - https://github.com/roballsopp/vtt-creator
 - https://github.com/gothinkster/realworld
+- https://github.com/spinningideas/react-project-accelerator
 
 ## Dashboards
 
@@ -42,6 +47,8 @@ https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
 - https://github.com/viveknaragude/React-Redux-material-ui-Starter-Kit
 - https://github.com/adeelibr/react-starter-kit
 - https://github.com/vishalanandl177/React-Material-UI-Starter
+- https://github.com/alan2207/bulletproof-react/tree/master/src
+- https://github.com/spinningideas/react-project-accelerator
 
 ## Authentication
 
