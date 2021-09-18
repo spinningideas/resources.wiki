@@ -7,7 +7,8 @@
 
 #### Galleries/Examples
 
--- https://community.powerbi.com/t5/Galleries/ct-p/PBI_Comm_Galleries
+- https://community.powerbi.com/t5/Galleries/ct-p/PBI_Comm_Galleries
+- https://docs.microsoft.com/en-us/power-bi/create-reports/sample-datasets
 
 ### Tableau
 
@@ -26,6 +27,13 @@
 ## Amazon Quiksight
 
 - https://aws.amazon.com/quicksight/
+
+## Dashboards
+
+- https://designrevision.com/demo/shards-dashboards/
+- https://rigorousthemes.com/blog/best-power-bi-dashboard-examples/
+- https://whatagraph.com/blog/articles/analytics-dashboards
+- https://improvado.io/blog/12-best-marketing-dashboard-examples-and-templates
 
 ## Visualizations
 
