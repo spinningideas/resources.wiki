@@ -29,6 +29,7 @@
 
 ## Visualizations
 
+- https://www.census.gov/library/visualizations.html
 
 ### Animated
 
