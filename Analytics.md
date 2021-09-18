@@ -1,7 +1,7 @@
 
-## Tools
+# Tools
 
-### Microsoft Power BI
+## Microsoft Power BI
 
 - https://powerbi.microsoft.com/en-us/
 
@@ -10,7 +10,7 @@
 - https://community.powerbi.com/t5/Galleries/ct-p/PBI_Comm_Galleries
 - https://docs.microsoft.com/en-us/power-bi/create-reports/sample-datasets
 
-### Tableau
+## Tableau
 
 - https://www.tableau.com/
 - https://public.tableau.com/en-us/
@@ -34,7 +34,7 @@
 - https://www.sas.com/en_us/home.html
 - https://www.sas.com/en_us/trials.html
 
-## Dashboards
+# Dashboards
 
 - https://designrevision.com/demo/shards-dashboards/
 - https://rigorousthemes.com/blog/best-power-bi-dashboard-examples/
