@@ -53,6 +53,7 @@
 
 - Super Store - https://www.kaggle.com/juhi1994/superstore + https://www.kaggle.com/bravehart101/sample-supermarket-dataset
 - https://www.data.gov/opendata/
+- https://github.com/spinningideas/resources/wiki/Geo-Data
 
 # Communities
 
