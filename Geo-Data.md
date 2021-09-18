@@ -87,6 +87,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 ### Zip Codes
 
 - https://github.com/OpenDataDE/State-zip-code-GeoJSON
+- https://www.huduser.gov/portal/datasets/usps_crosswalk.html
 
 ### Global Cities
 
