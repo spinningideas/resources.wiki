@@ -46,4 +46,4 @@
 
 ## Data Sets
 
-- Super Store - https://www.kaggle.com/juhi1994/superstore
+- Super Store - https://www.kaggle.com/juhi1994/superstore + https://www.kaggle.com/bravehart101/sample-supermarket-dataset
