@@ -18,6 +18,7 @@
 #### Galleries/Examples
 
 - https://public.tableau.com/en-us/gallery/?tab=featured&type=featured
+- https://public.tableau.com/en-us/gallery/sample-sales-dashboard?tab=featured&topic=maps
 
 ## Domo
 
@@ -42,3 +43,7 @@
 ### Animated
 
 - https://www.census.gov/data-tools/demo/sahie_healthins/
+
+## Data Sets
+
+- Super Store - https://www.kaggle.com/juhi1994/superstore
