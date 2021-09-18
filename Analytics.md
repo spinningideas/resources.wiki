@@ -29,7 +29,7 @@
 
 - https://aws.amazon.com/quicksight/
 
-# SAS
+## SAS
 
 - https://www.sas.com/en_us/home.html
 - https://www.sas.com/en_us/trials.html
@@ -41,18 +41,18 @@
 - https://whatagraph.com/blog/articles/analytics-dashboards
 - https://improvado.io/blog/12-best-marketing-dashboard-examples-and-templates
 
-## Visualizations
+# Visualizations
 
 - https://www.census.gov/library/visualizations.html
 
-### Animated
+## Animated
 
 - https://www.census.gov/data-tools/demo/sahie_healthins/
 
-## Data Sets
+# Data Sets
 
 - Super Store - https://www.kaggle.com/juhi1994/superstore + https://www.kaggle.com/bravehart101/sample-supermarket-dataset
 
-## Communities
+# Communities
 
 - https://www.reddit.com/r/dataisbeautiful/
