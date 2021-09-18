@@ -29,6 +29,11 @@
 
 - https://aws.amazon.com/quicksight/
 
+# SAS
+
+- https://www.sas.com/en_us/home.html
+- https://www.sas.com/en_us/trials.html
+
 ## Dashboards
 
 - https://designrevision.com/demo/shards-dashboards/
@@ -47,3 +52,7 @@
 ## Data Sets
 
 - Super Store - https://www.kaggle.com/juhi1994/superstore + https://www.kaggle.com/bravehart101/sample-supermarket-dataset
+
+## Communities
+
+- https://www.reddit.com/r/dataisbeautiful/
