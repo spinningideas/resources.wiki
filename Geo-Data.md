@@ -39,6 +39,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 
 ### Open Source
 
+- https://www.back4app.com/database/back4app/list-of-all-continents-countries-cities
 - http://geojson.xyz/
 - https://www.naturalearthdata.com/downloads/110m-physical-vectors/
 - https://geojson-maps.ash.ms/
@@ -83,6 +84,27 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 - https://en.wikipedia.org/wiki/ISO_3166-2
 - https://www.in.gov/dor/files/4163-foreign-state-province-codes.pdf
 - https://mapsvg.com/maps/usa-all-counties
+
+### Metro Areas
+
+The OMB defines a Metropolitan Statistical Area as one or more adjacent counties, or county equivalents, that have at least one urban core area of at least 50,000 population, plus adjacent territory that has a high degree of social and economic integration with the core as measured by the commuting tie.
+
+Categories of CBSAs are: Metropolitan Statistical Areas, based on urbanized areas of 50,000 or more
+
+Micropolitan Statistical Areas, based on urban clusters of at least 10,000 population but less than 50,000. 
+
+MSA = area with one city >50000
+CSBA = core based statistical area
+
+- https://vividmaps.com/map-of-largest-metropolitan-areas/
+- https://neighborhoodnexus.org/case-studies/100-metros-dashboard/
+
+#### Data 
+
+- https://en.wikipedia.org/wiki/List_of_metropolitan_statistical_areas
+- https://catalog.data.gov/dataset/tiger-line-shapefile-2019-nation-u-s-current-metropolitan-statistical-area-micropolitan-statist
+- https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-geodatabase-file.html
+
 
 ### Zip Codes
 
