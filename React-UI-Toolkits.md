@@ -22,6 +22,7 @@
 
 ### Others
 
+- [Chakra UI](https://chakra-ui.com/)
 - [Prime React](https://primefaces.org/primereact/)
 - [Fluent UI](https://developer.microsoft.com/en-us/fluentui#/get-started/web)
 - [Semantic UI React](https://react.semantic-ui.com/)
@@ -30,11 +31,11 @@
 - [Blueprint UI](https://blueprintjs.com/)
 - [Evergreen](https://evergreen.segment.com/)
 - [Carbon Design System - IBM](https://www.carbondesignsystem.com/developing/frameworks/react/)
+- [Mantine](https://mantine.dev/)
 
 ### Lightly Maintained/Deprecated
 
 - [React Toolbox](http://react-toolbox.io/#/)
-
 
 ### UI Kit Comparisions
 
