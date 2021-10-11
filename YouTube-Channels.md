@@ -2,6 +2,7 @@
 
 - https://github.com/ErikCH/DevYouTubeList
 - https://www.freecodecamp.org/news/want-amazing-free-coding-tutorials-subscribe-to-these-youtube-channels-b91f154db543/
+- https://github.com/benthecoder/yt-channels-DS-AI-ML-CS
 
 ### Design
 
