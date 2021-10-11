@@ -23,9 +23,9 @@
 
 #### Tailwind Figma
 
-- https://www.figma.com/community/file/768809027799962739
-- https://www.figma.com/blog/behind-the-scenes-of-creating-the-official-figma-kit-for-tailwind-ui/
-- https://www.figma.com/community/file/973638860086718856
+- [Tailwind Figma Design Kit](https://www.figma.com/community/file/768809027799962739)
+- [Tailwind Figma Design Kit Backgrounder](https://www.figma.com/blog/behind-the-scenes-of-creating-the-official-figma-kit-for-tailwind-ui/)
+- [FlowBite - Tailwind Figma Design Kit (Free Edition)](https://www.figma.com/community/file/973638860086718856)
 
 ### Chakra UI
 
