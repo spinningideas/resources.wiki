@@ -14,15 +14,26 @@
 ### Tailwind CSS
 
 - https://tailwindcss.com/
+- https://flowbite.com/
 - https://github.com/tailwindlabs/tailwindcss
 - [Tailwind Headless UI](https://github.com/tailwindlabs/headlessui/) + https://headlessui.dev/
 - [Tailwind React](https://emortlock.github.io/tailwind-react-ui/) + https://github.com/emortlock/tailwind-react-ui - seems to be lightly maintained
 - https://github.com/emortlock/tailwind-react-primitives
 - https://www.creative-tim.com/learning-lab/tailwind-starter-kit/documentation/download
 
-### Others
+#### Tailwind Figma
+
+- https://www.figma.com/community/file/768809027799962739
+- https://www.figma.com/blog/behind-the-scenes-of-creating-the-official-figma-kit-for-tailwind-ui/
+- https://www.figma.com/community/file/973638860086718856
+
+### Chakra UI
 
 - [Chakra UI](https://chakra-ui.com/)
+- [Chakra Figma](https://www.figma.com/community/file/971408767069651759)
+
+### Others
+
 - [Prime React](https://primefaces.org/primereact/)
 - [Fluent UI](https://developer.microsoft.com/en-us/fluentui#/get-started/web)
 - [Semantic UI React](https://react.semantic-ui.com/)
