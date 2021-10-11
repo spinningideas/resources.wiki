@@ -7,6 +7,11 @@
 - [Devias Kit Free](https://material-ui.com/store/items/devias-kit/)
 - [MUI React](https://www.muicss.com/docs/v1/react/introduction)
 
+####  Material UI Figma
+
+- [Material UI - Free](https://www.figma.com/community/file/912837788133317724)
+- [Material UI - Paid](https://material-ui.com/store/items/figma-react/)
+
 ### Bootstrap Based
 
 - [React Bootstrap](https://react-bootstrap.github.io/)
