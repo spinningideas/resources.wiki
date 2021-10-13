@@ -37,6 +37,11 @@
 - [Chakra UI](https://chakra-ui.com/)
 - [Chakra Figma](https://www.figma.com/community/file/971408767069651759)
 
+### FlowBite
+
+- https://flowbite.com/
+- [FlowBite Figma](https://flowbite.com/docs/getting-started/introduction/#figma-design-files)
+
 ### Others
 
 - [Prime React](https://primefaces.org/primereact/)
