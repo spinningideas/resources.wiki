@@ -18,3 +18,4 @@
 
 - https://tailwindui.com/
 - https://wickedblocks.dev/
+- https://tailblocks.cc/
