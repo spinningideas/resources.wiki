@@ -20,6 +20,7 @@ https://github.com/spinningideas/resources/wiki/React-JS
 
 ### UI Kits
 
+- https://akhromieiev.github.io/angular-ui-kits/
 - https://ng.ant.design/components/grid/en
 - https://material.angular.io/
 - https://www.primefaces.org/primeng/
