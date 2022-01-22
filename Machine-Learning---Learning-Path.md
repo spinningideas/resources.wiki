@@ -1,4 +1,4 @@
-## Machine Learning - Learning Path (Rough Initial Draft)
+## Machine Learning - Learning Path
 
 1. Youtube: [3b1b](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) videos on [Neural Networks](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi), [Calculus](https://youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) and [Linear Algebra](https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) 
 2. Coursera: [Andrew Ng's Machine Learning course](https://www.coursera.org/learn/machine-learning) 
@@ -12,7 +12,7 @@ See also: https://github.com/louisfb01/start-machine-learning-in-2020
 
 Python libraries to be familiar with:
 
-### ML
+### Machine Learning (ML)
 
 - Sckit-learn
 - xgboost
@@ -20,29 +20,29 @@ Python libraries to be familiar with:
 - lightgbm
 - hyperopt
 
-### DL
+### Deep Learning (DL)
 
 - Tensorflow
 - PyTorch
 - Keras
 
-### NLP and transformers
+### NLP and Transformers
 
-- HuggingFace
+- HuggingFace: https://huggingface.co/
 
-### RL: 
+### Reinforcement Learning (RL)
 
 - OpenAI Gym
 
 ### Production
 
-- MLFlow
-- Apache Airflow
-- Kubeflow
+- MLFlow: https://mlflow.org/
+- Apache Airflow: https://airflow.apache.org/
+- Kubeflow: https://www.kubeflow.org/
 
 ## Video Courses
 
-Video Lectures for Machine Learning (Theory):
+Video Lectures for Machine Learning
 
 ### Machine Learning
 
@@ -56,9 +56,9 @@ Video Lectures for Machine Learning (Theory):
 
 - Applied Machine Learning Cornell CS5787: https://www.youtube.com/playlist?list=PL2UML_KCiC0UlY7iCQDSiGDMovaupqc83
 
--  Caltech's Machine Learning Course - CS 156 by Professor Yaser Abu-Mostafa: https://www.youtube.com/playlist?list=PL41qI9AD63BMXtmes0upOcPA5psKqVkgS
+-  Caltech's Machine Learning Course (CS 156 by Professor Yaser Abu-Mostafa): https://www.youtube.com/playlist?list=PL41qI9AD63BMXtmes0upOcPA5psKqVkgS
 
-- StatQuest(Best resource for revision and visualization): https://www.youtube.com/user/joshstarmer?app=desktop
+- StatQuest (Best resource for revision and visualization): https://www.youtube.com/user/joshstarmer?app=desktop
 
 ### Deep Learning
 
@@ -94,7 +94,7 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 
 -  CMU CS11-737 Multilingual Natural Language Processing: https://www.youtube.com/playlist?list=PL8PYTP1V4I8CHhppU6n1Q9-04m96D9gt5
 
-### Reinforcement Learning:
+### Reinforcement Learning
 
 - IIT Madras: https://youtube.com/playlist?list=PLEAYkSg4uSQ0Hkv_1LHlJtC_wqwVu6RQX
 
