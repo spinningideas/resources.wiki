@@ -8,9 +8,41 @@
 
 See also: https://github.com/louisfb01/start-machine-learning-in-2020
 
+## Python Libraries
+
+Python libraries to be familiar with:
+
+### ML
+
+- Sckit-learn
+- xgboost
+- catboost
+- lightgbm
+- hyperopt
+
+### DL
+
+- Tensorflow
+- PyTorch
+- Keras
+
+### NLP and transformers
+
+- HuggingFace
+
+### RL: 
+
+- OpenAI Gym
+
+### Production
+
+- MLFlow
+- Apache Airflow
+- Kubeflow
+
 ## Video Courses
 
-Video Lectures for Machine Learning(Theory):
+Video Lectures for Machine Learning (Theory):
 
 ### Machine Learning
 
