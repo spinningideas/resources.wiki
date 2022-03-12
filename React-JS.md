@@ -35,8 +35,9 @@ https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
 - https://madewithreact.com/
 - https://maxrozen.com/examples-of-large-production-grade-open-source-react-apps/
 
-## Links/Resources
+## Components/Libraries
 
+- https://github.com/spinningideas/resources/wiki/React-JS-Components-and-Libraries
 - [UI Kits](https://dev.to/kayis/react-ui-kits-3fm2)
 - https://www.codeinwp.com/blog/react-ui-component-libraries-frameworks/
 - https://reactlibraries.com/
