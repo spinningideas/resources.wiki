@@ -1,3 +1,23 @@
+# React Libraries
+
+See also: https://github.com/spinningideas/resources/wiki/React-JS
+
+## UI Kits
+
+- https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
+
+## State Management
+
+- https://github.com/spinningideas/resources/wiki/React-JS-State-Management
+
+## Hooks
+
+- https://github.com/spinningideas/resources/wiki/React-JS-Hooks
+
+## Forms
+
+https://github.com/christopher-caldwell/mui-form-generator
+
 # React Components 
 
 https://reactjsexample.com/
@@ -45,3 +65,8 @@ https://github.com/ashivliving/react-threesixty
 Make interactive videos in React.
 
 https://github.com/ysulyma/ractive-player
+
+## Range Slider
+
+https://github.com/tajo/react-range
+
