@@ -140,6 +140,10 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 - https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
 - https://github.com/changwookjun/StudyBook
 
+## Machine Learning  - Papers
+
+- https://github.com/minhlong94/must-read-ai-papers
+
 ## Machine Learning - Get Started
 
 ### Google Colab
