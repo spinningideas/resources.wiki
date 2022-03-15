@@ -12,5 +12,6 @@ The classic one-line definition of Knowledge Management was offered up by Tom Da
 - [Bloomfire](https://bloomfire.com/)
 - [ClickUp](https://clickup.com/)
 - [Notion](https://www.notion.so/)
+- [Pryon](https://pryon.com/)
 - [Shortcut Write](https://shortcut.com/write-beta)
 - [Stack Overflow for Teams](https://stackoverflow.co/teams/)
