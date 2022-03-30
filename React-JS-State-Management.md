@@ -3,6 +3,18 @@
 - https://bobbyhadz.com/blog/react-state-types
 - https://epicreact.dev/my-state-management-mistake
 
+## jotai
+
+TypeScript friendly package that uses "atoms" to manage data
+
+- https://github.com/pmndrs/jotai
+
+## zustand
+
+"A small, fast and scalable bearbones state-management solution using simplified flux principles. Has a comfy api based on hooks, isn't boilerplatey or opinionated."
+
+- https://github.com/pmndrs/zustand
+
 ## Immer
 
 Immer is a tiny package that allows you to work with immutable state in a more convenient way. 
