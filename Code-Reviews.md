@@ -5,7 +5,7 @@
 1. Does the code work?
 2. Description of the code status is included (eg alpha/beta/ready to ship to customers).
 3. Any issues known with current code included (eg any gotchas or features not working yet or things that folks should be aware of code wise).
-4. Code is written following the coding standards/guidelines (naming conventions followed, and files structured correctly, separation of concerns followed).
+4. Code is written following the coding standards/guidelines (naming conventions followed, and files structured correctly, separation of concerns followed). - https://github.com/spinningideas/resources/wiki/Coding-Standards
 5. Code is in sync with existing code patterns/technologies.
 6. DRY. Is the same code duplicated more than twice?
 7. Notes on how to test the code?
