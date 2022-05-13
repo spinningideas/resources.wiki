@@ -9,7 +9,7 @@
 5. Code is in sync with existing code patterns/technologies.
 6. DRY. Is the same code duplicated more than twice?
 7. Notes on how to test the code?
-8. Are functions/classes/components reasonably small (not too big)?
+8. Are functions/classes/components reasonably small (less than 500 lines)?
 9. Event listeners removed at teardown.
 10. Code that is not used is removed (eg Remove unused packages from NPM).
 
