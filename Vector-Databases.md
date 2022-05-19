@@ -8,6 +8,24 @@ Vector databases are purpose-built to handle the unique structure of vector embe
 
 https://www.pinecone.io/learn/vector-database/
 
+### API
+
+https://www.pinecone.io/docs/api/operation/list_indexes/
+
+### Examples
+
+https://www.pinecone.io/docs/examples/
+
 ## [milvus](https://milvus.io/)
 
+Milvus is an open-source vector database built to power embedding similarity search and AI applications. Milvus makes unstructured data search more accessible, and provides a consistent user experience regardless of the deployment environment.
+
+### Architecture
+
+https://milvus.io/docs/architecture_overview.md
+
 ## [weaviate](https://weaviate.io/)
+
+### Architecture
+
+https://weaviate.io/developers/weaviate/current/architecture/index.html
