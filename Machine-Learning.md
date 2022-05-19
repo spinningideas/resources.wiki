@@ -170,5 +170,10 @@ https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
 - https://www.kaggle.com/imsparsh/musicnet-dataset
 - https://www.kaggle.com/yamaerenay/spotify-dataset-19212020-160k-tracks
 
+## Papers
+
+- https://index.quantumstat.com/
+- https://paperswithcode.com/
+
 
 
