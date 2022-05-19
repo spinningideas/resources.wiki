@@ -2,6 +2,10 @@ A vector database views data as a set of interconnected [vectors](https://mathin
 
 Vector databases are purpose-built to handle the unique structure of vector embeddings used by machine learning solutions to perform searches and retrieve the matching data using a given retrieval algorithm. An vector database contains indexes on the vectors themselves to aid search and retrieval and finds results by comparing values and finding those that are most similar to one another or near-by.
 
+# Current State (2022) of Vendors/Solutions
+
+https://www.youtube.com/watch?v=RM0uuMiqO8s
+
 # Vendors/Solutions
 
 ## [pinecone.io](https://www.pinecone.io/)
