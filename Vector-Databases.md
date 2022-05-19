@@ -4,12 +4,10 @@ Vector databases are purpose-built to handle the unique structure of vector embe
 
 # Vendors/Solutions
 
-## pinecone.io
-
-https://www.pinecone.io/
+## [pinecone.io](https://www.pinecone.io/)
 
 https://www.pinecone.io/learn/vector-database/
 
-## https://milvus.io/
+## [milvus](https://milvus.io/)
 
-## https://weaviate.io/
+## [weaviate](https://weaviate.io/)
