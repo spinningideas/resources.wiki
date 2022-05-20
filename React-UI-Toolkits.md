@@ -34,7 +34,8 @@
 
 ### patternfly
 
-https://www.patternfly.org/v4/get-started/develop
+- https://www.patternfly.org/v4/get-started/develop
+- https://github.com/patternfly/patternfly-react-seed
 
 ### Chakra UI
 
