@@ -54,4 +54,8 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 https://github.com/spencermountain/compromise
 
+#### Tutorials/Examples
+
+https://github.com/CharlesDLandau/chatter_nlp
+
 
