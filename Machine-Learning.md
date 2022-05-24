@@ -59,6 +59,12 @@ Dimension reduction is used to reduce the size of data.
 
 Classify people’s preferences using others who have similar tastes, and recommend new items to them, such as books or movies.
 
+### Question/Answer Systems & Natural Language Processing
+
+Process text and answer questions or summarize info or analyze the text itself
+
+- https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)
+
 ## Models By Domain
 
 - https://github.com/nicknochnack/machine-learning-by-industry
