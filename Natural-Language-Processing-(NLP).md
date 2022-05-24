@@ -5,6 +5,7 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 ### PyTorch vs Tensorflow
 
 - https://www.assemblyai.com/blog/pytorch-vs-tensorflow-in-2022/
+- https://medium.com/@alessandromondin/pytorch-vs-tensorflow-data-structures-comparison-in-a-classification-task-f06bb21f9406
 - https://news.ycombinator.com/item?id=29552665
 
 ### PyTorch 
