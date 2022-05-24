@@ -9,7 +9,8 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 ### PyTorch 
 
-https://pytorch.org/
+- https://pytorch.org/
+- https://github.com/spinningideas/resources/wiki/PyTorch
 
 #### Code
 
@@ -22,6 +23,7 @@ https://pytorch.org/
 ### Tensorflow
 
 - https://www.tensorflow.org/
+- https://github.com/spinningideas/resources/wiki/Tensor-Flow
 
 #### Code
 
@@ -51,3 +53,5 @@ https://pytorch.org/
 ### Compromise
 
 https://github.com/spencermountain/compromise
+
+
