@@ -42,6 +42,10 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 - https://aws.amazon.com/pm/sagemaker/
 
+#### Tutorials/Examples
+
+https://aws.amazon.com/blogs/machine-learning/distributed-fine-tuning-of-a-bert-large-model-for-a-question-answering-task-using-hugging-face-transformers-on-amazon-sagemaker/
+
 ### IBM Watson
 
 - https://github.com/watson-developer-cloud
