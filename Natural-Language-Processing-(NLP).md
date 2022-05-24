@@ -9,9 +9,37 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 ### PyTorch 
 
+https://pytorch.org/
 
-### Tensorflow
+#### Code
+
+- https://github.com/arition/torch-js
 
 #### Tutorials/Examples
 
-https://www.tensorflow.org/lite/tutorials/model_maker_question_answer
+- https://blog.natml.ai/running-pytorch-models-in-nodejs-3bce7b709891
+
+### Tensorflow
+
+- https://www.tensorflow.org/
+
+#### Code
+
+- https://github.com/tensorflow
+- https://github.com/tensorflow/tfjs
+
+#### Tutorials/Examples
+
+- https://www.tensorflow.org/lite/examples/bert_qa/overview
+- https://www.tensorflow.org/lite/tutorials/model_maker_question_answer
+- https://github.com/tensorflow/tfjs-models
+- https://medium.com/android-news/tensorflow-serving-with-firebase-44146e2528eb
+
+### AWS SageMaker
+
+- https://aws.amazon.com/pm/sagemaker/
+
+### IBM Watson
+
+- https://github.com/watson-developer-cloud
+- https://www.ibm.com/cloud/watson-natural-language-understanding
