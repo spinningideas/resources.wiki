@@ -43,3 +43,11 @@ https://pytorch.org/
 
 - https://github.com/watson-developer-cloud
 - https://www.ibm.com/cloud/watson-natural-language-understanding
+
+#### Tutorials/Examples
+
+- https://github.com/watson-developer-cloud/natural-language-understanding-nodejs
+
+### Compromise
+
+https://github.com/spencermountain/compromise
