@@ -8,6 +8,7 @@ Faiss is solving the approximate nearest neighbor problem, not the storage probl
 # Current State (2022) of Vendors/Solutions
 
 - https://www.youtube.com/watch?v=RM0uuMiqO8s
+- https://towardsdatascience.com/milvus-pinecone-vespa-weaviate-vald-gsi-what-unites-these-buzz-words-and-what-makes-each-9c65a3bd0696
 
 # Vendors/Solutions
 
