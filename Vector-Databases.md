@@ -2,27 +2,30 @@ A vector database views data as a set of interconnected [vectors](https://mathin
 
 Vector databases are purpose-built to handle the unique structure of vector embeddings used by machine learning solutions to perform searches and retrieve the matching data using a given retrieval algorithm. An vector database contains indexes on the vectors themselves to aid search and retrieval and finds results by comparing values and finding those that are most similar to one another or near-by.
 
+Pinecone is closed source and only available as a SaaS service. Milvus and Pinecone have more overlap, with Pinecone  focused on the embeddings workflow like versioning and using embedding with other features. Milvus is entirely focused on nearest neighbor operations.
+Faiss is solving the approximate nearest neighbor problem, not the storage problem. It’s not a database, it’s an index. 
+
 # Current State (2022) of Vendors/Solutions
 
-https://www.youtube.com/watch?v=RM0uuMiqO8s
+- https://www.youtube.com/watch?v=RM0uuMiqO8s
 
 # Vendors/Solutions
 
 ## [pinecone.io](https://www.pinecone.io/)
 
-https://www.pinecone.io/learn/vector-database/
+- https://www.pinecone.io/learn/vector-database/
 
 ### Intro
 
-https://www.youtube.com/watch?v=8LXotdzX_84
+- https://www.youtube.com/watch?v=8LXotdzX_84
 
 ### API
 
-https://www.pinecone.io/docs/api/operation/list_indexes/
+- https://www.pinecone.io/docs/api/operation/list_indexes/
 
 ### Examples
 
-https://www.pinecone.io/docs/examples/
+- https://www.pinecone.io/docs/examples/
 
 ## [milvus](https://milvus.io/)
 
@@ -30,7 +33,7 @@ Milvus is an open-source vector database built to power embedding similarity sea
 
 ### Architecture
 
-https://milvus.io/docs/architecture_overview.md
+- https://milvus.io/docs/architecture_overview.md
 
 ## [weaviate](https://weaviate.io/)
 
@@ -38,11 +41,11 @@ Weaviate is an open source vector search engine that stores both objects and vec
 
 ### Intro
 
-https://www.youtube.com/watch?v=IExopg1r4fw
+- https://www.youtube.com/watch?v=IExopg1r4fw
 
 ### Architecture
 
-https://weaviate.io/developers/weaviate/current/architecture/index.html
+- https://weaviate.io/developers/weaviate/current/architecture/index.html
 
 
 ## Related Libraries
