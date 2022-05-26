@@ -43,3 +43,11 @@ https://www.youtube.com/watch?v=IExopg1r4fw
 ### Architecture
 
 https://weaviate.io/developers/weaviate/current/architecture/index.html
+
+
+## Related Libraries
+
+### FAISS
+
+- https://github.com/facebookresearch/faiss
+- https://ai.facebook.com/tools/faiss/
