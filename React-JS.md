@@ -7,6 +7,10 @@
 ## Getting Started
 
 - https://medium.com/imaginelearning/building-a-react-application-ec8cbf6b8694
+- https://roadmap.sh/react
+- https://scrimba.com/learn/learnreact
+- https://fullstackopen.com/
+- https://beta.reactjs.org/learn
 
 ## Project Structure
 
