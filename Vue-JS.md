@@ -7,6 +7,7 @@
 ## UI Kits
 - [vuetifyjs](https://vuetifyjs.com/en/)
 - [primefaces](https://www.primefaces.org/primevue/) 
+- [quasar](https://quasar.dev/)
 - [ant](https://antdv.com/components/overview) 
 - [naiveui](https://www.naiveui.com/en-US/dark) 
 - [element](https://element-plus.org/en-US/#/en-US) 
