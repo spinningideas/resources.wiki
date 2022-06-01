@@ -42,9 +42,7 @@ https://github.com/spinningideas/resources/wiki/React-JS
 
 ### UI Kits
 
-- https://vuetifyjs.com/en/
-- https://quasar.dev/
-- https://element.eleme.io/#/en-US
+https://github.com/spinningideas/resources/wiki/Vue-JS#ui-kits
 
 ### Made With
 
