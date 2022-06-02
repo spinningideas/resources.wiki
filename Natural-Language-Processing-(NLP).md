@@ -1,5 +1,12 @@
 Natural Language Processing is a branch of Machine Learning that uses various approaches and frameworks/libraries to extract meaning and metadata from textual data. You can take inputs of textual data and provide value back to users or systems by extracting entities, classifying the text (sentiment, emotion, relations), identifying keywords, or by providing answers to any questions posed.
 
+# Introductions
+
+## Transformers
+
+- https://medium.com/nlplanet/two-minutes-nlp-20-learning-resources-for-transformers-1bbff88b7524
+- https://jalammar.github.io/illustrated-transformer/
+
 ## Solutions (frameworks/libraries)
 
 ### PyTorch vs Tensorflow
