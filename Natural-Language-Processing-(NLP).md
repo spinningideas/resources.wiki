@@ -4,6 +4,7 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 ## Transformers
 
+- https://github.com/huggingface/transformers
 - https://medium.com/nlplanet/two-minutes-nlp-20-learning-resources-for-transformers-1bbff88b7524
 - https://jalammar.github.io/illustrated-transformer/
 
