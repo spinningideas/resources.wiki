@@ -18,6 +18,19 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 - https://developer.ibm.com/tutorials/environments-for-running-ai-in-nodejs/
 
+### Python
+
+#### pytorch
+
+- https://pytorch.org/tutorials/intermediate/flask_rest_api_tutorial.html
+- https://pytorch.org/get-started/cloud-partners/
+
+#### tensorflow
+
+- https://www.tensorflow.org/tfx/serving/serving_basic
+- https://www.geeksforgeeks.org/python-model-deployment-using-tensorflow-serving/
+- https://levelup.gitconnected.com/using-tensorflow-with-flask-and-react-ba52babe4bb5
+
 ## Solutions (frameworks/libraries)
 
 ### PyTorch vs Tensorflow
