@@ -8,6 +8,10 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 - https://medium.com/nlplanet/two-minutes-nlp-20-learning-resources-for-transformers-1bbff88b7524
 - https://jalammar.github.io/illustrated-transformer/
 
+## Models
+
+- https://gcmori.medium.com/what-are-the-top-nlp-language-models-71e4d780f5a0
+
 ## Solutions (frameworks/libraries)
 
 ### PyTorch vs Tensorflow
