@@ -12,6 +12,12 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 - https://gcmori.medium.com/what-are-the-top-nlp-language-models-71e4d780f5a0
 
+## Languages/Hosting
+
+### Node
+
+- https://developer.ibm.com/tutorials/environments-for-running-ai-in-nodejs/
+
 ## Solutions (frameworks/libraries)
 
 ### PyTorch vs Tensorflow
