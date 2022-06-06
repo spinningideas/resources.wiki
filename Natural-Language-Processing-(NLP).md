@@ -2,6 +2,10 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 # Introductions
 
+## Use Cases
+
+- https://medium.com/nlplanet/two-minutes-nlp-33-important-nlp-tasks-explained-31e2caad2b1b
+
 ## Transformers
 
 - https://github.com/huggingface/transformers
@@ -75,7 +79,7 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 #### Tutorials/Examples
 
-https://aws.amazon.com/blogs/machine-learning/distributed-fine-tuning-of-a-bert-large-model-for-a-question-answering-task-using-hugging-face-transformers-on-amazon-sagemaker/
+- https://aws.amazon.com/blogs/machine-learning/distributed-fine-tuning-of-a-bert-large-model-for-a-question-answering-task-using-hugging-face-transformers-on-amazon-sagemaker/
 
 ### IBM Watson
 
@@ -88,10 +92,15 @@ https://aws.amazon.com/blogs/machine-learning/distributed-fine-tuning-of-a-bert-
 
 ### Compromise
 
-https://github.com/spencermountain/compromise
+- https://github.com/spencermountain/compromise
 
 #### Tutorials/Examples
 
-https://github.com/CharlesDLandau/chatter_nlp
+- https://github.com/CharlesDLandau/chatter_nlp
 
+### txtai
+
+- https://neuml.github.io/txtai/
+- https://github.com/neuml/txtai
+- https://towardsdatascience.com/introducing-txtai-an-ai-powered-search-engine-built-on-transformers-37674be252ec
 
