@@ -15,11 +15,9 @@ In short, MLOps is all the engineering pieces that come together and often help 
 - [cnvrg.io](https://cnvrg.io/)
 - [Dataiku](https://www.dataiku.com/)
 - [Flyte](https://flyte.org/)
-- [Iguazio(https://www.iguazio.com/) 
-  1. help you avoid vendor lock like in Metaflow or Kubeflow. 
-  2. allow you to run locally. 
-  3. really easy to learn and ramp up. 
-  4. it deploys everywhere, you can literally run DL experiments and collaborate with your team through the cloud/Argo/Kubeflow/Airflow etc.
+- [Iguazio](https://www.iguazio.com/)
+   - allows you to run locally, helps you avoid vendor lock like in Metaflow or Kubeflow, easy to learn and ramp up, 
+   deploys everywhere, you can literally run DL experiments and collaborate with your team through the cloud/Argo/Kubeflow/Airflow etc.
 - [JetBrains Datalore](https://datalore.jetbrains.com/)
 - [Kubeflow](https://www.kubeflow.org/)
 - [Metaflow](https://metaflow.org/)
