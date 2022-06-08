@@ -25,6 +25,21 @@ In short, MLOps is all the engineering pieces that come together and often help 
 - [seldon.io](seldon.io)
 - [Valohai](https://valohai.com/)
 - [dagshub](https://dagshub.com/)
+- [MLEM](https://mlem.ai/)
+
+### MLEM
+
+MLEM is a tool that helps you deploy your ML models. It’s a Python library + Command line tool.
+
+MLEM can package an ML model into a Docker image or a Python package, and deploy it to, for example, Heroku.
+
+MLEM saves all model metadata to a human-readable text file: Python environment, model methods, model input & output data schema and more.
+
+MLEM helps you turn your Git repository into a Model Registry with features like ML model lifecycle management.
+
+MLEM  philosophy is that MLOps tools should be built using the Unix approach - each tool solves a single problem, but solves it very well. MLEM was designed to work hands on hands with Git - it saves all model metadata to a human-readable text files and Git becomes a source of truth for ML models. Model weights file can be stored in the cloud storage using a Data Version Control tool or such - independently of MLEM.
+
+Check out the project: https://github.com/iterative/mlem and the website: https://mlem.ai/
 
 ## Approaches
 
