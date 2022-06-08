@@ -28,9 +28,14 @@ MLOps is all the engineering pieces that come together to deploy, run, and train
 - [seldon.io](seldon.io)
 - [Valohai](https://valohai.com/)
 - [dagshub](https://dagshub.com/)
+- [chassis](https://github.com/modzy/chassis)
 
 
 ### DVC (Data Version Control)
+
+DVC is built to make ML models shareable and reproducible. It is designed to handle large files, data sets, machine learning models, and metrics as well as code.
+
+- https://dvc.org/
 
 ### MLEM
 
