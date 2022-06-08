@@ -46,6 +46,10 @@ MLEM helps you turn your Git repository into a Model Registry with features like
 
 MLEM  philosophy is that MLOps tools should be built using the Unix approach - each tool solves a single problem, but solves it very well. MLEM was designed to work hands on hands with Git - it saves all model metadata to a human-readable text files and Git becomes a source of truth for ML models. Model weights file can be stored in the cloud storage using a Data Version Control tool or such - independently of MLEM.
 
+To deploy the model you need to know a lot of things about Python environment (what packages to install with pip), methods (what method should service call), input/output data schema (how to check the incoming data is ok). You could specify that yourself somehow before deploy, but since MLEM model already has all of this written down, MLEM deployment part just uses that information to deploy or build a Docker Image.
+
+Of course, MLEM doesn't reinvent the wheel with deployment. It's just integrated with tools can do that (e.g. Heroku) or export models in a serveable format (e.g. Docker) and provide some machinery to make that deploy/export easy.
+
 Check out the project: https://github.com/iterative/mlem and the website: https://mlem.ai/
 
 ## Approaches
