@@ -1,6 +1,6 @@
 # Machine Learning Operations (MLOps) 
 
-In short, MLOps is all the engineering pieces that come together and often help to deploy, run, and train AI models.
+MLOps is all the engineering pieces that come together to deploy, run, and train AI models.
 
 [MLOps](https://en.wikipedia.org/wiki/MLOps) is “a practice for collaboration and communication between [data scientists](https://www.bmc.com/blogs/data-engineer-vs-data-scientist/) and operations professionals to help manage production ML (or [deep learning](https://www.bmc.com/blogs/deep-learning-vs-machine-learning/)) lifecycle. Similar to the [DevOps](https://www.bmc.com/blogs/devops-basics-introduction/) or [DataOps](https://en.wikipedia.org/wiki/DataOps) approaches, MLOps looks to increase automation and improve the quality of production ML while also focusing on business and regulatory requirements.”
 
