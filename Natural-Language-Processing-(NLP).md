@@ -76,6 +76,13 @@ Natural Language Processing is a branch of Machine Learning that uses various ap
 
 - https://gcmori.medium.com/what-are-the-top-nlp-language-models-71e4d780f5a0
 
+- [BERT - BERT (Bidirectional Encoder¹ Representations from Transformers)](https://huggingface.co/blog/bert-101)
+- [RoBERTa (Robustly Optimized BERT Pre-Training Approach)](https://medium.com/dataseries/roberta-robustly-optimized-bert-pretraining-approach-d033464bd946)
+- [CodeBERT](https://github.com/microsoft/CodeBERT)
+- [ALBERT](https://huggingface.co/docs/transformers/model_doc/albert)
+- [OpenAI's GPT-3](https://en.wikipedia.org/wiki/GPT-3)
+- [MUM - Multitask Unified Model](https://medium.com/geekculture/mum-how-new-googles-algorithm-will-change-nlp-3daebf47b85d)
+
 ## Languages/Hosting
 
 ### Node
