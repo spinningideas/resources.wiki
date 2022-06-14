@@ -5,6 +5,8 @@ Vector databases are purpose-built to handle the unique structure of vector embe
 Pinecone is closed source and only available as a SaaS service. Milvus and Pinecone have more overlap, with Pinecone  focused on the embeddings workflow like versioning and using embedding with other features. Milvus is entirely focused on nearest neighbor operations.
 Faiss is solving the approximate nearest neighbor problem, not the storage problem. It’s not a database, it’s an index. 
 
+- [what-are-vector-databases](https://medium.com/unstructured-data-service/what-are-vector-databases-8100178c5774)
+
 # Current State (2022) of Vendors/Solutions
 
 - https://www.youtube.com/watch?v=RM0uuMiqO8s
