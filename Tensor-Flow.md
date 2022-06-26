@@ -4,6 +4,10 @@
 
 https://medium.com/aimluae/tensorflow-vs-pytorch-which-will-be-the-top-deep-learning-framework-in-2022-a3488635029
 
+# PyTorch
+
+- https://github.com/spinningideas/resources/wiki/PyTorch
+
 # Code
 
 - https://www.tensorflow.org/js/
