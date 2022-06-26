@@ -61,10 +61,10 @@ PyTorch is an open source machine learning framework based on the Torch library,
 
 - [TorchText](https://pytorch.org/text/stable/index.html) Contains datasets frequently seen in the Natural Language Processing (NLP) domain, as well as data processing utilities to operate on these and other datasets.
 
-- [TorchAudio](https://pytorch.org/audio/stable/index.html) — PyTorch’s official audio library. TorchAudio includes popular audio [models](https://pytorch.org/audio/stable/models.html) like DeepSpeech and Wav2Vec, and provides [walkthroughs](https://pytorch.org/audio/stable/tutorials/speech_recognition_pipeline_tutorial.html) and [pipelines](https://pytorch.org/audio/stable/pipelines.html#) for ASR and other tasks.
+- [TorchAudio](https://pytorch.org/audio/stable/index.html) PyTorch’s official audio library. TorchAudio includes popular audio [models](https://pytorch.org/audio/stable/models.html) like DeepSpeech and Wav2Vec, and provides [walkthroughs](https://pytorch.org/audio/stable/tutorials/speech_recognition_pipeline_tutorial.html) and [pipelines](https://pytorch.org/audio/stable/pipelines.html#) for ASR and other tasks.
 
-- [SpeechBrain](https://speechbrain.github.io/) — an open-source speech toolkit for PyTorch. SpeechBrain supports ASR, speaker recognition, verification and diarization.
+- [SpeechBrain](https://speechbrain.github.io/) Open-source speech toolkit for PyTorch. SpeechBrain supports ASR, speaker recognition, verification and diarization.
 
-- [TorchElastic](https://pytorch.org/elastic/latest/) was released in 2020 and is the result of collaboration between AWS and Facebook. It is a tool for distributed training which manages worker processes and coordinates restart behaviors so that you can train models on a cluster of compute nodes which can change dynamically without affecting training.
+- [TorchElastic](https://pytorch.org/elastic/latest/) Released in 2020 and the result of collaboration between AWS and Facebook. It is a tool for distributed training which manages worker processes and coordinates restart behaviors so that you can train models on a cluster of compute nodes which can change dynamically without affecting training.
 
-- [PyTorch Lightning](https://www.pytorchlightning.ai/) is sometimes called the Keras of PyTorch. Lightning is a useful tool for simplifying the model engineering and training processes in PyTorch.
+- [PyTorch Lightning](https://www.pytorchlightning.ai/) Sometimes known as the Keras of PyTorch. Lightning is a useful tool for simplifying the model engineering and training processes in PyTorch.
