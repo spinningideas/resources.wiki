@@ -1,11 +1,15 @@
 
 PyTorch is an open source machine learning framework based on the Torch library, used for applications such as computer vision and natural language processing, primarily developed by Meta AI. It is free and open-source software released under the Modified BSD license
 
+[PyTorch](https://pytorch.org/) was started in October 2016, as an internship project by Adam Paszke In Facebook’s AI Research lab (FAIR). Along with Sam Gross, Soumith Chintala, Gregory Chanan.
+
 - https://pytorch.org/
 
 ## tensorflow-vs-pytorch
 
 - https://medium.com/aimluae/tensorflow-vs-pytorch-which-will-be-the-top-deep-learning-framework-in-2022-a3488635029
+
+- https://github.com/spinningideas/resources/wiki/TensorFlow
 
 ## Tutorials
 
