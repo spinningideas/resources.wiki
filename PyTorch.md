@@ -48,3 +48,23 @@ PyTorch is an open source machine learning framework based on the Torch library,
 ## Hosting
 
 - https://pytorch.org/blog/model-serving-in-pyorch/
+
+## Related Frameworks/Libraries
+
+- [PyTorch Hub](https://pytorch.org/docs/stable/hub.html) — a research-oriented platform for sharing repositories with pre-trained models. Hub has a wide range of models, including those for Audio, Vision, and NLP.
+
+- [TorchServe](https://pytorch.org/serve/) which is an open-source deployment framework resulting from a collaboration between AWS and Facebook and was released in 2020. It has basic features like endpoint specification, model archiving, and observing metrics.
+
+- [PyTorch Live](https://pytorch.org/live/) was released at the beginning of December 2020 to build upon Mobile. It uses JavaScript and React Native to create cross-platform iOS and Android AI-powered apps with associated UIs.
+
+- [TorchVision](https://pytorch.org/vision/stable/index.html) is PyTorch’s official Computer Vision library. It includes everything you need for your Computer Vision projects, including [model architectures](https://pytorch.org/vision/stable/models.html) and popular [datasets](https://pytorch.org/vision/stable/datasets.html).
+
+- [TorchText](https://pytorch.org/text/stable/index.html) Contains datasets frequently seen in the Natural Language Processing (NLP) domain, as well as data processing utilities to operate on these and other datasets.
+
+- [TorchAudio](https://pytorch.org/audio/stable/index.html) — PyTorch’s official audio library. TorchAudio includes popular audio [models](https://pytorch.org/audio/stable/models.html) like DeepSpeech and Wav2Vec, and provides [walkthroughs](https://pytorch.org/audio/stable/tutorials/speech_recognition_pipeline_tutorial.html) and [pipelines](https://pytorch.org/audio/stable/pipelines.html#) for ASR and other tasks.
+
+- [SpeechBrain](https://speechbrain.github.io/) — an open-source speech toolkit for PyTorch. SpeechBrain supports ASR, speaker recognition, verification and diarization.
+
+- [TorchElastic](https://pytorch.org/elastic/latest/) was released in 2020 and is the result of collaboration between AWS and Facebook. It is a tool for distributed training which manages worker processes and coordinates restart behaviors so that you can train models on a cluster of compute nodes which can change dynamically without affecting training.
+
+- [PyTorch Lightning](https://www.pytorchlightning.ai/) is sometimes called the Keras of PyTorch. Lightning is a useful tool for simplifying the model engineering and training processes in PyTorch.
