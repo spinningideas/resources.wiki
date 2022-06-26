@@ -51,7 +51,7 @@ PyTorch is an open source machine learning framework based on the Torch library,
 
 ## Related Frameworks/Libraries
 
-- [PyTorch Hub](https://pytorch.org/docs/stable/hub.html) — a research-oriented platform for sharing repositories with pre-trained models. Hub has a wide range of models, including those for Audio, Vision, and NLP.
+- [PyTorch Hub](https://pytorch.org/docs/stable/hub.html) Research-oriented platform for sharing repositories with a wide range of pre-trained models, including those for Audio, Vision, and NLP. 
 
 - [TorchServe](https://pytorch.org/serve/) which is an open-source deployment framework resulting from a collaboration between AWS and Facebook and was released in 2020. It has basic features like endpoint specification, model archiving, and observing metrics.
 
