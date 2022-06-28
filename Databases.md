@@ -7,6 +7,10 @@
 
 - https://github.com/spinningideas/resources/wiki/Coding-Standards#database
 
+# Monitoring
+
+- https://github.com/spinningideas/resources/wiki/Database-Monitoring
+
 # Vendors: 
 
 - [Azure SQL](https://azure.microsoft.com/en-us/products/azure-sql/)
