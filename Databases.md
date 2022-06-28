@@ -8,6 +8,7 @@
 - Wide column databases: Cassandra/Apache HBASE are good examples. It is schema-less, scales horizontally, really apt for time-series databases. Provides a CQL to query for data.
 - Graph databases: Neo4J and Amazon Neptune are good examples. Data are represented as nodes and relationships as edges. Used for knowledge graphs, and joins.
 - Search databases: Elastic, and Algolia are good examples. Based the Apache Lucene project, work is similar to document-based databases.
+- Vector databases: https://github.com/spinningideas/resources/wiki/Vector-Databases
 
 # things-you-should-know-about-databases
 
@@ -52,3 +53,4 @@
 ## Others
 
 - [elephantsql](https://www.elephantsql.com/)
+- https://fauna.com/
