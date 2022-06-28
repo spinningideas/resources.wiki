@@ -6,7 +6,7 @@
 - Document databases: DynamoDB, MongoDB are good examples. Unstructured and schema-less provides a collection and document model. Doesn’t support joins. Writing and updating data is a bit complex. Generally used for content management, mobile apps, etc. Not useful for when there is a need for Joins.
 - Key-Value databases: Redis and Memcache are good examples. A key point to a value. SET/GET command provides an ability to modify or retrieve data. This data modeling option is very fast but does not provide a query mechanism. Generally, this model is used for caching and super fast access to data.
 - Wide column databases: Cassandra/Apache HBASE are good examples. It is schema-less, scales horizontally, really apt for time-series databases. Provides a CQL to query for data.
-- Graph databases: Neo4J and Amazon Neptune are good examples. Data are represented as nodes and relationships as edges. Used for knowledge graphs, and joins.
+- Graph databases: A key concept is the [graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)) (or edge or relationship). The graph relates the data items in the store to a collection of nodes and edges, the edges representing the relationships between the nodes. Data are represented as nodes and relationships as edges. Neo4J and Amazon Neptune are good examples. Used for knowledge graphs, and joins. https://en.wikipedia.org/wiki/Graph_database#List_of_graph_databases
 - Search databases: Elastic, and Algolia are good examples. Based the Apache Lucene project, work is similar to document-based databases.
 - Vector databases: https://github.com/spinningideas/resources/wiki/Vector-Databases
 
