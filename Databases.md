@@ -1,4 +1,7 @@
 
+# things-you-should-know-about-databases
+
+- https://architecturenotes.co/things-you-should-know-about-databases/
 
 # Hosted: 
 
