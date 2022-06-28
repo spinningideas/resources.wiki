@@ -3,7 +3,11 @@
 
 - https://architecturenotes.co/things-you-should-know-about-databases/
 
-# Hosted: 
+# Coding Standards
+
+- https://github.com/spinningideas/resources/wiki/Coding-Standards#database
+
+# Vendors: 
 
 - [Azure SQL](https://azure.microsoft.com/en-us/products/azure-sql/)
 - [AWS PostGres SQL (Aurora)](https://aws.amazon.com/rds/aurora/features/)
