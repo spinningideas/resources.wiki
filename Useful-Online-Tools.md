@@ -2,6 +2,10 @@ Collection of useful tools for programming and building applications
 
 See also: https://github.com/spinningideas/resources/wiki/Useful-Programming-Info
 
+## General Tech Tools
+
+- https://www.startups.fyi/
+
 ## Dev Tools:
 
 - https://github.com/ripienaar/free-for-dev
