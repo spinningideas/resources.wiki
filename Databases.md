@@ -52,5 +52,6 @@
 
 ## Others
 
+- https://clickhouse.com/
 - [elephantsql](https://www.elephantsql.com/)
 - https://fauna.com/
