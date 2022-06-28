@@ -1,4 +1,14 @@
 
+
+# Database Types
+
+## Relational databases: Oracle, SQL Server, MySQL and PostGreSQL are examples. SQL — Structured query language that allows access and writing data to a relational database. Great database for Joins, however, it requires a schema i.e. you need schema upfront and changes are difficult to do. Supports ACID (atomicity, consistency, isolation, and durability) is guaranteed.
+## Document databases: DynamoDB, MongoDB are good examples. Unstructured and schema-less provides a collection and document model. Doesn’t support joins. Writing and updating data is a bit complex. Generally used for content management, mobile apps, etc. Not useful for when there is a need for Joins.
+## Key-Value databases: Redis and Memcache are good examples. A key point to a value. SET/GET command provides an ability to modify or retrieve data. This data modeling option is very fast but does not provide a query mechanism. Generally, this model is used for caching and super fast access to data.
+## Wide column databases: Cassandra/Apache HBASE are good examples. It is schema-less, scales horizontally, really apt for time-series databases. Provides a CQL to query for data.
+## Graph databases: Neo4J and Amazon Neptune are good examples. Data are represented as nodes and relationships as edges. Used for knowledge graphs, and joins.
+## Search databases: Elastic, and Algolia are good examples. Based the Apache Lucene project, work is similar to document-based databases.
+
 # things-you-should-know-about-databases
 
 - https://architecturenotes.co/things-you-should-know-about-databases/
