@@ -1,4 +1,4 @@
-A machine learning model is a file that has been trained to recognize certain types of patterns. You train a model over a set of data, providing it an algorithm that can be used to make predictions or arrive an output. Once you have trained the model, you can use it to reason about data that it hasn't seen before and make predictions about the data.
+A machine learning model is a file that contains the result of training that utilizes a defined algorithm to recognize certain types of patterns in the data set that is used to train the model. The model can be used to make predictions or arrive at an output. Once you have trained the model to some level of confidence you can use it to reason about data that it hasn't seen before and make predictions about the data.
 
 ## Models In General
 
