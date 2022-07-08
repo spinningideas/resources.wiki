@@ -5,6 +5,10 @@ A machine learning model is a file that contains the result of training that uti
 - https://gcmori.medium.com/what-are-the-top-nlp-language-models-71e4d780f5a0
 - https://medium.com/@datasciencewsarah/5-models-every-data-scientist-should-know-33952ddf5bc9
 
+## How To Create A Model
+
+- https://www.simplilearn.com/machine-learning-models-article
+
 ## Specific Models
 
 - [BERT - BERT (Bidirectional Encoder¹ Representations from Transformers)](https://huggingface.co/blog/bert-101)
