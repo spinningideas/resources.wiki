@@ -7,6 +7,8 @@ PyTorch is an open source machine learning framework based on the Torch library,
 
 ## tensorflow-vs-pytorch
 
+- https://medium.com/@ashishpaikray32/is-pytorch-better-than-tensorflow-e4f5a4c6569c
+
 - https://medium.com/aimluae/tensorflow-vs-pytorch-which-will-be-the-top-deep-learning-framework-in-2022-a3488635029
 
 - https://github.com/spinningideas/resources/wiki/Tensor-Flow
