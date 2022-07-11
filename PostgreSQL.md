@@ -4,9 +4,9 @@ https://www.postgresql.org/
 
 ## Overview
 
-- https://www.shayon.dev/post/2022/17/why-i-enjoy-postgresql-infrastructure-engineers-perspective/
 - https://webapp.io/blog/postgres-is-the-answer/
 - https://rbranson.medium.com/10-things-i-hate-about-postgresql-20dbab8c2791
+- https://www.shayon.dev/post/2022/17/why-i-enjoy-postgresql-infrastructure-engineers-perspective/
 
 ## Development Tools
 
@@ -30,6 +30,15 @@ https://www.interdb.jp/pg/index.html
 ## Tuning/Admin/Tips
 
 - https://blog.crunfive-tips-for-a-healthier-postgres-database-in-the-new-year
+- https://www.shayon.dev/post/2022/17/why-i-enjoy-postgresql-infrastructure-engineers-perspective/
+
+## hierarchical-structures
+
+- https://hoverbear.org/blog/postgresql-hierarchical-structures/
+
+## Timezones
+
+- https://blog.yugabyte.com/postgresql-timestamps-timezones/
 
 ## Spatial Data
 
@@ -38,6 +47,8 @@ https://www.interdb.jp/pg/index.html
 ## Rest API
 
 - https://github.com/PostgREST/postgrest
+- https://www.tutlinks.com/fastapi-with-postgresql-crud-async/
+- https://github.com/tjoudrey/JavaRESTcli
 
 ## GraphQL
 
@@ -46,3 +57,4 @@ https://www.interdb.jp/pg/index.html
 ## Machine Learning 
 
 - https://postgresml.org/ - Train and deploy models to make online predictions using only SQL, with an open source extension for Postgres
+- https://www.crunchydata.com/blog/recommendation_engine_in_postgres_with_pandas_and_python
