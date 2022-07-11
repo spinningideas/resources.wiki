@@ -8,6 +8,13 @@ https://www.postgresql.org/
 - https://webapp.io/blog/postgres-is-the-answer/
 - https://rbranson.medium.com/10-things-i-hate-about-postgresql-20dbab8c2791
 
+## Development Tools
+
+- https://www.pgadmin.org/
+- https://atlasgo.io/
+- https://dbschema.com/
+- https://www.postgrescompare.com/
+
 ## Internals
 
 https://www.interdb.jp/pg/index.html
@@ -16,12 +23,9 @@ https://www.interdb.jp/pg/index.html
 
 - https://blog.crunchydata.com/blog/postgres-indexes-for-newbies
 
-## Development Tools
+# Searching
 
-- https://www.pgadmin.org/
-- https://atlasgo.io/
-- https://dbschema.com/
-- https://www.postgrescompare.com/
+- https://www.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database
 
 ## Tips
 
@@ -38,3 +42,7 @@ https://www.interdb.jp/pg/index.html
 ## GraphQL
 
 - https://supabase.com/blog/2021/12/03/pg-graphql
+
+## Machine Learning 
+
+- https://postgresml.org/ - Train and deploy models to make online predictions using only SQL, with an open source extension for Postgres
