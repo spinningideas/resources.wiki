@@ -19,15 +19,15 @@ https://www.postgresql.org/
 
 https://www.interdb.jp/pg/index.html
 
-### Indexing
+## Indexing
 
 - https://blog.crunchydata.com/blog/postgres-indexes-for-newbies
 
-# Searching
+## Searching
 
 - https://www.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database
 
-## Tips
+## Tuning/Admin/Tips
 
 - https://blog.crunfive-tips-for-a-healthier-postgres-database-in-the-new-year
 
