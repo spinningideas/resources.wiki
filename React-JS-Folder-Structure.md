@@ -12,6 +12,8 @@ There are a number of approaches to structuring the folders within a React JS ap
 
 One of the starting points in the application is the router which controls the loading of pages and overall application flow from user/client perspective. This folder encapsulates the router and references to pages and rules around route parameters.
 
+See: https://github.com/remix-run/react-router
+
 ### Example
 
 Keep a consistent name between the page and the route:
@@ -23,7 +25,6 @@ Keep a consistent name between the page and the route:
   <Route path="sign-in" element={<SignIn />} />
 </Routes>
 ```
-
 
 ## Pages
 
@@ -166,6 +167,8 @@ import { SUPPORT_EMAILADDRESS , SUPPORT_USERNAME } from "@/constants";
 ## Styling (CSS, Fonts, Colors)
 
 Put global styles into a "styling" folder. You can put theming here as well. This folder is meant to encapsulate all the things that involve the CSS and styling of the application including font faces and any third party libraries.
+
+See UI Kits: https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
 
 ### Example
 
