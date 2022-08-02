@@ -18,7 +18,7 @@ Here is non-framework specific structure
 
 ### React
 
-https://blog.usejournal.com/folder-structure-in-react-apps-c2ae8974d21f
+https://github.com/spinningideas/resources/wiki/React-JS-Folder-Structure
 
 ## Server
 
