@@ -10,7 +10,7 @@ There are a number of approaches to structuring the folders within a React JS ap
 
 ## Pages
 
-Pages are the top level components that are routed to by the main router. They are components too, composed with, well, other components. But differently from the other components, usually are very strictly scoped (in a specific URL path for example).
+Pages are the top level components that are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
 
 ### Example:
 
@@ -30,20 +30,18 @@ This approach is powerful because lets you split the code into small chunks, but
 Another tip I usually suggest is to keep a consistent name between the page and the route, something like this:
 
 ```
-<Route path="/bookings">
-  <Route index element={<Bookings />} />
-  <Route path="create" element={<CreateBooking />} />
-  <Route path=":id" element={<ViewBooking />} />
-  <Route path=":id/edit" element={<EditBooking />} />
-  <Route path=":id/delete" element={<DeleteBooking />} />
-</Route>
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="about" element={<About />} />
+  <Route path="sign-in" element={<SignIn />} />
+</Routes>
 ```
 
 ## Components
 
 Components folder contains all the components that are used more than one single time in the app including every feature-specific component.
 
-Create subfolders to differentiate between global, page, and scoped reusable logic. A button is supposed to be used on almost every page of our app, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
+Create subfolders to differentiate between application, page, and common or shared reusable logic. A button is supposed to be used on almost every page of our app, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
 
 Suppose you have two different pages for sign-in and sign-up, this component needs to be repeated two times, that’s the reason why is put into the components folder but as a scoped into subfolders by page name within components.
 
