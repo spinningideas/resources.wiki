@@ -14,8 +14,7 @@
 
 ## Project Structure
 
-- https://github.com/alan2207/bulletproof-react/tree/master/src
-- https://blog.usejournal.com/folder-structure-in-react-apps-c2ae8974d21f
+https://github.com/spinningideas/resources/wiki/React-JS-Folder-Structure
 
 ## UI Kits
 
