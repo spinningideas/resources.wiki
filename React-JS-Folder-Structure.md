@@ -132,7 +132,7 @@ hooks
 
 ## Utilities
 
-Often the application and pages or components need shared functions for handling currency or dates or processing collections in javascript (eg formatCurrency function that properly formats and adds a dollar sign - but these into currency.ts)
+Often the application and pages or components need shared functions for handling currency or dates or processing collections in javascript (eg formatCurrency function that properly formats and adds a dollar sign - put currency formatting in currency.ts and any date formatting in date.ts)
 
 The utilities folder is the place to put these library functions.
 
