@@ -41,9 +41,9 @@ pages
 
 For the home and about it's fairly simple, a page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them.
 
-The case is different for the sign in page, which has something specific, a sign-form component. In this case, I use the approach of creating a nested component folder.
+The case is different for the sign in page, which has something specific, a sign-form component put any child components such as the sign in form in the  "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to common.
 
-This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized. The signin-form component should be put into the "main" components folder. If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to common.
+This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized and the convention if followed allows reasoning about where to put a component and where one should find it.
 
 ## Components
 
