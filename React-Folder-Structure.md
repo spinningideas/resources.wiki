@@ -13,13 +13,13 @@ There are a number of approaches to structuring the folders within a React JS ap
 Pages are the top level components that are routed to by the main router. They are components too, composed with, well, other components. But differently from the other components, usually are very strictly scoped (in a specific URL path for example).
 
 ### Example:
-``` 
+
+<pre>
 pages
 ├── home.tsx
 ├── about.tsx
 ├── signin.tsx
-   
-``` 
+</pre>
 
 For the home and about it's fairly simple, a page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them.
 
@@ -29,6 +29,7 @@ This approach is powerful because lets you split the code into small chunks, but
 
 Another tip I usually suggest is to keep a consistent name between the page and the route, something like this:
 
+<pre>
 <Route path="/bookings">
   <Route index element={<Bookings />} />
   <Route path="create" element={<CreateBooking />} />
@@ -36,6 +37,7 @@ Another tip I usually suggest is to keep a consistent name between the page and 
   <Route path=":id/edit" element={<EditBooking />} />
   <Route path=":id/delete" element={<DeleteBooking />} />
 </Route>
+</pre>
 
 ## Components
 
@@ -49,6 +51,7 @@ Well, let’s suppose to have two different pages (more on this later) for sign-
 
 #### common
 
+<pre>
 ├── components
 │   ├── common
 │   │   └── button
@@ -61,16 +64,19 @@ Well, let’s suppose to have two different pages (more on this later) for sign-
 │   └── home
 │   │       ├── getstarted.tsx
 │   │       ├── getstarted.spec.tsx
+</pre>
 
 Some examples of what can be inserted into the common folder:
 
 Notice also that every single component is placed into a proper directory with a very easy-to-understand naming convention.
 
+<pre>
 button
 ├── button.tsx
 ├── button.stories.tsx
 ├── button.spec.tsx
 └── index.ts
+</pre>
 
 That’s because your app can eventually contain dozens of components, and if all of them have a test or a storybook file, this can easily become messy. 
 
@@ -92,11 +98,11 @@ Layouts are no pages at all, they are components that layout the application pag
 
 ### Example: 
 
-``` 
+<pre>
 layout
 ├── main.tsx
 └── auth.tsx
-``` 
+</pre>
 
 One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. So I name all the components without the obvious suffix given by the parent directory, and if I need to underline that I'm using a layout I can always use an import alias as well.
 
@@ -110,23 +116,23 @@ Use kebab-case lower case for all the filenames:
 
 Examples:
 
-``` 
+<pre>
 hooks
 ├── use-users.ts
 └── use-click-outside.ts
 contexts
 ├── workbench.tsx
 └── authentication.tsx
-``` 
+</pre>
 
-``` 
+<pre>
 hooks
 ├── use-users
 │   ├── use-users.ts
 │   ├── use-users.spec.ts
 │   └── index.ts
 └── use-click-outside.ts
-``` 
+</pre>
 
 ## Utilities
 
@@ -136,12 +142,12 @@ The utilities folder is the place to put these library functions.
 
 ### Example
 
-```
+<pre>
 utilities
 ├── currency.ts
 ├── dates.ts
 └── collections.ts
-```
+</pre>
 
 Also, put constants in a single file to encapsulate them into a specific file.
 
@@ -162,18 +168,18 @@ Simply put global styles into a styles folder, and your game is done.
 
 #### Application
 
-```
+<pre>
 styles
 ├── index.css
 ├── colors.css
 └── typography.css
-```
+</pre>
 
 #### Components
 
 What about CSS for components?
 
-```
+<pre>
 button
 ├── button.tsx
 ├── button.stories.tsx
@@ -181,7 +187,7 @@ button
 ├── button.module.scss
 ├── button.spec.tsx
 └── index.ts
-```
+</pre>
 
 If you are using emotion, styled-components, or simply the CSS Modules, put them into the specific component folder, so everything will be optimally packaged.
 
