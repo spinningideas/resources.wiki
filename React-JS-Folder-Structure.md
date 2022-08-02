@@ -66,7 +66,7 @@ Suppose you have two different pages for sign-in and sign-up, this component nee
 
 Some examples of what can be inserted into the common folder:
 
-Notice also that every single component is placed into a proper directory with a very easy-to-understand naming convention.
+Notice also that every single component is placed into a proper directory and follow the naming convention.
 
 <pre>
 button
@@ -76,9 +76,9 @@ button
 └── index.ts
 </pre>
 
-That’s because your app can eventually contain dozens of components, and if all of them have a test or a storybook file, this can easily become messy. 
+Because your app can eventually contain dozens of components, and each of them may have a test or a storybook file, this can become messy. 
 
-Let’s explore some key points of this folder:
+Some key points of this folder:
 
 - All the component-related files are in this folder.
 - All the exportable modules are put into an index.ts to avoid double name in import.
@@ -101,7 +101,7 @@ layout
 └── auth.tsx
 </pre>
 
-One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. So I name all the components without the obvious suffix given by the parent directory, and if I need to underline that I'm using a layout I can always use an import alias as well.
+One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. Name all the components without the obvious suffix given by the parent directory, and if I need to underline that I'm using a layout I can always use an import alias as well.
 
 ``` 
 import { Main as MainLayout } from "@/layouts/main.tsx";
@@ -156,9 +156,9 @@ export const SUPPORT_USERNAME = "Support";
 import { SUPPORT_EMAILADDRESS , SUPPORT_USERNAME } from "@/constants";
 ```
 
-## Styles
+## Styling (CSS, Fonts, Colors)
 
-Simply put global styles into a styles folder, and your game is done.
+Put global styles into a "styling" folder. You can put theming here as well. This folder is meant to encapsulate all the things that involve the CSS and styling of the application including font faces and any third party libraries.
 
 ### Example
 
@@ -173,7 +173,7 @@ styles
 
 #### Components
 
-What about CSS for components?
+What about CSS for individual components?
 
 <pre>
 button
