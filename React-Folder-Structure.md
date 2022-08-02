@@ -45,7 +45,7 @@ Components folder contains all the components that are used more than one single
 
 Create subfolders to differentiate between global, page, and scoped reusable logic. A button is supposed to be used on almost every page of our app, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
 
-Well, let’s suppose to have two different pages (more on this later) for sign-in and sign-up, this component needs to be repeated two times, that’s the reason why is put into the components folder but as a scoped into subfolders by page name within components.
+Suppose you have two different pages for sign-in and sign-up, this component needs to be repeated two times, that’s the reason why is put into the components folder but as a scoped into subfolders by page name within components.
 
 ### Examples:
 
@@ -83,18 +83,17 @@ That’s because your app can eventually contain dozens of components, and if al
 Let’s explore some key points of this folder:
 
 - All the component-related files are in this folder.
--All the exportable modules are put into an index.ts to avoid the awful double name in import.
--All the files are named in kebab-case.
+- All the exportable modules are put into an index.ts to avoid double name in import.
+- All the files are named in kebab-case.
 
 ### Questions:
 
 - Where is the button component? -> In the button folder.
 - Where are the stories for this button? -> In the button folder.
-Oh dear, I need to find the test for this button where I can find it? -> Answer by yourself.
 
 ## Layouts
 
-Layouts are no pages at all, they are components that layout the application page structure to include menuing and header, footer. If need arises for different layouts you can put them all in this folder as there are n layouts available.
+Layouts are not pages but rather they are components that layout the application page structure to include menuing and header, footer. If need arises for different layouts you can put them all in this folder.
 
 ### Example: 
 
@@ -118,10 +117,9 @@ Examples:
 
 <pre>
 hooks
-├── use-users.ts
+├── use-auth.ts
 └── use-click-outside.ts
 contexts
-├── workbench.tsx
 └── authentication.tsx
 </pre>
 
@@ -136,7 +134,7 @@ hooks
 
 ## Utilities
 
-Often the application and pages or components need shared functions for handling currency or dates or processing collections in javascript (eg formatCurrency function that properly formats and adds a dollar sign)
+Often the application and pages or components need shared functions for handling currency or dates or processing collections in javascript (eg formatCurrency function that properly formats and adds a dollar sign - but these into currency.ts)
 
 The utilities folder is the place to put these library functions.
 
