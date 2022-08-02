@@ -8,6 +8,23 @@ There are a number of approaches to structuring the folders within a React JS ap
 
 - https://github.com/spinningideas/architecture/blob/master/ReactArchitecture.pdf
 
+## Routing
+
+One of the starting points in the application is the router which controls the loading of pages and overall application flow from user/client perspective. This folder encapsulates the router and references to pages and rules around route parameters.
+
+### Example
+
+Keep a consistent name between the page and the route:
+
+```
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="about" element={<About />} />
+  <Route path="sign-in" element={<SignIn />} />
+</Routes>
+```
+
+
 ## Pages
 
 Pages are the top level components that are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
@@ -26,16 +43,6 @@ For the home and about it's fairly simple, a page is supposed to be the result o
 The case is different for the sign in page, which has something specific, a sign-form component. In this case, I use the approach of creating a nested component folder.
 
 This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized. The signin-form component should be put into the "main" components folder. If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to common.
-
-Another tip I usually suggest is to keep a consistent name between the page and the route, something like this:
-
-```
-<Routes>
-  <Route path="/" element={<Home />} />
-  <Route path="about" element={<About />} />
-  <Route path="sign-in" element={<SignIn />} />
-</Routes>
-```
 
 ## Components
 
