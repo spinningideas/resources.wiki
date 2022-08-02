@@ -29,7 +29,7 @@ This approach is powerful because lets you split the code into small chunks, but
 
 Another tip I usually suggest is to keep a consistent name between the page and the route, something like this:
 
-<pre>
+```
 <Route path="/bookings">
   <Route index element={<Bookings />} />
   <Route path="create" element={<CreateBooking />} />
@@ -37,7 +37,7 @@ Another tip I usually suggest is to keep a consistent name between the page and 
   <Route path=":id/edit" element={<EditBooking />} />
   <Route path=":id/delete" element={<DeleteBooking />} />
 </Route>
-</pre>
+```
 
 ## Components
 
