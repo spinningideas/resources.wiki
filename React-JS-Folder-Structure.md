@@ -1,4 +1,4 @@
-# React Application Folder structure
+# React JS Application Folder structure
 
 There are a number of approaches to structuring the folders within a React JS application. Below is one approach that allows clear convention and organization.
 
