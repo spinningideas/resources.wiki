@@ -126,7 +126,7 @@ layout
 └── auth.tsx
 </pre>
 
-One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. Name all the components without the obvious suffix given by the parent directory, and if I need to underline that an import alias "MainLayout" is used to clarify things within the context of the application shell.
+One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. Name all the components without the obvious suffix given by the parent directory, and if one needs to underline that an import alias "MainLayout" can used to clarify things within the context of the application shell.
 
 ``` 
 import { Main as MainLayout } from "@/layouts/main.tsx";
