@@ -18,8 +18,11 @@ src
 ├── assets
 ├── components
 ├── config
+├── contexts
+├── hooks
 ├── layouts
 ├── routing
+├── stores (or services)
 ├── styling
 ├── tests
 └── utilities
@@ -147,8 +150,6 @@ contexts
 hooks
 ├── use-users
 │   ├── use-users.ts
-│   ├── use-users.spec.ts
-│   └── index.ts
 └── use-click-outside.ts
 </pre>
 
