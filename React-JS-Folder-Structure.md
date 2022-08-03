@@ -179,9 +179,15 @@ export const SUPPORT_USERNAME = "Support";
 import { SUPPORT_EMAILADDRESS , SUPPORT_USERNAME } from "@/constants";
 ```
 
+## Services (or Stores...)
+
+The services folder holds the capabilities to make outbound calls to APIs to get and set data and can include authorization and other things like localization. The subject of using stores or services to manage state and external API communication is a complicated one.
+
+See More: https://github.com/spinningideas/resources/wiki/React-JS-State-Management
+
 ## Styling (CSS, Fonts, Colors)
 
-Put global styles into a "styling" folder. You can put theming here as well. This folder is meant to encapsulate all the things that involve the CSS and styling of the application including font faces and any third party libraries.
+Put global styles into a "styling" folder. You can put theming here as well. This folder is meant to encapsulate all the things that involve the CSS and styling of the application including font faces and any third-party libraries.
 
 See UI Kits: https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
 
