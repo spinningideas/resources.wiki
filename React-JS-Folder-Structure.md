@@ -50,7 +50,7 @@ Keep a consistent name between the page and the route:
 
 Pages are the top level components that are referenced in the router and user requests are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
 
-### Example:
+### Example
 
 <pre>
 pages
@@ -73,7 +73,7 @@ Create subfolders to differentiate between application, page, and common or shar
 
 Suppose you have two different pages for sign-in and sign-up, this component needs to be repeated two times, that’s the reason why is put into the components folder but as a scoped into subfolders by page name within components.
 
-### Examples:
+### Examples
 
 #### common
 
@@ -108,7 +108,7 @@ Some key points of this folder:
 - All the exportable modules are put into an index.ts to avoid double name in import.
 - All the files are named in kebab-case.
 
-### Questions:
+### Questions
 
 - Where is the button component? -> In the button folder.
 - Where are the stories for this button? -> In the button folder.
@@ -118,7 +118,7 @@ Some key points of this folder:
 
 Layouts are not pages but rather they are components that layout the application page structure to include menuing and header, footer. If need arises for different layouts you can put them all in this folder.
 
-### Example: 
+### Example
 
 <pre>
 layout
@@ -136,7 +136,7 @@ import { Main as MainLayout } from "@/layouts/main.tsx";
 
 Use kebab-case lower case for all the filenames:
 
-Examples:
+### Examples
 
 <pre>
 hooks
