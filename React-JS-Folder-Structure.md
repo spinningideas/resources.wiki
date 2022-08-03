@@ -8,9 +8,25 @@ There are a number of approaches to structuring the folders within a React JS ap
 
 - https://github.com/spinningideas/architecture/blob/master/ReactArchitecture.pdf
 
+
+### Top Level Folders
+
+Below is the main folder structure under the "src" folder. This is the "source" code that is built and packaged into the deployed application
+
+<pre>
+src
+├── assets
+├── components
+├── config
+├── layouts
+├── styling
+├── tests
+└── utilities
+</pre>
+
 ## Routing
 
-One of the starting points in the application is the router which controls the loading of pages and overall application flow from user/client perspective. This folder encapsulates the router and references to pages and rules around route parameters.
+One of the starting points in the application is the router which controls the loading of pages and overall application flow from user/client perspective. This folder encapsulates the router and references to pages and rules around route parameters that are passed into pages as key data points that a given page needs.
 
 See: https://github.com/remix-run/react-router
 
@@ -28,7 +44,7 @@ Keep a consistent name between the page and the route:
 
 ## Pages
 
-Pages are the top level components that are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
+Pages are the top level components that are referenced in the router and user requests are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
 
 ### Example:
 
@@ -39,9 +55,9 @@ pages
 ├── signin.tsx
 </pre>
 
-For the home and about it's fairly simple, a page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them.
+For the home and about it's fairly simple, a page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them under the tests folder in the pages directory.
 
-The case is different for the sign in page, which has something specific, a sign-form component put any child components such as the sign in form in the  "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to common.
+The case is different for the sign in page, which has something specific, a sign-form component put any child components such as the sign in form in the  "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to "common" folder.
 
 This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized and the convention if followed allows reasoning about where to put a component and where one should find it.
 
@@ -63,13 +79,10 @@ Suppose you have two different pages for sign-in and sign-up, this component nee
 │   │   └── button
 │   │       ├── button.tsx
 │   │       ├── button.stories.tsx
-│   │       ├── button.spec.tsx
 │   └── signup
 │       ├── signup-form.tsx
-│       ├── signup-form.spec.tsx
 │   └── home
-│   │       ├── getstarted.tsx
-│   │       ├── getstarted.spec.tsx
+│   │   ├── getstarted.tsx
 </pre>
 
 Some examples of what can be inserted into the common folder:
@@ -80,11 +93,10 @@ Notice also that every single component is placed into a proper directory and fo
 button
 ├── button.tsx
 ├── button.stories.tsx
-├── button.spec.tsx
 └── index.ts
 </pre>
 
-Because your app can eventually contain dozens of components, and each of them may have a test or a storybook file, this can become messy. 
+The application can eventually contain many dozens of components so having a consistent structure is important to avoid confusion and for others to easily find and know where to put new work. 
 
 Some key points of this folder:
 
@@ -96,6 +108,7 @@ Some key points of this folder:
 
 - Where is the button component? -> In the button folder.
 - Where are the stories for this button? -> In the button folder.
+- Where are the tests for this button? -> In the tests folder under components/button folder.
 
 ## Layouts
 
@@ -109,7 +122,7 @@ layout
 └── auth.tsx
 </pre>
 
-One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. Name all the components without the obvious suffix given by the parent directory, and if I need to underline that I'm using a layout I can always use an import alias as well.
+One thing you may notice is the name is not main-layout.tsx but just main, that's because following this reason you would have to rename all the components like table-component.tsx which is weird. Name all the components without the obvious suffix given by the parent directory, and if I need to underline that an import alias "MainLayout" is used to clarify things within the context of the application shell.
 
 ``` 
 import { Main as MainLayout } from "@/layouts/main.tsx";
@@ -191,11 +204,48 @@ button
 ├── button.stories.tsx
 ├── button.styled.tsx
 ├── button.module.scss
-├── button.spec.tsx
 └── index.ts
 </pre>
 
 If you are using emotion, styled-components, or simply the CSS Modules, put them into the specific component folder, so everything will be optimally packaged.
+
+## Tests 
+
+In order to separate out tests but create an area for them that follows the larger convention of using pages and components folder and placing that structure containing the tests for these under the "tests" folder so they are centrally located and managed.
+
+### Example
+
+<pre>
+tests
+├── components
+│   ├── common
+│   │   ├── button.spec.tsx
+│   └── signup
+│   │   ├── signup-form.spec.tsx
+│   └── home
+│   │   ├── getstarted.spec.tsx
+├── pages
+│   ├── home.spec.tsx
+│   ├── signup.spec.tsx
+</pre>
+
+## Asset Files
+
+The "assets" folder avoids root directory and contains the physical assets such as images, fonts or data like json files (geography data in example below). 
+
+### Example
+
+<pre>
+assets
+├── images
+│   ├── logo.png
+├── fonts
+│   ├── noto-sans.woff
+│   ├── noto-sans.ttf
+├── data
+│   ├── countries.json
+│   ├── states.json
+</pre>
 
 ## Config Files
 
