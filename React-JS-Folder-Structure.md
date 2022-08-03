@@ -19,6 +19,7 @@ src
 ├── components
 ├── config
 ├── layouts
+├── routing
 ├── styling
 ├── tests
 └── utilities
