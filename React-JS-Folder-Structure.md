@@ -75,7 +75,7 @@ Components folder contains all the components that are used more than one single
 
 Create subfolders to differentiate between application, page, and common or shared reusable logic. A button may be used widely on many pages of the application, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
 
-Suppose you have two different pages for that allow signing in but use the signup-form component, this component can be shared via being put into "common" under a subfolder called "signup".
+Suppose you have two different pages for that allow signing in but use the signin-form component, this component can be shared via being put into "common" under a subfolder called "signin-form".
 
 ### Examples
 
@@ -86,7 +86,7 @@ Suppose you have two different pages for that allow signing in but use the signu
 │   ├── common
 │   │   └── button
 │   │   │   ├── button.tsx
-│   │   └── sign-in-form.tsx
+│   │   └── signin-form.tsx
 │   └── signup
 │       ├── signup-form.tsx
 │   └── home
