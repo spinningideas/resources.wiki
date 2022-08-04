@@ -100,7 +100,6 @@ Notice also that every single component is placed into a proper directory and fo
 <pre>
 button
 ├── button.tsx
-├── button.stories.tsx
 └── index.ts
 </pre>
 
@@ -228,8 +227,6 @@ What about CSS for individual components?
 <pre>
 button
 ├── button.tsx
-├── button.stories.tsx
-├── button.styled.tsx
 ├── button.module.scss
 └── index.ts
 </pre>
@@ -247,11 +244,11 @@ tests
 ├── components
 │   ├── common
 │   │   ├── button.spec.tsx
+│   │   ├── signin-form.spec.tsx
 │   └── signup
 │   │   ├── signup-form.spec.tsx
-│   └── home
-│   │   ├── getstarted.spec.tsx
 ├── pages
+│   ├── about.spec.tsx
 │   ├── home.spec.tsx
 │   ├── signup.spec.tsx
 </pre>
