@@ -24,6 +24,7 @@ src
 ├── contexts
 ├── hooks
 ├── layouts
+├── pages
 ├── routing
 ├── services (or stores :))
 ├── styling
