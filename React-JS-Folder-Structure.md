@@ -8,6 +8,9 @@ There are a number of approaches to structuring the folders within a React JS ap
 
 - https://github.com/spinningideas/architecture/blob/master/ReactArchitecture.pdf
 
+## General Rules
+
+Use kebab-case lower case for all the filenames
 
 ### Top Level Folders
 
@@ -22,7 +25,7 @@ src
 ├── hooks
 ├── layouts
 ├── routing
-├── stores (or services)
+├── services (or stores :))
 ├── styling
 ├── tests
 └── utilities
@@ -50,6 +53,12 @@ Keep a consistent name between the page and the route:
 
 Pages are the top level components that are referenced in the router and user requests are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
 
+A page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them under the tests folder in the pages directory.
+
+The home and about may be simple pages with few child components. The sign in page may have more complexity and a sign-form child component that would go in the "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, signin-form can be moved signin-form to the "common" folder into a subfolder called "auth".
+
+This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized and the convention if followed allows reasoning about where to put a component and where one should find it.
+
 ### Example
 
 <pre>
@@ -59,19 +68,13 @@ pages
 ├── signin.tsx
 </pre>
 
-For the home and about it's fairly simple, a page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them under the tests folder in the pages directory.
-
-The case is different for the sign in page, which has something specific, a sign-form component put any child components such as the sign in form in the  "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, nothing prevents you from moving it to "common" folder.
-
-This approach is powerful because lets you split the code into small chunks, but keeps the architecture well organized and the convention if followed allows reasoning about where to put a component and where one should find it.
-
 ## Components
 
 Components folder contains all the components that are used more than one single time in the app including every feature-specific component.
 
-Create subfolders to differentiate between application, page, and common or shared reusable logic. A button is supposed to be used on almost every page of our app, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
+Create subfolders to differentiate between application, page, and common or shared reusable logic. A button may be used widely on many pages of the application, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
 
-Suppose you have two different pages for sign-in and sign-up, this component needs to be repeated two times, that’s the reason why is put into the components folder but as a scoped into subfolders by page name within components.
+Suppose you have two different pages for that allow signing in but use the signup-form component, this component can be shared via being put into "common" under a subfolder called "signup".
 
 ### Examples
 
@@ -81,8 +84,8 @@ Suppose you have two different pages for sign-in and sign-up, this component nee
 ├── components
 │   ├── common
 │   │   └── button
-│   │       ├── button.tsx
-│   │       ├── button.stories.tsx
+│   │   │   ├── button.tsx
+│   │   └── sign-in-form.tsx
 │   └── signup
 │       ├── signup-form.tsx
 │   └── home
@@ -132,24 +135,39 @@ One thing you may notice is the name is not main-layout.tsx but just main, that'
 import { Main as MainLayout } from "@/layouts/main.tsx";
 ``` 
 
-## Contexts, Hooks & Stores
+## Contexts
 
-Use kebab-case lower case for all the filenames:
+Contexts are not components but rather provide a way to pass data through the component tree without having to pass props down manually at every level.
+
+There are some cases where you need to create custom contexts to extend application capabilities. Separating out these into a dedicated folder helps share these capabilities that are not themselves components.
+
+### Examples
+
+<pre>
+contexts
+└── authentication.tsx
+</pre>
+
+See More:
+
+- https://reactjs.org/docs/context.html
+- https://ui.dev/react-context
+
+## Hooks
+
+Hooks are not components
+
+There are some cases where you need to create custom hooks to extend application capabilities. Separating out these into a dedicated folder helps share these capabilities that are not themselves components.
+
+See More:
+
+- https://github.com/spinningideas/resources/wiki/React-JS-Hooks
 
 ### Examples
 
 <pre>
 hooks
 ├── use-auth.ts
-└── use-click-outside.ts
-contexts
-└── authentication.tsx
-</pre>
-
-<pre>
-hooks
-├── use-users
-│   ├── use-users.ts
 └── use-click-outside.ts
 </pre>
 
@@ -239,7 +257,7 @@ tests
 
 ## Asset Files
 
-The "assets" folder avoids root directory and contains the physical assets such as images, fonts or data like json files (geography data in example below). 
+The "assets" folder provides a dedicated folder to contain the physical assets such as images (.png, .jpg), font files (.woff) or data like json files (geography data in example below). 
 
 ### Example
 
@@ -257,7 +275,7 @@ assets
 
 ## Config Files
 
-The config folder avoids root directory pollution with non-relevant files. The config folder should contain Application configuration files like Dockerfiles, Fargate Task Definitions, and so on. 
+The config folder provides a dedicated folder to contain Application configuration files like Dockerfiles, Fargate Task Definitions, and so on. 
 
 ## See Also
 
