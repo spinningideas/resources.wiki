@@ -52,13 +52,15 @@ Keep a consistent name between the page and the route:
 
 ## Pages
 
-Pages are the top level components that are referenced in the router and user requests are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages form the primary building block of an application and differently from the other components, are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
-
-A page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them under the tests folder in the pages directory.
-
-The home and about may be simple pages with few child components. The sign in page may have more complexity and a sign-form child component that would go in the "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, signin-form can be moved to the "common" folder into a subfolder called "signin-form".
+Pages are the primary building blocks and top level components that are referenced in the router and user requests are routed to by the main router. They are components themselves that leverage other components to compose the page and work surface as a whole. Pages are very strictly scoped (and own specific URL path similar to an API controller owning a route segment). Instead of having a single page application this approach breaks apart the application into an "MPA" or Many Page Application.
 
 This approach is powerful because lets you share components in a clear way that is indicated by the folder structure, thus keeping the architecture well organized and the convention if followed allows reasoning about where to put a component and where one should find it.
+
+The home and about may be simple pages with no child components. The sign in page may have more complexity and a sign-form child component that would go in the "main" component folder in a subfolder with the name of the page (sign-in). If the application grows, and the signin-form component will be used in several pages, signin-form can be moved to the "common" folder into a subfolder called "signin-form".
+
+### Tests
+
+A page is supposed to be the result of the composition of other components, which have proper tests, so create a specific directory for them under the tests folder in the pages directory (see more below).
 
 ### Example
 
@@ -75,7 +77,7 @@ Components folder contains all the components that are used more than one single
 
 Create subfolders to differentiate between application, page, and common or shared reusable logic. A button may be used widely on many pages of the application, so that goes into "common" directory. The signup-form component is page specific so that goes into a subfolder with that page name.
 
-Suppose you have two different pages for that allow signing in but use the signin-form component, this component can be shared via being put into "common" under a subfolder called "signin-form".
+Suppose you have two different pages that allow signing in but use the signin-form component, this component can be shared via being put into "common" under a subfolder called "signin-form".
 
 ### Examples
 
@@ -86,7 +88,8 @@ Suppose you have two different pages for that allow signing in but use the signi
 │   ├── common
 │   │   └── button
 │   │   │   ├── button.tsx
-│   │   └── signin-form.tsx
+│   │   └── signin
+│   │       └── signin-form.tsx
 │   └── signup
 │       ├── signup-form.tsx
 │   └── home
