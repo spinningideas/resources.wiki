@@ -6,6 +6,11 @@
 
 - https://github.com/public-apis/public-apis
 - https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
+- https://openweathermap.org/api
+- https://newsapi.org/
+- https://products.wolframalpha.com/api/
+- https://api.nasa.gov/
+- https://developers.themoviedb.org/3/getting-started/introduction
 
 ## Design
 
