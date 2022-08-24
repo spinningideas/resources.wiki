@@ -24,6 +24,7 @@ src
 ├── contexts
 ├── hooks
 ├── layouts
+├── models
 ├── pages
 ├── routing
 ├── services (or stores :))
@@ -199,6 +200,18 @@ export const SUPPORT_USERNAME = "Support";
 // And use them
 import { SUPPORT_EMAILADDRESS , SUPPORT_USERNAME } from "@/constants";
 ```
+
+## Models (as needed view models or service models)
+
+The models folder holds any view models that are typed interfaces or contracts for the outbound calls to services and the responses for the services.
+
+In this application there is one service (GeoService) that has a response model called IGeoServiceLocation that encapsulates the data needed by the application for this service. IGeoServiceLocation is the interface to the GeoService.getCurrentIPAddress method and abstracts the details of that service method so that the UI can be decoupled from the actual GeoService response which has additional un-used data points.
+
+This decoupling and typing of the responses for services can be useful.
+
+Additionally, the models folder can hold view models that are combinations of the service models or are completely separate models used only by the views in the application. This approach is influenced by the Model-View-ViewModel (MVVM) approach from .net/WPF but has been used in a number of front end frameworks over the years to provide contracts to the UI that can be shared across screens.
+
+See More: https://www.evozon.com/model-view-viewmodel-in-reactjs/
 
 ## Services (or Stores...)
 
