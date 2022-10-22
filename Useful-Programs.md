@@ -10,6 +10,10 @@
 - https://github.com/sindresorhus/awesome
 - https://www.hanselman.com/blog/scott-hanselmans-2021-ultimate-developer-and-power-users-tool-list-for-windows
 
+## Online Editors
+
+- https://github.com/spinningideas/resources/wiki/Online-Code-Editors
+
 ## VS Code
 
 - https://code.visualstudio.com/
