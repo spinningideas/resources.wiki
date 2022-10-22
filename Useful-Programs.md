@@ -15,9 +15,8 @@
 - [code-runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 - [ms-vscode-remote](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
 - [vscode-docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
-- [vscode-drawio)](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)
+- [vscode-drawio](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)
 - [database client - sqlite-postgres-mysql](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-mysql-client2)
-
 
 # Video
 
