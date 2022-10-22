@@ -1,0 +1,28 @@
+
+# Coding
+
+## VS Code
+
+- https://code.visualstudio.com/
+
+### VS Code Extensions
+
+- [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- [code-spell-checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+- [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- [remote-ssh](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
+- [auto-rename-tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)
+- [code-runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
+- [ms-vscode-remote](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
+- [vscode-docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
+- [vscode-drawio)](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)
+- [database client - sqlite-postgres-mysql](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-mysql-client2)
+
+
+# Video
+
+- https://obsproject.com/
+
+# Document Editing
+
+- https://www.libreoffice.org/
