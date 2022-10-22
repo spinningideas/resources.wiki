@@ -18,9 +18,15 @@
 - [vscode-drawio](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)
 - [database client - sqlite-postgres-mysql](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-mysql-client2)
 
+# Design
+
+- [Mockup Tools](https://github.com/spinningideas/design#mockupprototyping-tools)
+- [Graphics/Images](https://github.com/spinningideas/design#adobe-alternatives)
+
 # Video
 
 - https://obsproject.com/
+- https://www.blackmagicdesign.com/products/davinciresolve/
 
 # Document Editing
 
