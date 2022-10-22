@@ -5,6 +5,8 @@
 
 # Coding
 
+- https://www.hanselman.com/blog/scott-hanselmans-2021-ultimate-developer-and-power-users-tool-list-for-windows
+
 ## VS Code
 
 - https://code.visualstudio.com/
