@@ -52,6 +52,10 @@ https://github.com/spinningideas/resources/wiki/Vue-JS#ui-kits
 
 - https://svelte-community.netlify.app/
 
+## Flutter
+
+- https://github.com/spinningideas/resources/wiki/Flutter
+
 
 
 
