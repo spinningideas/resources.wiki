@@ -44,3 +44,21 @@
 # Document Editing
 
 - https://www.libreoffice.org/
+
+# Browser Extensions
+
+- [ublock-origin - ad blocker](https://chrome.google.com/webstore/detail/ublock-origin)
+- [ghostery - ad blocker](https://www.ghostery.com/)
+- [Wappalyzer- web site tech stack analyzer](https://www.wappalyzer.com/)
+- [VisBug - web design/debug tool](https://visbug.web.app/)
+- [Motion - web design animation tool](https://motion.dev/)
+- [HyperWrite - AI powered content](https://hyperwriteai.com/)
+- [Scribe - step-by-step guide](https://scribehow.com/)
+- [Jam - bug reporting tool](https://jam.dev/)
+- [Fireflies - meeting recordings](https://fireflies.ai/)
+- [Heurio - UX design and development review](https://www.heurio.co/)
+
+
+
+
+
