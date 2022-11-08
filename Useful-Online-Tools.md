@@ -5,6 +5,7 @@ See also: https://github.com/spinningideas/resources/wiki/Useful-Programming-Inf
 ## General Tech Tools
 
 - https://www.startups.fyi/
+- https://www.opensourcealternative.to/
 
 ## Dev Tools
 
