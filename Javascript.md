@@ -25,8 +25,10 @@
 - [Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration0)
 
 #### Operators
+
+- [Basic Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators)
 - [Spread Operator](https://www.geeksforgeeks.org/es6-spread-operator/)
-- [Rest Operator](https://www.geeksforgeeks.org/javascript-rest-operator/)
+- [Rest Parameter](https://www.geeksforgeeks.org/javascript-rest-operator/)
 
 
 ### Advanced Concepts
