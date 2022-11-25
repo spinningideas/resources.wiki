@@ -4,13 +4,14 @@
 
 - https://github.com/spinningideas/architecture/blob/master/ReactArchitecture.pdf
 
-## Getting Started
+## Getting Started/Training
 
 - https://medium.com/imaginelearning/building-a-react-application-ec8cbf6b8694
 - https://roadmap.sh/react
 - https://scrimba.com/learn/learnreact
 - https://fullstackopen.com/
 - https://beta.reactjs.org/learn
+- https://marko-knoebl.github.io/slides/react-all-en.html - great resource with links to course
 
 ## Project Structure
 
