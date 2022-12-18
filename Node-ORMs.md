@@ -14,6 +14,12 @@ Sequelize is a modern TypeScript and Node.js ORM for Oracle, Postgres, MySQL, Ma
 
 ## Repository Support
 
+As of 12/2022 sequelize itself does not contain a repository but community work is emerging such a thing.
+
+### Community Repos
+
+- 
+
 ## Migrations Support
 
 - https://gist.github.com/manuelbieh/ae3b028286db10770c81
@@ -45,15 +51,24 @@ Next-generation Node.js and TypeScript ORM
 
 ## Repository Support 
 
-- https://www.npmjs.com/package/@krsbx/prisma-repo
+As of 12/2022 Prisma does not have first class support of "Repository of T" scenarios but conversation is underway and some work is being done by the community.
 
-## Migrations Support
+### Community Repos
+
+- https://www.npmjs.com/package/@krsbx/prisma-repo
+- https://github.com/prisma-utils/prisma-utils/tree/main/libs/prisma-crud-generator
 
 ### Issues
 
 - https://github.com/prisma/prisma/discussions/3929
 - https://github.com/prisma/prisma/issues/5273
-- https://github.com/prisma-utils/prisma-utils/tree/main/libs/prisma-crud-generator
+- https://github.com/prisma/prisma/issues/5273#issuecomment-1233475825
+
+## Migrations Support
+
+Prisma has first class support for migrations
+
+- https://www.prisma.io/docs/guides/database/developing-with-prisma-migrate
 
 ### POCs
 
@@ -75,6 +90,12 @@ Has first class support for "Repository of T" that can take a strongly typed mod
 
 - https://typeorm.io/working-with-repository
 
+## Migrations Support
+
+TypeORM has first class support for migrations
+
+- https://typeorm.io/migrations
+
 ### POCs
 
 - https://github.com/spinningideas/typeorm-poc
@@ -92,5 +113,10 @@ It features both traditional node style [callbacks](https://knexjs.org/#Interfac
 ## Repository Support 
 
 - https://knexjs.org/guide/query-builder.html
+- https://innovativeteams.net/nodejs-database-repository-using-knex/
 
 ## Migrations Support
+
+Knex has support for migrations
+
+- https://knexjs.org/guide/migrations.html
