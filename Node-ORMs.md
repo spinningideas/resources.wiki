@@ -16,6 +16,8 @@ Sequelize is a modern TypeScript and Node.js ORM for Oracle, Postgres, MySQL, Ma
 
 As of 12/2022 sequelize itself does not contain a repository but community work is emerging such a thing.
 
+- See https://github.com/sequelize/sequelize/issues/15389
+
 ### Community Repos
 
 - https://github.com/sequelize/sequelize-typescript/blob/master/src/sequelize/repository/repository.ts
