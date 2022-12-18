@@ -20,6 +20,8 @@ As of 12/2022 sequelize itself does not contain a repository but community work 
 
 - 
 
+https://stackoverflow.com/questions/69051499/typescript-repository-pattern-with-sequelize
+
 ## Migrations Support
 
 - https://gist.github.com/manuelbieh/ae3b028286db10770c81
@@ -134,3 +136,39 @@ It features both traditional node style [callbacks](https://knexjs.org/#Interfac
 Knex has support for migrations
 
 - https://knexjs.org/guide/migrations.html
+
+---
+
+# Base Repository aka "Repository of T"
+
+What is the repository pattern?
+
+The repository pattern is a strategy for abstracting data access so that one can swap in different implementations to retrieve data and improve the testability and evolutionary possibilities of the code base. The repository is meant to encapsulate data access and is made up of the code in an application that deals with storing and retrieving data. The repository pattern and approach aids [SOLID principles](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) by enabling the replacement of data access implementations.
+
+- https://deviq.com/design-patterns/repository-pattern
+- https://medium.com/@erickwendel/generic-repository-with-typescript-and-node-js-731c10a1b98e
+- https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-design
+
+## Example
+
+```
+import BaseRepository from './BaseRepository';
+import { User } from '../Models';
+
+export default class UserRepository extends BaseRepository {
+  constructor() {
+    super();
+    this.model = User;
+  }
+
+  async findByEmail(email) {
+    return this.model.findOne({
+      where: {
+        email,
+      },
+    });
+  }
+
+  // other methods
+```
+
