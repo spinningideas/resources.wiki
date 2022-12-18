@@ -144,7 +144,7 @@ Knex has support for migrations
 
 What is the repository pattern?
 
-The repository pattern is a strategy for abstracting data access so that one can swap in different implementations to retrieve data and improve the testability and evolutionary possibilities of the code base. The repository is meant to encapsulate data access and is made up of the code in an application that deals with storing and retrieving data. The repository pattern and approach aids [SOLID principles](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) by enabling the replacement of data access implementations.
+The repository pattern is a strategy for abstracting data access so that one can swap in different implementations to retrieve data and improve the testability and evolutionary possibilities of the code base. The repository is meant to encapsulate data access and is made up of the code in an application that deals with the SINGLE RESPONSIBILITY of storing and retrieving data and should not contain logic or additional concerns. The repository pattern and approach aids [SOLID principles](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) by enabling the replacement of data access implementations.
 
 - https://deviq.com/design-patterns/repository-pattern
 - https://medium.com/@erickwendel/generic-repository-with-typescript-and-node-js-731c10a1b98e
