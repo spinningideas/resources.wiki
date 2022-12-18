@@ -4,6 +4,8 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 - https://npmcompare.com/compare/knex,prisma,sequelize,typeorm
 
+---
+
 # Sequelize
 
 - https://sequelize.org/
