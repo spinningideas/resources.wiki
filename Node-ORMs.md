@@ -24,6 +24,13 @@ Sequelize is a modern TypeScript and Node.js ORM for Oracle, Postgres, MySQL, Ma
 
 - https://github.com/sequelize/sequelize-auto
 
+### POCs
+
+- https://github.com/spinningideas/sequelize-ts-poc
+- https://github.com/spinningideas/sequelize
+
+---
+
 # Prisma
 
 - https://www.prisma.io/
@@ -46,6 +53,12 @@ Next-generation Node.js and TypeScript ORM
 - https://github.com/prisma/prisma/issues/5273
 - https://github.com/prisma-utils/prisma-utils/tree/main/libs/prisma-crud-generator
 
+### POCs
+
+- https://github.com/spinningideas/prisma-poc
+
+---
+
 # TypeORM
 
 - https://typeorm.io/
@@ -59,6 +72,12 @@ TypeORM supports both [Active Record](https://typeorm.io/active-record-data-mapp
 Has first class support for "Repository of T" that can take a strongly typed model and do CRUD operations and more.
 
 - https://typeorm.io/working-with-repository
+
+### POCs
+
+- https://github.com/spinningideas/typeorm-poc
+
+---
 
 # Knex
 
