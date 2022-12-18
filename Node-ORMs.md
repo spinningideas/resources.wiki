@@ -28,6 +28,10 @@ As of 12/2022 sequelize itself does not contain a repository but community work 
 
 - https://gist.github.com/jsumners/e6b5d0a699f16ba980a3
 
+## Pagination
+
+Has support for skip and limit and can page data.
+
 ## Model Management
 
 - https://github.com/sequelize/sequelize-auto
@@ -69,6 +73,16 @@ As of 12/2022 Prisma does not have first class support of "Repository of T" scen
 Prisma has first class support for migrations
 
 - https://www.prisma.io/docs/guides/database/developing-with-prisma-migrate
+
+## Model Management
+
+- https://www.prisma.io/docs/concepts/components/prisma-client/working-with-prismaclient/use-custom-model-and-field-names
+
+## Pagination
+
+Has support for standard pagination 
+
+- https://www.prisma.io/docs/concepts/components/prisma-client/pagination
 
 ### POCs
 
