@@ -18,9 +18,8 @@ As of 12/2022 sequelize itself does not contain a repository but community work 
 
 ### Community Repos
 
-- 
-
-https://stackoverflow.com/questions/69051499/typescript-repository-pattern-with-sequelize
+- https://github.com/sequelize/sequelize-typescript/blob/master/src/sequelize/repository/repository.ts
+- https://stackoverflow.com/questions/69051499/typescript-repository-pattern-with-sequelize
 
 ## Migrations Support
 
@@ -171,4 +170,11 @@ export default class UserRepository extends BaseRepository {
 
   // other methods
 ```
+
+## Examples with Discussion
+
+- https://khalilstemmler.com/articles/typescript-domain-driven-design/repository-dto-mapper/
+
+
+
 
