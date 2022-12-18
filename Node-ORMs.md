@@ -2,7 +2,7 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 # Comparisons
 
-- https://npmcompare.com/compare/prisma,sequelize,typeorm,knex
+- https://npmcompare.com/compare/knex,prisma,sequelize,typeorm
 
 # Sequelize
 
@@ -10,13 +10,19 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 Sequelize is a modern TypeScript and Node.js ORM for Oracle, Postgres, MySQL, MariaDB, SQLite and SQL Server, and more. Featuring solid transaction support, relations, eager and lazy loading, read replication and more.
 
-## Repository Support 
+## Repository Support
 
 ## Migrations Support
 
-https://gist.github.com/manuelbieh/ae3b028286db10770c81
+- https://gist.github.com/manuelbieh/ae3b028286db10770c81
 
-https://stackoverflow.com/questions/27835801/how-to-auto-generate-migrations-with-sequelize-cli-from-sequelize-models
+- https://stackoverflow.com/questions/27835801/how-to-auto-generate-migrations-with-sequelize-cli-from-sequelize-models
+
+- https://gist.github.com/jsumners/e6b5d0a699f16ba980a3
+
+## Model Management
+
+- https://github.com/sequelize/sequelize-auto
 
 # Prisma
 
@@ -27,7 +33,6 @@ Next-generation Node.js and TypeScript ORM
 - [Prisma in Production: A review (jackpordi.com)](https://jackpordi.com/posts/prisma-in-production)
 
 - https://www.reddit.com/r/node/comments/zc6moq/prisma_in_production_a_review/
-
 
 ## Repository Support 
 
