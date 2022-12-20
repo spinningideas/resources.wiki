@@ -1,5 +1,7 @@
 Below are examples of use of Repository Pattern in different languages.
 
+# General Examples
+
 - https://github.com/topics/repository-pattern
 - https://github.com/spinningideas/resources/wiki/Repository-Interfaces
 
@@ -25,7 +27,7 @@ Below are examples of use of Repository Pattern in different languages.
 
 ## Java
 
-https://github.com/JAVA-MSDT/repository-design-pattern
+- https://github.com/JAVA-MSDT/repository-design-pattern
 
 ## Elf
 
