@@ -1,4 +1,4 @@
-List of AI and ML tools and apis and resources
+List of AI and ML tools and APIs and Resources
 
 # LLM APIs
 
