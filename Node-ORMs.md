@@ -5,7 +5,7 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 * sequelize
 * prisma
 * typeorm
-* knex 
+* knex - ORM with Knex, use [Objection](https://vincit.github.io/objection.js/)
 
 - https://npmcompare.com/compare/knex,prisma,sequelize,typeorm
 
@@ -13,10 +13,13 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 Below are other ORMs that are noteworthy but are not yet evaluated in the set below
 
-- https://mikro-orm.io/ - TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns.
+- [mikro-orm](https://mikro-orm.io/) - TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns.
+- [objection](https://vincit.github.io/objection.js/)
 - https://kysely.dev/ - The type-safe SQL
 query builder for TypeScript
 - [drizzle](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM for SQL database
+
+- [Other Reviews](https://www.prisma.io/dataguide/database-tools/top-nodejs-orms-query-builders-and-database-libraries)
 
 ---
 
