@@ -19,6 +19,7 @@ Below are other ORMs that are noteworthy but are not yet evaluated in the set be
 query builder for TypeScript
 - [drizzle](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM for SQL database
 - https://www.atdatabases.org/
+- https://joist-orm.io/
 
 - [Other Reviews](https://www.prisma.io/dataguide/database-tools/top-nodejs-orms-query-builders-and-database-libraries)
 
