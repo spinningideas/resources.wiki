@@ -1,0 +1,19 @@
+Here are the core skillsets required for backend focused development:
+
+* Programming Fundamentals
+
+* JavaScript Fundamentals
+
+* JavaScript Libraries and Backend Frameworks (Node, Express, ORMs)
+
+* Testing and Debugging
+
+* Version Control Systems (Git)
+
+* Build Tools and Task Runners (Vite/Webpack)
+
+* Developer Tools (Postman)
+
+* Performance Optimization/Tuning
+
+* Continuous Integration and Deployment (GitHub Actions)
