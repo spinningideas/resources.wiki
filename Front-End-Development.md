@@ -10,6 +10,7 @@ Here are the core skillsets required for front end focused development:
 * JavaScript Libraries and Frontend Frameworks (React, Angular, Vue.js, Svelte)
 
   - https://github.com/spinningideas/resources/wiki/Front-End-Frameworks
+  - https://github.com/spinningideas/resources/wiki/UI-Frameworks
 
 * Testing and Debugging
 
