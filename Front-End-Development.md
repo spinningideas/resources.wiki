@@ -15,6 +15,8 @@ Here are the core skillsets required for front end focused development:
 
 * Version Control Systems (Git)
 
+   - https://github.com/spinningideas/resources/wiki/GitFlow
+
 * Build Tools and Task Runners (Sass/Webpack)
 
 * Browser Developer Tools (Chrome Dev Tools and Extensions)
