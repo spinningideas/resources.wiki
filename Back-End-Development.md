@@ -4,6 +4,8 @@ Here are the core skillsets required for backend focused development:
 
 * JavaScript Fundamentals
 
+   - https://github.com/spinningideas/resources/wiki/Javascript
+
 * JavaScript Libraries and Backend Frameworks (Node, Express, ORMs)
 
 * Testing and Debugging
