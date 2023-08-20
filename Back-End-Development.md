@@ -10,6 +10,8 @@ Here are the core skillsets required for backend focused development:
 
 * Version Control Systems (Git)
 
+   - https://github.com/spinningideas/resources/wiki/GitFlow
+
 * Build Tools and Task Runners (Vite/Webpack)
 
 * Developer Tools (Postman)
