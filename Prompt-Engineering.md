@@ -4,8 +4,6 @@
 
 - [Mastering Prompt Engineering with OpenAI’s API: How to Create an Effective Prompt | by Caleb | GoPenAI](https://blog.gopenai.com/mastering-prompt-engineering-with-openais-api-how-to-create-an-effective-prompt-b7aecf11b16f)
 
-- [Mastering Prompt Engineering with OpenAI's API: How to Create an Effective Prompt | by Leo G. | in GoPenAI - Freedium](https://blog.gopenai.com/mastering-prompt-engineering-with-openais-api-how-to-create-an-effective-prompt-b7aecf11b16f)
-
 - [Prompt engineering techniques | Learn how to interact with OpenAI models (microsoft.github.io)](https://microsoft.github.io/Workshop-Interact-with-OpenAI-models/Part-1-labs/Prompt-engineering-techniques/ )
 
 ## prompthub
