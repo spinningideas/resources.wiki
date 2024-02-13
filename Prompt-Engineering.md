@@ -1,5 +1,7 @@
 # OpenAI Guides
 
+- [write-clear-instructions](https://platform.openai.com/docs/guides/prompt-engineering/strategy-write-clear-instructions)
+
 - [Custom GPT Instructions: using 2nd vs. 3rd person - Prompting - OpenAI Developer Forum](https://community.openai.com/t/custom-gpt-instructions-using-2nd-vs-3rd-person/497663/6)
 
 - [Mastering Prompt Engineering with OpenAI’s API: How to Create an Effective Prompt | by Caleb | GoPenAI](https://blog.gopenai.com/mastering-prompt-engineering-with-openais-api-how-to-create-an-effective-prompt-b7aecf11b16f)
