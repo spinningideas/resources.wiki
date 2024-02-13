@@ -43,10 +43,10 @@ If you need to be able to interact with external data sources, do google searche
 
 Developing and optimize prompts to efficiently use language models (LMs) 
 
+- https://github.com/spinningideas/resources/wiki/Prompt-Engineering
 - Humanloop 
 - Everyprompt
 - https://github.com/dair-ai/Prompt-Engineering-Guide
-
 
 # Frameworks
 
@@ -55,7 +55,6 @@ Build models via an ML framework
 - PyTorch
 - Keras
 - TensorFlow
-
 
 ## Hosting/Deployment
 
