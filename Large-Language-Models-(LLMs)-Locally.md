@@ -1,0 +1,8 @@
+Below is a list of ways to run ML Models Locally
+
+* https://lmstudio.ai/ - https://www.youtube.com/watch?v=yBI1nPep72Q
+* https://useanything.com/
+* https://ollama.com/ - Run [Llama 2](https://ollama.com/library/llama2), [Code Llama](https://ollama.com/library/codellama), and other models
+* https://gpt4all.io/ - Many LLMs may be run locally with GPT4All
+* https://mindmac.app - non-subscription app that uses multiple AI tools (not just OpneAI).
+* https://www.typingmind.com
