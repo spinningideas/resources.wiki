@@ -270,3 +270,14 @@ Tools related to Whisper
 # Source
 
 Content was inspired and sourced from this google doc [https://docs.google.com/document/d/1QfJvqasMx355YN8qQ2MgbE3Gq-S_g28mMgogGvvB6dQ/edit?usp=sharing](https://docs.google.com/document/d/1QfJvqasMx355YN8qQ2MgbE3Gq-S_g28mMgogGvvB6dQ/edit?usp=sharing)
+
+# Run LLMs Locally
+
+Below is a list of ways to run ML Models Locally
+
+* https://lmstudio.ai/ - https://www.youtube.com/watch?v=yBI1nPep72Q
+* https://useanything.com/
+* https://ollama.com/ - Run [Llama 2](https://ollama.com/library/llama2), [Code Llama](https://ollama.com/library/codellama), and other models
+* https://gpt4all.io/ - Many LLMs may be run locally with GPT4All
+* https://mindmac.app - non-subscription app that uses multiple AI tools (not just OpneAI).
+* https://www.typingmind.com
