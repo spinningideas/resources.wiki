@@ -7,3 +7,4 @@ Below is a list of ways to run ML Models Locally
 * https://mindmac.app - non-subscription app that uses multiple AI tools (not just OpneAI).
 * https://www.typingmind.com
 * https://www.nvidia.com/en-us/ai-on-rtx/chatrtx/
+* https://github.com/PromtEngineer/localGPT
