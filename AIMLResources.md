@@ -1,15 +1,92 @@
 List of AI and ML tools and APIs and Resources
 
-# LLM APIs
+# LLM Learning
 
-- OpenAI
-- GPT-3.5
-- ChatGPT API
-- Whisper API
+- https://www.oxen.ai/blog/reading-list-for-andrej-karpathys-intro-to-large-language-models-video
+- https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
+- [30 research papers](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE)
 
-- Cohere
+# AI and LLM Reports and Papers
 
-- Anthropic's (not available yet)
+- https://aiindex.stanford.edu/report/
+- [arXix](https://arxiv.org/)
+- [paperswithcode](https://paperswithcode.com/)
+- [connectedpapers](https://www.connectedpapers.com/)
+
+# LLM Comparision and Leaderboard
+
+- [https://artificialanalysis.ai/leaderboards](https://artificialanalysis.ai/leaderboards/models)
+
+# LLM Platforms
+
+- [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
+
+- [https://www.anthropic.com/](https://www.anthropic.com/)
+
+- [https://openai.com/](https://openai.com/)
+
+- [cloudflare workers-ai](https://developers.cloudflare.com/workers-ai/models/)
+
+- [https://platform.stability.ai/](https://platform.stability.ai/)
+
+- [build.nvidia.com](https://build.nvidia.com/explore/discover)
+
+- [https://vectorshift.ai/](https://vectorshift.ai/)
+
+- [https://www.perplexity.ai/](https://www.perplexity.ai/)
+
+- [https://sdk.vercel.ai/](https://sdk.vercel.ai/)
+
+- [https://c3.ai/](https://c3.ai/)
+
+## Google
+
+- [https://ai.google/](https://ai.google/)
+
+- [https://gemini.google.com/](https://gemini.google.com/app)
+
+- [https://ai.google.dev/gemini-api/](https://ai.google.dev/gemini-api/)
+
+- https://github.com/firebase/genkit
+
+# LLM General Resources
+
+- https://billionai.co/ai-tools/
+
+- https://madewithml.com/
+
+# Playgrounds for LLM and AI
+
+- [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
+- https://sdk.vercel.ai/
+
+# LLM Modalities
+
+## Text to Text
+
+- https://poe.com/
+
+## Text to Speech
+
+- [https://elevenlabs.io/sound-effects](https://elevenlabs.io/sound-effects)
+
+## Text to Audio
+
+## Text to Video
+
+- [https://lumalabs.ai/dream-machine/](https://lumalabs.ai/dream-machine)
+- [https://runwayml.com/ai-tools/gen-2-text-to-video/](https://runwayml.com/ai-tools/gen-2-text-to-video/)
+- https://aitestkitchen.withgoogle.com/tools/image-fx
+- https://mangatv.shop/stories/featured
+
+## Text to Image
+
+- [stability.ai](https://platform.stability.ai/docs/api-reference#tag/Generate/paths/~1v2beta~1stable-image~1generate~1core/post)
+
+# Coding
+
+- https://github.com/Helixform/CodeCursor
+- https://code.visualstudio.com/docs/copilot/overview
 
 # Embeddings
 
@@ -22,22 +99,6 @@ If you're building Q&A over a document
 If you need to be able to interact with external data sources, do google searches, database lookups, python REPL
 
 ## Langchain
-
-### Chained prompts
-
-- [dust.tt](https://dust.tt) 
-- langchain
-
-
-### Stable diffusion or whisper 
-
-- banana dev
-- modal
-- replicate
-- tiyaro ai
-- beam cloud
-- inferrd
-- pipeline ai
 
 # Prompt Engineering
 
@@ -67,14 +128,10 @@ Deploy a small app quickly
 
 ### Hosting - More Robust
 
-Deploy models to production
+- [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
+- [https://ai.google/build](https://ai.google/build)
 
-- MLflow
-- Kubeflow
-- Metaflow
-- Seldon Core
-- TFServing
-- Modal
+Deploy models to production
 
 ## Training 
 
@@ -100,7 +157,6 @@ Browse the latest research
 - [paperswithcode](https://paperswithcode.com/)
 - [connectedpapers](https://www.connectedpapers.com/)
 
-
 # Experiment Tracking
 
 For experiment tracking
@@ -108,68 +164,6 @@ For experiment tracking
 - Weights and biases
 - MLFlow
 - Neptune
-
-# Research papers
-
-For organizing research papers
-
-- Zotero
-- Paperpile
-
-# Speech To Text
-
-
-## Whisper
-
-Tools related to Whisper
-
-- Gladia (API call version of Whisper)
-- Whisper.cpp
-- [Whisper webservice](https://github.com/ahmetoner/whisper-asr-webservice)
-- [Live microphone](https://github.com/mallorbc/whisper_mic)
-
-- [Streamlit UI](https://github.com/hayabhay/whisper-ui)
-
-- [Whisper playground](https://github.com/saharmor/whisper-playground)
-
-- [Real time whisper](https://github.com/shirayu/whispering)
-
-- [Whisper as a service](https://github.com/schibsted/WAAS)
-
-- [Improved timestamps and speaker identification](https://github.com/m-bain/whisperX)
-
-- [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper)
-
-- [Crossplatform desktop Whisper that supports semi-realtime](https://github.com/chidiwilliams/buzz)
-
-
-
-## Other speech to text
-
-### OpenAI's whisper api
-
-- Self hosted whisper - [banana.dev](https://banana.dev)
-
-- Gladia
-- AssemblyAI if you want speaker diarization
-
-### Playgrounds for other models
-
-- Nat.dev
-
-[https://textsynth.com/playground.html](https://textsynth.com/playground.html)
-
-# Top AI Companies
-
-
-- OpenAI
-- Inflection
-- DeepMind (more for RL, but still)
-
-- Anthropic
-- Character AI
-
-- Carmack's Keen Technologies
 
 # Low-code tools
 
@@ -183,12 +177,6 @@ Tools related to Whisper
 
 [https://cookup.ai/](https://cookup.ai/) 
 
-# Alternatives to GPT-3
-
-- LLaMA
-- GPT-J
-- GPT-NeoX
-
 # Text to speech
 
 [https://beta.elevenlabs.io/](https://beta.elevenlabs.io/) 
@@ -199,10 +187,8 @@ Tools related to Whisper
 - [https://aivalley.beehiiv.com/](https://aivalley.beehiiv.com/)
 - [https://cerebralvalley.beehiiv.com/](https://cerebralvalley.beehiiv.com/)
 - [https://www.builtwithai.co/](https://www.builtwithai.co/)
-
 - [https://thebrink.ai/](https://thebrink.ai/)
 - [https://www.bensbites.co/](https://www.bensbites.co/)
-
 - [https://genailist.ck.page/profile](https://genailist.ck.page/profile]) 
 
 # Podcasts
@@ -256,11 +242,6 @@ Tools related to Whisper
 - EleutherAI
 - StableDiffusion
 
-# Templates
-
-- [https://www.steamship.com/build/langchain-on-vercel](https://www.steamship.com/build/langchain-on-vercel)
-
-- [https://vercel.com/templates/ai](https://vercel.com/templates/ai)
 
 # Interact with PDFs
 
