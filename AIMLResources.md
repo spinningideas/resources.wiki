@@ -118,15 +118,20 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 
 # Embeddings
 
+- https://www.cloudflare.com/learning/ai/what-are-embeddings/
+- https://encord.com/blog/embeddings-machine-learning/
+- https://www.pinecone.io/
+- https://weaviate.io/
+- https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview
+- https://platform.openai.com/docs/guides/embeddings
+
+## Vector Databases
+
 Vector databases, like Pinecone, Weaviate, pgvector, Chroma, Qdrant
 
-If you're building Q&A over a document
-
-## LlamaIndex (GPT Index)
-
-If you need to be able to interact with external data sources, do google searches, database lookups, python REPL
-
-## Langchain
+- https://www.pinecone.io/
+- https://weaviate.io/
+- https://github.com/pgvector/pgvector
 
 # Prompt Engineering
 
