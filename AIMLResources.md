@@ -63,6 +63,24 @@ List of AI and ML tools and APIs and Resources
 - https://www.jelli.io/app
 - https://github.com/abi/secret-llama
 
+## Run LLMs Locally
+
+Below is a list of ways to run ML Models Locally
+
+https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally
+
+# Low-code tools
+
+- [https://studio.patterns.app/marketplace](https://studio.patterns.app/marketplace)
+- [https://berri.ai/](https://berri.ai/)
+- [https://mitta.us/](https://mitta.us/)
+- [https://agent-hq.io/](https://agent-hq.io/) 
+- [https://natto.dev/@paul/086b7553564c404aa5edc08debf09f2e](https://natto.dev/@paul/086b7553564c404aa5edc08debf09f2e) 
+
+# No-code Tools
+
+[https://cookup.ai/](https://cookup.ai/) 
+
 # LLM Modalities
 
 ## Text to Text
@@ -73,6 +91,7 @@ List of AI and ML tools and APIs and Resources
 
 ## Text to Speech
 
+- [https://elevenlabs.io/sound-effects](https://elevenlabs.io/sound-effects)
 
 ## Text to Audio
 
@@ -172,22 +191,6 @@ For experiment tracking
 - MLFlow
 - Neptune
 
-# Low-code tools
-
-- [https://studio.patterns.app/marketplace](https://studio.patterns.app/marketplace)
-- [https://berri.ai/](https://berri.ai/)
-- [https://mitta.us/](https://mitta.us/)
-- [https://agent-hq.io/](https://agent-hq.io/) 
-- [https://natto.dev/@paul/086b7553564c404aa5edc08debf09f2e](https://natto.dev/@paul/086b7553564c404aa5edc08debf09f2e) 
-
-# No-code Tools
-
-[https://cookup.ai/](https://cookup.ai/) 
-
-# Text to speech
-
-[https://beta.elevenlabs.io/](https://beta.elevenlabs.io/) 
-
 #  Newsletters
 
 - [https://superhuman.beehiiv.com/](https://superhuman.beehiiv.com/)
@@ -215,9 +218,7 @@ For experiment tracking
 # Prompt Tools
 
 - [https://promptable.ai/](https://promptable.ai/)
-
 - [https://www.everyprompt.com/](https://www.everyprompt.com/)
-
 - [https://github.com/promptslab/Promptify](https://github.com/promptslab/Promptify)
 
 # AI Tool Directories
@@ -230,17 +231,13 @@ For experiment tracking
 # AI Startups - Discovering AI startups
 
 - [https://airtable.com/shrBeWpMlxf3e14E8/tblS4TkbJbm0cqT0o](https://airtable.com/shrBeWpMlxf3e14E8/tblS4TkbJbm0cqT0o)
-
 - [https://www.ycombinator.com/companies?batch=W22&batch=S22&batch=W23&tags=Artificial%20Intelligence](https://www.ycombinator.com/companies?batch=W22&batch=S22&batch=W23&tags=Artificial%20Intelligence) 
-
 - [https://genaistartups.com](https://genaistartups.com)
 
 # AI Market Maps
 
 - [https://media.licdn.com/dms/image/D562CAQHY3YFR2NjPOA/comment-image-shrink_8192_1280/0/1677219218920?e=1678899600&v=beta&t=GlfTXrrFHYL-sTFG-EoEJDT8SsdTTrYRVyeNjIZW3HE](https://media.licdn.com/dms/image/D562CAQHY3YFR2NjPOA/comment-image-shrink_8192_1280/0/1677219218920?e=1678899600&v=beta&t=GlfTXrrFHYL-sTFG-EoEJDT8SsdTTrYRVyeNjIZW3HE)
-
 - [https://twitter.com/Base10Partners/status/1613611602699522048?lang=en](https://twitter.com/Base10Partners/status/1613611602699522048?lang=en)
-
 - [https://twitter.com/sonyatweetybird/status/1582040028015837187?lang=en](https://twitter.com/sonyatweetybird/status/1582040028015837187?lang=en) 
 
 # Discords
@@ -248,7 +245,6 @@ For experiment tracking
 - OpenAI
 - EleutherAI
 - StableDiffusion
-
 
 # Interact with PDFs
 
@@ -259,8 +255,3 @@ For experiment tracking
 
 Content was inspired and sourced from this google doc [https://docs.google.com/document/d/1QfJvqasMx355YN8qQ2MgbE3Gq-S_g28mMgogGvvB6dQ/edit?usp=sharing](https://docs.google.com/document/d/1QfJvqasMx355YN8qQ2MgbE3Gq-S_g28mMgogGvvB6dQ/edit?usp=sharing)
 
-# Run LLMs Locally
-
-Below is a list of ways to run ML Models Locally
-
-https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally
