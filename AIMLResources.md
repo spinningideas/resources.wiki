@@ -5,6 +5,7 @@ List of AI and ML tools and APIs and Resources
 - https://www.oxen.ai/blog/reading-list-for-andrej-karpathys-intro-to-large-language-models-video
 - https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
 - [30 research papers](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE)
+- https://devonperoutky.super.site/blog-posts/intro-to-llms-for-engineers-1
 
 # AI and LLM Reports and Papers
 
@@ -20,57 +21,63 @@ List of AI and ML tools and APIs and Resources
 # LLM Platforms
 
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
-
 - [https://www.anthropic.com/](https://www.anthropic.com/)
-
 - [https://openai.com/](https://openai.com/)
-
 - [cloudflare workers-ai](https://developers.cloudflare.com/workers-ai/models/)
-
 - [https://platform.stability.ai/](https://platform.stability.ai/)
-
 - [build.nvidia.com](https://build.nvidia.com/explore/discover)
-
 - [https://vectorshift.ai/](https://vectorshift.ai/)
-
 - [https://www.perplexity.ai/](https://www.perplexity.ai/)
-
 - [https://sdk.vercel.ai/](https://sdk.vercel.ai/)
-
 - [https://c3.ai/](https://c3.ai/)
+- https://www.ibm.com/artificial-intelligence
+- https://azure.microsoft.com/en-us/products/machine-learning
+- https://h2o.ai/
+- https://www.datarobot.com/
+- https://ai.meta.com/meta-ai/
+
+## Amazon
+
+- [https://aws.amazon.com/bedrock/](https://aws.amazon.com/bedrock/)
+- https://aws.amazon.com/sagemaker/
 
 ## Google
 
 - [https://ai.google/](https://ai.google/)
-
 - [https://gemini.google.com/](https://gemini.google.com/app)
-
 - [https://ai.google.dev/gemini-api/](https://ai.google.dev/gemini-api/)
-
 - https://github.com/firebase/genkit
+- https://www.tensorflow.org/
 
 # LLM General Resources
 
 - https://billionai.co/ai-tools/
-
 - https://madewithml.com/
 
 # Playgrounds for LLM and AI
 
+- https://lmstudio.ai/
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
 - https://sdk.vercel.ai/
+- https://console.cloud.google.com/vertex-ai
+- https://www.jelli.io/app
+- https://github.com/abi/secret-llama
 
 # LLM Modalities
 
 ## Text to Text
 
 - https://poe.com/
+- https://www.copy.ai/
+- https://www.notion.so/product/ai
 
 ## Text to Speech
 
-- [https://elevenlabs.io/sound-effects](https://elevenlabs.io/sound-effects)
 
 ## Text to Audio
+
+- [https://elevenlabs.io/sound-effects](https://elevenlabs.io/sound-effects)
+- https://www.lalal.ai/
 
 ## Text to Video
 
@@ -78,9 +85,11 @@ List of AI and ML tools and APIs and Resources
 - [https://runwayml.com/ai-tools/gen-2-text-to-video/](https://runwayml.com/ai-tools/gen-2-text-to-video/)
 - https://aitestkitchen.withgoogle.com/tools/image-fx
 - https://mangatv.shop/stories/featured
+- https://lumen5.com/
 
 ## Text to Image
 
+- https://openai.com/index/dall-e-2/
 - [stability.ai](https://platform.stability.ai/docs/api-reference#tag/Generate/paths/~1v2beta~1stable-image~1generate~1core/post)
 
 # Coding
@@ -121,8 +130,9 @@ Build models via an ML framework
 
 ### Hosting - Light Weight
 
-Deploy a small app quickly
+Deploy a small app quickly or run LLMs locally
 
+- https://lmstudio.ai/
 - Streamlit
 - Gradio
 
@@ -130,6 +140,7 @@ Deploy a small app quickly
 
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
 - [https://ai.google/build](https://ai.google/build)
+- https://github.com/OrenGrinker/GeminiChatBot
 
 Deploy models to production
 
@@ -142,12 +153,8 @@ Deploying/training sparse models
 
 # Example Projects and Inspiration
 
-Example projects for inspiration
-
-- Pinecone op stack
-- langchain gallery
-- gpt index showcase
-- openai cookbook
+- https://github.com/kpsmail/talk-with-gemini
+- https://github.com/AquibPy/Genify
 
 # Research
 
