@@ -17,6 +17,7 @@ List of AI and ML tools and APIs and Resources
 # LLM Comparision and Leaderboard
 
 - [https://artificialanalysis.ai/leaderboards](https://artificialanalysis.ai/leaderboards/models)
+- https://livebench.ai/
 
 # LLM Platforms
 
@@ -53,6 +54,7 @@ List of AI and ML tools and APIs and Resources
 
 - https://billionai.co/ai-tools/
 - https://madewithml.com/
+- https://allgpts.co/
 
 # Playgrounds for LLM and AI
 
@@ -62,6 +64,7 @@ List of AI and ML tools and APIs and Resources
 - https://console.cloud.google.com/vertex-ai
 - https://www.jelli.io/app
 - https://github.com/abi/secret-llama
+- https://www.[librechat.ai](https://www.librechat.ai/)/
 
 ## Run LLMs Locally
 
