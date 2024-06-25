@@ -52,6 +52,7 @@ List of AI and ML tools and APIs and Resources
 
 # LLM General Resources
 
+- https://ai-search.io/
 - https://billionai.co/ai-tools/
 - https://madewithml.com/
 - https://allgpts.co/
@@ -108,6 +109,8 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 - https://aitestkitchen.withgoogle.com/tools/image-fx
 - https://mangatv.shop/stories/featured
 - https://lumen5.com/
+- https://www.microsoft.com/en-us/research/project/vasa-1/
+- https://www.hedra.com/
 
 ## Text to Image
 
