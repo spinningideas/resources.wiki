@@ -1,7 +1,7 @@
 Anthropic is an AI safety and research company based in San Francisco.
 
 - https://www.anthropic.com/
-- https://github.com/anthropics/anthropic-cookbook/
+- https://docs.anthropic.com/en/docs/welcome
 
 # Claude 3
 
@@ -22,6 +22,8 @@ Anthropic is an AI safety and research company based in San Francisco.
 ## Developer Intros
 
 There are a number of ways to utilize Claude from a development perspective.
+
+- https://github.com/anthropics/anthropic-cookbook/
 
 ### Vertex AI
 - https://docs.anthropic.com/en/api/claude-on-vertex-ai
