@@ -27,6 +27,7 @@ Google provides a number of options and solution options to developers in the AI
 ### Gemini
 
 - https://ai.google.dev/gemini-api
+- https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=node
 - https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemini-1.5-pro-001
 
 ### Gemma
