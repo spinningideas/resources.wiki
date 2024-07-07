@@ -15,6 +15,21 @@ Anthropic is an AI safety and research company based in San Francisco.
 - [Anthropic's Vertex TypeScript SDK](https://anthropic.com/partner/vertex-sdk-typescript)
 - [Typescript SDK](https://github.com/anthropics/anthropic-sdk-typescript)
 
+## Usage Policies
+
+- https://www.anthropic.com/legal/aup
+
 ## Developer Intros
 
-- [Function Calling]https://medium.com/@ryanklapper/claude-3-function-calling-in-action-09a0c03c56c3
+There are a number of ways to utilize Claude from a development perspective.
+
+### Vertex AI
+- https://docs.anthropic.com/en/api/claude-on-vertex-ai
+- [Vertex/Firebase/Node/Genkit](https://towardsdev.com/how-to-use-claud-3-5-with-vertexai-on-firebase-firestore-storing-as-json-2aa5edd6aaa8)
+- https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-5-sonnet-on-vertex-ai-providing-more-choice-for-enterprises
+
+### Use Cases
+
+#### Function Calling
+
+- [Function Calling](https://medium.com/@ryanklapper/claude-3-function-calling-in-action-09a0c03c56c3
