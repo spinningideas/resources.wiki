@@ -3,6 +3,7 @@ Google provides a number of options and solution options to developers in the AI
 # Platform Options
 
 - https://ai.google.dev/
+- https://ai.google/build
 
 ## Vertex AI
 
