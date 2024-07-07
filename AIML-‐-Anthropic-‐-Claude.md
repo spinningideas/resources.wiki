@@ -34,4 +34,4 @@ There are a number of ways to utilize Claude from a development perspective.
 
 #### Function Calling
 
-- [Function Calling](https://medium.com/@ryanklapper/claude-3-function-calling-in-action-09a0c03c56c3
+- [Function Calling](https://medium.com/@ryanklapper/claude-3-function-calling-in-action-09a0c03c56c3)
