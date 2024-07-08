@@ -6,6 +6,7 @@ List of AI and ML tools and APIs and Resources
 - https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
 - [30 research papers](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE)
 - https://devonperoutky.super.site/blog-posts/intro-to-llms-for-engineers-1
+- https://www.youtube.com/watch?v=UZDiGooFs54
 
 # AI and LLM Reports and Papers
 
