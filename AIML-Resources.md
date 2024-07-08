@@ -66,7 +66,7 @@ List of AI and ML tools and APIs and Resources
 - https://console.cloud.google.com/vertex-ai
 - https://www.jelli.io/app
 - https://github.com/abi/secret-llama
-- https://www.[librechat.ai](https://www.librechat.ai/)/
+- https://www.librechat.ai/
 
 ## Run LLMs Locally
 
