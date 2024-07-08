@@ -115,7 +115,6 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 - https://lumen5.com/
 - https://www.microsoft.com/en-us/research/project/vasa-1/
 - https://www.hedra.com/
-- https://www.artguru.ai/ai-video-generator/
 
 ## Text to Image
 
