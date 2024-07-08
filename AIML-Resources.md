@@ -61,6 +61,7 @@ List of AI and ML tools and APIs and Resources
 
 - https://lmstudio.ai/
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
+- https://aistudio.google.com/app
 - https://sdk.vercel.ai/
 - https://console.cloud.google.com/vertex-ai
 - https://www.jelli.io/app
