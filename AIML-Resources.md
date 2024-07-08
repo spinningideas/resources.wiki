@@ -105,6 +105,9 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 
 ## Text to Video
 
+- https://openai.com/index/sora/
+- https://www.midjourney.com/showcase
+- https://stability.ai/stable-artisan
 - [https://lumalabs.ai/dream-machine/](https://lumalabs.ai/dream-machine)
 - [https://runwayml.com/ai-tools/gen-2-text-to-video/](https://runwayml.com/ai-tools/gen-2-text-to-video/)
 - https://aitestkitchen.withgoogle.com/tools/image-fx
@@ -112,11 +115,14 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 - https://lumen5.com/
 - https://www.microsoft.com/en-us/research/project/vasa-1/
 - https://www.hedra.com/
+- https://www.artguru.ai/ai-video-generator/
 
 ## Text to Image
 
+= https://www.midjourney.com/showcase
 - https://openai.com/index/dall-e-2/
 - [stability.ai](https://platform.stability.ai/docs/api-reference#tag/Generate/paths/~1v2beta~1stable-image~1generate~1core/post)
+- https://stability.ai/stable-artisan
 
 # Coding
 
