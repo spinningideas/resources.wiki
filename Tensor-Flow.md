@@ -1,9 +1,14 @@
 [TensorFlow ](https://www.tensorflow.org/) was developed for internal Google use in research and production. The initial version was released in November 2015. Then Google released the updated version of TensorFlow, named TensorFlow 2.0, in September 2019 with official inbuilt Keras support.
 
+# tensorflow
+
+- https://www.tensorflow.org/tfx/serving/serving_basic
+- https://www.geeksforgeeks.org/python-model-deployment-using-tensorflow-serving/
+- https://levelup.gitconnected.com/using-tensorflow-with-flask-and-react-ba52babe4bb5
+
 # tensorflow-vs-pytorch
 
 - https://medium.com/@ashishpaikray32/is-pytorch-better-than-tensorflow-e4f5a4c6569c
-
 - https://medium.com/aimluae/tensorflow-vs-pytorch-which-will-be-the-top-deep-learning-framework-in-2022-a3488635029
 
 # PyTorch
