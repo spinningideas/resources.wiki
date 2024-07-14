@@ -9,3 +9,5 @@ Below is a list of ways to run ML Models Locally
 - https://www.typingmind.com
 - https://www.nvidia.com/en-us/ai-on-rtx/chatrtx/
 - https://github.com/PromtEngineer/localGPT
+- [Streamlit](https://streamlit.io/)
+- [Gradio](https://www.gradio.app/)
