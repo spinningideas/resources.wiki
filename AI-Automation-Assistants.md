@@ -8,12 +8,10 @@ Specifically, AI Assistants use a deep learning type of ML called Natural Langua
 
 - Call Center Automation
 - Chatbots
-- Digital Assistant (https://pryon.com/use-cases/)
+- Digital Assistant - https://www.revechat.com/blog/chatbot-vs-virtual-assistant/
 - RPA (Robotic Process Automation) - https://www.youtube.com/watch?v=61K7JeJixnU
 
 ## Solution Providers
-
-- [pryon.com](https://pryon.com/) - Helping companies building applications such as Automations, Chatbots, Customer Service, Search, and Voice Assistants.
 
 - [cohere.ai](https://cohere.ai/) - Making NLP part of every developer's toolkit
 
