@@ -155,6 +155,7 @@ Developing and optimize prompts to efficiently use language models (LMs)
 - Humanloop 
 - Everyprompt
 - https://github.com/dair-ai/Prompt-Engineering-Guide
+- https://platform.openai.com/docs/examples
 
 # Frameworks
 
@@ -163,6 +164,7 @@ Build models via an ML framework
 - PyTorch
 - Keras
 - TensorFlow
+- https://github.com/spinningideas/resources/wiki/Pytorch-and-Tensorflow
 
 ## Hosting/Deployment
 
@@ -223,15 +225,12 @@ For experiment tracking
 # Podcasts
 
 - [https://thegradientpub.substack.com/s/podcast](https://thegradientpub.substack.com/s/podcast)
-
 - [https://podcasts.apple.com/us/podcast/the-cognitive-revolution-how-ai-changes-everything/id1669813431](https://podcasts.apple.com/us/podcast/the-cognitive-revolution-how-ai-changes-everything/id1669813431)
-
 - [https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-machine-learning/id1668002688](https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-machine-learning/id1668002688)
 
 # Forums
 
 - [https://www.alignmentforum.org/](https://www.alignmentforum.org/)
-
 - [https://community.openai.com/](https://community.openai.com/)
 
 # Prompt Tools
