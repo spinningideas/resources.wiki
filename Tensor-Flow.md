@@ -15,6 +15,9 @@
 - https://www.tensorflow.org/js/
 - https://github.com/tensorflow/tfjs
 - https://www.tensorflow.org/js/demos
+- [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs) + https://www.tensorflowtictactoe.co/
+- [Jupyter notebook](https://github.com/fcarsten/tic-tac-toe)
+- https://github.com/jamesq9/Tic-Tac-Toe-Machine-Learning-Using-Reinforcement-Learning
 
 # Models
 
