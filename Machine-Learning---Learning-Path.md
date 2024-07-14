@@ -8,6 +8,11 @@
 
 See also: https://github.com/louisfb01/start-machine-learning-in-2020
 
+## Core Concepts
+
+- https://github.com/spinningideas/resources/wiki/Machine-Learning-101-and-Use-Cases
+- [Statistics](https://www.datacamp.com/tutorial/unveiling-the-magic-of-statistical-machine-learning)
+
 ## Python Libraries
 
 Python libraries to be familiar with:
