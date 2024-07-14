@@ -144,18 +144,15 @@ https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
 
 - [PyTorch DQN TicTacToe](https://mahowald.github.io/pytorch-dqn/)
 - [PyTorch Evolution Strategies TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
+- https://github.com/search?q=react+pytorch
+- [React, PyTorch, Netlify](https://github.com/ahmedbesbes/cartoonify)
+- https://github.com/Yolantele/pytorch-react-classifier
 
 ##### Tensorflow
 
 - [JS TicTacToe](https://github.com/GantMan/tictactoe-ai-tfjs) + https://www.tensorflowtictactoe.co/
 - [Jupyter notebook](https://github.com/fcarsten/tic-tac-toe)
 - https://github.com/jamesq9/Tic-Tac-Toe-Machine-Learning-Using-Reinforcement-Learning
-
-### PyTorch
-
-- https://github.com/search?q=react+pytorch
-- [React, PyTorch, Netlify](https://github.com/ahmedbesbes/cartoonify)
-- https://github.com/Yolantele/pytorch-react-classifier
 
 ## Hosting
 
