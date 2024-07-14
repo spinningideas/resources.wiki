@@ -172,6 +172,8 @@ Build models via an ML framework
 Deploy a small app quickly or run LLMs locally
 
 - https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally
+- [Streamlit](https://streamlit.io/)
+- [Gradio](https://www.gradio.app/)
 
 ### Hosting - More Robust
 
