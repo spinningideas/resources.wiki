@@ -11,6 +11,7 @@ A machine learning model is a file that contains the result of training that uti
 
 ## Specific Models
 
+- https://github.com/spinningideas/resources/wiki/AIML-%E2%80%90-Anthropic-%E2%80%90-Claude
 - [BERT - BERT (Bidirectional Encoder¹ Representations from Transformers)](https://huggingface.co/blog/bert-101)
 - [RoBERTa (Robustly Optimized BERT Pre-Training Approach)](https://medium.com/dataseries/roberta-robustly-optimized-bert-pretraining-approach-d033464bd946)
 - [CodeBERT](https://github.com/microsoft/CodeBERT)
