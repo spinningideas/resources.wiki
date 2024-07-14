@@ -2,6 +2,7 @@ List of AI and ML tools and APIs and Resources
 
 # LLM Learning
 
+- https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
 - https://www.oxen.ai/blog/reading-list-for-andrej-karpathys-intro-to-large-language-models-video
 - https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
 - [30 research papers](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE)
