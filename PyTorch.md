@@ -32,6 +32,14 @@ PyTorch is an open source machine learning framework based on the Torch library,
 
 ## Example Apps
 
+#### PyTorch
+
+- [PyTorch DQN TicTacToe](https://mahowald.github.io/pytorch-dqn/)
+- [PyTorch Evolution Strategies TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
+- https://github.com/search?q=react+pytorch
+- [React, PyTorch, Netlify](https://github.com/ahmedbesbes/cartoonify)
+- https://github.com/Yolantele/pytorch-react-classifier
+
 ### pytorch implementation of 2 models: SSD-Resnet50 and SSDLite-MobilenetV2
 
 - https://github.com/uvipen/SSD-pytorch + https://youtu.be/Br0QiEuBMzU
