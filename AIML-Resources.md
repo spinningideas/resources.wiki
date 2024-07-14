@@ -161,10 +161,9 @@ Developing and optimize prompts to efficiently use language models (LMs)
 
 Build models via an ML framework
 
-- PyTorch
+- [Pytorch](https://github.com/spinningideas/resources/wiki/Pytorch)
+- [TensorFlow](https://github.com/spinningideas/resources/wiki/Tensorflow)
 - Keras
-- TensorFlow
-- https://github.com/spinningideas/resources/wiki/Pytorch-and-Tensorflow
 
 ## Hosting/Deployment
 
@@ -172,9 +171,7 @@ Build models via an ML framework
 
 Deploy a small app quickly or run LLMs locally
 
-- https://lmstudio.ai/
-- Streamlit
-- Gradio
+- https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally
 
 ### Hosting - More Robust
 
