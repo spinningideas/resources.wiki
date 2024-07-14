@@ -83,9 +83,7 @@ https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
 
 ## Learning Workbenches
 
-### Google Colab
-
-- https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial
+- https://github.com/spinningideas/resources/wiki/Machine-Learning-Workbenches
 
 ## Examples
 
@@ -108,11 +106,7 @@ https://github.com/spinningideas/resources/wiki/Machine-Learning---Learning-Path
 
 #### PyTorch
 
-- [PyTorch DQN TicTacToe](https://mahowald.github.io/pytorch-dqn/)
-- [PyTorch Evolution Strategies TicTacToe](https://github.com/Zeta36/pytorch-es-tic-tac-toe)
-- https://github.com/search?q=react+pytorch
-- [React, PyTorch, Netlify](https://github.com/ahmedbesbes/cartoonify)
-- https://github.com/Yolantele/pytorch-react-classifier
+- https://github.com/spinningideas/resources/wiki/PyTorch#example-apps
 
 ##### Tensorflow
 
