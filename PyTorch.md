@@ -4,19 +4,24 @@ PyTorch is an open source machine learning framework based on the Torch library,
 [PyTorch](https://pytorch.org/) was started in October 2016, as an internship project by Adam Paszke In Facebook’s AI Research lab (FAIR). Along with Sam Gross, Soumith Chintala, Gregory Chanan.
 
 - https://pytorch.org/
+- https://pytorch.org/tutorials/intermediate/flask_rest_api_tutorial.html
+- https://pytorch.org/get-started/cloud-partners/
 
 ## tensorflow-vs-pytorch
 
 - https://medium.com/@ashishpaikray32/is-pytorch-better-than-tensorflow-e4f5a4c6569c
-
 - https://medium.com/aimluae/tensorflow-vs-pytorch-which-will-be-the-top-deep-learning-framework-in-2022-a3488635029
-
 - https://github.com/spinningideas/resources/wiki/Tensor-Flow
+
+#### Code
+
+- https://github.com/arition/torch-js
 
 ## Tutorials
 
 ### Basic Intro
 
+- https://blog.natml.ai/running-pytorch-models-in-nodejs-3bce7b709891
 - https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
 - https://pytorch.org/tutorials/
 - https://github.com/yunjey/pytorch-tutorial
