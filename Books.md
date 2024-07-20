@@ -2,7 +2,7 @@
 ## Free
 
 - https://github.com/EbookFoundation/free-programming-books
-- https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md
+- https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-subjects.md
 
 ## General
 
