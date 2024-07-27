@@ -61,14 +61,15 @@ List of AI and ML tools and APIs and Resources
 
 # Playgrounds for LLM and AI
 
-- https://lmstudio.ai/
+- https://lmstudio.ai/ - Desktop app
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
-- https://aistudio.google.com/app
-- https://sdk.vercel.ai/
-- https://console.cloud.google.com/vertex-ai
+- https://aistudio.google.com/app - Web app
+- https://sdk.vercel.ai/ - Web app
+- https://console.cloud.google.com/vertex-ai - Web app
 - https://www.jelli.io/app
 - https://github.com/abi/secret-llama
 - https://www.librechat.ai/
+- https://pygpt.net/ - Desktop app
 
 ## Run LLMs Locally
 
