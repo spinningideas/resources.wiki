@@ -38,6 +38,8 @@ List of AI and ML tools and APIs and Resources
 - https://h2o.ai/
 - https://www.datarobot.com/
 - https://ai.meta.com/meta-ai/
+- https://openagi.aiplanet.com/
+- [AgentOps-AI](https://github.com/AgentOps-AI/agentops)
 
 ## Amazon
 
@@ -125,6 +127,12 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 - https://openai.com/index/dall-e-2/
 - [stability.ai](https://platform.stability.ai/docs/api-reference#tag/Generate/paths/~1v2beta~1stable-image~1generate~1core/post)
 - https://stability.ai/stable-artisan
+
+## Image (Pure Image Based)
+
+- https://www.midjourney.com/home
+- https://stability.ai/stable-image
+- https://github.com/facefusion/facefusion
 
 # Coding
 
