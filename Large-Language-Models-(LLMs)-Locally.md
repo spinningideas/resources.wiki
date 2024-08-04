@@ -11,3 +11,4 @@ Below is a list of ways to run ML Models Locally
 - https://github.com/PromtEngineer/localGPT
 - [Streamlit](https://streamlit.io/)
 - [Gradio](https://www.gradio.app/)
+- https://github.com/abi/secret-llama - open-source, fully private chatbot that runs entirely in the browser
