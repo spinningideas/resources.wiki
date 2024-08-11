@@ -123,7 +123,7 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 
 ## Text to Image
 
-= https://www.midjourney.com/showcase
+- https://www.midjourney.com/showcase
 - https://openai.com/index/dall-e-2/
 - [stability.ai](https://platform.stability.ai/docs/api-reference#tag/Generate/paths/~1v2beta~1stable-image~1generate~1core/post)
 - https://stability.ai/stable-artisan
