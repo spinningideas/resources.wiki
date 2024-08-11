@@ -11,17 +11,22 @@ Specifically, AI Assistants use a deep learning type of ML called Natural Langua
 - Digital Assistant - https://www.revechat.com/blog/chatbot-vs-virtual-assistant/
 - RPA (Robotic Process Automation) - https://www.youtube.com/watch?v=61K7JeJixnU
 
-## Solution Providers
+## AI Agent Automation Frameworks
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks
+
+## General Solution Providers
 
 - [cohere.ai](https://cohere.ai/) - Making NLP part of every developer's toolkit
 
-- [adept.ai](https://www.adept.ai/about-us) - ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
+- [adept.ai](https://www.adept.ai) - ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
 
 - [uniphore.com](https://www.uniphore.com/) - Helping deliver the most sophisticated, accurate, personalized, and automated customer experiences on the planet.
 
 ## Additional Resources
 
 - https://www.unite.ai/
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks
 - https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)
 - https://github.com/spinningideas/resources/wiki/AIML-Resources#llm-learning
 
