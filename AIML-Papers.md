@@ -1,4 +1,4 @@
-AIML Papers
+# AIML Papers
 
 - [arXix](https://arxiv.org/)
 - [paperswithcode](https://paperswithcode.com/)
@@ -7,12 +7,12 @@ AIML Papers
 - https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics
 - https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE
 
-AIML Papers - Important
+# AIML Papers - Important
 
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762)
 - [STaR: Self-Taught Reasoner - Bootstrapping Reasoning With Reasoning](https://arxiv.org/pdf/2203.14465)
 - [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://huggingface.co/papers/2403.09629) + https://www.youtube.com/watch?v=3ifszZw6qG4
 
-AIML Reports
+# AIML Reports
 
 - https://aiindex.stanford.edu/report/
