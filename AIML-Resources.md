@@ -201,13 +201,11 @@ Deploying/training sparse models
 - https://github.com/kpsmail/talk-with-gemini
 - https://github.com/AquibPy/Genify
 
-# Research
+# Research and Papers
 
 Browse the latest research
 
-- [arXix](https://arxiv.org/)
-- [paperswithcode](https://paperswithcode.com/)
-- [connectedpapers](https://www.connectedpapers.com/)
+- https://github.com/spinningideas/resources/wiki/AIML-Papers
 
 # Experiment Tracking
 
