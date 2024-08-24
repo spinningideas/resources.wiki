@@ -11,7 +11,7 @@ List of AI and ML tools and APIs and Resources
 
 # AI and LLM Reports and Papers
 
-https://github.com/spinningideas/resources/wiki/AIML-%E2%80%90-Papers
+- https://github.com/spinningideas/resources/wiki/AIML-Papers
 
 # LLM Comparision and Leaderboard
 
@@ -86,7 +86,7 @@ https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Loc
 
 # No-code Tools
 
-[https://cookup.ai/](https://cookup.ai/) 
+- [https://cookup.ai/](https://cookup.ai/) 
 
 # LLM Modalities
 
