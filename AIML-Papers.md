@@ -5,7 +5,7 @@
 - [connectedpapers](https://www.connectedpapers.com/)
 - https://github.com/JUSTSUJAY/ML-Research-Papers
 - https://github.com/shure-dev/Awesome-LLM-Papers-Comprehensive-Topics
-- https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE
+- [Ilya Sutskever's Top 30](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE) - Ilya Sutskever gave John Carmack this reading list of approx 30 research papers and said, ‘If you really learn all of these, you’ll know 90% of what matters today.’
 
 # AIML Papers - Important
 
