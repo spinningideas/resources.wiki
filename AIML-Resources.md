@@ -11,10 +11,7 @@ List of AI and ML tools and APIs and Resources
 
 # AI and LLM Reports and Papers
 
-- https://aiindex.stanford.edu/report/
-- [arXix](https://arxiv.org/)
-- [paperswithcode](https://paperswithcode.com/)
-- [connectedpapers](https://www.connectedpapers.com/)
+https://github.com/spinningideas/resources/wiki/AIML-%E2%80%90-Papers
 
 # LLM Comparision and Leaderboard
 
