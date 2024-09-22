@@ -2,7 +2,7 @@ Below is a list of ways to run ML Models Locally
 
 ## Best
 
-- https://github.com/huggingface/chat-ui - Amazing clean UI with very good web search, my go to currently. (they added the ability to do it all locally very recently!)
+- https://github.com/huggingface/chat-ui - Amazing clean UI with very good web search
 - https://ollama.com/ - Run [Llama 2](https://ollama.com/library/llama2), [Code Llama](https://ollama.com/library/codellama), and other models
 - https://github.com/ollama-webui/ollama-webui - ChatGPT like UI with easy way to download models
 - [openwebui](https://docs.openwebui.com/)
