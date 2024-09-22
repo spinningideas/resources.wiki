@@ -2,16 +2,17 @@ Below is a list of ways to run ML Models Locally
 
 ## Best
 
-- https://github.com/huggingface/chat-ui - Amazing clean UI with very good web search
+
 - https://ollama.com/ - Run [Llama 2](https://ollama.com/library/llama2), [Code Llama](https://ollama.com/library/codellama), and other models
-- https://github.com/ollama-webui/ollama-webui - ChatGPT like UI with easy way to download models
 - [openwebui](https://docs.openwebui.com/)
+- https://github.com/ollama-webui/ollama-webui - ChatGPT like UI with easy way to download models
 - https://lmstudio.ai/ - https://www.youtube.com/watch?v=yBI1nPep72Q
 - https://github.com/oobabooga/text-generation-webui - Supports any model format and has many extensions
-- https://www.[librechat.ai](https://www.librechat.ai/)/
+- [librechat](https://www.librechat.ai/)
 
 ## Better
 
+- https://github.com/huggingface/chat-ui - Amazing clean UI with very good web search
 - https://useanything.com/
 - https://gpt4all.io/ - Many LLMs may be run locally with GPT4All
 - https://mindmac.app - non-subscription app that uses multiple AI tools (not just OpenAI).
@@ -23,7 +24,6 @@ Below is a list of ways to run ML Models Locally
 - https://github.com/abi/secret-llama - open-source, fully private chatbot that runs entirely in the browser
 
 ## Good
-
 
 - https://github.com/ParisNeo/lollms-webui/ - Has PDF, stable diffusion and web search integration
 - https://github.com/h2oai/h2ogpt - Has PDF, Web search, best for files ingestion (supports many file formats)
