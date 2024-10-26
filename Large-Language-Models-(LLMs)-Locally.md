@@ -2,7 +2,7 @@ Below is a list of ways to run ML Models Locally
 
 ## Best
 
-
+- https://github.com/spinningideas/resources/wiki/ollama-openwebui
 - https://ollama.com/ - Run [Llama 2](https://ollama.com/library/llama2), [Code Llama](https://ollama.com/library/codellama), and other models
 - [openwebui](https://docs.openwebui.com/)
 - https://github.com/ollama-webui/ollama-webui - ChatGPT like UI with easy way to download models
