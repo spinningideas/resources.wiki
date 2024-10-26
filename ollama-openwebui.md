@@ -1,6 +1,7 @@
-https://www.youtube.com/watch?v=8J6OJzseYuo
 
 You can use a local llm chat setup without any limits using Ollama and Open WebUI and OpenAI API or any model running locally.
+
+How to Video: https://www.youtube.com/watch?v=8J6OJzseYuo
 
 Here is the step by step process:
 
@@ -10,10 +11,10 @@ https://ollama.com/
 
 ### Enable nvidia  GPU
 
-https://hub.docker.com/r/ollama/ollama
-https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl
-https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#prerequisites
-https://medium.com/@u.mele.coding/a-beginners-guide-to-nvidia-container-toolkit-on-docker-92b645f92006
+* https://hub.docker.com/r/ollama/ollama
+* https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl
+* https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#prerequisites
+* https://medium.com/@u.mele.coding/a-beginners-guide-to-nvidia-container-toolkit-on-docker-92b645f92006
 
 ## Step 2: Copy and Paste Llama 3 install command using Terminal
 
