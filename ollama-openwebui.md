@@ -7,7 +7,7 @@ Here is the step by step process:
 
 ## Step 1: Install Ollama 
 
-https://ollama.com/
+- https://ollama.com/
 
 ### Enable nvidia  GPU
 
@@ -24,13 +24,15 @@ https://github.com/ollama/ollama?tab=readme-ov-file#quickstart
 
 ## Step 3: Add other LLM models (optional) 
 
-https://ollama.com/library
+- https://ollama.com/library
 
 ## Step 4: Install Docker 
 
-https://www.docker.com/
+- https://www.docker.com/
 
 ## Step 5: Install OpenWebUI via running docker container
+
+- https://docs.openwebui.com/#installation-with-default-configuration
 
 `
 docker run -d -p 6000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main
