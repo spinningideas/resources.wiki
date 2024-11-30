@@ -5,3 +5,6 @@
 
 https://github.com/spinningideas/resources/wiki/UI-Frameworks
 
+## Icons
+
+- https://simpleicons.org/
