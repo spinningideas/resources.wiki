@@ -10,7 +10,8 @@
 
 ## Tailwind Pallettes
 
-- https://www.tints.dev/
+- https://www.tints.dev/ <-- good
+- https://uicolors.app/create <-- good
 - https://tailwindcolor.com/
 - https://javisperez.github.io/tailwindcolorshades/?edward=95A5A6&silver-sand=BDC3C7&pickled-bluewood=34495E&oslo-gray=7F8C8D&corn=F1C40F&tree-poppy=F39C12&burnt-orange=D35400&tall-poppy=C0392B&vivid-violet=8E44AD&amethyst=9B59B6&steel-blue=2980B9&curious-blue=3498DB&puerto-rico=1ABC9C&niagara=16A085&chateau-green=27AE60&shark=262626
 
