@@ -1,4 +1,4 @@
-# AI-powered Coding and Software Development Tools
+## AI Powered Coding and Software Development Tools
 
 - [AnotherWrapper](https://anotherwrapper.com/) - Build your startupin hours with AI enabled workflow and Next.js templates
 - [Aider](https://aider.chat/) - AI pair programming in your terminal
