@@ -1,33 +1,30 @@
-# Platform Engineering
+## Platform Engineering
 - Ease of Delivery
 - Engineer Engagement
 - Deploys per Service
 - Change Failure Rate
+- Perceived Productivity
+- Weekly Time Loss
+- Engineer Engagement
+- Cycle Time
+- Team Satisfaction
 
-# Developer Experience
-- DSAT (Developer Satisfaction)
+## Developer Experience
 - Time from Commit to Deploy
 - Pull Request Cycle Time
 - Self-Serve Documentation
 - Self-Serve Dependency Maintenance
 
-# Engineering Operations
-- Developer CSAT
+## Engineering Operations
 - Perceived Rate of Delivery
 - Ease of Delivery
-
-# Developer Platform
 - Developer Satisfaction
 - Adoption Rate
 - Stability of Services/Apps
-
-# Enablement
 - Experiment Velocity
 - Availability
 - Performance
 - Developer Sentiment
-
-# Engineering Solutions
 - Engagement
 - Weekly Time Loss
 - Deep Work
@@ -36,18 +33,18 @@
 - Stability
 - % Adoption of Standards
 
-# Engineering Productivity
+## Engineering Productivity
 - Speed
 - Ease
 - Quality
 
-# Developer Experience
+## Developer Experience
 - Ease of Delivery
 - Perceived Productivity
 - Engineer Engagement
 - Ease of Delivery
 - CI Pipeline Failure Rate
-- CI Pipeline P50 Build Time
+- CI Pipeline Build Time
 - Number of Deployments
 - Change Failure Rate
 - Developer Build Time
@@ -57,7 +54,6 @@
 - Deployment Success Rate
 - End User Satisfaction
 - Self-Reported Productivity
-- % Adoption to Golden Standards
 - Deployment Frequency
 - Weekly Deployments per Weekly Active Developer
 - Avg. Number of Days With Sufficient Focus Time
@@ -70,7 +66,7 @@
 - Avg. Weekly Focus Time per Engineer
 - Developer survey with a focus on perceptions of friction
 
-# Tech Enablement
+## Tech Enablement
 - Developer Satisfaction Score
 - Time to 1st and 10th PR
 - Lead Time
@@ -80,11 +76,4 @@
 - Change Failure Rate
 - Time to Restore Services
 
-# Platform Engineering
-- Ease of Delivery
-- Perceived Productivity
-- Weekly Time Loss
-- Engineer Engagement
-- Cycle Time
-- Team Satisfaction
 
