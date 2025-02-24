@@ -32,12 +32,13 @@
 - [React MapLibre Deprecated](https://visgl.github.io/react-maplibre/)
 - [Great YouTube React Maps Video](https://www.youtube.com/watch?v=UAQogFwyna0&t=1334s)
 - https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
+- https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
 
 ### React Maps Examples
 
 - https://github.com/visgl/react-map-gl/tree/master/examples
 - https://github.com/w3cj/openfreemap-examples/
-- https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
+- https://apidocs.geoapify.com/samples/maps/react/
 
 ### MapLibre
 
