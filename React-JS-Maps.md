@@ -29,9 +29,9 @@
 
 - [React MapLibre+Mapbox](https://github.com/visgl/react-map-gl)
 - [React Leaflet](https://react-leaflet.js.org/)
-
 - [React MapLibre Deprecated](https://visgl.github.io/react-maplibre/)
 - [Great YouTube React Maps Video](https://www.youtube.com/watch?v=UAQogFwyna0&t=1334s)
+- https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
 
 ### React Maps Examples
 
