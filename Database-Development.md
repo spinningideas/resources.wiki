@@ -7,7 +7,9 @@
 
 ## Development
 
-- https://github.com/chucknorris/roundhouse
+Below is a short list of solutions to source control and develop databases
+
+- https://github.com/erikbra/grate
 - [Fluent Migrations - .net](https://fluentmigrator.github.io/)
 - https://flywaydb.org/
 - [Visual Studio DB Projects (SSDT)](https://visualstudio.microsoft.com/vs/features/ssdt/)
@@ -16,6 +18,14 @@
 - [ApexSQL source control](https://www.apexsql.com/solutions/sql-server-source-control.aspx)
 - [DBmaestro](https://www.dbmaestro.com/)
 - [dbForge Source Control](https://www.devart.com/dbforge/sql/source-control/)
+
+## Deployment
+
+Below is a short list of solutions to source control and deploy databases
+
+- [Bytebase](https://www.bytebase.com/)
+- [Liquibase](https://www.liquibase.com/)
+- [Atlas](https://atlasgo.io)
 
 ## Tool Comparisons
 
