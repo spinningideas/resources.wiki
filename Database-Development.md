@@ -21,7 +21,7 @@ Below is a short list of solutions to source control and develop databases
 
 ## Deployment
 
-Below is a short list of solutions to source control and deploy databases
+Below is a short list of solutions to deploy databases
 
 - [Bytebase](https://www.bytebase.com/)
 - [Liquibase](https://www.liquibase.com/)
