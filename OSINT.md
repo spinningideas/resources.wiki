@@ -76,6 +76,8 @@ Example: site:example.com filetype:pdf "confidential"
 
 Tools: theHarvester, Shodan, Maltego
 
+- (theHarvester](https://github.com/laramies/theHarvester)
+
 ### Tool Install
 ```
 Windows: pip install theHarvester (or from GitHub)
