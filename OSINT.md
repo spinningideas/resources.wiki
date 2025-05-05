@@ -76,7 +76,7 @@ Example: site:example.com filetype:pdf "confidential"
 
 Tools: theHarvester, Shodan, Maltego
 
-- (theHarvester](https://github.com/laramies/theHarvester)
+- [theHarvester](https://github.com/laramies/theHarvester)
 
 ### Tool Install
 ```
