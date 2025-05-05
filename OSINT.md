@@ -31,7 +31,8 @@ Select a target domain and perform a simple Google search that uses advanced ope
 
 ## Social Media OSI
 
-- Profiling targets on LinkedIn, Twitter, Facebook, etc. • Tools like sherlock (CLI, Python) can check multiple platforms for the same username across Windows/macOS/Linux.
+- Profiling targets on LinkedIn, Twitter, Facebook, etc.
+- Tools: sherlock (CLI, Python) can check multiple platforms for the same username across Windows/macOS/Linux.
 
 ## Image & Video Analysis
 
@@ -52,6 +53,7 @@ Select a target domain and perform a simple Google search that uses advanced ope
 ### OSINT Framework Techniques
 
 #### Search Engine Operators & Google Dorking
+
 - site:, filetype:, intitle:, inurl:, etc.
 
 Example: site:example.com filetype:pdf "confidential"
@@ -84,13 +86,14 @@ Linux: sudo apt install theharvester (if available) or pip3 install theHarvester
 ### Tool Use 
 
 - Verify with theHarvester --help
-Demo: Use theHarvester to gather domain info
-- Choose a target domain (with permission!). In this demo, we do example.org.
-Run: theHarvester -d example.org -l 100 -b bing
+- Use theHarvester to gather domain info
+- Choose a target domain (with permission!). (eg example.org - Run: theHarvester -d example.org -l 100 -b bing)
 - Look for any discovered emails, subdomains, possibly IP addresses.
-Use -b to different data sources (google, yahoo, etc.).
-If you have Shodan or Hunter.io API keys, you can integrate them.
-Use option -f to save results (-f example_report.html)
+
+Notes:
+* Use -b to different data sources (google, yahoo, etc.).
+* If you have Shodan or Hunter.io API keys, you can integrate them.
+* Use option -f to save results (-f example_report.html)
 
 
 
