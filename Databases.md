@@ -50,6 +50,10 @@
 
 - [MongoDB Atlas](https://www.mongodb.com/atlas/database) — one of the most popular NoSQL databases. The free tier offers 512 MB of free storage.
 
+## SQL Lite
+
+https://sqlite.org/
+
 ## Others
 
 - https://clickhouse.com/
