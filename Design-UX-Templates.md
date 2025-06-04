@@ -11,7 +11,7 @@ Below are various sites for design inspiration and build out
 - https://www.lapa.ninja/
 - https://minimal.gallery/
 - https://godly.website/
-- [https://www.landingfolio.com/
+- https://www.landingfolio.com/
 - https://www.killerportfolio.com
 - https://www.unsection.com
 - https://onepagelove.com/
