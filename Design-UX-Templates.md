@@ -1,8 +1,14 @@
 Below are various sites for design inspiration and build out
 
+## General Tools
+
+- https://www.notsobrightideas.com/
+- https://listarific.com/collections?&category=artificial-intelligence&collection=ai-tools
+
 ## UX Inspiration Sites
 
 - https://mobbin.com/
+- https://boilerplatelist.com/
 - https://land-book.com/
 - https://www.framer.com/gallery/
 - https://fontsinuse.com/
@@ -16,6 +22,7 @@ Below are various sites for design inspiration and build out
 - https://www.unsection.com
 - https://onepagelove.com/
 - https://commercecream.com/
+- https://magicui.design/
 
 ## UX Build Out Sites
 
@@ -24,3 +31,13 @@ Below are various sites for design inspiration and build out
 - https://bolt.dev/
 - https://www.magicpatterns.com/
 - https://leap.new/
+- https://www.polymet.ai/
+
+## Product Management (PRD)
+
+- https://www.promptengine.cc/free-tools/bolt-prompt-generator
+- https://www.ideabrowser.com/
+- https://www.chatprd.ai/
+- https://github.com/eyaltoledano/claude-task-master
+- https://www.botstradamus.app/
+- https://www.vibeguide.dev/
