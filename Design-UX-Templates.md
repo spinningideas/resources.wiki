@@ -12,6 +12,7 @@ Below are various sites for design inspiration and build out
 - https://dynamous.ai/
 - https://github.com/eyaltoledano/claude-task-master - see https://www.youtube.com/watch?v=IF1VuThI_50
 - https://www.aibuilderclub.com/
+- https://www.buildwithai.io/braindumper
 
 ## UX Inspiration Sites
 
