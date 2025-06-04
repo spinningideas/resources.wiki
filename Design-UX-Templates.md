@@ -4,10 +4,19 @@ Below are various sites for design inspiration and build out
 
 - https://www.notsobrightideas.com/
 - https://listarific.com/collections?&category=artificial-intelligence&collection=ai-tools
+- https://www.ninjatools.ai/playground
+
+## Agent Assisted Development
+
+- https://vibebuilders.ai/
+- https://dynamous.ai/
+- https://github.com/eyaltoledano/claude-task-master - see https://www.youtube.com/watch?v=IF1VuThI_50
+- https://www.aibuilderclub.com/
 
 ## UX Inspiration Sites
 
 - https://mobbin.com/
+- https://webflow.com/certified-partners/browse
 - https://boilerplatelist.com/
 - https://land-book.com/
 - https://www.framer.com/gallery/
@@ -15,6 +24,7 @@ Below are various sites for design inspiration and build out
 - https://savee.it/
 - https://www.siteofsites.co
 - https://www.lapa.ninja/
+- https://ovo-feathers.webflow.io/
 - https://minimal.gallery/
 - https://godly.website/
 - https://www.landingfolio.com/
@@ -23,6 +33,7 @@ Below are various sites for design inspiration and build out
 - https://onepagelove.com/
 - https://commercecream.com/
 - https://magicui.design/
+- https://tweakcn.com/
 
 ## UX Build Out Sites
 
@@ -32,9 +43,13 @@ Below are various sites for design inspiration and build out
 - https://www.magicpatterns.com/
 - https://leap.new/
 - https://www.polymet.ai/
+- https://bubble.io/
+- https://boltstarter.com/
+- https://replit.com/
 
 ## Product Management (PRD)
 
+- https://github.com/bmadcode/BMAD-METHOD
 - https://www.promptengine.cc/free-tools/bolt-prompt-generator
 - https://www.ideabrowser.com/
 - https://www.chatprd.ai/
