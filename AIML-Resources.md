@@ -157,9 +157,8 @@ Vector databases, like Pinecone, Weaviate, pgvector, Chroma, Qdrant
 
 Developing and optimize prompts to efficiently use language models (LMs) 
 
+- https://www.kaggle.com/whitepaper-prompt-engineering
 - https://github.com/spinningideas/resources/wiki/Prompt-Engineering
-- Humanloop 
-- Everyprompt
 - https://github.com/dair-ai/Prompt-Engineering-Guide
 - https://platform.openai.com/docs/examples
 
