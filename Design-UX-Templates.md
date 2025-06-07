@@ -8,6 +8,9 @@ Below are various sites for design inspiration and build out
 - https://www.lindy.ai/
 - https://lutra.ai/
 - https://stitch.withgoogle.com/
+- https://www.itsdart.com/
+- https://stagewise.io/
+- https://www.polymet.ai/
 
 ## General Tools
 
