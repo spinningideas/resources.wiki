@@ -1,5 +1,14 @@
 Below are various sites for design inspiration and build out
 
+# Sites With Inspiring UX
+
+- https://appwrite.io/
+- https://mobbin.com/pricing
+- https://linear.app/
+- https://www.lindy.ai/
+- https://lutra.ai/
+- https://stitch.withgoogle.com/
+
 ## General Tools
 
 - https://www.notsobrightideas.com/
