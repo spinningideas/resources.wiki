@@ -21,6 +21,13 @@
 - https://gradienty.codes/
 - https://www.creative-tim.com/twcomponents/gradient-generator/
 
+## Tailwind Animations
+
+- https://reactbits.dev
+- https://reactbits.dev/backgrounds/particles
+- https://monopo.london/
+- https://bg.ibelick.com/
+
 ## Tailwind Figma
 
 - [Tailwind Figma Design Kit](https://www.figma.com/community/file/768809027799962739)
