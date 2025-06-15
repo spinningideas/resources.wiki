@@ -1,0 +1,19 @@
+Below are links and resources for the practice of AI Assisted Product Development
+
+## General AI Assisted Product Development Info
+
+- https://www.task-master.dev/
+- https://github.com/eyaltoledano/claude-task-master
+- https://www.buildwithai.io/braindumper
+- https://www.chatprd.ai/
+- https://github.com/snarktank/ai-dev-tasks
+- https://www.kaggle.com/whitepaper-prompt-engineering
+- https://leaked-system-prompts.com/
+- https://github.com/glebkudr/shotgun_code
+- https://shipixen.com/tutorials/reduce-ai-coding-errors-with-taskmaster-ai + https://www.youtube.com/watch?v=dH4mc9VQ96g
+
+## PRD Generators
+
+- https://www.chatprd.ai/
+- https://www.task-master.dev/
+- - https://github.com/snarktank/ai-dev-tasks
