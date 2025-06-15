@@ -16,4 +16,4 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 
 - https://www.chatprd.ai/
 - https://www.task-master.dev/
-- - https://github.com/snarktank/ai-dev-tasks
+- https://github.com/snarktank/ai-dev-tasks
