@@ -562,6 +562,7 @@ Polar.sh Docs
 See also:
 
 - https://www.reddit.com/r/SaaS/comments/1kxz7ky/solo_founder_struggling_with_polarsh_subscription/
+- https://www.reddit.com/r/SaaS/comments/1kc2fq5/i_tried_polar_as_payments_system_and_this_is_what/
 
 ---
 Polar.sh Alternatives
