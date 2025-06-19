@@ -1,3 +1,10 @@
+There are a number of payment providers  
+
+- [Polar.sh](https://github.com/spinningideas/resources/wiki/Payments-Recipe-%E2%80%90-Polar.sh)
+- https://useautumn.com/
+
+Below is a rough attempt to compare Polar.sh and Stripe
+
 Polar.sh can be a better option than Stripe for certain use cases, particularly for SaaS businesses and developers focused on selling software or digital products with specific needs. While Stripe is a powerful and versatile platform, Polar.sh offers advantages in terms of ease of use, built-in features for developer-centric products, and Merchant of Record status, which simplifies tax compliance. [1, 2, 3]  
 Here's a more detailed comparison: 
 
