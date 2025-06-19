@@ -1,6 +1,7 @@
 # Integrating Polar.sh Payments with React
 
 ## Table of Contents
+
 - [Initial Setup](#initial-setup)
 - [Backend Implementation](#backend-implementation)
 - [Frontend Implementation](#frontend-implementation)
