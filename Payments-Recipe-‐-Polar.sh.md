@@ -50,10 +50,57 @@ POLAR_WEBHOOK_SECRET=your_webhook_secret
 ```
 
 ### 2. Create Database Schema
-Create tables to store:
-- User subscription information
-- Webhook events for auditing
-- Add premium status field to user profiles
+
+#### Required Database Tables
+
+```sql
+-- Store user subscription information
+CREATE TABLE subscriptions (
+  id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+  user_id UUID NOT NULL REFERENCES users(id),
+  polar_id TEXT NOT NULL,
+  polar_price_id TEXT,
+  currency TEXT,
+  interval TEXT,
+  status TEXT NOT NULL,
+  current_period_start TIMESTAMP WITH TIME ZONE,
+  current_period_end TIMESTAMP WITH TIME ZONE,
+  cancel_at_period_end BOOLEAN DEFAULT FALSE,
+  amount INTEGER,
+  started_at TIMESTAMP WITH TIME ZONE,
+  ended_at TIMESTAMP WITH TIME ZONE,
+  canceled_at TIMESTAMP WITH TIME ZONE,
+  customer_id TEXT,
+  metadata JSONB DEFAULT '{}'::JSONB,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT now(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT now()
+);
+
+-- For webhook event auditing
+CREATE TABLE webhook_events (
+  id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+  type TEXT NOT NULL,
+  polar_event_id TEXT,
+  created_at TIMESTAMP WITH TIME ZONE NOT NULL,
+  modified_at TIMESTAMP WITH TIME ZONE NOT NULL,
+  data JSONB NOT NULL,
+  processed_at TIMESTAMP WITH TIME ZONE DEFAULT now()
+);
+
+
+#### Table Descriptions
+
+1. **subscriptions** - Stores all subscription data from Polar
+   - `polar_id`: The unique ID from Polar for this subscription
+   - `user_id`: Reference to your user
+   - `status`: Current status (active, canceled, etc.)
+   - `current_period_start/end`: Current billing period
+   - `cancel_at_period_end`: Whether subscription will cancel at period end
+
+2. **webhook_events** - Audit log for all webhook events
+   - Helps with debugging and tracking webhook history
+   - Prevents duplicate processing of events
+   - Useful for reconciliation and troubleshooting
 
 ### 3. Create Checkout Session Endpoint
 Create an API endpoint for generating checkout links:
@@ -505,7 +552,6 @@ const isValid = wh.verify(rawBody, headers);
 - [Checkout Links API](https://docs.polar.sh/api-reference/checkout-links/create)
 - [Orders API](https://docs.polar.sh/api-reference/orders/list)
 - [Webhooks Documentation](https://docs.polar.sh/api-reference/webhooks)
-
 
 ---
 Polar.sh Docs
