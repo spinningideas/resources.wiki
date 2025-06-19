@@ -51,6 +51,11 @@ POLAR_WEBHOOK_SECRET=your_webhook_secret
 
 ### 2. Create Database Schema
 
+See related implementations:
+
+- https://github.com/polarsource/polar-supabase-starter/blob/main/supabase/migrations/20230530034630_init.sql
+- https://github.com/michaelshimeles/react-starter-kit/blob/main/convex/schema.ts
+
 #### Required Database Tables
 
 ```sql
