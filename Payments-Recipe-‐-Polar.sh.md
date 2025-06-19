@@ -86,7 +86,7 @@ CREATE TABLE webhook_events (
   data JSONB NOT NULL,
   processed_at TIMESTAMP WITH TIME ZONE DEFAULT now()
 );
-
+```
 
 #### Table Descriptions
 
