@@ -3,7 +3,6 @@ There are a number of payment providers
 - [Polar.sh Integration](https://github.com/spinningideas/resources/wiki/Payments-Recipe-%E2%80%90-Polar.sh)
 - [Stripe Integration](https://github.com/spinningideas/resources/wiki/Payments-Recipe-%E2%80%90-Stripe)
 - https://www.lemonsqueezy.com/
-- https://useautumn.com/
 
 Below is a rough attempt to compare Polar.sh and Stripe
 
