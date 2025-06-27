@@ -54,7 +54,7 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Codevolution](https://www.youtube.com/channel/UC80PWRj_ZU8Zu0HSMNVwKWw) | React, Vue, Angular tutorials |
 | [Tyler Potts](https://www.youtube.com/channel/UCBBGM84ZOs7z5jpTQAaZ_Hg) | Web development tutorials (HTML, CSS, JS) |
 | [All things JavaScript, LLC](https://www.youtube.com/channel/UCRQhZGXC0WK85YRXl7nGX0w) | JavaScript tutorials and projects |
-
+| [ProgrammingWithHarry](https://www.youtube.com/channel/UC7btqG2Ww0_2LwuQxpvo2HQ) | Hindi tutorials on web development, Python, and more |
 ---
 
 ## Python Specific
@@ -220,17 +220,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Jabrils](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg) | AI and creative coding |
 | [Programmers are also human](https://www.youtube.com/@programmersarealsohuman5909) | Skits about software engineering |
 
----
-
-## Non-English Resources
-
-A collection of high-quality channels in languages other than English.
-
-### Hindi
-
-| Channel | Focus |
-|---------|-------|
-| [ProgrammingWithHarry](https://www.youtube.com/channel/UC7btqG2Ww0_2LwuQxpvo2HQ) | Hindi tutorials on web development, Python, and more |
 
 ---
 
