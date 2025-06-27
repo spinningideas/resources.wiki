@@ -7,9 +7,8 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 
 ## Meta-Lists & Discovery
 
-- [DevYouTubeList – 1,000+ tech channels](https://github.com/ErikCH/DevYouTubeList) 
-- [freeCodeCamp “Best Channels”](https://www.freecodecamp.org/news/want-amazing-free-coding-tutorials-subscribe-to-these-youtube-channels-b91f154db543/)
 - [YouTube Channels – DS / AI / ML / CS](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS)
+- [DevYouTubeList – 1,000+ tech channels](https://github.com/ErikCH/DevYouTubeList) 
 
 ---
 
