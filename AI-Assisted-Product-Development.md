@@ -1,5 +1,9 @@
 Below are links and resources for the practice of AI Assisted Product Development
 
+## YouTube Intros
+
+- https://www.youtube.com/watch?v=fD4ktSkNCw4
+
 ## General AI Assisted Product Development Info
 
 - https://www.task-master.dev/
