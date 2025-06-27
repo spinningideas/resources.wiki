@@ -3,6 +3,7 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 ## YouTube Intros
 
 - https://www.youtube.com/watch?v=fD4ktSkNCw4
+- https://www.youtube.com/watch?v=1L509JK8p1I
 
 ## General AI Assisted Product Development Info
 
