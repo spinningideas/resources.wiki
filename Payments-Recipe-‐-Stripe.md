@@ -1,6 +1,9 @@
 # Integrating Stripe Payments with React and Node.js
 
-See also: https://docs.databutton.com/integrating-saas-services/stripe-integration
+Other General Guides For Reference:
+
+- [Monetizing with Stripe on Databutton](https://docs.databutton.com/integrating-saas-services/stripe-integration)
+- [Monetizing with Stripe on Bolt.new](https://www.youtube.com/watch?v=xbP9-nNmcxQ)
 
 ## Table of Contents
 - [Initial Setup](#initial-setup)
