@@ -2,8 +2,8 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 
 ## YouTube Intros
 
-- https://www.youtube.com/watch?v=fD4ktSkNCw4
-- https://www.youtube.com/watch?v=1L509JK8p1I
+- https://www.youtube.com/watch?v=fD4ktSkNCw4 (snarktank/ai-dev-tasks)
+- https://www.youtube.com/watch?v=1L509JK8p1I (task-master.dev)
 
 ## General AI Assisted Product Development Info
 
@@ -16,9 +16,11 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 - https://leaked-system-prompts.com/
 - https://github.com/glebkudr/shotgun_code
 - https://shipixen.com/tutorials/reduce-ai-coding-errors-with-taskmaster-ai + https://www.youtube.com/watch?v=dH4mc9VQ96g
+- https://www.botstradamus.app/
 
 ## PRD Generators
 
 - https://www.chatprd.ai/
 - https://www.task-master.dev/
-- https://github.com/snarktank/ai-dev-tasks
+- https://github.com/snarktank/ai-dev-tasks + https://github.com/snarktank/ai-dev-tasks?tab=readme-ov-file + https://www.youtube.com/watch?v=fD4ktSkNCw4
+- https://www.vibeguide.dev/ _ https://www.youtube.com/watch?v=4fElaPJnVl8
