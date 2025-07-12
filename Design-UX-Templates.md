@@ -18,15 +18,9 @@ Below are various sites for design inspiration and build out
 - https://listarific.com/collections?&category=artificial-intelligence&collection=ai-tools
 - https://www.ninjatools.ai/playground
 
-## Agent Assisted Development
+## Agent Assisted Development (AI Assisted UX Build Out Tools)
 
-- https://www.orchids.app/
-- https://base44.com/
-- https://vibebuilders.ai/
-- https://dynamous.ai/
-- https://github.com/eyaltoledano/claude-task-master - see https://www.youtube.com/watch?v=IF1VuThI_50
-- https://www.aibuilderclub.com/
-- https://www.buildwithai.io/braindumper
+https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
 
 ## UX Inspiration Sites
 
@@ -49,10 +43,6 @@ Below are various sites for design inspiration and build out
 - https://commercecream.com/
 - https://magicui.design/
 - https://tweakcn.com/
-
-## AI Assisted UX Build Out Sites
-
-- https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
 
 ## Product Management (PRD)
 
