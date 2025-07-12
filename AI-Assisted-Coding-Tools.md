@@ -1,6 +1,7 @@
 ## AI Assisted Development
 
 - https://lovable.dev/
+- https://v0.dev/
 - https://app.tempo.new/
 - https://bolt.dev/
 - https://www.magicpatterns.com/
