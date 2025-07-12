@@ -20,6 +20,8 @@ Below are various sites for design inspiration and build out
 
 ## Agent Assisted Development
 
+- https://www.orchids.app/
+- https://base44.com/
 - https://vibebuilders.ai/
 - https://dynamous.ai/
 - https://github.com/eyaltoledano/claude-task-master - see https://www.youtube.com/watch?v=IF1VuThI_50
@@ -48,17 +50,9 @@ Below are various sites for design inspiration and build out
 - https://magicui.design/
 - https://tweakcn.com/
 
-## UX Build Out Sites
+## AI Assisted UX Build Out Sites
 
-- https://lovable.dev/
-- https://app.tempo.new/
-- https://bolt.dev/
-- https://www.magicpatterns.com/
-- https://leap.new/
-- https://www.polymet.ai/
-- https://bubble.io/
-- https://boltstarter.com/
-- https://replit.com/
+- https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
 
 ## Product Management (PRD)
 
