@@ -43,7 +43,7 @@ Reverse-engineered system prompts from various AI services and applications in p
 - Community-driven discoveries and updates
 - Organized by service and application type
 
-**Git Link:** https://github.com/jujumilk3/leaked-system-prompts
+**Repo:**  https://github.com/jujumilk3/leaked-system-prompts
 
 ---
 
