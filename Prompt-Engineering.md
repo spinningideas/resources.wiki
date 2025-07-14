@@ -1,3 +1,7 @@
+# Prompt Engineering
+
+- https://github.com/spinningideas/resources/wiki/AI-System-Prompts
+
 # OpenAI Guides
 
 - [write-clear-instructions](https://platform.openai.com/docs/guides/prompt-engineering/strategy-write-clear-instructions)
