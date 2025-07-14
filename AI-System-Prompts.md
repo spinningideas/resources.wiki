@@ -1,4 +1,4 @@
-# Prompt Engineering Resources
+# AI System Prompts Collections
 
 ## Leaked System Prompts Collection
 Reverse-engineered system prompts from various AI services and applications in production.
