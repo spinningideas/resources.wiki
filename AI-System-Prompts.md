@@ -110,7 +110,7 @@ Structured task management system for managing AI development agents through a s
 - Clear progress tracking and task completion marking
 - Reduces AI confusion on large development projects
 
-Git Link: https://github.com/snarktank/ai-dev-tasks
+**Repo:** https://github.com/snarktank/ai-dev-tasks
 
 
 
