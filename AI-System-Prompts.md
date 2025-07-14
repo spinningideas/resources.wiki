@@ -1,6 +1,40 @@
 # AI System Prompts Collections
 
-## Leaked System Prompts Collection
+## Prompt Engineering
+
+- https://www.kaggle.com/whitepaper-prompt-engineering
+
+---
+
+### Prompt Engineering Guide
+
+Comprehensive learning resource with research-backed techniques for prompt engineering, covering basic to advanced strategies.
+
+**Key Features:**
+- Academic approach with 14,000+ GitHub stars
+- Theory and practical application focus
+- Papers, lectures, and notebooks included
+- Regular updates with latest developments
+
+**Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide
+
+---
+
+### Mastering GitHub Copilot for Paired Programming
+Microsoft's official 12-lesson curriculum for effective AI pair programming with GitHub Copilot.
+
+**Key Features:**
+- Structured course from Copilot creators
+- Hands-on Python projects and scenarios
+- Coding-specific prompt engineering techniques
+- GitHub Codespaces integration for practice
+
+**Repo:** https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming
+
+---
+
+## System Prompts Collection
+
 Reverse-engineered system prompts from various AI services and applications in production.
 
 **Key Features:**
@@ -26,19 +60,6 @@ Reverse-engineered system prompts from various AI services and applications in p
 
 ---
 
-## Prompt Engineering Guide (DAIR.AI)
-Comprehensive learning resource with research-backed techniques for prompt engineering, covering basic to advanced strategies.
-
-**Key Features:**
-- Academic approach with 14,000+ GitHub stars
-- Theory and practical application focus
-- Papers, lectures, and notebooks included
-- Regular updates with latest developments
-
-**Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide
-
----
-
 ## System Prompts and Models Collection
 Curated collection of 6,500+ system prompts from mainstream AI tools including v0, Cursor, Devin, and Windsurf.
 
@@ -49,19 +70,6 @@ Curated collection of 6,500+ system prompts from mainstream AI tools including v
 - Regular updates with new discoveries
 
 **Repo:** https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
-
----
-
-## Mastering GitHub Copilot for Paired Programming
-Microsoft's official 12-lesson curriculum for effective AI pair programming with GitHub Copilot.
-
-**Key Features:**
-- Structured course from Copilot creators
-- Hands-on Python projects and scenarios
-- Coding-specific prompt engineering techniques
-- GitHub Codespaces integration for practice
-
-**Repo:** https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming
 
 ---
 
@@ -86,4 +94,25 @@ Comprehensive 9-chapter course with hands-on exercises for mastering Claude prom
 - Progressive skill building structure
 
 **Repo:** https://github.com/anthropics/prompt-eng-interactive-tutorial
+
+---
+
+## AI Dev Tasks
+
+Structured task management system for managing AI development agents through a systematic workflow from idea to implementation. This repository provides a methodical approach to AI-assisted development by breaking down the process into manageable steps: creating Product Requirement Documents (PRDs), generating detailed task lists, and processing tasks one at a time with human oversight. It's particularly valuable for developers who want more control and reliability when using AI for significant coding projects.
+
+**Key Features:**
+
+- Structured development process with PRD creation
+- Step-by-step verification and approval workflow
+- Breaks complex features into digestible AI tasks
+- Three core prompt files for systematic development
+- Clear progress tracking and task completion marking
+- Reduces AI confusion on large development projects
+
+Git Link: https://github.com/snarktank/ai-dev-tasks
+
+
+
+
 
