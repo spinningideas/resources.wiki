@@ -14,23 +14,12 @@
 
 This document outlines several Model Context Protocol (MCP) servers that enhance AI-assisted development by providing real-time, accurate, and persistent context.
 
----
+### Bright Data MCP Server
 
-### Context7 MCP
+Provides real-time, unblocked access to public web data, allowing AI assistants to perform web scraping, data extraction, and browser automation tasks.
 
-Provides the AI with the latest, version-specific library documentation to prevent errors from outdated APIs and syntax.
-
-- **Core Functionality:** Fetches current documentation, prevents use of deprecated APIs, and is ideal for projects with rapidly evolving frameworks.
-- **Repo:** [https://github.com/upstash/context7](https://github.com/upstash/context7)
-
----
-
-### Memory Bank MCP Server
-
-Creates persistent, centralized memory for the AI across all coding sessions, remembering project context, coding patterns, and architectural decisions.
-
-- **Core Functionality:** Retains project-specific context, prevents repetitive work, and is ideal for long-term projects and team collaboration.
-- **Repo:** [https://github.com/alioshr/memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp)
+- **Core Functionality:** Enables LLMs to search the web, navigate websites, and retrieve data without being detected or restricted by location.
+- **Repo:** [https://github.com/brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp)
 
 ---
 
@@ -95,6 +84,27 @@ Allows the AI to retrieve and process web content, converting online documentati
 - **Core Functionality:** Fetches and converts web content to markdown, provides real-time access to external resources, and is ideal for integrating with third-party APIs.
 - **Repo:** [https://github.com/davej/mcp-server-fetch](https://github.com/davej/mcp-server-fetch)
 
+---
+
+## Agent Memory MCP Servers
+
+### Context7 MCP
+
+Provides the AI with the latest, version-specific library documentation to prevent errors from outdated APIs and syntax.
+
+- **Core Functionality:** Fetches current documentation, prevents use of deprecated APIs, and is ideal for projects with rapidly evolving frameworks.
+- **Repo:** [https://github.com/upstash/context7](https://github.com/upstash/context7)
+
+---
+
+### Memory Bank MCP Server
+
+Creates persistent, centralized memory for the AI across all coding sessions, remembering project context, coding patterns, and architectural decisions.
+
+- **Core Functionality:** Retains project-specific context, prevents repetitive work, and is ideal for long-term projects and team collaboration.
+- **Repo:** [https://github.com/alioshr/memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp)
+
+---
 
 ## MCP Servers for UI/UX Designers
 
