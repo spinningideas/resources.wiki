@@ -24,6 +24,7 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 
 ## PRD Generators
 
+- https://github.com/bmadcode/BMAD-METHOD + https://www.youtube.com/watch?v=l9iqJIRZzkA + https://github.com/bmadcode/BMAD-METHOD/tree/main/docs
 - https://www.chatprd.ai/
 - https://www.task-master.dev/
 - https://github.com/snarktank/ai-dev-tasks + https://github.com/snarktank/ai-dev-tasks?tab=readme-ov-file + https://www.youtube.com/watch?v=fD4ktSkNCw4
