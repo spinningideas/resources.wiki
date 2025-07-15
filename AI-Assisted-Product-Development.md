@@ -28,4 +28,4 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 - https://www.chatprd.ai/
 - https://www.task-master.dev/
 - https://github.com/snarktank/ai-dev-tasks + https://github.com/snarktank/ai-dev-tasks?tab=readme-ov-file + https://www.youtube.com/watch?v=fD4ktSkNCw4
-- https://www.vibeguide.dev/ _ https://www.youtube.com/watch?v=4fElaPJnVl8
+- https://www.vibeguide.dev/ + https://www.youtube.com/watch?v=4fElaPJnVl8
