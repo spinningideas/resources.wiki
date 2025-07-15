@@ -167,6 +167,51 @@ Allows the AI to retrieve and process web content, converting online documentati
 
 ---
 
+## ElevenLabs MCP
+
+Enables AI agents to generate speech, clone voices, and transcribe audio using ElevenLabs' realistic voice technology.
+
+- **Core Functionality:** Provides tools for text-to-speech, voice cloning, and audio transcription to give your AI agent a voice.
+- **Repo:** [https://github.com/elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp)
+
+---
+
+## Firecrawl MCP
+
+Allows AI agents to crawl entire websites, extract structured data, and perform deep research from a single prompt.
+
+- **Core Functionality:** Turns websites into clean, structured data for market research, SEO audits, and competitive analysis.
+- **Repo:** [https://github.com/mendableai/firecrawl](https://github.com/mendableai/firecrawl)
+
+---
+
+## Supabase MCP
+
+Provides direct, real-time database access for AI agents to create tables, read user data, and write to a Supabase backend.
+
+- **Core Functionality:** Allows agents to interact with a Supabase database without complex authentication or backend setup.
+- **Repo:** [https://github.com/supabase-community/supabase-mcp](https://github.com/supabase-community/supabase-mcp)
+
+---
+
+## Browserbase MCP
+
+Empowers AI agents to control headless browsers to automate web tasks, simulate user actions, and navigate complex websites.
+
+- **Core Functionality:** Turns an AI agent into a personal web assistant capable of booking appointments, filling forms, and more.
+- **Repo:** [https://github.com/browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)
+
+---
+
+## FastAPI MCP
+
+Automatically converts a FastAPI application into a set of plug-and-play MCP tools with zero configuration.
+
+- **Core Functionality:** Exposes your existing FastAPI endpoints as tools for AI agents, preserving schemas and documentation.
+- **Repo:** [https://github.com/tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp)
+
+---
+
 ## Agent Memory MCP Servers
 
 ### Context7 MCP
