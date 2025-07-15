@@ -1,14 +1,95 @@
 
 # General MCP Information
 
+- https://www.anthropic.com/news/model-context-protocol
 - https://mcpilled.com/
 
 # General MCP Directories/Collections
 
-- https://mcpverse.dev/
-- https://windsurf.run/
+## Primary Directories and Registries
 
-# MCP Servers
+- **Official MCP Project Repo**
+  - The official GitHub repository for MCP, containing core documentation and reference implementations.
+  - **Link:** [https://github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
+
+- **Smithery.ai**
+  - A large marketplace with thousands of MCP capabilities, usage metrics, and installation guides.
+  - **Link:** [https://smithery.ai](https://smithery.ai)
+
+- **Mastra Registry**
+  - A meta-registry that aggregates and lists other MCP server directories, acting as a central discovery hub.
+  - **Link:** [https://mastra.ai/mcp-registry-registry](https://mastra.ai/mcp-registry-registry)
+
+- **Cursor Directory**
+  - A curated collection of MCP servers with user ratings, optimized for integration with the Cursor IDE.
+  - **Link:** [https://cursor.directory/mcp](https://cursor.directory/mcp)
+
+- **MCP.so**
+  - A curated registry of verified, well-documented MCP servers that undergo quality checks for reliability.
+  - **Link:** [https://mcp.so](https://mcp.so)
+
+- **Glama.ai**
+  - A directory of open-source MCP implementations that includes GitHub stats and maintenance indicators.
+  - **Link:** [https://glama.ai/mcp](https://glama.ai/mcp)
+
+- **Awesome MCP Servers**
+  - A community-maintained "awesome list" on GitHub, categorizing notable MCP servers by function.
+  - **Link:** [https://github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
+
+- **HiMCP.ai**
+  - A directory that highlights server reliability and performance, featuring uptime stats and response time benchmarks.
+  - **Link:** [https://himcp.ai](https://himcp.ai)
+
+- **PulseMCP.com**
+  - A specialized registry for real-time data and streaming MCP servers, with compatibility info for popular AI models.
+  - **Link:** [http://PulseMCP.com](http://PulseMCP.com)
+
+- **APITracker.io**
+  - A resource for tracking MCP server API versions and changes to help developers maintain compatibility.
+  - **Link:** [https://apitracker.io](https://apitracker.io)
+
+- **MCPdb.org**
+  - A searchable database of MCP servers with filtering by functionality and region, including technical documentation.
+  - **Link:** [https://mcpdb.org](https://mcpdb.org)
+
+- **MCPMarket.com**
+  - A marketplace for commercial, enterprise-grade MCP servers with clear pricing and support options.
+  - **Link:** [https://mcpmarket.com](https://mcpmarket.com)
+
+- **AIXploria.com**
+  - An editorial collection of reviewed MCP servers with use-case recommendations for specific applications.
+  - **Link:** [https://www.aixploria.com/en/list-best-mcp-servers-directory-ai/](https://www.aixploria.com/en/list-best-mcp-servers-directory-ai/)
+
+- **Portkey.ai**
+  - An enterprise-focused directory emphasizing security, compliance, and detailed data handling practices.
+  - **Link:** [https://portkey.ai/mcp-servers](https://portkey.ai/mcp-servers)
+
+- **MCPServers.org**
+  - A community-maintained registry with user reviews, examples, and troubleshooting guides.
+  - **Link:** [https://mcpservers.org](https://mcpservers.org)
+
+- **Cline.bot Marketplace**
+  - A marketplace optimized for the Cline AI assistant, featuring one-click integration for free and premium servers.
+  - **Link:** [https://cline.bot/mcp-marketplace](https://cline.bot/mcp-marketplace)
+
+- https://mcpverse.dev/
+- https://www.pulsemcp.com/servers
+- https://www.mcpserverfinder.com/
+
+## IDE SpecifiC MCP Directories
+
+- https://cursor.directory/mcp - cursor
+- https://windsurf.run/ - windsurf
+
+## Community Resources
+
+- **Reddit r/mcp**
+  - An active forum for MCP developments, implementation support, and real-world best practices.
+  - **Link:** [https://www.reddit.com/r/mcp/](https://www.reddit.com/r/mcp/)
+
+---
+
+# MCP Servers (General Development)
 
 ## MCP Servers for Enhanced AI Development
 
