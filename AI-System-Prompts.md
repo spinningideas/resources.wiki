@@ -4,6 +4,20 @@
 
 - https://www.kaggle.com/whitepaper-prompt-engineering
 
+
+---
+
+## Anthropic's Interactive Prompt Engineering Tutorial
+Comprehensive 9-chapter course with hands-on exercises for mastering Claude prompt engineering.
+
+**Key Features:**
+- Interactive exercises and practice opportunities
+- Example Playground areas for experimentation
+- Covers common failure modes and solutions
+- Progressive skill building structure
+
+**Repo:** https://github.com/anthropics/prompt-eng-interactive-tutorial
+
 ---
 
 ### Prompt Engineering Guide
@@ -83,17 +97,6 @@ Curated system prompts from top AI platforms including ChatGPT, Claude, Perplexi
 - Perfect for AI agent builders
 
 **Git Link:** https://github.com/dontriskit/awesome-ai-system-prompts
-
-## Anthropic's Interactive Prompt Engineering Tutorial
-Comprehensive 9-chapter course with hands-on exercises for mastering Claude prompt engineering.
-
-**Key Features:**
-- Interactive exercises and practice opportunities
-- Example Playground areas for experimentation
-- Covers common failure modes and solutions
-- Progressive skill building structure
-
-**Repo:** https://github.com/anthropics/prompt-eng-interactive-tutorial
 
 ---
 
