@@ -21,6 +21,7 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 - https://github.com/glebkudr/shotgun_code
 - https://shipixen.com/tutorials/reduce-ai-coding-errors-with-taskmaster-ai + https://www.youtube.com/watch?v=dH4mc9VQ96g
 - https://www.botstradamus.app/
+- https://github.com/coleam00/context-engineering-intro + https://www.youtube.com/watch?v=Egeuql3Lrzg
 
 ## PRD Generators
 
