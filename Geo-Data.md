@@ -50,6 +50,7 @@ NOTE: The data linked to below may be inaccurate, incomplete, or just plain wron
 - https://www.geonames.org/datasources/ (good list of data sources)
 - https://github.com/factbook/factbook.json - published by the Central Intelligence Agency (CIA) offers free country profiles in the public domain
 - https://github.com/THarns/USjsonListCreator -JSON list of US counties, states with their population
+- https://overturemaps.org/ + https://docs.overturemaps.org/getting-data/
 
 ### Commercial
 
