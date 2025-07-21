@@ -6,7 +6,7 @@ Context engineering is everything the model sees before it generates a response.
 
 <img alt="image" src="https://github.com/user-attachments/assets/da03bdb3-c430-41c2-b83e-ef3d93dc4e05" />
 
-See: - https://www.philschmid.de/context-engineering
+See: - https://www.philschmid.de/context-engineering and https://github.com/humanlayer/12-factor-agents/blob/main/content/factor-03-own-your-context-window.md
 
 ---
 ## Background/Intros
