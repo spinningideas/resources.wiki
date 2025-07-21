@@ -4,7 +4,7 @@ What is the Context?
 
 Context engineering isn't just the single prompt you send to an LLM but instead it is everything the model sees before it generates a response.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/da03bdb3-c430-41c2-b83e-ef3d93dc4e05" />
+<img alt="image" src="https://github.com/user-attachments/assets/da03bdb3-c430-41c2-b83e-ef3d93dc4e05" />
 
 See: - https://www.philschmid.de/context-engineering
 
