@@ -2,6 +2,10 @@ A curated list of awesome AI tools to help automate your workflows. Checkout [AI
 
 [Source: aitools](https://aitools.inc)
 
+See also:
+
+- https://github.com/steven2358/awesome-generative-ai
+
 ## Contents
 
 - [AI Developer Tools](#ai-developer-tools)
