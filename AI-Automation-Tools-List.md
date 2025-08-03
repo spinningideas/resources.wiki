@@ -5,6 +5,7 @@ A curated list of awesome AI tools to help automate your workflows. Checkout [AI
 See also:
 
 - https://github.com/steven2358/awesome-generative-ai
+- https://github.com/lucaswalter/ai-directories
 
 ## Contents
 
