@@ -76,6 +76,10 @@
 - https://www.pulsemcp.com/servers
 - https://www.mcpserverfinder.com/
 
+## MCP Usage Within Code Itself
+
+- https://github.com/mcp-use/mcp-use - Create MCP Clients and Agents within code - see also https://mcp-use.com/
+
 ## IDE SpecifiC MCP Directories
 
 - https://cursor.directory/mcp - cursor
