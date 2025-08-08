@@ -1,6 +1,9 @@
 # React Libraries
 
-See also: https://github.com/spinningideas/resources/wiki/React-JS
+See also: 
+
+- https://github.com/spinningideas/resources/wiki/React-JS
+- https://github.com/anubhavsrivastava/awesome-ui-component-library
 
 ## UI Kits
 
