@@ -209,7 +209,7 @@ Empowers AI agents to control headless browsers to automate web tasks, simulate 
 
 ## FastAPI MCP
 
-Automatically converts a FastAPI application into a set of plug-and-play MCP tools with zero configuration.
+Automatically converts a FastAPI application into a set of plug-and-play MCP tools with zero configuration. Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!
 
 - **Core Functionality:** Exposes your existing FastAPI endpoints as tools for AI agents, preserving schemas and documentation.
 - **Repo:** [https://github.com/tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp)
