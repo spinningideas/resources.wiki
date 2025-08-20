@@ -26,6 +26,4 @@
 
 ## YouTube Channels Focused on AI Video Generation
 
-=- ## YouTube Channels Focused on AI Video Generation
-
 - https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels#youtube-channels-focused-on-ai-video-generation
