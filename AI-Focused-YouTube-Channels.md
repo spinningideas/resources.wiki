@@ -21,6 +21,8 @@
 - https://www.youtube.com/@RoboNuggets
 - https://www.youtube.com/@howiaipodcast
 - https://www.youtube.com/@codewithantonio (not strickly AI but covers some and is great)
+- https://www.youtube.com/@leonvanzyl
+- https://www.youtube.com/@anthropic-ai
 
 ## AI Video Generation Focused YouTube Channels
 
@@ -31,3 +33,4 @@
 - https://www.youtube.com/@cyberjungle
 - https://www.youtube.com/@curiousrefuge
 - https://www.youtube.com/@FranklinEh
+- https://www.youtube.com/@SebastienJefferies
