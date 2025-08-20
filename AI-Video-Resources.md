@@ -26,10 +26,6 @@
 
 ## YouTube Channels Focused on AI Video Generation
 
-- https://www.youtube.com/@PrimalVideo
-- https://www.youtube.com/@taoprompts
-- https://www.youtube.com/@AI_Upskill
-- https://www.youtube.com/@aivideoschool
-- https://www.youtube.com/@cyberjungle
-- https://www.youtube.com/@curiousrefuge
-- https://www.youtube.com/@FranklinEh
+=- ## YouTube Channels Focused on AI Video Generation
+
+- https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels#youtube-channels-focused-on-ai-video-generation
