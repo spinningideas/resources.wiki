@@ -16,7 +16,7 @@
 - https://www.youtube.com/@nateherk
 - https://www.youtube.com/@ManuAGI (Best Tools + GitHub Repos)
 - https://www.youtube.com/@orcdev
-- https://www.youtube.com/@WelchLabsVideo
+- https://www.youtube.com/@WelchLabsVideo (Amazing In-Depth Explorations)
 - https://www.youtube.com/@AIOriented
 - https://www.youtube.com/@RoboNuggets
 - https://www.youtube.com/@howiaipodcast
@@ -28,6 +28,7 @@
 - https://www.youtube.com/@BartSlodyczka
 - https://www.youtube.com/@a16z
 - https://www.youtube.com/@CalebWritesCode
+- https://www.youtube.com/@CreatorMagicAI
 
 ## AI Video Generation Focused YouTube Channels
 
