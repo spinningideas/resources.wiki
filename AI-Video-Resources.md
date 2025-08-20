@@ -7,6 +7,7 @@
 - https://openart.ai/home
 - https://www.hedra.com/
 - [Google Flow](https://labs.google/fx/tools/flow) + https://labs.google/flow/about + https://deepmind.google/models/veo/
+- https://app.klingai.com/global/image-to-video/frame-mode/new
 
 # Secondary
 
