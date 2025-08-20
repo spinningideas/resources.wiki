@@ -10,6 +10,11 @@
 - https://www.youtube.com/@indydevdan
 - https://www.youtube.com/@nocodemba
 - https://www.youtube.com/@AILABS-393
+- https://www.youtube.com/@ColeMedin
+- https://www.youtube.com/@lukas-margerie
+- https://www.youtube.com/@MarcinTeodoru
+- https://www.youtube.com/@nateherk
+- https://www.youtube.com/@ManuAGI (Best Tools + GitHub Repos)
 
 ## AI Video Generation Focused YouTube Channels
 
