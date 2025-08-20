@@ -1,5 +1,6 @@
 # AI Focused YouTube Channels
 
+- https://www.youtube.com/@AISeeKing
 - https://www.youtube.com/@WesRoth
 - https://www.youtube.com/@matthew_berman
 - https://www.youtube.com/@AllAboutAI
@@ -7,3 +8,15 @@
 - https://www.youtube.com/@vrsen 
 - https://www.youtube.com/@AIJasonZ
 - https://www.youtube.com/@indydevdan
+- https://www.youtube.com/@nocodemba
+- https://www.youtube.com/@AILABS-393
+
+## YouTube Channels Focused on AI Video Generation
+
+- https://www.youtube.com/@PrimalVideo
+- https://www.youtube.com/@taoprompts
+- https://www.youtube.com/@AI_Upskill
+- https://www.youtube.com/@aivideoschool
+- https://www.youtube.com/@cyberjungle
+- https://www.youtube.com/@curiousrefuge
+- https://www.youtube.com/@FranklinEh
