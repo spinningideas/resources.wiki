@@ -19,6 +19,10 @@
 - https://mangatv.shop/stories/featured
 - https://lumen5.com/
 
+# AI-Video-Resources
+
+- https://github.com/spinningideas/resources/wiki/AI-Video-Resources
+
 ## YouTube Channels Focused on AI Video Generation
 
 - https://www.youtube.com/@PrimalVideo
