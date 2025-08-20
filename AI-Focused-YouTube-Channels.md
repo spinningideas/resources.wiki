@@ -25,6 +25,9 @@
 - https://www.youtube.com/@anthropic-ai
 - https://www.youtube.com/@AdrianViralAIMarketing
 - https://www.youtube.com/@BMadCode
+- https://www.youtube.com/@BartSlodyczka
+- https://www.youtube.com/@a16z
+- https://www.youtube.com/@CalebWritesCode
 
 ## AI Video Generation Focused YouTube Channels
 
