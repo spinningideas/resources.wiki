@@ -11,7 +11,7 @@
 - https://www.youtube.com/@nocodemba
 - https://www.youtube.com/@AILABS-393
 
-## YouTube Channels Focused on AI Video Generation
+## AI Video Generation Focused YouTube Channels
 
 - https://www.youtube.com/@PrimalVideo
 - https://www.youtube.com/@taoprompts
