@@ -15,6 +15,12 @@
 - https://www.youtube.com/@MarcinTeodoru
 - https://www.youtube.com/@nateherk
 - https://www.youtube.com/@ManuAGI (Best Tools + GitHub Repos)
+- https://www.youtube.com/@orcdev
+- https://www.youtube.com/@WelchLabsVideo
+- https://www.youtube.com/@AIOriented
+- https://www.youtube.com/@RoboNuggets
+- https://www.youtube.com/@howiaipodcast
+- https://www.youtube.com/@codewithantonio (not strickly AI but covers some and is great)
 
 ## AI Video Generation Focused YouTube Channels
 
