@@ -32,3 +32,4 @@
 - https://www.youtube.com/@aivideoschool
 - https://www.youtube.com/@cyberjungle
 - https://www.youtube.com/@curiousrefuge
+- https://www.youtube.com/@FranklinEh
