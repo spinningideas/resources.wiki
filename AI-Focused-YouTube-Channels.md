@@ -23,6 +23,8 @@
 - https://www.youtube.com/@codewithantonio (not strickly AI but covers some and is great)
 - https://www.youtube.com/@leonvanzyl
 - https://www.youtube.com/@anthropic-ai
+- https://www.youtube.com/@AdrianViralAIMarketing
+- https://www.youtube.com/@BMadCode
 
 ## AI Video Generation Focused YouTube Channels
 
