@@ -19,6 +19,7 @@
 ### Tailwind CSS
 
 - https://github.com/spinningideas/resources/wiki/Tailwind
+- https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries
 
 ### patternfly
 
