@@ -59,6 +59,7 @@ See also:
 
 ## AI Coding Assistants
 
+- https://www.anthropic.com/claude-code
 - [GitHub Copilot](https://github.com/features/copilot) - Code smarter, build faster
 - [Cursor](https://www.cursor.com/) - Supercharge your coding workflow
 - [tabnine](https://www.tabnine.com/) - Supercharge your coding workflow
@@ -76,6 +77,7 @@ See also:
 
 ## AI SQL Tools
 
+- https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql
 - [AI2sql](https://ai2sql.io/) - Transform natural language into powerful SQL
 - [BlazeSQL](https://www.blazesql.com/) - Turn questions into data insights effortlessly
 - [SQLAI.AI](https://www.sqlai.ai/) - Transform your SQL workflow
