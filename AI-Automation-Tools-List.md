@@ -59,14 +59,7 @@ See also:
 
 ## AI Coding Assistants
 
-- https://www.anthropic.com/claude-code
-- [GitHub Copilot](https://github.com/features/copilot) - Code smarter, build faster
-- [Cursor](https://www.cursor.com/) - Supercharge your coding workflow
-- [tabnine](https://www.tabnine.com/) - Supercharge your coding workflow
-- [Codeium](https://codeium.com/) - Elevate your code with intelligent testing
-- [Phind](https://www.phind.com/search?home=true) - From idea to code in record time
-- [Code Snippets AI](https://codesnippets.ai/) - Revolutionize your coding workflow
-- [Workik AI](https://workik.com/) - Code smarter with context-aware assistance
+- https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
 
 ## AI Code Review Tools
 
