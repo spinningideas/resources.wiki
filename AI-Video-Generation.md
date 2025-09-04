@@ -3,6 +3,10 @@
 
 - https://www.youtube.com/watch?v=1w4-mRF1njI
 
+# AI Video Generation Resources
+
+- https://github.com/spinningideas/resources/wiki/AI-Video-Resources
+
 # AI Video Generation Providers
 
 - https://leonardo.ai/
