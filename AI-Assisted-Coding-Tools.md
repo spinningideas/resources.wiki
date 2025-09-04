@@ -2,6 +2,7 @@
 
 Below are an ever changing list of tools that are AI Assisted Development Tools (ordered roughly by quality with "best" at top)
 
+- https://www.anthropic.com/claude-code
 - https://lovable.dev/ - Idea to app in seconds via AI enabled workflow and web based IDE
 - https://v0.dev/ - Vercel's AI-powered web application generator
 - https://app.tempo.new/
@@ -40,4 +41,11 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 - [Softr](https://www.softr.io/) - Build custom apps for your business, fast
 - [Tabnine](https://www.tabnine.com) - AI code completion tool
 - [Thunkable](https://thunkable.com) - Visual app builder with AI integration
+- [GitHub Copilot](https://github.com/features/copilot) - Code smarter, build faster
+- [Cursor](https://www.cursor.com/) - Supercharge your coding workflow
+- [tabnine](https://www.tabnine.com/) - Supercharge your coding workflow
+- [Codeium](https://codeium.com/) - Elevate your code with intelligent testing
+- [Phind](https://www.phind.com/search?home=true) - From idea to code in record time
+- [Code Snippets AI](https://codesnippets.ai/) - Revolutionize your coding workflow
+- [Workik AI](https://workik.com/) - Code smarter with context-aware assistance
 
