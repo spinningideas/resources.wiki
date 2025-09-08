@@ -44,18 +44,12 @@ Collection of low-level animation primitives for React.
 - [spectrumhq](https://ui.spectrumhq.in/)
 Instant UI Components - Just Copy, Paste & Done
 - [formcn.dev](http://formcn.dev/) a tool for building production-ready forms with a few clicks
-
-- [adaptive scroll area](https://lina.sameer.sh/): a drop-in replacement for default scroll-area
-
-- [shadcn prose](https://shadcn-prose.vercel.app/): A drop-in replacement for tailwindcss/typography
-
-- [shadcn Tiptap](https://tiptap.niazmorshed.dev/): collection of custom extensions and toolbars for Tiptap editor.
-
+- [adaptive scroll area](https://lina.sameer.sh/) a drop-in replacement for default scroll-area
+- [shadcn prose](https://shadcn-prose.vercel.app/) A drop-in replacement for tailwindcss/typography
+- [shadcn Tiptap](https://tiptap.niazmorshed.dev/)collection of custom extensions and toolbars for Tiptap editor.
 - [patterncraft.fun](http://patterncraft.fun/) a tool for creating gradient background
-
-- [shadcn UI components](https://nextradar.dev/content/ui-components): a list of curated UI components built on top of shadcn
-
-- [react wheel picker](https://react-wheel-picker.chanhdai.com/): iOS-like Wheel Picker for React
+- [shadcn UI components](https://nextradar.dev/content/ui-components) a list of curated UI components built on top of shadcn
+- [react wheel picker](https://react-wheel-picker.chanhdai.com/) iOS-like Wheel Picker for React
 
 # Customization/Theme Helpers
 
