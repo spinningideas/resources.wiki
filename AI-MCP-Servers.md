@@ -8,6 +8,10 @@
 
 ## Primary Directories and Registries
 
+- **Official MCP Registry Repo**
+  - https://github.com/modelcontextprotocol/registry/
+  - https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/
+
 - **Official MCP Project Repo**
   - The official GitHub repository for MCP, containing core documentation and reference implementations.
   - **Link:** [https://github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)
