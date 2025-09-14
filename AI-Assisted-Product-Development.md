@@ -3,7 +3,8 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 ## YouTube Intros
 
 - https://www.youtube.com/watch?v=fD4ktSkNCw4 (snarktank/ai-dev-tasks)
-- https://www.youtube.com/watch?v=1L509JK8p1I (task-master.dev)
+- https://www.youtube.com/watch?v=1L509JK8p1I (task-master.dev) - see also updated workflow: https://www.youtube.com/watch?v=LCYBVpSB0Wo
+- https://www.youtube.com/watch?v=fD8NLPU0WYU (BMAD Method via AI Jason)
 
 ## AI System Prompts
 
