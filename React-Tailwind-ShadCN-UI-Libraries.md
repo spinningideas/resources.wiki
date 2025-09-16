@@ -7,6 +7,10 @@ Below are React Tailwind/ShadCN UI Libraries
 
 ----
 
+# React Tailwind
+
+- https://www.heroui.com/
+
 # React Tailwind/ShadCN UI Libraries
 
 - [Reui](https://reui.dev/)
