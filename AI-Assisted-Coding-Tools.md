@@ -4,6 +4,7 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 
 - https://www.anthropic.com/claude-code
 - https://lovable.dev/ - Idea to app in seconds via AI enabled workflow and web based IDE
+- https://app.emergent.sh/ - A great lesser known provider that creates great output
 - https://v0.dev/ - Vercel's AI-powered web application generator
 - https://app.tempo.new/
 - https://bolt.dev/
