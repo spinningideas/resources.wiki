@@ -1,5 +1,11 @@
 
-# API Providers
+## Platform Providers
+
+Various providers of platforms that generate content using AI
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks#solution-providersframeworks
+
+## API Providers
 
 Various providers of APIs that generate content using AI
 
