@@ -20,6 +20,7 @@ Various providers of Tools that assist in generation of content using AI
 
 ## Video
 
+- https://github.com/fal-ai-community/video-starter-kit/tree/main
 - https://www.reactvideoeditor.com/
 - https://mediabunny.dev/
 - https://www.remotion.dev/
