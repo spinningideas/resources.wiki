@@ -2,14 +2,17 @@
 
 Below are an ever changing list of tools that are AI Assisted Development Tools (ordered roughly by quality with "best" at top)
 
-- https://www.anthropic.com/claude-code
 - https://lovable.dev/ - Idea to app in seconds via AI enabled workflow and web based IDE
+- https://base44.com/
+- https://leap.new/
+- https://zoer.ai/
+- https://rork.com/
 - https://app.emergent.sh/ - A great lesser known provider that creates great output
+- https://www.anthropic.com/claude-code
 - https://v0.dev/ - Vercel's AI-powered web application generator
 - https://app.tempo.new/
 - https://bolt.dev/
 - https://www.magicpatterns.com/
-- https://leap.new/
 - https://www.polymet.ai/
 - https://bubble.io/
 - https://boltstarter.com/
@@ -21,7 +24,6 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 - https://www.buildwithai.io/braindumper
 - https://memex.tech/
 - https://www.orchids.app/
-- https://base44.com/
 - https://github.com/All-Hands-AI/OpenHands + https://openhands.daytona.io/
 - [AnotherWrapper](https://anotherwrapper.com/) - Build your startupin hours with AI enabled workflow and Next.js templates
 - [Aider](https://aider.chat/) - AI pair programming in your terminal
