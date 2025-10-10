@@ -24,4 +24,4 @@ Various providers of Tools that assist in generation of content using AI
 - https://mediabunny.dev/
 - https://www.remotion.dev/
 - https://pixijs.com/
-- https://designcombo.dev/
+- https://designcombo.dev/ - https://github.com/[designcombo](https://github.com/designcombo) + https://github.com/designcombo/react-video-editor/tree/main
