@@ -17,6 +17,7 @@ Below are React Tailwind/ShadCN UI Libraries
 
 # React Tailwind/ShadCN UI Libraries
 
+- https://www.kibo-ui.com/components/kanban
 - [Reui](https://reui.dev/)
 A lightweight, accessible, and customizable React component library built with Tailwind CSS.
 - [Tailark](https://www.tailark.com/)
