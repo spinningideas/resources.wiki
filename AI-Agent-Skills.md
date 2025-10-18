@@ -4,5 +4,5 @@ Claude will only access a skill when it's relevant to the task at hand. When use
 
 
 - https://www.anthropic.com/news/skills
-- https://github.com/[JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills)
+- [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
 
