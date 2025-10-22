@@ -10,6 +10,10 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 
 - https://github.com/spinningideas/resources/wiki/AI-System-Prompts
 
+## AI Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills
+
 ## General AI Assisted Product Development Info
 
 - https://github.com/github/spec-kit
