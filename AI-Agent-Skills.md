@@ -12,6 +12,6 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 # Skills Links
 
-- https://www.anthropic.com/news/skills
+- https://www.anthropic.com/news/skills + https://github.com/anthropics/skills +  https://github.com/anthropics/claude-cookbooks/tree/main/skills + https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
 - [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
 
