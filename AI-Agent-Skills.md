@@ -9,9 +9,12 @@ Another interesting part about SKILLS that is it can run bash commands and such.
 Furthermore, since skills data is portable and composable, its easier to share this amongst a team or organization to make sure everyone are adhering to procedures. This data set can also be used across anthropic products or potentially with others.
 
 
-
 # Skills Links
 
 - https://www.anthropic.com/news/skills + https://github.com/anthropics/skills +  https://github.com/anthropics/claude-cookbooks/tree/main/skills + https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
 - [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
+
+# Skills Articles
+
+- https://www.shruggingface.com/blog/the-system-skill-pattern
 
