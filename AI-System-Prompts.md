@@ -4,8 +4,11 @@
 
 - https://www.kaggle.com/whitepaper-prompt-engineering
 
-
 ---
+
+## Anthropic's Claude Prompt
+
+- https://github.com/chris17453/claude_prompt
 
 ## Anthropic's Interactive Prompt Engineering Tutorial
 Comprehensive 9-chapter course with hands-on exercises for mastering Claude prompt engineering.
