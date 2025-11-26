@@ -17,7 +17,7 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 ## GitHub Repos Containing Skills
 
-- Search Skills - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch)
+- Search Skills - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
 - Search Agents - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
 
 # Skills Articles
