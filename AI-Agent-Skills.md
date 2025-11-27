@@ -25,7 +25,7 @@ Furthermore, since skills data is portable and composable, its easier to share t
 - https://github.com/doorscomputers/nextjspos/tree/master/.claude/skills
 - https://github.com/buckstrdr/claude-workflow-system/tree/main/skills
 - https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
-- https://github.com/[IncomeStreamSurfer/claude-code-agents-wizard-v2](https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2)
+- https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
 
 # Skills Articles
 
