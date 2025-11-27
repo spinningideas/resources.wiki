@@ -14,11 +14,18 @@ Furthermore, since skills data is portable and composable, its easier to share t
 - [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
 - https://github.com/lst97/claude-code-sub-agents
 - https://github.com/Njengah/claude-code-cheat-sheet + https://github.com/Njengah/claude-code-cheat-sheet/tree/main/subagents
+- https://github.com/buckstrdr/claude-workflow-system
 
 ## GitHub Repos Containing Skills
 
 - Search Skills - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
 - Search Agents - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
+- https://github.com/nikhilvallishayee/universal-pattern-space
+- https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
+- https://github.com/doorscomputers/nextjspos/tree/master/.claude/skills
+- https://github.com/buckstrdr/claude-workflow-system/tree/main/skills
+- https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
+- https://github.com/[IncomeStreamSurfer/claude-code-agents-wizard-v2](https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2)
 
 # Skills Articles
 
