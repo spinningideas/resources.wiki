@@ -46,6 +46,92 @@ NotebookLM is an AI-powered research assistant that grounds its answers in your 
 
 - **No.** It is a SaaS application; no API key is needed to use the interface.
 
+## Google Flow
+
+**Description**
+Google Flow is an AI filmmaking tool designed for creators to produce cinematic clips, scenes, and stories with visual consistency. It leverages Google’s advanced generative models, including Veo (for video), Imagen 4 (for images), and Gemini, allowing users to create high-quality video content from text prompts or existing frames.
+
+**How to Get Started**
+
+1.  Go to [labs.google/fx/tools/flow](https://labs.google/fx/tools/flow).
+2.  Click "Create with Flow" to enter the tool.
+3.  Sign in with your eligible Google Account (requires specific subscription).
+
+**Cost**
+
+- **Paid Subscription:** Requires a Google AI Pro, AI Ultra, or AI Ultra for Business plan.
+- **Workspace:** Select Workspace plans include monthly AI credits.
+
+**API Key Needed?**
+
+- **No.** It is a web-based creative tool; no API key is needed to use the interface.
+
+---
+
+## Stitch
+
+**Description**
+Stitch is an AI-powered design tool that enables users to create high-fidelity UI prototypes for web and mobile applications simply by describing them. It uses advanced models (like Gemini) to interpret design intent and generate visual layouts and components, accelerating the design-to-code workflow.
+
+**How to Get Started**
+
+1.  Go to [stitch.withgoogle.com](https://stitch.withgoogle.com/).
+2.  Click "Try now" to access the dashboard.
+3.  Sign in with your Google Account.
+4.  Start a new "App" or "Web" project by typing a design prompt.
+
+**Cost**
+
+- **Free (BETA):** Currently in Google Labs beta and appears to be free for personal experiments.
+
+**API Key Needed?**
+
+- **No.** It is a browser-based design tool; no API key is needed.
+
+---
+
+## Gemini Canvas
+
+**Description**
+Gemini Canvas is a dedicated workspace within same Gemini interface designed for writing and coding projects. It provides a side-by-side view where you can generate content in a "canvas" (e.g., a document or code editor) while chatting with Gemini to refine, edit, or debug it. It is ideal for iterative creative work and building web apps.
+
+**How to Get Started**
+
+1.  Go to [gemini.google.com/canvas](https://gemini.google.com/canvas).
+2.  Or, open [gemini.google.com](https://gemini.google.com) and select "Canvas" from the mode selector (if available) or simply ask Gemini to "open a canvas".
+3.  Start by asking Gemini to "write a blog post about..." or "create a python script to...".
+
+**Cost**
+
+- **Free:** Available to personal Google Accounts (uses standard models).
+- **Advanced:** Included in the Gemini Advanced subscription (offering arguably better models and larger context windows for complex projects).
+
+**API Key Needed?**
+
+- **No.** It is a feature of the consumer Gemini web interface.
+
+---
+
+## Gemini Gems
+
+**Description**
+Gemini Gems are custom versions of Gemini that you can create to act as expert assistants on specific topics. You can give them unique instructions, knowledge, and personalities to handle repetitive tasks or provide specialized advice (e.g., a "Coding Mentor", "Creative Writing Coach", or "Gym Buddy").
+
+**How to Get Started**
+
+1.  Go to [gemini.google.com](https://gemini.google.com).
+2.  Look for "Gems" in the sidebar menu or Gem manager.
+3.  Click "Create a Gem" or select a pre-made Gem to start chatting.
+4.  Provide instructions to define your Gem's behavior and knowledge.
+
+**Cost**
+
+- **Paid Subscription:** Creation and use of Gems generally requires a **Gemini Advanced** subscription (part of Google One AI Premium) or a Google Workspace Business/Enterprise add-on.
+
+**API Key Needed?**
+
+- **No.** It is a feature of the consumer/business Gemini web interface.
+
 ---
 
 ## Google Vertex AI
@@ -117,23 +203,3 @@ Firebase Studio is an AI-assisted workspace for full-stack, multiplatform app de
 - **No.** The environment itself is an IDE. (You would use API keys for services you build _within_ it).
 
 ---
-
-## Google Flow
-
-**Description**
-Google Flow is an AI filmmaking tool designed for creators to produce cinematic clips, scenes, and stories with visual consistency. It leverages Google’s advanced generative models, including Veo (for video), Imagen 4 (for images), and Gemini, allowing users to create high-quality video content from text prompts or existing frames.
-
-**How to Get Started**
-
-1.  Go to [labs.google/fx/tools/flow](https://labs.google/fx/tools/flow).
-2.  Click "Create with Flow" to enter the tool.
-3.  Sign in with your eligible Google Account (requires specific subscription).
-
-**Cost**
-
-- **Paid Subscription:** Requires a Google AI Pro, AI Ultra, or AI Ultra for Business plan.
-- **Workspace:** Select Workspace plans include monthly AI credits.
-
-**API Key Needed?**
-
-- **No.** It is a web-based creative tool; no API key is needed to use the interface.
