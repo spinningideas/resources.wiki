@@ -23,6 +23,10 @@ Google AI Studio is a browser-based prototyping environment for developers to ex
 
 - **Yes.** You can generate an API key directly within the AI Studio interface to use the Gemini API in your external applications.
 
+** Extra Notable Features**
+
+- see Veo 3 : https://aistudio.google.com/apps/bundled/veo_studio?showPreview=true&showAssistant=true
+
 ---
 
 ## NotebookLM
