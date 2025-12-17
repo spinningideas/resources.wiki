@@ -26,6 +26,7 @@ Google AI Studio is a browser-based prototyping environment for developers to ex
 **Extra Notable Features**
 
 - see Veo 3 : https://aistudio.google.com/apps/bundled/veo_studio?showPreview=true&showAssistant=true
+- use image generation tool: https://deepmind.google/models/imagen/ - links to whisk or gemini image tool
 
 ---
 
