@@ -28,6 +28,11 @@ Google AI Studio is a browser-based prototyping environment for developers to ex
 - see Veo 3 : https://aistudio.google.com/apps/bundled/veo_studio?showPreview=true&showAssistant=true
 - use image generation tool: https://deepmind.google/models/imagen/ - links to whisk or gemini image tool
 
+**Example Usages**
+
+- **Non-Technical:** _Meal Planner._ "Paste your dietary restrictions and ingredients into the prompt, then ask the model to generate a weekly meal plan with a shopping list sorted by grocery store aisle."
+- **Technical:** _Log Analyzer._ "Paste raw server logs into the context window. Instruct the model to 'Identify the root cause of the 500 error sequence on timestamp X' and output the findings as a structured JSON object."
+
 ---
 
 ## NotebookLM
@@ -51,6 +56,13 @@ NotebookLM is an AI-powered research assistant that grounds its answers in your 
 
 - **No.** It is a SaaS application; no API key is needed to use the interface.
 
+**Example Usages**
+
+- **Non-Technical:** _Study Buddy._ "Upload a 40-page PDF insurance policy or textbook. Ask questions like 'What is the deductible for water damage?' or generate an 'Audio Overview' podcast to listen to the key points while commuting."
+- **Technical:** _Legacy Docs Query._ "Upload a set of 5 different deprecated API reference PDFs. Chat with the docs to find specific endpoint schemas (e.g., 'What is the payload format for `/user/update`?') without manually grepping through files."
+
+---
+
 ## Google Flow
 
 **Description**
@@ -70,6 +82,11 @@ Google Flow is an AI filmmaking tool designed for creators to produce cinematic 
 **API Key Needed?**
 
 - **No.** It is a web-based creative tool; no API key is needed to use the interface.
+
+**Example Usages**
+
+- **Non-Technical:** _Mood Board._ "Describe 'A romantic sunset on a beach with soft focus' and use the editor to stitch together generated clips into a cohesive 30-second background loop for a wedding video."
+- **Technical:** _Game Asset Prototyping._ "Rapidly generate placeholders for a game prototype. Create varied 'sci-fi corridor' video loops to test lighting engines and atmosphere before 3D artists commit to final models."
 
 ---
 
@@ -93,6 +110,11 @@ Stitch is an AI-powered design tool that enables users to create high-fidelity U
 
 - **No.** It is a browser-based design tool; no API key is needed.
 
+**Example Usages**
+
+- **Non-Technical:** _Event Page Mockup._ "Describe 'A clean, minimalist wedding RSVP page with a countdown timer and a photo gallery'. Interact with the generated UI to adjust colors by saying 'Make it warmer' to show a designer your vision."
+- **Technical:** _Client Demo Bootstrap._ "Prompt 'A SaaS dashboard with a sidebar navigation, a main activity graph, and a user table'. Export the generated HTML/CSS/React code to jumpstart the frontend development process."
+
 ---
 
 ## Gemini Canvas
@@ -115,6 +137,11 @@ Gemini Canvas is a dedicated workspace within same Gemini interface designed for
 
 - **No.** It is a feature of the consumer Gemini web interface.
 
+**Example Usages**
+
+- **Non-Technical:** _Blog Co-author._ "Draft a marketing post in the canvas. Highlight a paragraph and ask Gemini to 'Rewrite this to be punchier' or 'Suggest 5 SEO-friendly titles', seeing the changes inline."
+- **Technical:** _Code Refactor._ "Paste a legacy Python script. Highlight a large monolithic function and ask 'Refactor this into smaller, testable functions with type hints'. Verify and edit the code directly in the side-by-side view."
+
 ---
 
 ## Gemini Gems
@@ -136,6 +163,11 @@ Gemini Gems are custom versions of Gemini that you can create to act as expert a
 **API Key Needed?**
 
 - **No.** It is a feature of the consumer/business Gemini web interface.
+
+**Example Usages**
+
+- **Non-Technical:** _Sous Chef Persona._ "Create a Gem instructed to 'Always suggest substitutions for dairy allergies and convert units to metric'. Chat with it daily for personalized cooking advice."
+- **Technical:** _Strict Code Reviewer._ "Create a Gem primed with your team's style guide (e.g., 'Use snake_case, no `eval()`, prefer async/await'). Paste code snippets to it for a pre-commit check."
 
 ---
 
@@ -161,6 +193,11 @@ Vertex AI is Google Cloud's unified, enterprise-grade machine learning platform.
 
 - **Yes.** Access implies using Google Cloud credentials (Service Accounts/OAuth) or API keys associated with the project.
 
+**Example Usages**
+
+- **Non-Technical:** _Sentiment Dashboard._ "A Marketing Analyst uploads a CSV of 10,000 survey responses to a Vertex App which uses a pre-trained model to categorize feedback as 'Positive', 'Negative', or 'Neutral' without writing code."
+- **Technical:** _Custom Model Fine-tuning._ "An ML Engineer sets up a pipeline to fine-tune Gemini 1.5 Pro on a dataset of internal support tickets. The goal is to improve the accuracy of auto-responses for a specific product line."
+
 ---
 
 ## Google Colab
@@ -185,6 +222,11 @@ Google Colaboratory (Colab) is a hosted Jupyter Notebook environment that runs i
 
 - **No.** Not for the tool itself. However, if you call external APIs (like Gemini) from within Colab, you will need those keys.
 
+**Example Usages**
+
+- **Non-Technical:** _One-Click Visualization._ "Opening a shared link to a 'Spotify Data Analyzer'. Clicking 'Run All' to execute pre-written Python cells that visualize your personal listening history, without needing to understand the code."
+- **Technical:** _Model Experimentation._ "Using the free T4 GPU runtime to experiment with different PyTorch neural network architectures. Visualizing loss curves in real-time before committing to a costly training run on a cluster."
+
 ---
 
 ## Firebase Studio
@@ -206,5 +248,38 @@ Firebase Studio is an AI-assisted workspace for full-stack, multiplatform app de
 **API Key Needed?**
 
 - **No.** The environment itself is an IDE. (You would use API keys for services you build _within_ it).
+
+**Example Usages**
+
+- **Non-Technical:** _Prototype Review._ "A Product Owner accesses the cloud workspace to click through the 'Login' and 'Onboarding' flow of a live, work-in-progress application to validate UX decisions."
+- **Technical:** _Full-Stack Acceleration._ "A Developer asks the integrated AI: 'Create a User Profile feature'. The AI generates the Next.js frontend component AND provisions the necessary Firestore database schema and security rules in the cloud."
+
+---
+
+## Project Jules
+
+**Description**
+Project Jules (jules.google) is an AI-powered asynchronous coding agent. Unlike chat interfaces, Jules lives where the code lives—integrating directly with GitHub. It explores repositories, plans changes, and executes complex tasks (like migrations, bug fixes, or feature additions) by creating pull requests with detailed implementation notes.
+
+**How to Get Started**
+
+1.  Go to [jules.google](https://jules.google).
+2.  Sign in with your Google Account.
+3.  Install the Jules GitHub App and select the repositories you want it to access.
+4.  Describe a task in the Jules dashboard (e.g., "Update the dependency version for React and fix breaking changes").
+
+**Cost**
+
+- **Free (Preview):** Currently free during the preview period.
+- **Future:** Expected to have tiered pricing (e.g., Pro, Ultra) based on usage intensity.
+
+**API Key Needed?**
+
+- **No.** It uses a GitHub App installation for access.
+
+**Example Usages**
+
+- **Non-Technical:** _Content Updates._ "A Marketing Manager assigns a task: 'Update the copyright year to 2026 and change the support email address on all footer files'. Jules finds every instance and creates a PR for review."
+- **Technical:** _Design System Migration._ "Assigning a complex chore: 'Find all buttons using inline styles and replace them with our new `<Button>` component from the design system package'. Jules handles the tedious refactoring across dozens of files."
 
 ---
