@@ -16,6 +16,10 @@ Furthermore, since skills data is portable and composable, its easier to share t
 - https://github.com/Njengah/claude-code-cheat-sheet + https://github.com/Njengah/claude-code-cheat-sheet/tree/main/subagents
 - https://github.com/buckstrdr/claude-workflow-system
 
+# Skill Creation Tools
+
+- https://github.com/yusufkaraaslan/Skill_Seekers/
+
 ## GitHub Repos Containing Skills
 
 - Search Skills - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
