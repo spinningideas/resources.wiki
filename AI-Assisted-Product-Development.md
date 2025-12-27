@@ -14,6 +14,14 @@ Below are links and resources for the practice of AI Assisted Product Developmen
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills
 
+## General AI Assisted Development Toolkits
+
+- https://github.com/bmadcode/BMAD-METHOD + https://www.youtube.com/watch?v=l9iqJIRZzkA + https://github.com/bmadcode/BMAD-METHOD/tree/main/docs
+- https://github.com/snarktank/ai-dev-tasks
+- https://github.com/github/spec-kit
+- https://www.task-master.dev/
+- https://github.com/steveyegge/beads + https://steve-yegge.medium.com/introducing-beads-a-coding-agent-memory-system-637d7d92514a
+
 ## General AI Assisted Product Development Info
 
 - https://github.com/github/spec-kit
