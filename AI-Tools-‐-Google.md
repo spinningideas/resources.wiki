@@ -400,3 +400,71 @@ Project Jules (jules.google) is an AI-powered asynchronous coding agent. Unlike 
 - **Technical:** _Design System Migration._ "Assigning a complex chore: 'Find all buttons using inline styles and replace them with our new `<Button>` component from the design system package'. Jules handles the tedious refactoring across dozens of files."
 
 ---
+
+# Google Veo
+
+## Description
+Veo is Google’s flagship text-to-video generation model (latest: Veo 3) delivering high-fidelity, cinematic video with stronger temporal consistency and controllable camera motion. It’s available via Google AI Studio and is being integrated into creator experiences like YouTube (Dream Screen/VideoFX), often paired with Imagen 3/4 for reference frames.
+
+## How to Get Started
+1. Go to [aistudio.google.com](https://aistudio.google.com/) and create a new video project (model: Veo) if available in your region/account.
+2. Sign in with your Google Account and accept the experimental terms.
+3. Provide a text prompt (optionally add reference images/frames) and generate preview clips.
+4. Refine with style/camera controls; download or export to supported surfaces (e.g., Shorts/VideoFX) as access rolls out.
+
+## Cost
+- Experimental; pricing not broadly published yet. Expect usage quotas while in Labs/preview.
+
+## API Key Needed?
+- Not for the AI Studio UI. If/when API access is offered, it would use a Gemini-style API key.
+
+## Extra Notable Features
+- Higher-res, longer clips with improved temporal consistency and camera trajectories.
+- Reference-to-video support for style/subject consistency; pairs with Imagen frames.
+- Emerging native audio support (Veo 3) for synchronized sound.
+- Creator-focused integrations (YouTube Dream Screen/VideoFX) announced for rollout.
+
+## Example Usages
+- **Non-Technical:** "Create a 10s cinematic drone shot over misty mountains at sunrise, slow pan right."
+- **Technical/Team:** Generate B-roll variants for a product launch video, using reference frames to keep branding consistent across scenes.
+
+## Youtube Videos
+
+- [Introducing Veo (Google DeepMind, ~6 min)](https://www.youtube.com/watch?v=KNYdyLTwQIc)
+- [Veo 3: advanced text-to-video (Google, ~10 min)](https://www.youtube.com/watch?v=meIjdv31DwI)
+
+---
+
+# Imagen 3 / Imagen 4
+
+## Description
+Imagen 3 and Imagen 4 are Google’s latest high-fidelity text-to-image models, focused on photorealism, fine detail, and text rendering improvements. They’re exposed via AI Studio and Labs experiences like ImageFX, and often pair with Veo/Flow to provide reference frames for video workflows.
+
+## How to Get Started
+1. Go to [aistudio.google.com](https://aistudio.google.com/) and choose the Imagen image generation app (or use ImageFX if available in your region).
+2. Sign in with your Google Account and accept experimental terms.
+3. Enter a text prompt; optionally provide image references or style guidance.
+4. Generate, refine with safety/variations, and download/export images.
+
+## Cost
+- Experimental; no broad public pricing yet in Labs/UI. Expect quota-based usage while in preview.
+
+## API Key Needed?
+- Not for the web UI (AI Studio/ImageFX). If/when API endpoints are exposed, they would likely use Gemini-style API keys.
+
+## Extra Notable Features
+- High realism with better text rendering and typography than prior Imagen versions.
+- Style and reference guidance for consistency across sets of images.
+- Safety filters and grounded generations aligned with Google’s policies.
+- Integrations as reference frames for Veo/Flow video pipelines.
+
+## Example Usages
+- **Non-Technical:** "Generate a cozy reading nook with warm lighting, plants, and mid-century furniture for a mood board."
+- **Technical/Team:** Create a consistent set of product hero shots (multiple angles/backgrounds) to feed into a Veo storyboard for launch B-roll.
+
+## Youtube Videos
+
+- [Imagen 3: next-gen image generation (Google DeepMind, ~6 min)](https://www.youtube.com/watch?v=Y5v4QdG4kDg)
+- [Design with Imagen in AI Studio/ImageFX (Google, ~8 min)](https://www.youtube.com/watch?v=Yx9qW1ipw3g)
+
+---
