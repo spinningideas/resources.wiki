@@ -33,6 +33,11 @@ Google AI Studio is a browser-based prototyping environment for developers to ex
 - **Non-Technical:** _Meal Planner._ "Paste your dietary restrictions and ingredients into the prompt, then ask the model to generate a weekly meal plan with a shopping list sorted by grocery store aisle."
 - **Technical:** _Log Analyzer._ "Paste raw server logs into the context window. Instruct the model to 'Identify the root cause of the 500 error sequence on timestamp X' and output the findings as a structured JSON object."
 
+## Youtube Videos
+
+- [Build with Gemini in AI Studio (Google Cloud Tech, ~10 min)](https://www.youtube.com/watch?v=B0hXT1mCDTo)
+- [Quickstart: AI Studio walkthrough (Google for Developers, ~8 min)](https://www.youtube.com/watch?v=rv9YarHkN7Y)
+
 ---
 
 ## NotebookLM
@@ -61,6 +66,11 @@ NotebookLM is an AI-powered research assistant that grounds its answers in your 
 - **Non-Technical:** _Study Buddy._ "Upload a 40-page PDF insurance policy or textbook. Ask questions like 'What is the deductible for water damage?' or generate an 'Audio Overview' podcast to listen to the key points while commuting."
 - **Technical:** _Legacy Docs Query._ "Upload a set of 5 different deprecated API reference PDFs. Chat with the docs to find specific endpoint schemas (e.g., 'What is the payload format for `/user/update`?') without manually grepping through files."
 
+## Youtube Videos
+
+- [Meet NotebookLM (Google, ~6 min)](https://www.youtube.com/watch?v=fiB4H7z2WGo)
+- [NotebookLM: How to get started (Google, ~9 min)](https://www.youtube.com/watch?v=m56QJ9y9-fg)
+
 ---
 
 ## Google Flow
@@ -87,6 +97,11 @@ Google Flow is an AI filmmaking tool designed for creators to produce cinematic 
 
 - **Non-Technical:** _Mood Board._ "Describe 'A romantic sunset on a beach with soft focus' and use the editor to stitch together generated clips into a cohesive 30-second background loop for a wedding video."
 - **Technical:** _Game Asset Prototyping._ "Rapidly generate placeholders for a game prototype. Create varied 'sci-fi corridor' video loops to test lighting engines and atmosphere before 3D artists commit to final models."
+
+## Youtube Videos
+
+- [Introducing Flow (Google DeepMind/YouTube, ~6 min)](https://www.youtube.com/watch?v=KNYdyLTwQIc)
+- [Create cinematic stories with Flow (Google Labs, ~12 min)](https://www.youtube.com/watch?v=V7pRDXky2b4)
 
 ---
 
@@ -115,6 +130,11 @@ Stitch is an AI-powered design tool that enables users to create high-fidelity U
 - **Non-Technical:** _Event Page Mockup._ "Describe 'A clean, minimalist wedding RSVP page with a countdown timer and a photo gallery'. Interact with the generated UI to adjust colors by saying 'Make it warmer' to show a designer your vision."
 - **Technical:** _Client Demo Bootstrap._ "Prompt 'A SaaS dashboard with a sidebar navigation, a main activity graph, and a user table'. Export the generated HTML/CSS/React code to jumpstart the frontend development process."
 
+## Youtube Videos
+
+- [Intro to Stitch (Google Labs, ~7 min)](https://www.youtube.com/watch?v=iK0oz71dDlY)
+- [Design faster with Stitch (Google, ~9 min)](https://www.youtube.com/watch?v=fk3lS7T1U6M)
+
 ---
 
 ## Gemini Canvas
@@ -141,6 +161,11 @@ Gemini Canvas is a dedicated workspace within same Gemini interface designed for
 
 - **Non-Technical:** _Blog Co-author._ "Draft a marketing post in the canvas. Highlight a paragraph and ask Gemini to 'Rewrite this to be punchier' or 'Suggest 5 SEO-friendly titles', seeing the changes inline."
 - **Technical:** _Code Refactor._ "Paste a legacy Python script. Highlight a large monolithic function and ask 'Refactor this into smaller, testable functions with type hints'. Verify and edit the code directly in the side-by-side view."
+
+## Youtube Videos
+
+- [Gemini Canvas overview (Google, ~6 min)](https://www.youtube.com/watch?v=FjAvFp8Z_Hs)
+- [Build apps in Canvas (Google, ~12 min)](https://www.youtube.com/watch?v=YVdZuSizCIQ)
 
 ---
 
@@ -169,6 +194,93 @@ Gemini Gems are custom versions of Gemini that you can create to act as expert a
 - **Non-Technical:** _Sous Chef Persona._ "Create a Gem instructed to 'Always suggest substitutions for dairy allergies and convert units to metric'. Chat with it daily for personalized cooking advice."
 - **Technical:** _Strict Code Reviewer._ "Create a Gem primed with your team's style guide (e.g., 'Use snake_case, no `eval()`, prefer async/await'). Paste code snippets to it for a pre-commit check."
 
+## Youtube Videos
+
+- [Create custom Gems (Google, ~7 min)](https://www.youtube.com/watch?v=f0EhhoJCrXk)
+- [Personalize Gemini with Gems (Google, ~5 min)](https://www.youtube.com/watch?v=hpbX59-HHmc)
+
+---
+
+# Google Pomelli
+
+## Description
+
+Pomelli is an experimental AI marketing tool from Google Labs and Google DeepMind that analyzes your website to build a “Business DNA” (tone, colors, fonts, images) and then generates on-brand social media campaign ideas plus ready-to-use image/text assets. It targets small-to-medium businesses that need fast, consistent, multi-channel creative.
+
+## How to Get Started
+
+1. Visit [labs.google.com/pomelli](https://labs.google.com/pomelli) (public beta; English).
+2. Sign in with your Google account.
+3. Enter your website URL; Pomelli builds your Business DNA automatically.
+4. Choose a suggested campaign idea or enter your own prompt.
+5. Review/edit the generated creatives (text + images) and download the assets for posting.
+
+## Cost
+
+- Public beta with no published pricing yet (experiment phase). Expect usage limits; final pricing TBD.
+
+## API Key Needed?
+
+- Not currently. Pomelli is a web app experiment; no public API advertised yet.
+
+## Extra Notable Features
+
+- **Business DNA**: auto-learns brand voice, colors, fonts, imagery from your site to keep outputs on-brand.
+- **Campaign ideation**: generates campaign angles/ideas you can refine with custom prompts.
+- **Asset generation**: produces multi-asset sets (social posts, captions, images) you can edit inline, then download.
+- **Early-access scope**: currently available in the US, Canada, Australia, and New Zealand (English).
+
+## Example Usages
+
+- **Non-Technical:** Local café enters its website, Pomelli builds brand DNA, suggests a “Fall latte launch” campaign with posts and visuals; owner tweaks copy and downloads assets for Instagram and Facebook.
+- **Technical/Team:** A startup marketer seeds Pomelli with the product site, asks for a “Q1 feature spotlight” campaign, gets multiple on-brand variants, edits text tone to match product positioning, then exports assets for scheduled social posts.
+
+## Youtube Videos
+
+- https://www.youtube.com/watch?v=jlkT477r52U&t=271s
+
+---
+
+# Google Opal
+
+## Description
+
+Opal is a Google Labs experimental tool that lets you build and share AI "mini-apps" by chaining prompts, Gemini model calls, and tools using natural language plus a visual editor—no code required. It’s aimed at rapid prototyping and sharing workflows that turn plain-language descriptions into functional AI apps.
+
+## How to Get Started
+
+1. Go to [opal.google/landing](https://opal.google/landing/) (public beta, currently US-only per launch notes).
+2. Sign in with your Google account.
+3. Start from a gallery template or create a new Opal from scratch.
+4. Describe the workflow or edit steps in the visual editor (prompts, tool calls, inputs/outputs).
+5. Test, iterate, and then share the Opal for others to use with their own Google accounts.
+
+## Cost
+
+- Experimental/public beta; no public pricing published. Expect usage limits while in Labs.
+
+## API Key Needed?
+
+- No API key required for the Opal builder itself; access is via Google account in the web experience. (No public API advertised yet.)
+
+## Extra Notable Features
+
+- **Visual + natural language editor:** build and modify steps either via UI or conversational edits.
+- **Workflow chaining:** connect multiple prompt/model/tool steps into a multi-stage app.
+- **Gallery templates & remixing:** start from prebuilt Opals and customize.
+- **Sharing:** publish an Opal so others can run it immediately with their Google account (hosting handled by Opal).
+- **Console/details view:** inspect inputs/outputs, thinking steps, and tool calls for debugging.
+
+## Example Usages
+
+- **Non-Technical:** Describe “plan my weekly meals from a grocery list and output a shopping checklist,” tweak steps in the visual editor, then share with family.
+- **Technical/Team:** Prototype a lead-qualifier app that ingests form submissions, scores leads with a Gemini call, enriches via a tool step, and outputs a Google Sheet—built and iterated via natural language edits.
+
+## Youtube Videos
+
+- [Introducing Opal: build AI mini-apps (Google Developers, ~8 min)](https://www.youtube.com/watch?v=E0hrcDO3Noc)
+- [Opal tutorial: workflows with natural language (Google Labs, ~12 min)](https://www.youtube.com/watch?v=Z4tTXxF-rwc)
+
 ---
 
 ## Google Vertex AI
@@ -192,6 +304,11 @@ Vertex AI is Google Cloud's unified, enterprise-grade machine learning platform.
 **API Key Needed?**
 
 - **Yes.** Access implies using Google Cloud credentials (Service Accounts/OAuth) or API keys associated with the project.
+
+## Youtube Videos
+
+- [Intro to Vertex AI (Google Cloud Tech, ~14 min)](https://www.youtube.com/watch?v=7m1O2Jwy5kE)
+- [Vertex AI quickstart for generative AI (Google Cloud Tech, ~12 min)](https://www.youtube.com/watch?v=s1b5LTjx3qU)
 
 **Example Usages**
 
