@@ -2,7 +2,7 @@
 
 Below are the primary web-based AI tools offered by Google as of late 2025.
 
-## Google AI Studio
+# Google AI Studio
 
 **Description**
 Google AI Studio is a browser-based prototyping environment for developers to experiment with Gemini models. It offers a low-barrier entry to prompt engineering, allowing users to test prompts, multimodal inputs (text, images, video), and structured outputs (JSON). It is the fastest way to start building with the Gemini API.
@@ -40,7 +40,7 @@ Google AI Studio is a browser-based prototyping environment for developers to ex
 
 ---
 
-## NotebookLM
+# NotebookLM
 
 **Description**
 NotebookLM is an AI-powered research assistant that grounds its answers in your specific documents. You can upload PDFs, text files, or link Google Drive docs, and the model (Gemini) will answer questions, summarize, and synthesize information strictly from those sources, reducing hallucinations.
@@ -73,7 +73,7 @@ NotebookLM is an AI-powered research assistant that grounds its answers in your 
 
 ---
 
-## Google Flow
+# Google Flow
 
 **Description**
 Google Flow is an AI filmmaking tool designed for creators to produce cinematic clips, scenes, and stories with visual consistency. It leverages Google’s advanced generative models, including Veo (for video), Imagen 4 (for images), and Gemini, allowing users to create high-quality video content from text prompts or existing frames.
@@ -105,7 +105,7 @@ Google Flow is an AI filmmaking tool designed for creators to produce cinematic 
 
 ---
 
-## Stitch
+# Stitch
 
 **Description**
 Stitch is an AI-powered design tool that enables users to create high-fidelity UI prototypes for web and mobile applications simply by describing them. It uses advanced models (like Gemini) to interpret design intent and generate visual layouts and components, accelerating the design-to-code workflow.
@@ -137,7 +137,7 @@ Stitch is an AI-powered design tool that enables users to create high-fidelity U
 
 ---
 
-## Gemini Canvas
+# Gemini Canvas
 
 **Description**
 Gemini Canvas is a dedicated workspace within same Gemini interface designed for writing and coding projects. It provides a side-by-side view where you can generate content in a "canvas" (e.g., a document or code editor) while chatting with Gemini to refine, edit, or debug it. It is ideal for iterative creative work and building web apps.
@@ -169,7 +169,7 @@ Gemini Canvas is a dedicated workspace within same Gemini interface designed for
 
 ---
 
-## Gemini Gems
+# Gemini Gems
 
 **Description**
 Gemini Gems are custom versions of Gemini that you can create to act as expert assistants on specific topics. You can give them unique instructions, knowledge, and personalities to handle repetitive tasks or provide specialized advice (e.g., a "Coding Mentor", "Creative Writing Coach", or "Gym Buddy").
@@ -283,7 +283,7 @@ Opal is a Google Labs experimental tool that lets you build and share AI "mini-a
 
 ---
 
-## Google Vertex AI
+# Google Vertex AI
 
 **Description**
 Vertex AI is Google Cloud's unified, enterprise-grade machine learning platform. It allows users to train, deploy, and manage ML models and AI applications. It includes **Vertex AI Studio** for generative AI, **AutoML** for training without code, and model garden for accessing open-source and first-party models. It is designed for scalability, security, and compliance.
@@ -317,7 +317,7 @@ Vertex AI is Google Cloud's unified, enterprise-grade machine learning platform.
 
 ---
 
-## Google Colab
+# Google Colab
 
 **Description**
 Google Colaboratory (Colab) is a hosted Jupyter Notebook environment that runs in the browser. It allows users to write and execute Python code, making it ideal for data science, machine learning, and education. It provides free access to computing resources including GPUs and TPUs.
@@ -346,7 +346,7 @@ Google Colaboratory (Colab) is a hosted Jupyter Notebook environment that runs i
 
 ---
 
-## Firebase Studio
+# Firebase Studio
 
 **Description**
 Firebase Studio is an AI-assisted workspace for full-stack, multiplatform app development in the cloud. It provides a web-based IDE (familiar to VS Code users) with built-in simulators (Android/iOS) and generative AI assistance for coding.
@@ -373,7 +373,7 @@ Firebase Studio is an AI-assisted workspace for full-stack, multiplatform app de
 
 ---
 
-## Project Jules
+# Project Jules
 
 **Description**
 Project Jules (jules.google) is an AI-powered asynchronous coding agent. Unlike chat interfaces, Jules lives where the code lives—integrating directly with GitHub. It explores repositories, plans changes, and executes complex tasks (like migrations, bug fixes, or feature additions) by creating pull requests with detailed implementation notes.
@@ -468,3 +468,35 @@ Imagen 3 and Imagen 4 are Google’s latest high-fidelity text-to-image models, 
 - [Design with Imagen in AI Studio/ImageFX (Google, ~8 min)](https://www.youtube.com/watch?v=Yx9qW1ipw3g)
 
 ---
+
+# Google Mixboard
+
+**Description**
+Mixboard is an experimental, AI-powered "concepting board" from Google Labs designed for visual brainstorming and idea development. It provides an open canvas where users can generate, organize, and refine ideas using a combination of images and text. Powered by Gemini models and a specialized image editing model called **Nano Banana**, it allows users to transform abstract concepts into visual mood boards with natural language commands.
+
+**How to Get Started**
+
+1.  Go to [mixboard.google.com](https://mixboard.google.com/) or [labs.google/mixboard](https://labs.google/mixboard).
+2.  Sign in with your **Google Account**.
+3.  Click "**New project**" and enter a text prompt to start a board from scratch, or select one of the pre-populated "Example" boards to explore existing concepts.
+4.  Currently, the tool is available as a **public beta in the U.S.**
+
+**Cost**
+
+- **Free:** As an experimental project in Google Labs, Mixboard is currently free to use during its beta phase.
+
+**API Key Needed?**
+
+- **No.** Mixboard is a standalone web-based experimental tool. There is currently no public API for developers to integrate Mixboard's specific "canvas" functionality into external applications, although it uses Google's underlying AI models.
+
+**Extra Notable Features**
+
+- **Nano Banana Model:** A specialized model for fine-grained image editing and combining visuals using natural language instructions.
+- **Multimodal Canvas:** The ability to generate text descriptions or project ideas based on the context of images already placed on the board.
+- **One-Click Iteration:** Features like "Regenerate" and "More like this" allow users to quickly explore variations of a specific visual style.
+- **Community Integration:** A dedicated **Google Labs Discord** channel is available for users to share creations and provide feedback directly to the developers.
+
+**Example Usages**
+
+- **Non-Technical:** _Event Planning._ "Create a 'Cozy Fall Living Room Party' board. Prompt the AI for rustic decor images, then use natural language to 'add more pumpkins' or 'change the lighting to warm candlelight' to visualize the event's atmosphere."
+- **Technical/Creative:** _Product Design Prototyping._ "Generate a board for 'Memphis Dinnerware Inspiration.' Use the Nano Banana model to combine specific geometric patterns with 3D ceramic mockups, then use the 'more like this' feature to rapidly iterate on a series of cohesive product concepts for a design pitch."
