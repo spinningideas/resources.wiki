@@ -40,9 +40,10 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
 ---
 
 ## Videos and Tutorials
-*   **[Firecrawl: How to Clone Any Website Design](https://www.youtube.com/watch?v=LeoVideoLink)** (Source: Firecrawl)
-*   **[Nano Banana + Gemini 3 = S-TIER UI DESIGNER](https://www.youtube.com/watch?v=AIJasonVideoLink)** (Source: AI Jason)
-*   **[Vibe coding beautiful UIs in 3 simple steps](https://www.youtube.com/watch?v=MorningMakerLink)** (Source: Morning Maker Show)
+*   **[The 5 Techniques Separating Top Agentic Engineers Right Now](https://www.youtube.com/watch?v=ttdWPDmBN_4)** (Source: Cole Medin)
+*   **[Firecrawl: How to Clone Any Website Design](https://www.youtube.com/watch?v=1F3aXp3pJ9g)** (Source: Firecrawl)
+*   **[Nano Banana + Gemini 3 = S-TIER UI DESIGNER](https://www.youtube.com/watch?v=RYnxU_MTVvU)** (Source: AI Jason)
+*   **[Vibe coding beautiful UIs in 3 simple steps](https://www.youtube.com/watch?v=p_q7-iW606U)** (Source: Morning Maker Show)
 
 ---
 
