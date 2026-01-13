@@ -3,7 +3,7 @@
 This document provides a high-level summary of the sequenced process and professional techniques for AI-driven UI development, as detailed in the source materials.
 
 ## 1. Process Overview: The PIVI Loop
-Successful development follows the **PIV Model (Planning, Implementation, Validation, and Iterating)**.
+Successful development follows the **PIVI Model (Plan, Implement, Validate, and Iterate)**.
 
 ### Phase 1: Research & Branding Extraction
 *   **Technique:** Extract brand identity from existing websites or reference materials to create a "source of truth".
