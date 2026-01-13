@@ -1,4 +1,4 @@
-# UI Design Coding Summary.md
+# UI Design Coding Summary
 
 This document provides a high-level summary of the sequenced process and professional techniques for AI-driven UI development, as detailed in the source materials.
 
