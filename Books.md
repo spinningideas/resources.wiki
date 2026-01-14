@@ -80,4 +80,9 @@
 
 * Eloquent Javascript - Marjin Haverbeke
 
+## AI/ML Data Science Books
+
+- https://github.com/letthedataconfess?tab=repositories
+
+
 
