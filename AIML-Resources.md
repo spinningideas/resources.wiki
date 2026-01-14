@@ -19,6 +19,10 @@ List of AI and ML tools and APIs and Resources
 - [https://artificialanalysis.ai/leaderboards](https://artificialanalysis.ai/leaderboards/models)
 - https://livebench.ai/
 
+# AI and LLM Books
+
+- https://github.com/letthedataconfess?tab=repositories
+
 # LLM Platforms
 
 - [https://huggingface.co/](https://ui.endpoints.huggingface.co/)
