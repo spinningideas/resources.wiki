@@ -78,6 +78,9 @@ A curated collection of high-quality, open-source icon libraries for web develop
 | [MapGlyphs](https://mapglyphs.com/)                                      | 200+  | Map-specific symbols, POI markers                 | Free    |
 | [Maki Icons](https://labs.mapbox.com/maki-icons/)                        | 200+  | By Mapbox, POI icons for cartography, 15x15 SVG   | CC0     |
 | [Temaki](https://github.com/ideditor/temaki)                             | 200+  | Expansion pack for Maki, additional map symbols   | CC0     |
+| [[Temaki](https://github.com/ideditor/temaki)   ](https://freesvgmaps.com/)                          | 200+  | Customizable world, country and state maps   | Free    |
+
+
 
 ---
 
