@@ -20,10 +20,16 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 - https://github.com/yusufkaraaslan/Skill_Seekers/
 
+# Skill Directories
+
+Sites with collections of skills that are searchable
+
+- https://skillsmp.com/
+- Search Skills (Github) - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
+- Search Agents (Github) - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
+
 ## GitHub Repos Containing Skills
 
-- Search Skills - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
-- Search Agents - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
 - https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
 - https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
 - https://github.com/nikhilvallishayee/universal-pattern-space
