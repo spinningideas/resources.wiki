@@ -10,6 +10,9 @@ Here is a summary of the Ralph loop, its mechanics, and how a developer can impl
 - https://github.com/michaelshimeles/ralphy
 - https://github.com/vercel-labs/ralph-loop-agent
 
+## Repos
+- https://github.com/search?q=ralph&type=repositories
+
 # The Ralph Loop
 
 **Ralph** is a technique and autonomous workflow designed to let AI agents build applications iteratively and autonomously. In its purest form, it is a simple shell loop (often a Bash script) that repeatedly pipes a prompt into an AI coding agent until a defined set of requirements is fully met.
