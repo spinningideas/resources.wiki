@@ -42,4 +42,5 @@ Sites with collections of skills that are searchable
 # Skills Articles
 
 - https://www.shruggingface.com/blog/the-system-skill-pattern
+- https://www.blog.langchain.com/using-skills-with-deep-agents/
 
