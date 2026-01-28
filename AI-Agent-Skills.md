@@ -31,6 +31,14 @@ Sites with collections of skills that are searchable
 
 ## GitHub Repos Containing Skills
 
+### General Skills
+
+- https://github.com/coreyhaines31/marketingskills/tree/main/skills - [GOOD]
+- https://github.com/lyndonkl/claude/tree/main/skills - [GOOD]
+- https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills - [GOOD]
+
+### More Tech/Programming Focused Skills
+
 - https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
 - https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
 - https://github.com/nikhilvallishayee/universal-pattern-space
@@ -39,8 +47,6 @@ Sites with collections of skills that are searchable
 - https://github.com/buckstrdr/claude-workflow-system/tree/main/skills
 - https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
 - https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
-- https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills
-- https://github.com/coreyhaines31/marketingskills/tree/main/skills
 
 # Skills Articles
 
