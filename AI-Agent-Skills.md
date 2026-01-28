@@ -39,6 +39,8 @@ Sites with collections of skills that are searchable
 - https://github.com/buckstrdr/claude-workflow-system/tree/main/skills
 - https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
 - https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
+- https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills
+- https://github.com/coreyhaines31/marketingskills/tree/main/skills
 
 # Skills Articles
 
