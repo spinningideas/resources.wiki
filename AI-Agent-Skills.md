@@ -26,6 +26,7 @@ Sites with collections of skills that are searchable
 
 - https://skills.sh/ - Vercels Open Agent Skills
 - https://skillsmp.com/
+- https://agentskillsrepo.com/
 - Search Skills (Github) - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
 - Search Agents (Github) - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
 
