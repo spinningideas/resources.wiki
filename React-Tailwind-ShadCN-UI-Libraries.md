@@ -59,6 +59,11 @@ Instant UI Components - Just Copy, Paste & Done
 - [patterncraft.fun](http://patterncraft.fun/) a tool for creating gradient background
 - [shadcn UI components](https://nextradar.dev/content/ui-components) a list of curated UI components built on top of shadcn
 - [react wheel picker](https://react-wheel-picker.chanhdai.com/) iOS-like Wheel Picker for React
+- https://thegridcn.com/ 
+- https://github.com/AnmolSaini16/mapcn
+- https://github.com/woustachemax/glitchcn-ui
+- https://github.com/elevenlabs/ui
+- https://ui.tripled.work/components
 
 # Customization/Theme Helpers
 
