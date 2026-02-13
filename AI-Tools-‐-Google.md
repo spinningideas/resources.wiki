@@ -68,8 +68,9 @@ NotebookLM is an AI-powered research assistant that grounds its answers in your 
 
 ## Youtube Videos
 
-- [Meet NotebookLM (Google, ~6 min)](https://www.youtube.com/watch?v=fiB4H7z2WGo)
-- [NotebookLM: How to get started (Google, ~9 min)](https://www.youtube.com/watch?v=m56QJ9y9-fg)
+- [Meet NotebookLM (Google, ~30 min)](https://www.youtube.com/watch?v=OdCmZvPdr4s)
+- [How To Create InfoGraphics](https://www.youtube.com/watch?v=2rKAAf_LRVo)
+- [NotebookLM: How to get started (~34 min)](https://www.youtube.com/watch?v=b2fGNHPlUGA)
 
 ---
 
