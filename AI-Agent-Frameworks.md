@@ -20,9 +20,10 @@ A curated survey of open-source AI agent frameworks and tools from the "OpenClaw
 | [12](#12-clawlet) | clawlet | Go | Lightweight runtime | Static binary with bundled SQLite + sqlite-vec semantic memory |
 | [13](#13-clawe) | clawe | Next.js + Convex | Multi-agent orchestrator | Trello-style task board for coordinating squads of AI agents |
 | [14](#14-clawsec) | clawsec | Skill suite | Security tooling | Drift detection, CVE polling, and integrity verification for OpenClaw agents |
-| [15](#15-clawhub) | clawhub | React + Convex | Skill registry | Public skill directory for OpenClaw with semantic search and CLI |
-| [16](#16-clawdeck) | clawdeck | Ruby on Rails | Agent dashboard | Kanban-style mission control for managing and monitoring OpenClaw agents |
+| [15](#15-clawhub) | clawhub | React + Convex | Skill registry | Public skill directory for OpenClaw with semantic search and CLI — see [# Skills](#skills) |
+| [16](#16-clawdeck) | clawdeck | Ruby on Rails | Agent dashboard | Kanban-style mission control for managing and monitoring OpenClaw agents — see [# Tools](#tools) |
 | [17](#17-tinyclaw) | tinyclaw | Node.js / Shell | Multi-agent runtime | Team of personal agents that collaborate with each other across Discord, WhatsApp, and Telegram |
+| [18](#18-openclaw) | openclaw | Node.js / TypeScript | Personal AI assistant | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞 |
 
 ---
 
@@ -803,6 +804,80 @@ TinyClaw is a Node.js/Shell-based multi-agent runtime that wraps Claude Code CLI
 
 ---
 
+# 18 openclaw
+
+- REPO: https://github.com/openclaw/openclaw
+- README: https://github.com/openclaw/openclaw/blob/main/README.md
+- Website: https://openclaw.ai/
+- Docs: https://docs.openclaw.ai/
+- Description: OpenClaw is the original personal AI assistant you run on your own devices — the project that inspired the entire "claw" ecosystem. It answers on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Microsoft Teams, WebChat, and more), runs browser control, executes shell commands, and extends via a skills platform. Any OS. Any platform. The lobster way. 🦞
+
+## How it works
+
+OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway — a WebSocket control plane that runs on your machine at `ws://127.0.0.1:18789`. The Gateway manages sessions, channels, tools, cron jobs, webhooks, and the Control UI. All inbound messages from connected chat channels (WhatsApp via Baileys, Telegram via grammY, Slack via Bolt, Discord via discord.js, Google Chat, Signal via signal-cli, BlueBubbles/iMessage, Microsoft Teams, Matrix, Zalo, WebChat) flow into the Gateway, which routes them to the Pi agent runtime running in RPC mode. The agent uses your chosen LLM (Anthropic Claude, OpenAI, or any OpenAI-compatible provider) to reason and respond, with tool streaming and block streaming. Key subsystems include:
+
+- **Browser control** — dedicated openclaw-managed Chrome/Chromium with CDP control for web browsing, form filling, and data extraction.
+- **Canvas + A2UI** — agent-driven visual workspace rendered on macOS/iOS/Android.
+- **Voice Wake + Talk Mode** — always-on speech with ElevenLabs TTS for macOS/iOS/Android.
+- **Nodes** — companion apps on macOS (menu bar), iOS, and Android that expose camera, screen recording, location, and notifications to the agent.
+- **Skills platform** — bundled, managed, and workspace skills installed from ClawHub or written locally as `SKILL.md` files.
+- **Multi-agent routing** — route inbound channels/accounts/peers to isolated agents with separate workspaces and session histories.
+- **Security sandbox** — per-session Docker sandboxes for group/channel sessions; DM pairing by default (unknown senders get a pairing code).
+- **Remote access** — Tailscale Serve/Funnel or SSH tunnels; Gateway stays bound to loopback.
+
+## Getting Started
+
+1. Prerequisites: Node.js >= 22, macOS/Linux/Windows (WSL2 strongly recommended on Windows).
+2. Install and run the onboarding wizard (recommended path):
+   ```
+   npm install -g openclaw@latest
+   openclaw onboard --install-daemon
+   ```
+   The wizard guides you through Gateway setup, LLM provider auth (Anthropic OAuth or API key, OpenAI, Gemini), workspace, channels, and skills. The daemon (launchd on macOS, systemd on Linux) keeps the Gateway running persistently.
+3. Start the Gateway manually if needed:
+   ```
+   openclaw gateway --port 18789 --verbose
+   ```
+4. Connect channels (WhatsApp, Telegram, Discord, Slack, etc.) via the wizard or Control UI at `http://localhost:18789`.
+5. Send a message or run the agent directly:
+   ```
+   openclaw agent --message "Ship checklist" --thinking high
+   ```
+6. Install skills from ClawHub:
+   ```
+   clawhub login
+   clawhub install <skill-slug>
+   ```
+7. Run `openclaw doctor` after any upgrade to apply migrations and surface misconfigurations.
+8. For Docker-based install: [Docker guide](https://docs.openclaw.ai/install/docker). For Nix: [Nix guide](https://docs.openclaw.ai/install/nix).
+
+## Pros
+
+- The original and most feature-complete personal AI assistant in the ecosystem — all other "claw" projects are forks, reimplementations, or extensions of this codebase.
+- Widest channel coverage of any project: WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, BlueBubbles (iMessage), Microsoft Teams, Matrix, Zalo, Zalo Personal, WebChat — 13+ channels.
+- Full system access (bash, file read/write, browser control, cron, webhooks, Gmail Pub/Sub) makes it a genuine "Do-AI" rather than a chatbot.
+- Companion native apps for macOS (menu bar), iOS, and Android with Voice Wake, Talk Mode, Canvas, camera, and screen recording.
+- Skills platform with ClawHub registry — install community skills or write your own `SKILL.md` files; agent can even write its own skills.
+- Multi-agent routing: isolate different channels/accounts to separate agent workspaces with independent session histories.
+- 695 contributors, 48 releases, MIT license — the most active and battle-tested project in the ecosystem.
+- Tailscale Serve/Funnel integration for secure remote access without opening router ports.
+- Model failover and auth profile rotation — switch between Anthropic/OpenAI/local models with automatic fallback.
+- Recommended model: Anthropic Claude Opus 4.6 via Pro/Max subscription (no per-token API cost).
+
+## Cons
+
+- Node.js/TypeScript stack: higher RAM footprint (~50-200MB) and slower startup than Go/Rust/Zig alternatives (PicoClaw, ZeroClaw, NullClaw).
+- Requires Node.js >= 22 — older systems need a Node upgrade before install.
+- Windows requires WSL2; native Windows install is not supported.
+- Full system access (bash, file write, shell execution) is powerful but dangerous — requires careful SOUL.md configuration and sandbox setup for group/channel sessions.
+- Known CVEs and security incidents (CVE-2026-25253, ClawHavoc malicious skills, ~42,000 exposed instances reported) — security hardening is the user's responsibility.
+- WhatsApp integration uses Baileys (unofficial WhatsApp Web reverse-engineering library) — fragile and may break with WhatsApp updates or violate WhatsApp ToS.
+- Skill quality on ClawHub varies; the ClawHavoc incident (341 malicious skills, 9,000+ compromised installations) shows the risks of community skill registries.
+- Complex configuration surface (`openclaw.json` with many keys) — the wizard helps but advanced setups require reading the full docs.
+- No built-in billing or usage caps — API costs can accumulate if the agent is left running with expensive models.
+
+---
+
 # Prompts
 
 ## Create Data Set
@@ -816,13 +891,13 @@ I want you to turn the list of github repos in resources\ai-agents\ai-agent-note
 - README: Link to readme in the github repo
 - Description: Description from repo
 
-## How it works 
+## How it works
 
 Summary of how the solution works as determined by analyzing the readme
 
-## Getting Started 
+## Getting Started
 
-Summary of the steps to get started using the  solution works as determined by analyzing the readme
+Summary of the steps to get started using the solution works as determined by analyzing the readme
 
 ## Pros
 
@@ -1197,9 +1272,33 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 # Tools
 
-- https://github.com/luccast/crabwalk
+## 1. openclaw
+
+- REPO: https://github.com/openclaw/openclaw
+- Website: https://openclaw.ai/
+- Docs: https://docs.openclaw.ai/
+- Description: The original OpenClaw personal AI assistant — the core runtime, Gateway, CLI, and companion apps that the entire ecosystem is built on. See the full entry [#18 openclaw](#18-openclaw) above for complete details.
+
+## 2. clawdeck
+
+- REPO: https://github.com/clawdeckio/clawdeck
+- Website: https://clawdeck.io
+- Description: Open source kanban-style mission control dashboard for managing, monitoring, and orchestrating OpenClaw agents. Track tasks, assign work to agents, and collaborate asynchronously. Hosted at clawdeck.io or self-hostable. See the full entry [#16 clawdeck](#16-clawdeck) above for complete details.
+
+## 3. crabwalk
+
+- REPO: https://github.com/luccast/crabwalk
+- Description: A tool in the OpenClaw ecosystem (see repo for details).
 
 # Skills
 
-- https://github.com/VoltAgent/awesome-openclaw-skills
-- https://clawhub.ai/
+## clawhub
+
+- REPO: https://github.com/openclaw/clawhub
+- Website: https://clawhub.ai/
+- Description: The public skill registry for OpenClaw — publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
+
+## awesome-openclaw-skills
+
+- REPO: https://github.com/VoltAgent/awesome-openclaw-skills
+- Description: A curated list of awesome skills for OpenClaw agents.
