@@ -792,5 +792,5 @@ Format the list and then go through each item and do a web search to get the ## 
 ## Add New Entry
 
 ```
-Add [GITHUB REPO] to the list using the format I ask to be used for the other items and do same research to fill out each section
+Add [GITHUB REPO] to the list using the format I asked to be used for the "## Create Data Set section" and do same research to fill out each section
 ```
