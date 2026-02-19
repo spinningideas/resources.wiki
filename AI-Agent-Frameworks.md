@@ -1292,6 +1292,8 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 - REPO: https://github.com/luccast/crabwalk
 - Description: A tool in the OpenClaw ecosystem (see repo for details).
 
+## 4. https://github.com/[jakeledwards/ClawControl](https://github.com/jakeledwards/ClawControl)
+
 # Skills
 
 ## clawhub
@@ -1304,3 +1306,16 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 - REPO: https://github.com/VoltAgent/awesome-openclaw-skills
 - Description: A curated list of awesome skills for OpenClaw agents.
+
+
+# Security/Monitoring
+
+- https://github.com/SeyZ/clawbands
+- https://github.com/backbay-labs/clawdstrike
+- https://github.com/manish-raana/openclaw-mission-control
+- https://github.com/tugcantopaloglu/openclaw-dashboard
+- https://github.com/mudrii/openclaw-dashboard
+- https://github.com/Light-Heart-Labs/Lighthouse-AI
+- https://github.com/ucsandman/DashClaw
+- https://github.com/jontsai/openclaw-command-center
+- https://github.com/vivekchand/clawmetry
