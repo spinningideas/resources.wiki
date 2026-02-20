@@ -1307,7 +1307,6 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 - REPO: https://github.com/VoltAgent/awesome-openclaw-skills
 - Description: A curated list of awesome skills for OpenClaw agents.
 
-
 # Security/Monitoring
 
 - https://github.com/SeyZ/clawbands
@@ -1319,3 +1318,7 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 - https://github.com/ucsandman/DashClaw
 - https://github.com/jontsai/openclaw-command-center
 - https://github.com/vivekchand/clawmetry
+
+# Operations/Runbooks
+
+- https://github.com/[digitalknk/openclaw-runbook](https://github.com/digitalknk/openclaw-runbook)
