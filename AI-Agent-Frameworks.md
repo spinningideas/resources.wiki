@@ -1296,7 +1296,10 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 - REPO: https://github.com/luccast/crabwalk
 - Description: A tool in the OpenClaw ecosystem (see repo for details).
 
-## 4. https://github.com/[jakeledwards/ClawControl](https://github.com/jakeledwards/ClawControl)
+## 4. ClawControl
+
+- REPO: https://github.com/jakeledwards/ClawControl
+- Description: A cross-platform desktop and mobile client for OpenClaw AI assistant. Built with Electron, React, and TypeScript.
 
 # Skills
 
