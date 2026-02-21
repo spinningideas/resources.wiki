@@ -1300,13 +1300,15 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 # Skills
 
-## clawhub
+Below are sites and resource collections of skills one can use
 
 - https://github.com/openclaw/clawhub +  https://clawhub.ai/ - The public skill registry for OpenClaw — publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
 - https://github.com/VoltAgent/awesome-openclaw-skills - A curated list of awesome skills for OpenClaw agents.
 - https://github.com/seqis/OpenClaw-Skills-Converted-From-Claude-Code
 
 # Security/Monitoring
+
+Below are sites and resources for securing and monitoring
 
 - https://github.com/SeyZ/clawbands
 - https://github.com/backbay-labs/clawdstrike
