@@ -2,6 +2,10 @@
 
 A curated survey of open-source AI agent frameworks and tools from the "OpenClaw" ecosystem and adjacent projects. Each entry covers how the solution works, how to get started, and a balanced assessment of pros and cons drawn from READMEs and community sources (Reddit, GitHub discussions, authoritative blogs). The list spans the full spectrum — from sub-1MB Zig binaries to full desktop GUI apps — and includes lightweight runtimes, multi-agent orchestrators, database-native agents, skill registries, and security tooling.
 
+## Other Directories
+
+- https://github.com/sameeerkashyap/awesome-claw
+
 ## Table of Contents
 
 | # | Name | Language | Type | Description |
