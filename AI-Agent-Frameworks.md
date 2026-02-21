@@ -1325,4 +1325,4 @@ Below are sites and resources for securing and monitoring
 
 # Operations/Runbooks
 
-- https://github.com/[digitalknk/openclaw-runbook](https://github.com/digitalknk/openclaw-runbook)
+- [openclaw-runbook](https://github.com/digitalknk/openclaw-runbook)
