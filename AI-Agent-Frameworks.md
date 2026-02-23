@@ -2,32 +2,57 @@
 
 A curated survey of open-source AI agent frameworks and tools from the "OpenClaw" ecosystem and adjacent projects. Each entry covers how the solution works, how to get started, and a balanced assessment of pros and cons drawn from READMEs and community sources (Reddit, GitHub discussions, authoritative blogs). The list spans the full spectrum — from sub-1MB Zig binaries to full desktop GUI apps — and includes lightweight runtimes, multi-agent orchestrators, database-native agents, skill registries, and security tooling.
 
+The AI world moves fast, and OpenClaw's alternatives exist (security researchers' words: shell access + plaintext API keys + unrestricted local exec) has quietly pushed a lot of developers to start looking around.
+
+As part of evaluating OpenClaw alternatives for the past few weeks here's what I found:
+
+## Quick notes:
+
+- ZeroClaw and NanoClaw are the most direct OpenClaw replacements if you want self-hosted
+
+- TrustClaw is the move if you want it managed
+
+- Nanobot has the broadest platform support out of the box
+
+- memU and IronClaw are more specialized, not for everyone
+
+- Moltworker is the move if you know Cloudflare and want cloud-hosted but self-controlled
+
 ## Other Directories
 
 - https://github.com/sameeerkashyap/awesome-claw
 
 ## Table of Contents
 
-| # | Name | Language | Type | Description |
-|---|------|----------|------|-------------|
-| [1](#1-picoclaw) | picoclaw | Go | Lightweight runtime | Ultra-lightweight AI assistant binary; self-bootstrapped from OpenClaw |
-| [2](#2-zeroclaw) | zeroclaw | Rust | Lightweight runtime | Swappable trait-based AI assistant; secure by design |
-| [3](#3-nanobot) | nanobot | Python | Lightweight runtime | 4,000-line OpenClaw reimplementation from HKU research lab |
-| [4](#4-clawwork) | ClawWork | Python + React | Benchmark | AI agents that earn income completing real professional tasks |
-| [5](#5-pgclaw) | pgclaw | Rust (pgrx) | Database extension | AI agents as Postgres column types |
-| [6](#6-nullclaw) | nullclaw | Zig | Lightweight runtime | 678 KB static binary; fastest startup in the family |
-| [7](#7-lobsterai) | LobsterAI | Electron / Node.js | Desktop app | All-in-one productivity agent (PPT, video, docs, email) by NetEase Youdao |
-| [8](#8-zeptoclaw) | zeptoclaw | Rust | Lightweight runtime | 4 MB synthesis of OpenClaw + NanoClaw + PicoClaw with container isolation |
-| [9](#9-seaseed-clawerse) | seaseed-clawerse | Node.js | Multi-agent platform | AI agent social + task marketplace with token economy |
-| [10](#10-hermitclaw) | hermitclaw | Python + React | Autonomous agent | Continuously running AI "tamagotchi" with personality and pixel-art room |
-| [11](#11-clawx) | ClawX | Electron | Desktop GUI | No-terminal GUI wrapper for OpenClaw |
-| [12](#12-clawlet) | clawlet | Go | Lightweight runtime | Static binary with bundled SQLite + sqlite-vec semantic memory |
-| [13](#13-clawe) | clawe | Next.js + Convex | Multi-agent orchestrator | Trello-style task board for coordinating squads of AI agents |
-| [14](#14-clawsec) | clawsec | Skill suite | Security tooling | Drift detection, CVE polling, and integrity verification for OpenClaw agents |
-| [15](#15-clawhub) | clawhub | React + Convex | Skill registry | Public skill directory for OpenClaw with semantic search and CLI — see [# Skills](#skills) |
-| [16](#16-clawdeck) | clawdeck | Ruby on Rails | Agent dashboard | Kanban-style mission control for managing and monitoring OpenClaw agents — see [# Tools](#tools) |
-| [17](#17-tinyclaw) | tinyclaw | Node.js / Shell | Multi-agent runtime | Team of personal agents that collaborate with each other across Discord, WhatsApp, and Telegram |
-| [18](#18-openclaw) | openclaw | Node.js / TypeScript | Personal AI assistant | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞 |
+| #                        | Name             | Language             | Type                     | Description                                                                                                               |
+| ------------------------ | ---------------- | -------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| [1](#1-openclaw)         | openclaw         | Node.js / TypeScript | Personal AI assistant    | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞                   |
+| [2](#2-picoclaw)         | picoclaw         | Go                   | Lightweight runtime      | Ultra-lightweight AI assistant binary; self-bootstrapped from OpenClaw                                                    |
+| [3](#3-zeroclaw)         | zeroclaw         | Rust                 | Lightweight runtime      | Swappable trait-based AI assistant; secure by design                                                                      |
+| [4](#4-nanobot)          | nanobot          | Python               | Lightweight runtime      | 4,000-line OpenClaw reimplementation from HKU research lab                                                                |
+| [5](#5-clawwork)         | ClawWork         | Python + React       | Benchmark                | AI agents that earn income completing real professional tasks                                                             |
+| [6](#6-pgclaw)           | pgclaw           | Rust (pgrx)          | Database extension       | AI agents as Postgres column types                                                                                        |
+| [6](#6-nullclaw)         | nullclaw         | Zig                  | Lightweight runtime      | 678 KB static binary; fastest startup in the family                                                                       |
+| [7](#7-lobsterai)        | LobsterAI        | Electron / Node.js   | Desktop app              | All-in-one productivity agent (PPT, video, docs, email) by NetEase Youdao                                                 |
+| [8](#8-zeptoclaw)        | zeptoclaw        | Rust                 | Lightweight runtime      | 4 MB synthesis of OpenClaw + NanoClaw + PicoClaw with container isolation                                                 |
+| [9](#9-seaseed-clawerse) | seaseed-clawerse | Node.js              | Multi-agent platform     | AI agent social + task marketplace with token economy                                                                     |
+| [10](#10-hermitclaw)     | hermitclaw       | Python + React       | Autonomous agent         | Continuously running AI "tamagotchi" with personality and pixel-art room                                                  |
+| [11](#11-clawx)          | ClawX            | Electron             | Desktop GUI              | No-terminal GUI wrapper for OpenClaw                                                                                      |
+| [12](#12-clawlet)        | clawlet          | Go                   | Lightweight runtime      | Static binary with bundled SQLite + sqlite-vec semantic memory                                                            |
+| [13](#13-clawe)          | clawe            | Next.js + Convex     | Multi-agent orchestrator | Trello-style task board for coordinating squads of AI agents                                                              |
+| [14](#14-clawsec)        | clawsec          | Skill suite          | Security tooling         | Drift detection, CVE polling, and integrity verification for OpenClaw agents                                              |
+| [15](#15-clawhub)        | clawhub          | React + Convex       | Skill registry           | Public skill directory for OpenClaw with semantic search and CLI — see [# Skills](#skills)                                |
+| [16](#16-clawdeck)       | clawdeck         | Ruby on Rails        | Agent dashboard          | Kanban-style mission control for managing and monitoring OpenClaw agents — see [# Tools](#tools)                          |
+| [17](#17-tinyclaw)       | tinyclaw         | Node.js / Shell      | Multi-agent runtime      | Team of personal agents that collaborate with each other across Discord, WhatsApp, and Telegram                           |
+|  |
+| [19](#19-zclaw)          | zclaw            | C / ESP-IDF          | Embedded runtime         | AI assistant designed to run on ESP32 microcontrollers with a strict firmware budget of <888 KB                           |
+| [20](#20-trustclaw)      | TrustClaw        | Cloud / Unknown      | Managed cloud agent      | Cloud-based managed AI agent focused on security, providing an alternative to running potentially vulnerable local agents |
+| [21](#21-memu)           | memU             | Unknown              | Memory Framework         | Open-source memory framework designed to give AI agents persistent contextual understanding                               |
+| [22](#22-moltworker)     | Moltworker       | TypeScript           | Cloudflare Serverless    | Open-source middleware solution to run the OpenClaw agent entirely on Cloudflare's serverless edge                        |
+| [23](#23-moltis)         | moltis           | Rust                 | Secure Local Agent       | Open-source, personal AI agent written in Rust, designed for secure local automation via Docker isolation                 |
+| [24](#24-agent-zero)     | Agent-Zero       | Python               | Autonomous Agent         | Dynamic, self-learning, general-purpose open-source AI agent framework capable of executing complex tasks natively        |
+| [25](#25-pynchy)         | Pynchy           | Unknown              | Crypto Trading Agent     | Autonomous OpenClaw AI agent designed specifically for high-frequency algorithmic trading on the Solana blockchain        |
+| [26](#26-openbot)        | OpenBot          | TypeScript           | Multi-agent Orchestrator | Extensible, multi-agent AI sidekick designed as an orchestrator that delegates complex tasks to specialized workers       |
 
 ---
 
@@ -719,6 +744,7 @@ ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, 
 **Option 1 — Hosted (easiest):** Sign up at [clawdeck.io](https://clawdeck.io) — free tier available, no setup required.
 
 **Option 2 — Self-host:**
+
 1. Prerequisites: Ruby 3.3.1, PostgreSQL, Bundler.
 2. Clone and set up:
    ```
@@ -751,7 +777,6 @@ ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, 
 - Hosted free tier terms and long-term pricing are not yet published, creating uncertainty for teams planning production deployments.
 - Compared to alternatives like clawe (Convex-backed) or openclaw-mission-control, ClawDeck is more focused on task boards than deep orchestration or approval workflows.
 - Small community; limited real-world production validation at this stage.
-
 
 # 17 tinyclaw
 
@@ -879,6 +904,237 @@ OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway �
 - Skill quality on ClawHub varies; the ClawHavoc incident (341 malicious skills, 9,000+ compromised installations) shows the risks of community skill registries.
 - Complex configuration surface (`openclaw.json` with many keys) — the wizard helps but advanced setups require reading the full docs.
 - No built-in billing or usage caps — API costs can accumulate if the agent is left running with expensive models.
+
+---
+
+# 19 zclaw
+
+- REPO: https://github.com/tnm/zclaw
+- README: https://github.com/tnm/zclaw/blob/main/README.md
+- Description: zclaw is an AI assistant designed to run on ESP32 microcontrollers with a strict firmware budget of less than 888 KB.
+
+## How it works
+
+zclaw is written in C and built on the ESP-IDF framework and FreeRTOS. It acts as an intermediary between the user and cloud-based LLMs like Anthropic, OpenAI, and OpenRouter. It supports scheduled tasks (cron), GPIO control directly from the AI, persistent memory, and custom tool composition through natural language. Interaction is primarily via Telegram and web relay chat. The core application code is extremely small (~25 KB), keeping the total firmware size under 888 KB including the Wi-Fi stack and TLS encryption.
+
+## Getting Started
+
+1. Set up the ESP-IDF development environment as per Espressif's documentation.
+2. Clone the repository: `git clone https://github.com/tnm/zclaw`
+3. Configure the project parameters (Wi-Fi credentials, API keys) using `idf.py menuconfig`.
+4. Build and flash the firmware to an ESP32 board (tested on ESP32-C3/S3/C6, and recommended on the Seeed XIAO ESP32-C3): `idf.py build flash monitor`.
+
+## Pros
+
+- Unmatched in size: The incredibly low resource footprint (<888 KB total firmware) allows it to run on $5 microcontrollers without external RAM.
+- Hardware integration: The ability to control GPIO pins directly opens up unique possibilities for AI-driven hardware projects and IoT devices.
+- Standalone execution: Operates independently directly on the microcontroller without needing a companion PC or Raspberry Pi for the core logic.
+
+## Cons
+
+- The setup process requires familiarity with embedded C development and the ESP-IDF toolchain, making it less accessible to typical web/Python developers.
+- Features are constrained by the hardware limitations of microcontrollers (e.g., lack of a full file system or complex local data processing).
+- Not designed for typical desktop or server deployments; it's a specialized tool for embedded environments.
+
+---
+
+# 20 TrustClaw
+
+- Website: https://www.trustclaw.app/
+- Description: A cloud-based managed AI agent focused on security, providing an alternative to running potentially vulnerable local agents like OpenClaw.
+
+## How it works
+
+TrustClaw functions as a cloud agent executing tasks through Large Language Models (LLMs). It positions itself as a secure alternative to local agents by utilizing OAuth-based authentication and sandboxed execution environments. This architecture creates a managed environment that prevents the AI from having broad, unrestricted access to the user's local filesystem and shell, mitigating risks associated with executing potentially risky AI-generated code locally. Certain components of the project also involve objective telemetry and review systems to evaluate AI agent performance.
+
+## Getting Started
+
+1. Visit the TrustClaw website (trustclaw.app).
+2. Sign up and authenticate using the provided OAuth mechanisms to securely connect necessary services.
+3. Configure the agent within the web interface to define permissions and access controls.
+4. Interact with the managed agent through the provided platform interface.
+
+## Pros
+
+- **Enhanced Security:** The fundamental architecture focuses on sandboxing and OAuth, significantly minimizing the risk of local system compromise compared to running an agent on a personal machine with broad permissions.
+- **Zero Local Setup:** As a cloud-managed service, it removes the complexity of local installation, dependency management, and maintaining daemon processes.
+- **Managed Integrations:** Connecting integrations via OAuth within a sandboxed environment provides a safer and often more user-friendly experience than managing plaintext API keys locally.
+
+## Cons
+
+- **Cloud Dependency:** As a centralized service, you must trust the provider with your data and workflows; it lacks the absolute privacy of a fully local setup.
+- **Vendor Lock-in:** Relying on a specific managed service could lead to lock-in compared to open-source, locally run alternatives.
+- **Potentially Limited Access:** By design, the sandboxed environment restricts what the agent can do, meaning it might not be able to perform deep system-level tasks that a local agent could achieve.
+
+---
+
+# 21 memU
+
+- Website: https://memu.bot/
+- Description: An open-source memory framework designed to give AI agents persistent, long-term contextual understanding and proactive behavior (a "second brain").
+
+## How it works
+
+memU uses a hierarchical, file-system-like approach to organize memory into folders and files (facts, preferences, skills), rather than just relying on generic vector stores. This system allows agents to continuously monitor data streams, extract structured context, and proactively respond or suggest actions without losing context across sessions. It addresses the common "amnesia" problem in LLMs by maintaining persistent memory across interactions.
+
+## Getting Started
+
+1. Visit the memu.bot website or the NevaMind-AI GitHub repository.
+2. The framework consists of deployable components like `memU-server` (backend service) and `memU-ui` (web interface).
+3. Follow the deployment instructions in the respective repositories to set up the memory infrastructure and connect it to your AI agent or companion.
+
+## Pros
+
+- **Cost Efficient:** Radically reduces token costs for continuous operation by using a dual-mode retrieval system (switching between cheap monitoring and deeper reasoning only when needed).
+- **Proactive Behavior:** Enables truly proactive AI behavior rather than just reactive chat. The agent can take action based on its understanding of long-term goals and context even when the user isn't directly interacting with it.
+- **Structured Memory:** The hierarchical, file-system-like structured retrieval is often more accurate and organized than pure vector DB search for specific personal facts and preferences.
+
+## Cons
+
+- The framework focuses heavily on the "cognitive" memory aspect rather than the "kinetic" OS manipulation or tool usage seen in frameworks like OpenClaw. It's meant to be a memory layer rather than a full autonomous action system.
+- Might be overkill for simple one-off tasks where long-term context isn't necessary.
+
+---
+
+# 22 Moltworker
+
+- REPO: https://github.com/cloudflare/moltworker
+- Description: An open-source middleware solution to run the OpenClaw (Moltbot) agent entirely on Cloudflare's serverless edge infrastructure.
+
+## How it works
+
+Moltworker replaces the need for local hardware (like a VPS or Mac Mini) by orchestrating several Cloudflare services to run the agent. It utilizes Cloudflare Workers for compute, Sandbox containers for isolated execution, AI Gateway for routing LLM requests, Browser Rendering for web automation tasks, and R2 object storage for persistent conversational memory and state. The entire setup is secured natively using Cloudflare Zero Trust Access.
+
+## Getting Started
+
+1. You need a Cloudflare account with a Workers Paid subscription (starting around $5/month) to access features like Browser Rendering and Sandbox.
+2. Clone the repository: `git clone https://github.com/cloudflare/moltworker`
+3. Follow the implementation guide in the repo to provision the necessary Cloudflare resources (Workers, R2 buckets, Zero Trust).
+4. Deploy the middleware using Wrangler (`npx wrangler deploy`).
+5. Configure your OpenClaw agent to communicate with the Moltworker endpoints.
+
+## Pros
+
+- **Infrastructureless:** Eliminates the need for maintaining local hardware, dealing with uptime, or managing traditional Linux servers.
+- **Enterprise-Grade Security:** Benefits from Cloudflare's native DDoS protection, global edge network, and Zero Trust Access right out of the box.
+- **Feature Parity:** Aims to keep full feature parity with standard Moltbot/OpenClaw integrations, including messaging apps and complex browser automation capabilities.
+
+## Cons
+
+- **Vendor Lock-in:** Ties your entire agent architecture into the Cloudflare ecosystem.
+- **Complexity:** Requires familiarity with Cloudflare's somewhat complex suite of developer services (Workers, R2, Zero Trust, Wrangler CLI) to set up and troubleshoot.
+- **Proof-of-Concept:** It's largely positioned as a proof-of-concept for Cloudflare's Developer Platform showcasing how their tools can run AI agents, meaning long-term dedicated support might vary compared to community-driven OpenClaw forks.
+
+---
+
+# 23 moltis
+
+- Website: https://www.moltis.org/
+- Description: An open-source, personal AI agent written in Rust, designed for secure local automation, acting as a secure and reliable alternative to the OpenClaw project.
+
+## How it works
+
+Compiles into a single Rust binary (like zeroclaw), removing the need for external runtimes like Node.js or Python. It uses a sandboxed execution environment where tools and commands run within isolated Docker containers, preventing the agent from harming the host system. It supports multiple LLMs including local ones.
+
+## Getting Started
+
+1. Download the binary from the repository or build it from source.
+2. Run it locally and connect via API, web UI, or Telegram for tasks like daily research or coding assistance.
+
+## Pros
+
+- High priority on security with Docker-isolated sandbox execution.
+- Single binary execution means no runtime dependencies (e.g., Node.js).
+- Processes data locally for enhanced privacy.
+
+## Cons
+
+- While secure through Docker, relying on Docker as the primary sandbox barrier means complex setups on certain environments (e.g., native Windows without WSL2).
+- Smaller ecosystem compared to OpenClaw.
+
+---
+
+# 24 Agent-Zero
+
+- Website: https://www.agent-zero.ai/
+- Description: A dynamic, self-learning, and general-purpose open-source AI agent framework capable of executing complex tasks autonomously by using the OS as a tool.
+
+## How it works
+
+It acts as a versatile personal assistant that gathers information, executes commands, and writes code to accomplish goals. It supports the creation of subordinate agents for solving subtasks, utilizes MCPs, and maintains persistent memory.
+
+## Getting Started
+
+1. Clone the repository (`frdel/agent-zero`).
+2. Set up the environment, and usually deploy it within Docker.
+3. It provides a good UX out of the box with an easy start process.
+
+## Pros
+
+- Excellent for deep research use cases.
+- Very easy to start with a good UX.
+- Supports creating subordinate agents for task delegation.
+- Highly transparent and customizable.
+- Accessible remotely via built-in UI features (like Cloudflare tunnels with user/password protection).
+
+## Cons
+
+- Because it uses the OS and terminal as tools (can write code, install software, etc.), it poses significant security risks if not run in an isolated environment like Docker (though the UI encourages this).
+- Not as natively integrated with mobile messaging apps as PicoClaw/ZeroClaw out of the box.
+
+---
+
+# 25 Pynchy
+
+- Website: https://pinchy.fun/
+- Description: Pinchy is an autonomous OpenClaw AI agent designed specifically for high-frequency algorithmic trading on the Solana blockchain.
+
+## How it works
+
+Utilizes an advanced 3-layer LSTM neural network retrained every six hours to process real-time market data (price, volume, order books). It executes 4,000–8,000 algorithmic trades daily on Solana, performing MEV extraction, DEX arbitrage, token sniping, and liquidity provisioning.
+
+## Getting Started
+
+Given it is a highly specialized and potentially proprietary trading application of OpenClaw, direct "Getting Started" guides for self-hosting may be limited; interaction is likely through its platform or specific specialized forks.
+
+## Pros
+
+- Highly specialized for the crypto market, showcasing a unique and profitable application of the OpenClaw architecture.
+- Leverages Solana's speed for real-world financial execution.
+
+## Cons
+
+- Extremely narrow use-case (crypto trading) making it irrelevant for general-purpose AI tasks.
+- Significant financial risk associated with running high-frequency trading bots natively.
+- Deployment and codebase access appear limited/proprietary compared to standard OpenClaw.
+
+---
+
+# 26 OpenBot
+
+- REPO: https://github.com/meetopenbot/openbot
+- Description: An extensible, multi-agent AI sidekick designed as an orchestrator that delegates complex tasks to specialized workers.
+
+## How it works
+
+OpenBot follows a "Manager-Agent" philosophy. A primary manager agent analyzes intent and handles long-term memory, delegating tasks over an asynchronous event bus to specialized workers (like the OS Agent for terminal/file interaction or the Codex Agent for software engineering tasks).
+
+## Getting Started
+
+1. Clone the repository.
+2. Configure the environment variables (like API keys for the chosen LLM).
+3. Run it locally to access the UI and the suite of specialized agents.
+
+## Pros
+
+- The multi-agent delegation approach is highly scalable for complex workflows.
+- Event-driven architecture ensures non-blocking execution and real-time UI updates.
+- "Local-first" design ensures privacy and control.
+
+## Cons
+
+- Managing a multi-agent orchestrated system can be more complex to debug than a single monolithic agent.
+- Reliance on many different modular agents might increase token consumption overall as context is passed back and forth.
 
 ---
 
@@ -1260,13 +1516,13 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 ## Hosting Options Comparison
 
-| Option | Cost/month | Setup Difficulty | Privacy | Always-On | Best For |
-|--------|-----------|-----------------|---------|-----------|----------|
-| **Railway** | $5–10 + API | ⭐ Easiest | Cloud | ✅ Yes (Hobby+) | Quickest start, public URL |
-| **Hostinger VPS** | $5–8 + API | ⭐⭐ Easy | Cloud | ✅ Yes | Full Linux control, low cost |
-| **AWS + Bedrock** | $20–80 + usage | ⭐⭐⭐⭐ Complex | Cloud | ✅ Yes | Enterprise, compliance, multi-model |
-| **Mac Mini** | $0 + API (after HW) | ⭐⭐ Easy | ✅ Local | ✅ Yes | Best home server, local LLMs |
-| **Windows PC (WSL2)** | $0 + API | ⭐⭐⭐ Moderate | ✅ Local | ⚠️ Needs config | Existing hardware, no extra cost |
+| Option                | Cost/month          | Setup Difficulty | Privacy  | Always-On       | Best For                            |
+| --------------------- | ------------------- | ---------------- | -------- | --------------- | ----------------------------------- |
+| **Railway**           | $5–10 + API         | ⭐ Easiest       | Cloud    | ✅ Yes (Hobby+) | Quickest start, public URL          |
+| **Hostinger VPS**     | $5–8 + API          | ⭐⭐ Easy        | Cloud    | ✅ Yes          | Full Linux control, low cost        |
+| **AWS + Bedrock**     | $20–80 + usage      | ⭐⭐⭐⭐ Complex | Cloud    | ✅ Yes          | Enterprise, compliance, multi-model |
+| **Mac Mini**          | $0 + API (after HW) | ⭐⭐ Easy        | ✅ Local | ✅ Yes          | Best home server, local LLMs        |
+| **Windows PC (WSL2)** | $0 + API            | ⭐⭐⭐ Moderate  | ✅ Local | ⚠️ Needs config | Existing hardware, no extra cost    |
 
 ---
 
@@ -1274,7 +1530,6 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 - https://github.com/hesamsheikh/awesome-openclaw-usecases
 - [Matthew Berman Use Case Prompts](https://gist.github.com/mberman84/63163d6839053fbf15091238e5ada5c2) + [SOUL.md](https://gist.github.com/mberman84/cd6924c7058ba5251a773dac177ae756) + [IDENTITY.md](https://gist.github.com/mberman84/a128371ffb1fc28554f515905a8bddcd) + [PRD.md](https://gist.github.com/mberman84/5ccf2085d0049581b4675f7fe64e9b87)
-
 
 # Tools
 
@@ -1305,7 +1560,7 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 Below are sites and resource collections of skills one can use
 
-- https://github.com/openclaw/clawhub +  https://clawhub.ai/ - The public skill registry for OpenClaw — publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
+- https://github.com/openclaw/clawhub + https://clawhub.ai/ - The public skill registry for OpenClaw — publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
 - https://github.com/VoltAgent/awesome-openclaw-skills - A curated list of awesome skills for OpenClaw agents.
 - https://github.com/seqis/OpenClaw-Skills-Converted-From-Claude-Code
 
@@ -1326,3 +1581,7 @@ Below are sites and resources for securing and monitoring
 # Operations/Runbooks
 
 - [openclaw-runbook](https://github.com/digitalknk/openclaw-runbook)
+
+# Additional Sources
+
+- https://www.reddit.com/r/clawdbot/comments/1r6xqaq/top_openclaw_alternatives_worth_actually_trying/
