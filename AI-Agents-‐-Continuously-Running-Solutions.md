@@ -1,4 +1,4 @@
-# AI Agent Frameworks
+# AI Agents ‐ Continuously Running Solutions
 
 A curated survey of solutions for having a **Continuously** running AI agent (and tools from the "OpenClaw" ecosystem and adjacent projects). 
 
