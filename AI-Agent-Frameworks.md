@@ -18,6 +18,10 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 - Moltworker is the move if you know Cloudflare and want cloud-hosted but self-controlled
 
+## Hosted Options
+
+- https://www.pinchclaw.com/
+
 ## Other Directories
 
 - https://github.com/sameeerkashyap/awesome-claw
