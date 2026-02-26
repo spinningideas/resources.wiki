@@ -22,7 +22,9 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 ## Hosted Options
 
-- https://www.pinchclaw.com/
+- https://www.pinchclaw.com
+- https://www.daytona.io/docs/en/guides/openclaw/openclaw-run-secure-sandbox
+- https://github.com/cloudflare/moltworker
 
 ## Other Directories
 
