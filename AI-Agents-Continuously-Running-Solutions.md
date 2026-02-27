@@ -26,6 +26,11 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 - https://www.daytona.io/docs/en/guides/openclaw/openclaw-run-secure-sandbox
 - https://github.com/cloudflare/moltworker
 
+## New Solutions (Not Yet Evaluated)
+
+- https://github.com/sachaa/openbrowserclaw
+
+
 ## Other Directories
 
 - https://github.com/sameeerkashyap/awesome-claw
