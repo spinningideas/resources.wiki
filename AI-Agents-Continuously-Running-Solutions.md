@@ -30,6 +30,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 - https://github.com/sachaa/openbrowserclaw
 - https://github.com/RightNow-AI/openfang
+- https://github.com/[sebastianvkl/pizero-openclaw](https://github.com/sebastianvkl/pizero-openclaw)
 
 ## Other Directories
 
