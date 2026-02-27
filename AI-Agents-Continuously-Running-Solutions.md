@@ -29,7 +29,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 ## New Solutions (Not Yet Evaluated)
 
 - https://github.com/sachaa/openbrowserclaw
-
+- https://github.com/RightNow-AI/openfang
 
 ## Other Directories
 
