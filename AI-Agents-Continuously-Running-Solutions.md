@@ -38,6 +38,10 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 - https://github.com/sameeerkashyap/awesome-claw
 
+## Setup Tips/Tools
+
+- https://github.com/Gen-Verse/OpenClaw-RL
+
 ## Table of Contents
 
 | #                          | Name             | Language             | Type                     | Description                                                                                                               |
