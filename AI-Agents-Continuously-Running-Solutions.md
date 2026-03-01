@@ -33,6 +33,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 - https://github.com/RightNow-AI/openfang
 - https://github.com/sebastianvkl/pizero-openclaw
 - https://github.com/nextlevelbuilder/goclaw
+- https://github.com/agentscope-ai/CoPaw
 
 ## Other Directories
 
