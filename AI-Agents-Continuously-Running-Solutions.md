@@ -34,6 +34,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 - https://github.com/sebastianvkl/pizero-openclaw
 - https://github.com/nextlevelbuilder/goclaw
 - https://github.com/agentscope-ai/CoPaw
+- https://hermes-agent.nousresearch.com/ + https://github.com/0xNyk/awesome-hermes-agent
 
 ## Other Directories
 
