@@ -2,7 +2,7 @@
 
 This document outlines a standard AI-enabled development flow leveraging "Agentic Harness" frameworks and methodologies.
 
-Inspiration is provided and taken from [Superpowers](https://github.com/obra/superpowers), [GSD](https://github.com/gsd-build/get-shit-done), [SpecKit](https://github.com/github/spec-kit), and the [BMad Method](https://docs.bmad-method.org/). 
+Inspiration is provided and taken from [Superpowers](https://github.com/obra/superpowers), [GSD](https://github.com/gsd-build/get-shit-done), [SpecKit](https://github.com/github/spec-kit), and the [BMad Method](https://docs.bmad-method.org/).  See also: https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses
 
 ## Process Overview
 
