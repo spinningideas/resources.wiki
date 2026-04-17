@@ -15,6 +15,7 @@ Furthermore, since skills data is portable and composable, its easier to share t
 - https://github.com/lst97/claude-code-sub-agents
 - https://github.com/Njengah/claude-code-cheat-sheet + https://github.com/Njengah/claude-code-cheat-sheet/tree/main/subagents
 - https://github.com/buckstrdr/claude-workflow-system
+- https://github.com/forrestchang/andrej-karpathy-skills
 
 # Skill Creation Tools
 
