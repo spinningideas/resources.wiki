@@ -21,6 +21,10 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 - https://github.com/yusufkaraaslan/Skill_Seekers/
 
+# Editor/Provider Specific Skills
+
+- https://antigravity.google/docs/skills
+
 # Skill Directories
 
 Sites with collections of skills that are searchable
