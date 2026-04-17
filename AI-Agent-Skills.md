@@ -23,7 +23,9 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 # Editor/Provider Specific Skills
 
+- https://github.com/anthropics/skills + https://code.claude.com/docs/en/skills
 - https://antigravity.google/docs/skills
+- https://docs.windsurf.com/windsurf/cascade/skills
 
 # Skill Directories
 
