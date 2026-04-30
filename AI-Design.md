@@ -1,0 +1,10 @@
+Below are resources related to AI Design Skills and systems to produce better results via AI enabled design processes
+
+- https://github.com/nexu-io/open-design
+- https://github.com/alchaincyf/huashu-design + https://www.youtube.com/watch?v=Nmk1wxoi6ys
+- https://github.com/ZeroZ-lab/cc-design
+- https://github.com/OpenCoworkAI/open-codesign
+- https://github.com/leonxlnx/taste-skill
+- https://github.com/voltagent/awesome-design-md
+- https://getdesign.md/
+- https://stitch.withgoogle.com/ + https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/
