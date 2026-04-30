@@ -1,13 +1,18 @@
 # "Agentic Harness" Frameworks
 
+High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ 
+
 There are a number of "Agentic Harness" frameworks:
 
 - Superpowers - https://github.com/obra/superpowers
 - GSD - https://github.com/gsd-build/get-shit-done
 - SpecKit - https://github.com/github/spec-kit
 - BMad - https://docs.bmad-method.org/ + https://github.com/bmad-code-org/BMAD-METHOD
+- https://github.com/coleam00/ai-transformation-workshop 
+- https://github.com/mattpocock/skills 
 
 ---
+
 ## General Links:
 - https://www.anthropic.com/engineering/harness-design-long-running-apps
 - https://github.com/walkinglabs/awesome-harness-engineering
