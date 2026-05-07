@@ -5,3 +5,4 @@ https://github.com/spinningideas/resources/wiki/AI-Agent-Skills
 - https://github.com/leonxlnx/taste-skill
 - https://github.com/zarazhangrui/frontend-slides
 - https://github.com/nexu-io/open-design
+- https://github.com/ZeroZ-lab/cc-design
