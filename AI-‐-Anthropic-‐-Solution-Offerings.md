@@ -1,4 +1,4 @@
-# Anthropic AI Offerings — Reference Guide
+# Anthropic AI Offerings - Reference Guide
 
 A complete written reference for the Anthropic interactive guide. Mirrors every page and content module in the app: the company, its products, models, **Claude Cowork**, **Claude Code** and all of its primitives (sub-agents, hooks, MCP, checkpoints, background tasks, memory, headless mode, extended thinking), plus **plugins**, **skills**, **slash commands**, and a curated resources index.
 
@@ -6,7 +6,7 @@ A complete written reference for the Anthropic interactive guide. Mirrors every 
 
 ## Table of contents
 
-1. [Anthropic — the company](#anthropic--the-company)
+1. [Anthropic - the company](#anthropic--the-company)
 2. [Products & surfaces](#products--surfaces)
 3. [Models](#models)
 4. [Claude Cowork](#claude-cowork)
@@ -18,9 +18,9 @@ A complete written reference for the Anthropic interactive guide. Mirrors every 
 
 ---
 
-## Anthropic — the company
+## Anthropic - the company
 
-**Anthropic** — AI safety and research company building reliable, interpretable, steerable AI.
+**Anthropic** - AI safety and research company building reliable, interpretable, steerable AI.
 
 - **Founded:** 2021
 - **Headquarters:** San Francisco, CA
@@ -40,7 +40,7 @@ A complete written reference for the Anthropic interactive guide. Mirrors every 
 
 Anthropic ships Claude across consumer chat, a developer API, an agentic coding tool, the Agent SDK, the major hyperscalers, and a desktop agentic surface for knowledge work.
 
-### Claude.ai — Consumer
+### Claude.ai - Consumer
 
 **Tagline:** Your everyday thinking partner for writing, learning, and analysis.
 
@@ -49,8 +49,8 @@ Claude.ai is the consumer chat product. It supports text + image input, file upl
 **Key features**
 
 - Conversations with Opus, Sonnet, and Haiku
-- Artifacts — interactive code, docs, diagrams, and mini apps
-- Projects — persistent knowledge & instructions
+- Artifacts - interactive code, docs, diagrams, and mini apps
+- Projects - persistent knowledge & instructions
 - File uploads (PDFs, spreadsheets, images, code)
 - Web search and citations
 - Connectors: Drive, Gmail, GitHub, Jira, etc.
@@ -71,7 +71,7 @@ Claude.ai is the consumer chat product. It supports text + image input, file upl
 
 ---
 
-### Claude API — Developer
+### Claude API - Developer
 
 **Tagline:** REST API at `api.anthropic.com` for building with Claude models.
 
@@ -79,12 +79,12 @@ The Claude API gives programmatic access to every Claude model plus higher-level
 
 **Key features**
 
-- Messages API — primary chat endpoint
-- Message Batches API — 50% cost reduction, async
+- Messages API - primary chat endpoint
+- Message Batches API - 50% cost reduction, async
 - Tool use / function calling
 - Vision (image input)
 - Extended thinking (Sonnet/Haiku) and adaptive thinking (Opus)
-- Prompt caching — up to 90% cost savings
+- Prompt caching - up to 90% cost savings
 - Files API and PDF support
 - Service tiers: Standard, Priority, Batch
 - Citations, Computer Use (beta), Code Execution (beta)
@@ -93,7 +93,7 @@ The Claude API gives programmatic access to every Claude model plus higher-level
 
 ---
 
-### Claude Code — Developer
+### Claude Code - Developer
 
 **Tagline:** Agentic coding in your terminal, IDE, and CI.
 
@@ -114,15 +114,15 @@ See the full [Claude Code](#claude-code) section below.
 
 ---
 
-### Cloud Platforms — Developer
+### Cloud Platforms - Developer
 
 **Tagline:** Run Claude on AWS Bedrock, Google Vertex AI, and Microsoft Foundry.
 
-Claude models are first-class citizens on AWS Bedrock, GCP Vertex AI, and Microsoft Foundry — letting enterprises consume Claude under existing cloud contracts, data-residency, and governance.
+Claude models are first-class citizens on AWS Bedrock, GCP Vertex AI, and Microsoft Foundry - letting enterprises consume Claude under existing cloud contracts, data-residency, and governance.
 
 **Key features**
 
-- AWS Bedrock — Claude Opus/Sonnet/Haiku
+- AWS Bedrock - Claude Opus/Sonnet/Haiku
 - Google Cloud Vertex AI
 - Microsoft Foundry
 - Regional availability for data residency
@@ -132,7 +132,7 @@ Claude models are first-class citizens on AWS Bedrock, GCP Vertex AI, and Micros
 
 ---
 
-### Claude Agent SDK — Developer
+### Claude Agent SDK - Developer
 
 **Tagline:** Build production agents on the same runtime as Claude Code.
 
@@ -150,9 +150,9 @@ The Agent SDK (TypeScript and Python) exposes the orchestration loop powering Cl
 
 ---
 
-### Claude Cowork — Consumer
+### Claude Cowork - Consumer
 
-**Tagline:** Anthropic's agentic AI for knowledge work — beyond the chat box.
+**Tagline:** Anthropic's agentic AI for knowledge work - beyond the chat box.
 
 Claude Cowork brings the same agentic architecture that powers Claude Code into Claude Desktop, for non-coding knowledge work. Describe an outcome, step away, and come back to a finished deliverable: a formatted spreadsheet, a slide deck, an organized folder, a research synthesis. Cowork runs locally on your Mac or Windows machine, executes code in an isolated VM, edits real files in folders you grant it, and can run on a schedule.
 
@@ -164,7 +164,7 @@ Claude Cowork brings the same agentic architecture that powers Claude Code into 
 - Excel with working formulas, PowerPoint, formatted docs
 - Scheduled & recurring tasks via `/schedule`
 - Projects: persistent workspace + memory + instructions
-- Mobile assignment (Pro/Max) — message from phone, Claude works on desktop
+- Mobile assignment (Pro/Max) - message from phone, Claude works on desktop
 - Plugins: skills + connectors + sub-agents in one bundle
 - Isolated VM for shell/code, layered permissions, deletion protection
 
@@ -178,7 +178,7 @@ See the dedicated [Claude Cowork](#claude-cowork) section for full coverage.
 
 Three frontier tiers, all with 200K-token context (Sonnet has a 1M-token beta).
 
-### Claude Opus 4.7 — Flagship
+### Claude Opus 4.7 - Flagship
 
 Most capable generally available model. Step-change improvement in agentic coding over Opus 4.6. Best for complex reasoning, multi-hour autonomous coding, and research.
 
@@ -191,7 +191,7 @@ Most capable generally available model. Step-change improvement in agentic codin
 | Thinking | Adaptive thinking |
 | Highlights | Frontier coding · Deep reasoning · Long-horizon agents |
 
-### Claude Sonnet 4.6 — Balanced
+### Claude Sonnet 4.6 - Balanced
 
 Best combination of speed and intelligence. The default workhorse for most production workloads.
 
@@ -204,7 +204,7 @@ Best combination of speed and intelligence. The default workhorse for most produ
 | Thinking | Extended + adaptive |
 | Highlights | Production default · Strong coding · Tool use |
 
-### Claude Haiku 4.5 — Fast
+### Claude Haiku 4.5 - Fast
 
 Fastest model with near-frontier intelligence. Ideal for high-volume classification, extraction, and latency-sensitive UX.
 
@@ -221,9 +221,9 @@ Fastest model with near-frontier intelligence. Ideal for high-volume classificat
 
 ## Claude Cowork
 
-> Anthropic's agentic AI for knowledge work — beyond the chat box.
+> Anthropic's agentic AI for knowledge work - beyond the chat box.
 
-Claude Cowork brings Claude Code's agentic architecture into Claude Desktop for non-coding work. You describe an outcome — a polished spreadsheet, a slide deck, an organized folder, a research synthesis — and Claude plans, breaks the work into subtasks, runs code in an isolated VM on your machine, edits real files in folders you've granted access to, and returns a finished deliverable. Pair it with **Projects** for persistent workspaces, and `/schedule` for tasks that run on a cadence.
+Claude Cowork brings Claude Code's agentic architecture into Claude Desktop for non-coding work. You describe an outcome - a polished spreadsheet, a slide deck, an organized folder, a research synthesis - and Claude plans, breaks the work into subtasks, runs code in an isolated VM on your machine, edits real files in folders you've granted access to, and returns a finished deliverable. Pair it with **Projects** for persistent workspaces, and `/schedule` for tasks that run on a cadence.
 
 ### Availability
 
@@ -233,11 +233,11 @@ Claude Cowork brings Claude Code's agentic architecture into Claude Desktop for 
 
 ### How a task runs
 
-1. **Plan** — Claude analyzes your request and proposes an approach you can review or steer.
-2. **Decompose** — Complex work is broken into subtasks, with sub-agents spawned in parallel where useful.
-3. **Execute** — Shell commands and code run inside an isolated virtual machine on your computer.
-4. **Edit your files** — Claude reads & writes real files in the folders you've connected — no manual upload/download.
-5. **Deliver** — Polished outputs land in your filesystem. Step away mid-task and come back to results.
+1. **Plan** - Claude analyzes your request and proposes an approach you can review or steer.
+2. **Decompose** - Complex work is broken into subtasks, with sub-agents spawned in parallel where useful.
+3. **Execute** - Shell commands and code run inside an isolated virtual machine on your computer.
+4. **Edit your files** - Claude reads & writes real files in the folders you've connected - no manual upload/download.
+5. **Deliver** - Polished outputs land in your filesystem. Step away mid-task and come back to results.
 
 ### Capabilities
 
@@ -247,7 +247,7 @@ Claude Cowork brings Claude Code's agentic architecture into Claude Desktop for 
 | Sub-agent coordination | Parallel workstreams for complex, multi-faceted tasks. |
 | Professional outputs | Excel with working VLOOKUP & conditional formatting, PowerPoint decks, formatted Word docs. |
 | Long-running tasks | Extended execution without conversation timeouts or context limits. |
-| Scheduled tasks | Run on demand or automatically on a cadence — type `/schedule` in any task. |
+| Scheduled tasks | Run on demand or automatically on a cadence - type `/schedule` in any task. |
 | Projects | Persistent workspaces with their own files, links, instructions, and memory. |
 | Mobile assignment | Pro & Max users can message from their phone; Claude works on the desktop and replies in-thread. |
 | Plugins | Bundle skills, MCP connectors, and sub-agents to specialize Claude for your role or team. |
@@ -274,29 +274,29 @@ Claude Cowork brings Claude Code's agentic architecture into Claude Desktop for 
 - Generate charts directly from your data
 - Clean and transform messy datasets
 
-### Steering Claude — three layers of instructions
+### Steering Claude - three layers of instructions
 
 | Scope | Detail |
 |---|---|
-| Global | Set in **Settings > Cowork**. Applies to every session — tone, formatting, role context. |
+| Global | Set in **Settings > Cowork**. Applies to every session - tone, formatting, role context. |
 | Folder | Per-folder context loaded when you connect a folder. Claude can update these mid-session. |
 | Projects | Project-scoped instructions and memory for recurring or long-running work. |
 
 ### Permissions & security
 
-- **Code execution isolation** — Shell & code Claude writes runs inside an isolated VM, separate from your OS.
-- **Controlled file access** — Claude can only touch folders you've explicitly connected.
-- **Network egress permissions** — Claude follows your egress settings (note: web search & MCPs can bypass — admins can disable them).
-- **Deletion protection** — Permanent deletes require an explicit Allow prompt.
-- **Local conversation history** — Cowork stores history on your computer; not subject to Anthropic's retention timeframe.
-- **OpenTelemetry monitoring** — Team & Enterprise admins can monitor Cowork activity via OTel (not a substitute for audit logs).
+- **Code execution isolation** - Shell & code Claude writes runs inside an isolated VM, separate from your OS.
+- **Controlled file access** - Claude can only touch folders you've explicitly connected.
+- **Network egress permissions** - Claude follows your egress settings (note: web search & MCPs can bypass - admins can disable them).
+- **Deletion protection** - Permanent deletes require an explicit Allow prompt.
+- **Local conversation history** - Cowork stores history on your computer; not subject to Anthropic's retention timeframe.
+- **OpenTelemetry monitoring** - Team & Enterprise admins can monitor Cowork activity via OTel (not a substitute for audit logs).
 
 ### Current limitations
 
 - Memory currently only persists inside Projects, not across standalone sessions
 - Sessions and artifacts can't be shared with others
 - Desktop app must remain open and the computer awake for tasks to run
-- Cowork activity is **not** captured in Audit Logs, Compliance API, or Data Exports — don't use for regulated workloads
+- Cowork activity is **not** captured in Audit Logs, Compliance API, or Data Exports - don't use for regulated workloads
 - Cowork consumes more usage than standard chat
 
 ### Cowork links
@@ -370,7 +370,7 @@ Long-running jobs that survive your session. Kick off builds, migrations, or tes
 
 #### CLAUDE.md memory
 
-Persistent project, user, and team memory. `CLAUDE.md` files at the project, user (`~/.claude/CLAUDE.md`), and enterprise level provide persistent context — coding conventions, architecture notes, do's and don'ts.
+Persistent project, user, and team memory. `CLAUDE.md` files at the project, user (`~/.claude/CLAUDE.md`), and enterprise level provide persistent context - coding conventions, architecture notes, do's and don'ts.
 
 → <https://docs.claude.com/en/docs/claude-code/memory>
 
@@ -440,16 +440,16 @@ Trigger deeper reasoning with magic words. Use `think`, `think hard`, `think har
 - Personal: `~/.claude/skills/<name>/`
 - Project: `.claude/skills/<name>/`
 - Plugin-bundled: `<plugin>/skills/<name>/`
-- Live change detection — edits hot-reload
+- Live change detection - edits hot-reload
 - Nested directories scanned automatically
 
 ### Bundled skills
 
-- **pdf** — read & generate PDFs
-- **docx** — Word document authoring
-- **xlsx** — spreadsheet creation
-- **pptx** — slide decks
-- **artifacts-builder** — produce Claude artifacts
+- **pdf** - read & generate PDFs
+- **docx** - Word document authoring
+- **xlsx** - spreadsheet creation
+- **pptx** - slide decks
+- **artifacts-builder** - produce Claude artifacts
 
 ### Example frontmatter
 
@@ -514,7 +514,7 @@ and open a PR against main.
 
 ### Anthropic
 
-- [Anthropic — Company](https://www.anthropic.com)
+- [Anthropic - Company](https://www.anthropic.com)
 - [Research](https://www.anthropic.com/research)
 - [Responsible Scaling Policy](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)
 - [Acceptable Use Policy](https://www.anthropic.com/legal/aup)
@@ -554,8 +554,8 @@ and open a PR against main.
 
 ### Cloud
 
-- [AWS Bedrock — Claude](https://aws.amazon.com/bedrock/claude/)
-- [Vertex AI — Claude](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/use-claude)
+- [AWS Bedrock - Claude](https://aws.amazon.com/bedrock/claude/)
+- [Vertex AI - Claude](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/use-claude)
 - [Microsoft Foundry](https://azure.microsoft.com/en-us/products/ai-foundry)
 
 ### Community
@@ -565,7 +565,7 @@ and open a PR against main.
 
 ### Cowork
 
-- [Claude Cowork — product page](https://www.anthropic.com/product/claude-cowork)
+- [Claude Cowork - product page](https://www.anthropic.com/product/claude-cowork)
 - [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)
 - [Use Cowork safely](https://support.claude.com/en/articles/13364135-using-cowork-safely)
 - [Cowork for Team & Enterprise](https://support.claude.com/en/articles/13455879-cowork-for-team-and-enterprise-plans)
@@ -574,4 +574,4 @@ and open a PR against main.
 - [Use plugins in Cowork](https://support.claude.com/en/articles/13837440-use-plugins-in-cowork)
 - [Organize tasks with Projects in Cowork](https://support.claude.com/en/articles/14116274-organize-your-tasks-with-projects-in-cowork)
 - [Monitor Cowork with OpenTelemetry](https://support.claude.com/en/articles/14477985-monitor-claude-cowork-activity-with-opentelemetry)
-- [Future of AI at Work — Cowork webinar](https://www.anthropic.com/webinars/future-of-ai-at-work-introducing-cowork)
+- [Future of AI at Work - Cowork webinar](https://www.anthropic.com/webinars/future-of-ai-at-work-introducing-cowork)
