@@ -56,6 +56,7 @@ Sites with collections of skills that are searchable
 - https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
 - https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
 - https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
+- https://github.com/[MiniMax-AI/skills](https://github.com/MiniMax-AI/skills
 
 # Skills Articles
 
