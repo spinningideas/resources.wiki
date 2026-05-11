@@ -14,6 +14,7 @@ There are a number of "Agentic Harness" frameworks:
 - https://github.com/coleam00/ai-transformation-workshop 
 - https://github.com/mattpocock/skills 
 - https://github.com/openai/symphony
+- https://github.com/enmanuelmag/agent-harness-kit
 
 ---
 
