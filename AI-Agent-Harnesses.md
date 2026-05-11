@@ -27,4 +27,8 @@ There are a number of "Agentic Harness" frameworks:
 
 - https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development
 
+## AI-Assisted-UI-Development
+
+https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development
+
 
