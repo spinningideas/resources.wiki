@@ -22,3 +22,9 @@ There are a number of "Agentic Harness" frameworks:
 - https://www.anthropic.com/engineering/harness-design-long-running-apps
 - https://github.com/walkinglabs/awesome-harness-engineering
 - https://www.youtube.com/watch?v=nBH07G-zayk - video explaining highlevel usage of "Agentic Harness" frameworks
+
+## AI-Assisted-Product-Development
+
+- https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development
+
+
