@@ -1,4 +1,6 @@
-Below are links and resources for the practice of AI Assisted Product Development
+Below are links and resources for the practice of AI Assisted "Product" Development (eg things that enable workflow for defining a product and its features and then building out that product)
+
+See also https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses
 
 ## YouTube Intros
 
