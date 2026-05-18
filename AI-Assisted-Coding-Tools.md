@@ -4,7 +4,7 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 
 ### AI Assisted Development IDE (Installable IDEs)
 
-A curated list of top IDE and CLI tools for AI-assisted software development. Pricing reflects publicly listed individual/pro tiers as of 2025-2026 and can change; always verify on the vendor site.
+A curated list of top IDE and CLI tools for AI-assisted software development. Pricing reflects publicly listed individual/pro tiers as of April-2026 and can change; always verify pricing and details on the vendor site.
 
 #### 1. Cursor
 
