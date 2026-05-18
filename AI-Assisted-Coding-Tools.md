@@ -4,20 +4,16 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 
 ### AI Assisted Development IDE (Installable IDEs)
 
-# AI-Assisted Development Tools
-
 A curated list of top IDE and CLI tools for AI-assisted software development. Pricing reflects publicly listed individual/pro tiers as of 2025-2026 and can change; always verify on the vendor site.
 
-## IDE-Based / Editor Tools
-
-### 1. Cursor
+#### 1. Cursor
 
 - **Description:** AI-first code editor (VS Code fork) with deep agent mode, multi-file edits, codebase indexing, and tab-completion powered by frontier models (Claude, GPT, Gemini). Industry-leading agentic coding experience inside an editor.
 - **URL:** https://cursor.com
 - **Free tier:** Yes - Hobby plan with limited slow requests and 2 weeks Pro trial.
 - **Paid:** Pro ~$20/mo; Business ~$40/user/mo; Ultra ~$200/mo.
 
-### 2. GitHub Copilot
+#### 2. GitHub Copilot
 
 - **Description:** The original mainstream AI pair programmer. Inline completions, Copilot Chat, agent mode, and PR review across VS Code, JetBrains, Neovim, Visual Studio, and Xcode. Now supports multi-model selection (GPT, Claude, Gemini).
 - **URL:** https://github.com/features/copilot
@@ -25,35 +21,35 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - Copilot Free (limited completions and chat messages/month).
 - **Paid:** Pro $10/mo; Pro+ $39/mo; Business $19/user/mo; Enterprise $39/user/mo.
 
-### 3. Google Antigravity
+#### 3. Google Antigravity
 
 - **Description:** Google's new agent-first development platform (successor to the Windsurf/Gemini Code Assist vision). Provides an agent-centric IDE where Gemini models autonomously plan, edit, run, and verify code across the workspace and browser.
 - **URL:** https://antigravity.google
 - **Free tier:** Yes - generous free preview tier with Gemini access during early availability.
 - **Paid:** Bundled with Google AI / Gemini Code Assist plans (Standard ~$19/user/mo, Enterprise ~$45/user/mo).
 
-### 4. Windsurf (formerly Codeium)
+#### 4. Windsurf (formerly Codeium)
 
 - **Description:** Agentic IDE (VS Code fork) by the Windsurf team featuring "Cascade" multi-step agent, Supercomplete, and deep context awareness. Now part of Cognition (Devin).
 - **URL:** https://windsurf.com
 - **Free tier:** Yes - free plan with limited credits.
 - **Paid:** Pro $15/mo; Teams $30/user/mo; Enterprise custom.
 
-### 5. JetBrains AI Assistant + Junie
+#### 5. JetBrains AI Assistant + Junie
 
 - **Description:** Native AI integration across all JetBrains IDEs (IntelliJ, PyCharm, WebStorm, Rider, etc.). Junie is the autonomous coding agent that can plan and execute multi-step tasks inside the IDE.
 - **URL:** https://www.jetbrains.com/ai/
 - **Free tier:** Yes - AI Free tier with limited credits and local-model support.
 - **Paid:** AI Pro $10/mo; AI Ultimate $20/mo (bundled with All Products Pack options).
 
-### 6. Zed
+#### 6. Zed
 
 - **Description:** High-performance, multiplayer, Rust-built code editor with first-class AI agent panel, BYO-key support, and inline assistant. Strong for collaborative AI-assisted coding.
 - **URL:** https://zed.dev
 - **Free tier:** Yes - free to use; AI features available via BYO API keys or Zed Pro.
 - **Paid:** Zed Pro $20/mo for hosted model access.
 
-### 7. Continue
+#### 7. Continue
 
 - **Description:** Open-source AI code assistant extension for VS Code and JetBrains. Plug in any model (OpenAI, Anthropic, local Ollama, etc.) with full customization of rules, context providers, and slash commands.
 - **URL:** https://continue.dev
@@ -63,7 +59,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 
 ## CLI / Terminal Agents
 
-### 8. Claude Code
+#### 8. Claude Code
 
 - **Description:** Anthropic's official terminal-based agentic coding tool. Runs in your shell, reads/edits files, executes commands, and integrates with VS Code, JetBrains, and GitHub Actions. Excellent for long-horizon agentic work driven by Claude Sonnet/Opus.
 - **URL:** https://www.anthropic.com/claude-code
@@ -71,7 +67,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** No standalone free tier; usage counts against Claude API credits or Claude Pro/Max subscription.
 - **Paid:** Included with Claude Pro $20/mo or Claude Max $100-$200/mo; pay-as-you-go via Anthropic API.
 
-### 9. OpenAI Codex CLI
+#### 9. OpenAI Codex CLI
 
 - **Description:** OpenAI's open-source terminal coding agent (rewritten in Rust). Runs locally, executes commands in a sandbox, supports MCP servers, and pairs with the Codex cloud agent and the Codex IDE extension for VS Code/JetBrains/Cursor.
 - **URL:** https://github.com/openai/codex
@@ -79,7 +75,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Tool is free and open source; requires OpenAI API key or ChatGPT plan.
 - **Paid:** Included with ChatGPT Plus $20/mo, Pro $200/mo, Business $25/user/mo, or pay-per-token via OpenAI API.
 
-### 10. OpenCode
+#### 10. OpenCode
 
 - **Description:** Open-source, provider-agnostic terminal-native AI coding agent (TUI). Works with Anthropic, OpenAI, Google, local models via Ollama, and many others. Great alternative to Claude Code / Codex CLI for those who want full model choice.
 - **URL:** https://opencode.ai
@@ -87,7 +83,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **VS Code integration:** Runs in VS Code's integrated terminal - install the CLI via `npm install -g opencode-ai` or `curl -fsSL https://opencode.ai/install | bash`. No dedicated extension; use VS Code's terminal panel alongside the editor.
 - **Paid:** Optional OpenCode Zen managed inference; otherwise BYO-key.
 
-### 11. Gemini CLI
+#### 11. Gemini CLI
 
 - **Description:** Google's open-source terminal AI agent powered by Gemini. Supports tool use, MCP, large 1M-token context, file edits, and shell execution. Strong free quota for individuals via personal Google account.
 - **URL:** https://github.com/google-gemini/gemini-cli
@@ -95,9 +91,9 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - generous free quota (60 requests/min, 1,000/day) with a personal Google account.
 - **Paid:** Higher limits via Gemini Code Assist Standard ~$19/user/mo or Vertex AI pay-as-you-go.
 
-## Specialized / Complementary Tools
+### Specialized / Complementary Tools
 
-### 12. Tabnine
+#### 12. Tabnine
 
 - **Description:** Enterprise-focused AI coding assistant with strong privacy guarantees, on-prem/air-gapped deployment options, and personalized models trained on private repos. Works in all major IDEs.
 - **URL:** https://www.tabnine.com
@@ -105,7 +101,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - Basic free plan with short completions.
 - **Paid:** Dev $9/mo; Enterprise $39/user/mo.
 
-### 13. Sourcegraph Cody / Amp
+#### 13. Sourcegraph Cody / Amp
 
 - **Description:** Sourcegraph's AI coding assistant (Cody) and new agentic tool (Amp) combine deep codebase search with multi-model AI chat, autocomplete, and agentic task execution across very large repos.
 - **URL:** https://sourcegraph.com/cody  |  https://ampcode.com
@@ -113,15 +109,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - Cody Free plan with limited autocompletions and chats.
 - **Paid:** Cody Pro $9/mo; Enterprise Starter $19/user/mo; Amp usage-based pricing.
 
-### 14. Amazon Q Developer (formerly CodeWhisperer)
-
-- **Description:** AWS's AI coding assistant with deep AWS integration, agentic workflows, security scanning, and code transformation (e.g., Java upgrades). Available in VS Code, JetBrains, Visual Studio, AWS Console, and CLI.
-- **URL:** https://aws.amazon.com/q/developer/
-- **VS Code integration:** Native extension. Install [Amazon Q](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode) or run `code --install-extension AmazonWebServices.amazon-q-vscode`. Sign in with AWS Builder ID or IAM Identity Center.
-- **Free tier:** Yes - generous Free tier including 50 chat messages/mo and limited agent invocations.
-- **Paid:** Q Developer Pro $19/user/mo.
-
-### 15. Cline (VS Code extension)
+#### 14. Cline (VS Code extension)
 
 - **Description:** Open-source autonomous coding agent for VS Code that can plan, edit files, run terminal commands, and use the browser. BYO-key model access (Claude, GPT, Gemini, local).
 - **URL:** https://cline.bot
@@ -129,7 +117,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - extension is free; pay only for the underlying model API.
 - **Paid:** Optional Cline-hosted model routing (usage-based).
 
-### 16. Roo Code (VS Code extension)
+#### 15. Roo Code (VS Code extension)
 
 - **Description:** Cline fork that adds multi-agent modes (Architect, Code, Ask, Debug), custom modes, and stronger orchestration. Fully open source.
 - **URL:** https://roocode.com
@@ -137,7 +125,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - free and open source; BYO model API key.
 - **Paid:** None.
 
-### 17. Replit Agent
+#### 16. Replit Agent
 
 - **Description:** Replit's in-browser AI agent that builds, runs, and deploys full applications from natural language - ideal for prototyping and learning.
 - **URL:** https://replit.com
@@ -145,15 +133,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - Starter plan with limited Agent usage.
 - **Paid:** Core $20/mo (includes monthly Agent credits); Teams $35/user/mo.
 
-### 18. Devin (Cognition)
-
-- **Description:** Fully autonomous software engineering agent that can plan, code, test, and ship work over long horizons via web dashboard, Slack, and IDE integrations. Best suited for delegating complete tasks.
-- **URL:** https://devin.ai
-- **VS Code integration:** No dedicated extension - Devin runs as a remote agent accessed via web dashboard, Slack, Linear, and GitHub. Review its changes via PRs in VS Code.
-- **Free tier:** No - usage-based ACU credits only.
-- **Paid:** Core $20/mo (limited ACUs); Team $500/mo (250 ACUs) and Enterprise tiers.
-
-### 19. Warp (AI Terminal)
+#### 17. Warp (AI Terminal)
 
 - **Description:** Modern Rust-built terminal with built-in AI agent, command suggestions, natural-language-to-shell, and workflow automation. Excellent companion to any of the AI coding agents above.
 - **URL:** https://warp.dev
