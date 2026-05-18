@@ -25,8 +25,9 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
     *   **Replicate:** For background removal and generating 3D assets with parallax movement.
 
 ### Phase 4: Structured Implementation
-*   **Technique:** Never start from a blank slate. Always begin with a **structured codebase** (Vite + Tailwind + shadcn/UI) to ensure the project is built to scale.
+*   **Technique:** Never start from a blank slate. Always begin with a **structured codebase** (Vite + Tailwind + shadcn/UI) to ensure the project is built to scale. Research and find an agentic harness and process/approach that makes sense to you (https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 *   **Tools:**
+    *   **[AI Dev Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
     *   **[Cursor](https://www.cursor.com):** The primary IDE for executing the "vibe coding" workflow.
 *   **Workflow:**
     1.  **Context Reset:** Separate planning and execution into different conversations to avoid context window degradation.
