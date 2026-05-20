@@ -1,6 +1,6 @@
 # Anthropic AI Offerings - Reference Guide
 
-A complete written reference for the Anthropic interactive guide. Mirrors every page and content module in the app: the company, its products, models, **Claude Cowork**, **Claude Code** and all of its primitives (sub-agents, hooks, MCP, checkpoints, background tasks, memory, headless mode, extended thinking), plus **plugins**, **skills**, **slash commands**, and a curated resources index.
+A reference for the Anthropic and its products, models, **Claude Cowork**, **Claude Code** and all of its primitives (sub-agents, hooks, MCP, checkpoints, background tasks, memory, headless mode, extended thinking), plus **plugins**, **skills**, **slash commands**, and a curated resources index.
 
 ---
 
