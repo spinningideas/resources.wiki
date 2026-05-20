@@ -41,9 +41,10 @@ Sites with collections of skills that are searchable
 
 ### General Skills
 
-- https://github.com/coreyhaines31/marketingskills/tree/main/skills - [GOOD]
-- https://github.com/lyndonkl/claude/tree/main/skills - [GOOD]
-- https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills - [GOOD]
+- https://github.com/coreyhaines31/marketingskills/tree/main/skills
+- https://github.com/lyndonkl/claude/tree/main/skills 
+- https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills
+- https://github.com/affaan-m/ECC (Everything Claude Code)
 
 ### More Tech/Programming Focused Skills
 
