@@ -27,7 +27,7 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
 ### Phase 4: Structured Implementation
 *   **Technique:** Never start from a blank slate. Always begin with a structured process and **structured codebase** (Vite + Tailwind + shadcn/UI) to ensure the project is built upon a solid foundation using clear guidance. Research and find an agentic harness and process/approach that makes sense to you (https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 *   **Tools:**
-    *   **[AI Dev Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
+    *   [AI Dev Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
 *   **Workflow:**
     1.  **Context Reset:** Separate planning and execution into different conversations to avoid context window degradation.
     2.  **Modular Rules Architecture:** Split rules by concern (e.g., `.agents/components.md` or `api.md`) to keep the AI agent focused.
