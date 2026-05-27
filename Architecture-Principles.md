@@ -1,6 +1,6 @@
 # Software Architecture & Design Principles
 
-This document outlines the high-level principles of software architecture, design, and coding practices that our engineering team follows. Aligning on these principles ensures our systems remain modular, maintainable, highly testable, and capable of adapting to changing requirements with minimal friction.
+This document outlines the high-level principles of software architecture, design, and coding practices that an engineering team could follow. Aligning on these principles ensures our systems remain modular, maintainable, highly testable, and capable of adapting to changing requirements with minimal friction.
 
 ---
 
