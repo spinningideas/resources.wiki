@@ -19,7 +19,7 @@ The first level is a single coding agent session: the wrapper around one instanc
 
 The AI layer: your rules, skills, MCP servers, hooks, LSP, and subagents. Think BMAD or GitHub Spec Kit. Sounds a lot like context engineering, but what separates it is the mindset. When the agent does something dumb, you don't just blame the model - you improve the harness! It missed a convention, so that becomes a rule. It ran something destructive, so a hook now blocks it. Every mistake becomes a permanent upgrade to your system.
 
-## 2) AI layer
+## 2) Orchestration layer
 
 The second level is orchestrating multiple coding agent sessions into one workflow (think Ralph loop). You do not hand a massive PRD to a single session and hope it can dissect it all. It burns tokens, and the model gets overwhelmed no matter how good your AI layer is. So you give each agent session one focused job. 
 
