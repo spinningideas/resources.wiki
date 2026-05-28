@@ -15,6 +15,16 @@ Below are AI tools focused just on creating designs and UX.
 
 ---
 
+## AI Tools - Design - YouTube Channels
+
+- https://www.youtube.com/@DesignCodeTeam
+- https://www.youtube.com/@AILABS-393 (not purely design but has great design/ux specific videos)
+- https://www.youtube.com/@lukas-margerie
+
+---
+
 ## AI Tools - Design - Videos
 
 - https://www.youtube.com/watch?v=LfgMBy0auL8
+- https://www.youtube.com/watch?v=DsjEI6-5kgI
+- https://www.youtube.com/watch?v=5lycYTOYbPM
