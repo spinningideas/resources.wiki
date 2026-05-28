@@ -29,3 +29,6 @@ Below are AI tools focused just on creating designs and UX.
 - https://www.youtube.com/watch?v=LfgMBy0auL8
 - https://www.youtube.com/watch?v=DsjEI6-5kgI
 - https://www.youtube.com/watch?v=5lycYTOYbPM
+- https://www.youtube.com/watch?v=IoGffRVc41g (Claude Design)
+
+
