@@ -12,6 +12,7 @@ Below are AI tools focused just on creating designs and UX.
 # Design.md
 
 - https://github.com/google-labs-code/design.md
+- https://youtu.be/W1gWIQp9k1Y?si=zGBuocnInKMjIqp8
 
 ---
 
