@@ -1,6 +1,6 @@
 # UI Design Coding Summary
 
-This document provides a high-level summary of the sequenced process and professional techniques for AI-driven UI development, as detailed in the source materials.
+This document provides a high-level summary of the sequenced process and professional techniques for AI-driven UI development.
 
 ## 1. Process Overview: The PIVI Loop
 Successful development follows the **PIVI Model (Plan, Implement, Validate, and Iterate)**.
