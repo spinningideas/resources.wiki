@@ -8,6 +8,7 @@ Below are AI tools focused just on creating designs and UX.
 - https://getdesign.md/
 - https://www.aura.build/
 - [Claude Design](https://claude.ai/design)
+- https://www.figma.com/make/
 
 # Design.md
 
