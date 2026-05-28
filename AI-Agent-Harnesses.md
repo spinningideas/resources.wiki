@@ -49,6 +49,12 @@ There are a number of "Agentic Harness" frameworks:
 - https://github.com/walkinglabs/awesome-harness-engineering
 - https://www.youtube.com/watch?v=nBH07G-zayk - video explaining highlevel usage of "Agentic Harness" frameworks
 - https://www.youtube.com/watch?v=ulNsa0sD8N0 - Cole Meden explaining highlevel usage of "Agentic Harness" frameworks
+- https://github.com/walkinglabs/learn-harness-engineering
+- https://github.com/earendil-works/pi (pi agent based)
+- https://github.com/yzddp/harnesscode
+- https://github.com/atomicstrata/llm-wiki-compiler
+
+
 
 ## AI-Assisted-Product-Development
 
