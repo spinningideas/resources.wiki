@@ -21,7 +21,7 @@ The AI layer: your rules, skills, MCP servers, hooks, LSP, and subagents. Think 
 
 ## 2) Orchestration layer
 
-The second level is orchestrating multiple coding agent sessions into one workflow (think Ralph loop). You do not hand a massive PRD to a single session and hope it can dissect it all. It burns tokens, and the model gets overwhelmed no matter how good your AI layer is. So you give each agent session one focused job. 
+The second level is orchestrating multiple coding agent sessions into one workflow (think Ralph loop - see https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique). You do not hand a massive PRD to a single session and hope it can dissect it all. It burns tokens, and the model gets overwhelmed no matter how good your AI layer is. So you give each agent session one focused job. 
 
 One plans, one implements, one validates, and if everything passes you open a pull request. Automate those handoffs and you get something like the Ralph loop, splitting a big spec into tasks and running fresh sessions until the work is done. That is how you take on larger tasks reliably without babysitting every step.
 
