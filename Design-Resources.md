@@ -1,6 +1,10 @@
 - https://github.com/spinningideas/design
 - https://github.com/bradtraversy/design-resources-for-developers
 
+## AI Tools - UI Design
+
+- https://github.com/spinningideas/resources/wiki/AI-Tools-%E2%80%90-Design
+
 ## UI Frameworks/Kits
 
 https://github.com/spinningideas/resources/wiki/UI-Frameworks
