@@ -97,5 +97,8 @@ Notes:
 * If you have Shodan or Hunter.io API keys, you can integrate them.
 * Use option -f to save results (-f example_report.html)
 
+# Skills
+
+- https://github.com/elementalsouls/Claude-OSINT
 
 
