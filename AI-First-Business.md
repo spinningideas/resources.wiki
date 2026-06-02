@@ -60,24 +60,25 @@ Any software built to support this organization must enforce these paradigm shif
 ---
 ## Resources
 
-### Repositories
-
 #### Systems
 
--- https://github.com/superdesigndev/loopany 
+- https://github.com/garrytan/gstack
+- https://github.com/superdesigndev/loopany 
+- https://www.conductor.build/
 
-#### Skills
+### Skills
 
-## Plugins
+### Plugins
 
 - https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills
 
+### Videos
 
-# Videos
-
-https://www.youtube.com/watch?v=EN7frwQIbKc
-
-https://www.youtube.com/watch?v=bk46OxGjOFo
-
-
+- https://www.youtube.com/watch?v=EN7frwQIbKc (How To Build A Company With AI From The Ground Up - YC Partner Diana Hu)
+- https://www.youtube.com/watch?v=bk46OxGjOFo (The AI-First Business Framework YC Just Revealed (Full Playbook))
+- https://www.youtube.com/watch?v=YTVSwOY19Qs (
+Jack Dorsey: Every Company Can Now Be a Mini-AGI)
+- https://www.youtube.com/watch?v=sys8N0etQfw (Claude for Small Business)
+- https://www.youtube.com/watch?v=ikH1--DSzMs (Build a self-running company in 11 mins - AI Jason)
+- https://www.youtube.com/watch?v=wkv2ifxPpF8 (GStack - Gary Tan)
 
