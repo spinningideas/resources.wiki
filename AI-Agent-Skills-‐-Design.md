@@ -7,6 +7,7 @@ https://github.com/bergside/awesome-design-skills
 # AI Agent Design Skills
 
 - https://github.com/Dammyjay93/interface-design
+- https://github.com/rohitg00/awesome-claude-design
 - https://impeccable.style/ + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
 - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - https://github.com/nexu-io/open-design
