@@ -69,6 +69,10 @@ Instant UI Components - Just Copy, Paste & Done
 - https://github.com/woustachemax/glitchcn-ui
 - https://github.com/elevenlabs/ui
 - https://ui.tripled.work/components
+- https://neonbladeui.neuronrush.com
+- https://dotmatrix.zzzzshawn.cloud
+- https://shark.vini.one
+- https://remocn.dev
 
 ## React Tailwind/ShadCN UI Libraries - Charts
 
