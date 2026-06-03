@@ -6,7 +6,8 @@ The foundational shift in an AI-first organization is transitioning from treatin
 * **The New Way (Methodology):** Restructuring operations around AI so that processes become self-improving loops. A true system compounds over time, getting smarter every day. Before executing any new process, the primary question must be, "Why can't AI do this?".
 
 ## 2. Core Architectural Concepts
-An application supporting an AI-first business must be built to support three foundational mechanisms: closed loops, business brains, and test harnesses.
+
+An process supporting an AI-first business must be built to support three foundational mechanisms: closed loops, business brains, and test harnesses.
 
 ### A. Closed Loops vs. Open Loops
 * **Open Loops (Legacy):** Decisions are made and executed without systematic feedback mechanisms. They are "lossy," meaning insights often fall through the cracks.
@@ -24,7 +25,7 @@ The primary blocker to AI automation is fragmented, scattered knowledge (e.g., h
 * **Test Harnesses for Business:** A checklist of specific criteria. For example, a proposal must be under 3 pages, reference relevant case studies, and use standard pricing. The AI writes, checks against these rules, revises, and only shows the human the finished output.
 
 ## 3. The New Organizational Chart
-The application should support a redefined management hierarchy that eliminates human "middleware" used for routing information.
+The process should support a redefined management hierarchy that eliminates human "middleware" used for routing information.
 
 * **Role 1: The IC (Individual Contributor / Builder-Operator)**
     * Directly makes and runs things. Because of AI, non-technical staff (sales, ops, support) can build real products.
@@ -68,6 +69,12 @@ Any software built to support this organization must enforce these paradigm shif
 - https://www.conductor.build/
 
 ### Skills
+
+- https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills
+- https://github.com/scorchedES/Skills/tree/main/ai-work-ledger
+- https://github.com/NEKOINEKOI/tomoai-one-person-company-os
+- https://github.com/Eshalodhi/personal-ai-employee-silver-tier
+- https://github.com/jaredlangleycc/nightshift-os
 
 ### Plugins
 
