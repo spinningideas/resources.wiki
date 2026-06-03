@@ -22,6 +22,8 @@ Below are React Tailwind/ShadCN UI Libraries
 # React Tailwind/ShadCN UI Libraries
 
 - https://shadcnspace.com/
+- https://shark.vini.one (Build your own
+component library)
 - https://www.kibo-ui.com/components/kanban
 - [Reui](https://reui.dev/)
 A lightweight, accessible, and customizable React component library built with Tailwind CSS.
@@ -70,13 +72,16 @@ Instant UI Components - Just Copy, Paste & Done
 - https://github.com/elevenlabs/ui
 - https://ui.tripled.work/components
 - https://neonbladeui.neuronrush.com
-- https://dotmatrix.zzzzshawn.cloud
-- https://shark.vini.one
-- https://remocn.dev
+- https://dotmatrix.zzzzshawn.cloud (animated loaders)
+
 
 ## React Tailwind/ShadCN UI Libraries - Charts
 
 - https://ui.bklit.com/
+
+## React Tailwind/ShadCN UI Libraries - Video
+
+- https://remocn.dev - remotion based video components
 
 # Customization/Theme Helpers
 
