@@ -75,6 +75,8 @@ Any software built to support this organization must enforce these paradigm shif
 - https://github.com/NEKOINEKOI/tomoai-one-person-company-os
 - https://github.com/Eshalodhi/personal-ai-employee-silver-tier
 - https://github.com/jaredlangleycc/nightshift-os
+- https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
+- https://github.com/mattpocock/skills/tree/main/skills/engineering/to-prd
 
 ### Plugins
 
