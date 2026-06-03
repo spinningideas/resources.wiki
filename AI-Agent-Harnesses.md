@@ -4,6 +4,8 @@ Below is a collection of multi-agent orchestration systems that enable creating 
 
 High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ + https://ai.gopubby.com/harness-engineering-what-every-ai-engineer-needs-to-know-in-2026-0ab649e5686a
 
+- https://github.com/walkinglabs/awesome-harness-engineering
+
 ---
 # Summary 
 
