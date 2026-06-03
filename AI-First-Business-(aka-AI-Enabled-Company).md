@@ -70,12 +70,18 @@ Any software built to support this organization must enforce these paradigm shif
 
 ### Skills
 
+#### Core Skills
+
 - https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills
-- https://github.com/scorchedES/Skills/tree/main/ai-work-ledger
+- https://github.com/anthropics/knowledge-work-plugins/tree/main/partner-built/brand-voice
+
+#### Additional Skills
+
+- https://github.com/scorchedES/Skills/tree/main/ai-work-ledger - (record outcomes and update existing info to improve skills/knowledge from session)
 - https://github.com/NEKOINEKOI/tomoai-one-person-company-os
 - https://github.com/Eshalodhi/personal-ai-employee-silver-tier
 - https://github.com/jaredlangleycc/nightshift-os
-- https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
+- https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me - (general question/answer clarification flow)
 - https://github.com/mattpocock/skills/tree/main/skills/engineering/to-prd
 
 ### Plugins
