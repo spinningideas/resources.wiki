@@ -69,6 +69,8 @@ Any software built to support this organization must enforce these paradigm shif
 #### Systems
 
 - https://www.crewlet.io/
+- https://github.com/skalesapp/skales
+- https://www.anthropic.com/product/claude-cowork
 - https://github.com/garrytan/gstack
 - https://github.com/superdesigndev/loopany 
 - https://www.conductor.build/
@@ -89,6 +91,7 @@ Any software built to support this organization must enforce these paradigm shif
 - https://github.com/jaredlangleycc/nightshift-os
 - https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me - (general question/answer clarification flow)
 - https://github.com/mattpocock/skills/tree/main/skills/engineering/to-prd
+- https://github.com/plugtheliam/ai-employee-starter-pack/tree/master/employees
 
 ### Plugins
 
