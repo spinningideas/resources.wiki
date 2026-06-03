@@ -82,6 +82,7 @@ Any software built to support this organization must enforce these paradigm shif
 
 #### Additional Skills
 
+- https://github.com/coleam00/second-brain-skills/blob/main/.claude/skills/brand-voice-generator/SKILL.md
 - https://github.com/scorchedES/Skills/tree/main/ai-work-ledger - (record outcomes and update existing info to improve skills/knowledge from session)
 - https://github.com/NEKOINEKOI/tomoai-one-person-company-os
 - https://github.com/Eshalodhi/personal-ai-employee-silver-tier
