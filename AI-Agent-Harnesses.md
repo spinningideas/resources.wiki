@@ -9,8 +9,6 @@ High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ + https:
 ---
 # Summary 
 
-Here is the simplest version:
-
 A coding agent is two things: the model, and the harness wrapped around it. The model reasons. The harness gives it your context, your tools, and your process. One teardown of Claude Code found roughly 98% of it is the harness, not the model. The harness is your true leverage - the model is becoming a commodity
 
 There are two levels to building a harness.
