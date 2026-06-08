@@ -1,6 +1,11 @@
 Below is a categorized list of the AI related resources
 
+### AI Engineering Learning
+
+- https://github.com/louisfb01/start-ai-engineering
+
 ### AI Agents & Frameworks
+
 * [AI Agent Automation Frameworks](https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks)
 * [AI Agent Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 * [AI Agent Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
