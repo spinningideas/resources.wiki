@@ -1,0 +1,9 @@
+Below are sources that can help keep track of the ever changing landscape of AI Models
+
+- https://arena.ai/leaderboard/agent - current leaderboard
+- https://arena.ai/side-by-side - allows using the models and comparing results
+- https://openrouter.ai/compare
+- https://artificialanalysis.ai/models
+- https://github.com/12britz/awesome-free-models
+- https://sneos.com/ + https://sneos.com/compare
+
