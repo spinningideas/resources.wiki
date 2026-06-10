@@ -1,7 +1,6 @@
 
 - https://pganalyze.com/ (postgres focused but good)
-- SolarWinds 
-- Sentryone 
+- SolarWinds - https://www.solarwinds.com/observability
 - [Redgate](https://www.red-gate.com/) (see https://www.red-gate.com/products/redgate-monitor/)
 - Idera
 - Quest
