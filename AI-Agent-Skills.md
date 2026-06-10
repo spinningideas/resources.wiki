@@ -34,6 +34,10 @@ Sites with collections of skills that are searchable
 - https://skills.sh/ - Vercels Open Agent Skills
 - https://skillsmp.com/
 - https://agentskillsrepo.com/
+- https://claudemarketplaces.com/skills
+
+### Github Skills Searches
+
 - Search Skills (Github) - https://github.com/search?q=path%3A.claude%2Fskills+language%3AMarkdown+&type=code&ref=advsearch
 - Search Agents (Github) - https://github.com/search?q=path%3A.claude%2Fagents+language%3AMarkdown&type=code&ref=advsearch
 
@@ -58,6 +62,7 @@ Sites with collections of skills that are searchable
 - https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
 - https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
 - https://github.com/MiniMax-AI/skills
+- https://github.com/Agents365-ai?tab=repositories
 
 # Skills Articles
 
