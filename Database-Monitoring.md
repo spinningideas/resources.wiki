@@ -1,13 +1,14 @@
 
-
+- https://pganalyze.com/ (postgres focused but good)
 - SolarWinds 
 - Sentryone 
-- Redgate
+- [Redgate](https://www.red-gate.com/) (see https://www.red-gate.com/products/redgate-monitor/)
 - Idera
 - Quest
 - https://www.spotlightcloud.io
 - https://sqlwatch.io/ 
 
+---
 
 https://www.brentozar.com/archive/2018/03/pop-quiz-can-use-monitoring-tool/
 
