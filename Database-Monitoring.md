@@ -1,11 +1,12 @@
 
 - https://pganalyze.com/ (postgres focused but good)
 - SolarWinds - https://www.solarwinds.com/observability
+- https://aws.amazon.com/rds/performance-insights/
 - [Redgate](https://www.red-gate.com/) (see https://www.red-gate.com/products/redgate-monitor/)
-- Idera
-- Quest
-- https://www.spotlightcloud.io
-- https://sqlwatch.io/ 
+- Idera - https://www.idera.com/application-performance-monitoring/relational-database-performance/
+- Quest - https://www.quest.com/solutions/database-performance-monitoring/ + https://www.quest.com/spotlight-cloud/
+- https://sqlwatch.cloud/ - SQL Server focused
+
 
 ---
 
