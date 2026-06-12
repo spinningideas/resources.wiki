@@ -7,8 +7,3 @@ Townie is an application that allows you to generate small applications and depl
 ## Intro Video
 
 - https://www.youtube.com/watch?v=0wjMgHTN7yg
-
-## Examples
-
-- [Reflective QA](https://spinningideas-reflective_qa.web.val.run/)
-- [Web Page Summarizer](https://spinningideas-webpage_summarizer.web.val.run/)
