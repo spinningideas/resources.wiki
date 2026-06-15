@@ -68,6 +68,7 @@ Any software built to support this organization must enforce these paradigm shif
 
 #### Systems
 
+- https://www.result.dev/ + https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built
 - https://www.crewlet.io/
 - https://github.com/skalesapp/skales
 - https://www.anthropic.com/product/claude-cowork
