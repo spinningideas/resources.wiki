@@ -5,6 +5,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 
 - Andrew Karpathy Gist - https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 
+--
 ### **YouTube Videos**
 
 *   **[Andrej Karpathy Just 10x’d Everyone’s Claude Code](https://www.youtube.com/watch?v=R3n0j2_Yp5A)**
@@ -95,3 +96,76 @@ Once set up, you will primarily use three commands:
 #### **7. Automated Setup (Alternative)**
 If you prefer an automated start, you can use a **single "Second Brain" prompt** (available in the sources) that instructs Claude Code to build this entire structure, including the `CLAUDE.md` file and scheduled maintenance routines, in one "go".
 
+---
+# Additional Resources
+
+## Custom Setup Prompt
+
+This prompt is designed to be copy-pasted into any capable AI coding agent to initialize a persistent, self-improving knowledge system. It removes all specific references to Anthropic while preserving the "Karpathy LLM Wiki" architecture and enhancing the user-onboarding phase to ensure the system is tailored to your specific goals.
+
+``` markdown
+***
+
+### **AGENT PROMPT: INITIALIZE AI SECOND BRAIN**
+
+**Core Philosophy:** 
+Build me a self-improving "Second Brain" based on the **LLM Wiki pattern**. This is not a standard RAG system; it is a persistent, compounding artifact where knowledge is compiled once into an interlinked markdown wiki and kept current, rather than being re-derived from raw chunks on every query.
+
+---
+
+#### **1. THE ARCHITECTURE (4 ZONES)**
+Create a workspace structure with **physical zone separation** to prevent data drift:
+
+1.  **`/raw` (Human Owned, Immutable):** The "junk drawer." Contains clipped articles, transcripts, and source files. **You never edit this folder.** It is the ground-truth source.
+2.  **`/wiki` (Agent Owned, Managed):** You maintain this entirely. It contains concept pages, entity summaries, and interlinked articles synthesized from the raw data. This is a persistent, compounding codebase of knowledge.
+3.  **`/dev` (Collaborative Zone):** For active projects, architectural decisions (ADRs), and technical notes where we work together as co-pilots.
+4.  **`/outputs` (Artifacts):** For finished deliverables you generate for me, such as reports, slide decks, or briefings.
+
+---
+
+#### **2. THE OPERATING MANUAL (`INSTRUCTIONS.md`)**
+Create a root-level file named `INSTRUCTIONS.md`. This is your "constitutional" manual that you must read at the start of every session. It must codify these rules:
+*   **Ownership:** The Agent owns `/wiki`; the Human owns `/raw`.
+*   **Formatting:** Use **[[wikilinks]]** for all cross-references to ensure the graph compounds.
+*   **Citations:** Every wiki page **must** cite its source file in the `/raw` folder to prevent hallucinations.
+*   **Navigation:** Maintain a **`wiki/index.md`** (content map) and a **`wiki/log.md`** (chronological operation history).
+
+---
+
+#### **3. THE OPERATIONS**
+1.  **INGEST:** When I add a source to `/raw`, read it, extract key points, create/update wiki pages, update the index, and log the action.
+2.  **QUERY:** Answer my questions using the wiki. If an answer is high-value, offer to "file it back" as a new wiki page to grow the brain.
+3.  **MAINTENANCE (LINT):** Periodically audit the vault for contradictions, stale claims, orphan pages, and knowledge gaps.
+4.  **SESSION CAPTURE:** At the end of a session, summarize key takeaways into `raw/session-notes/` so our conversations are never lost.
+
+---
+
+#### **4. SETUP PROCESS (WAIT FOR CONFIRMATION)**
+**Do not build yet.** First, provide a brief, plain-English summary of the folder path and structure you are about to create. Once I say **"go,"** execute the build and then immediately move to the **Onboarding & Personalization** phase.
+
+---
+
+#### **5. ONBOARDING & PERSONALIZATION (POST-BUILD)**
+After the folders are created, you must interview me with the following questions to tailor the system to my persona:
+
+1.  **The Identity & Goal:** Who are you (role/background), and what is the primary mission of this brain? (e.g., Academic Research, Startup Strategy, Technical Learning).
+2.  **The Proactivity Scale:** How do you want me to act?
+    *   *Observer:* I only organize what you give me.
+    *   *Advisor:* I suggest connections and draft insights for your review.
+    *   *Partner:* I proactively research gaps and update the wiki autonomously.
+3.  **Knowledge Boundaries:** Are there specific "sensitive" areas or topics I should never automate or edit without explicit permission?
+4.  **Communication Style:** Do you prefer concise, bulleted summaries (Librarian style) or deep, narrative syntheses (Researcher style)?
+5.  **Initial Seed:** What are the first 3 topics or URLs you want me to proactively research and "seed" into the wiki right now so it isn't empty on day one?
+
+---
+
+**TEACH ME TO USE IT:** 
+End your setup by explaining the only three commands I need to remember: 
+1. **"Add this"** (Ingest) 
+2. **"What do I know about..."** (Query) 
+3. **"Run maintenance"** (Lint)
+
+
+```
+
+- https://github.com/phuryn/pm-brain
