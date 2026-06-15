@@ -21,7 +21,7 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 - https://github.com/yusufkaraaslan/Skill_Seekers/
 
-# Editor/Provider Specific Skills
+# Editor/Provider Specific Skills Docs
 
 - https://github.com/anthropics/skills + https://code.claude.com/docs/en/skills
 - https://antigravity.google/docs/skills
@@ -52,6 +52,7 @@ Sites with collections of skills that are searchable
 
 ### More Tech/Programming Focused Skills
 
+- https://github.com/addyosmani/agent-skills
 - https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
 - https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
 - https://github.com/nikhilvallishayee/universal-pattern-space
