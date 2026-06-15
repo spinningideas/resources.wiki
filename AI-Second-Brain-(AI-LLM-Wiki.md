@@ -5,7 +5,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 
 - Andrew Karpathy Gist - https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 
---
+---
 ### **YouTube Videos**
 
 *   **[Andrej Karpathy Just 10x’d Everyone’s Claude Code](https://www.youtube.com/watch?v=R3n0j2_Yp5A)**
@@ -34,7 +34,6 @@ Below is the list of YouTube videos and GitHub repositories involved in building
     *   **Description:** Introduces "Jarvis," a local agentic OS layer built on Claude Code that features visual metrics and voice-activated daily rundowns.
 
 ---
-
 ### **GitHub Repositories**
 
 *   **[coleam00/second-brain-starter](https://github.com/coleam00/second-brain-starter)**: A starter kit that includes a skill for Claude Code to generate personalized Product Requirements Documents (PRDs) for proactive AI assistants.
@@ -43,8 +42,8 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 *   **[coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api)**: An Obsidian plugin that enables a local REST API and includes a built-in MCP server for advanced agent interactions.
 *   **[mcpvault](https://github.com/username/mcpvault)**: A well-maintained MCP server used to connect AI agents to Obsidian vaults.
 *   **Wanderloots' Vibe Coding Repository**: A repository containing setup instructions, rules, and Python scripts for the LLM Wiki system. - https://github.com/wanderloots-tutorials/vibe-coding
----
 
+---
 ### **Hosted Solutions**
 
 - https://tolaria.md/
