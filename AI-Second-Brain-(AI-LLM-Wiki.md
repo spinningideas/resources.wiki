@@ -100,7 +100,7 @@ If you prefer an automated start, you can use a **single "Second Brain" prompt**
 
 ## Custom Setup Prompt
 
-This prompt is designed to be copy-pasted into any capable AI coding agent to initialize a persistent, self-improving knowledge system. It removes all specific references to Anthropic while preserving the "Karpathy LLM Wiki" architecture and enhancing the user-onboarding phase to ensure the system is tailored to your specific goals.
+This prompt is designed to be copy-pasted into any capable AI coding agent to initialize a persistent, self-improving knowledge system. It does not contain specific references to Anthropic while preserving the "Karpathy LLM Wiki" architecture and enhancing the user-onboarding phase to ensure the system is tailored to your specific goals. This can be used to bootstrap your own LLM wiki within any capable toolset that can run the prompt and create folders and files to get you going.
 
 ``` markdown
 ***
