@@ -3,6 +3,7 @@ Below is a categorized list of the AI related resources
 ### AI Engineering Learning
 
 - https://github.com/louisfb01/start-ai-engineering
+- https://aipath.buynao.com/
 
 ### AI Agents & Frameworks
 
