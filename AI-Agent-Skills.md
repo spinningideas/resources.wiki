@@ -47,6 +47,10 @@ Sites with collections of skills that are searchable
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Best-Of
 
+### Design/UX Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Design
+
 ### General Skills
 
 - https://github.com/coreyhaines31/marketingskills/tree/main/skills
