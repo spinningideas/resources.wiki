@@ -2,7 +2,8 @@ Below are resources related to AI Design Skills and systems to produce better re
 
 # AI Agent Design Skills ‐ Directories
 
-https://github.com/bergside/awesome-design-skills
+- https://github.com/bergside/awesome-design-skills
+- https://www.typeui.sh/
 
 # AI Agent Design Skills
 
