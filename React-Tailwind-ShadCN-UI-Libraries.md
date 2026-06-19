@@ -73,7 +73,7 @@ Instant UI Components - Just Copy, Paste & Done
 - https://ui.tripled.work/components
 - https://neonbladeui.neuronrush.com
 - https://dotmatrix.zzzzshawn.cloud (animated loaders)
-
+- https://www.fancycomponents.dev/docs/components
 
 ## React Tailwind/ShadCN UI Libraries - Charts
 
