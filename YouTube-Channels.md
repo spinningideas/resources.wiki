@@ -16,23 +16,23 @@ See https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels
 
 | Channel | Focus |
 |---------|-------|
-| [AICodeKing](https://www.youtube.com/@AICodeKing) | AI information and news |
-| [AILABS](https://www.youtube.com/@AILABS-393) | AI information and news |
-| [Matthew Berman](https://www.youtube.com/@matthew_berman) | AI information and news |
-| [Cole Medin](https://www.youtube.com/@ColeMedin) | AI information and news |
-| [Chase H](https://www.youtube.com/@Chase-H-AI) | AI information and news |
+| [AICodeKing](https://www.youtube.com/@AICodeKing) | AI tools and coding content that is useful and often free |
+| [AILABS](https://www.youtube.com/@AILABS-393) | AI tools and models for coding and full-stack development |
+| [Matthew Berman](https://www.youtube.com/@matthew_berman) | AI, open source, generative art, LLMs, coding tutorials, and AI news |
+| [Cole Medin](https://www.youtube.com/@ColeMedin) | AI agents and generative AI mastery, with a focus on pushing limits |
+| [Chase H](https://www.youtube.com/@Chase-H-AI) | Making AI simple with Claude Code, n8n, and no-code automation |
 | [AI Jason Z](https://www.youtube.com/@AIJasonZ) | AI tutorials and projects |
 | [Tonbis AI Garage](https://www.youtube.com/@TonbisAIGarage) | AI tutorials and projects |
-| [Nate Herk](https://www.youtube.com/@nateherk) | AI information and news |
-| [BenAI](https://www.youtube.com/@BenAI92) | AI information and news |
-| [Indy Dev Dan](https://www.youtube.com/@indydevdan) | AI information and news |
-| [In the World of AI](https://www.youtube.com/@intheworldofai) | AI information and news |
-| [Better Stack](https://www.youtube.com/@betterstack) | AI information and news |
-| [The AI Grid](https://www.youtube.com/@TheAiGrid) | AI information and news |
-| [Sean Koch](https://www.youtube.com/@iamseankochel) | AI information and news |
-| [Every](https://www.youtube.com/@EveryInc) | AI information and news |
-| [EricWTech](https://www.youtube.com/@EricWTech) | AI information and news |
-| [Developers Digest](https://www.youtube.com/@DevelopersDigest) | AI information and news |
+| [Nate Herk](https://www.youtube.com/@nateherk) | AI automation, n8n workflows, and AI-powered agencies |
+| [BenAI](https://www.youtube.com/@BenAI92) | No-code AI agents, automations, and AI-powered business building |
+| [Indy Dev Dan](https://www.youtube.com/@indydevdan) | Think, plan, and build with agentic engineering |
+| [In the World of AI](https://www.youtube.com/@intheworldofai) | Creative AI applications, tips, tricks, and guides for everyday tasks |
+| [Better Stack](https://www.youtube.com/@betterstack) | Conversations about AI, software development, and technology |
+| [The AI Grid](https://www.youtube.com/@TheAiGrid) | AI news and projects |
+| [Sean Koch](https://www.youtube.com/@iamseankochel) | Coding with AI, agents, and workflow automation deep dives |
+| [Every](https://www.youtube.com/@EveryInc) | AI ideas, apps, and training from the Every.to team |
+| [EricWTech](https://www.youtube.com/@EricWTech) | AI-powered products, full-stack dev, and engineering leadership |
+| [Developers Digest](https://www.youtube.com/@DevelopersDigest) | AI development tutorials, tools, and open-source projects |
 | [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) | Math concepts for AI/ML |
 | [StatQuest with Josh Starmer](https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw) | Statistics and ML concepts |
 | [Two Minute Papers](https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg) | Summaries of AI research papers |
@@ -41,7 +41,6 @@ See https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels
 | [Henry AI Labs](https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw) | AI research and discussions |
 | [DeepMind](https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A) | Research from DeepMind |
 | [TensorFlow](http://www.youtube.com/channel/UC0rqucBdTuFTjJiefW5t-IQ) | Official TensorFlow channel |
-| [The AI Grid](https://www.youtube.com/@TheAiGrid) | AI news and projects |
 | [Dev Splainers](https://www.youtube.com/@devsplainers) | AI development explanations |
 | [Greg Isenberg](https://www.youtube.com/@GregIsenberg) | General programming content |
 
