@@ -4,14 +4,47 @@ A curated list of YouTube channels for developers, designers, and technology ent
 Use these playlists to stay current, learn new skills, and deepen your expertise.
 
 ---
-
 ## Meta-Lists & Discovery
 
 - [YouTube Channels – DS / AI / ML / CS](https://github.com/benthecoder/yt-channels-DS-AI-ML-CS)
 - [DevYouTubeList – 1,000+ tech channels](https://github.com/ErikCH/DevYouTubeList) 
 
 ---
+## Artificial Intelligence & Machine Learning
 
+| Channel | Focus |
+|---------|-------|
+| [AICodeKing](https://www.youtube.com/@AICodeKing) | AI information and news |
+| [AILABS](https://www.youtube.com/@AILABS-393) | AI information and news |
+| [Matthew Berman](https://www.youtube.com/@matthew_berman) | AI information and news |
+| [Cole Medin](https://www.youtube.com/@ColeMedin) | AI information and news |
+| [Chase H](https://www.youtube.com/@Chase-H-AI) | AI information and news |
+| [AI Jason Z](https://www.youtube.com/@AIJasonZ) | AI tutorials and projects |
+| [Tonbis AI Garage](https://www.youtube.com/@TonbisAIGarage) | AI tutorials and projects |
+| [Nate Herk](https://www.youtube.com/@nateherk) | AI information and news |
+| [BenAI](https://www.youtube.com/@BenAI92) | AI information and news |
+| [Indy Dev Dan](https://www.youtube.com/@indydevdan) | AI information and news |
+| [In the World of AI](https://www.youtube.com/@intheworldofai) | AI information and news |
+| [Better Stack](https://www.youtube.com/@betterstack) | AI information and news |
+| [The AI Grid](https://www.youtube.com/@TheAiGrid) | AI information and news |
+| [Sean Koch](https://www.youtube.com/@iamseankochel) | AI information and news |
+| [Every](https://www.youtube.com/@EveryInc) | AI information and news |
+| [EricWTech](https://www.youtube.com/@EricWTech) | AI information and news |
+| [Developers Digest](https://www.youtube.com/@DevelopersDigest) | AI information and news |
+| [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) | Math concepts for AI/ML |
+| [StatQuest with Josh Starmer](https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw) | Statistics and ML concepts |
+| [Two Minute Papers](https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg) | Summaries of AI research papers |
+| [Siraj Raval](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A) | AI projects and tutorials |
+| [Yannic Kilcher](https://www.youtube.com/channel/UCZHmQk67mSJgfCCTn7xBfew/featured) | AI paper explanations |
+| [Henry AI Labs](https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw) | AI research and discussions |
+| [DeepMind](https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A) | Research from DeepMind |
+| [TensorFlow](http://www.youtube.com/channel/UC0rqucBdTuFTjJiefW5t-IQ) | Official TensorFlow channel |
+| [The AI Grid](https://www.youtube.com/@TheAiGrid) | AI news and projects |
+| [Dev Splainers](https://www.youtube.com/@devsplainers) | AI development explanations |
+| [Greg Isenberg](https://www.youtube.com/@GregIsenberg) | General programming content |
+
+
+---
 ## Design / UI & UX
 
 | Channel | Focus |
@@ -29,6 +62,9 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 
 | Channel | Focus |
 |---------|-------|
+| [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode) | Part editorial, part informational on AI. |
+| [Theo – t3.gg](https://www.youtube.com/@t3dotgg) | TypeScript, AI, tRPC, full-stack patterns |
+| [OrcDev](https://www.youtube.com/@orcdev) | React, shadcn/ui, full-stack patterns |
 | [freeCodeCamp.org](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ) | Comprehensive, full-length tutorials |
 | [Fireship](https://www.youtube.com/c/Fireship) | 100-second tech overviews & deep dives |
 | [Traversy Media](https://www.youtube.com/@TraversyMedia) | Full-stack tutorials & crash courses |
@@ -39,7 +75,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Dev Ed](https://www.youtube.com/channel/UClb90NQQcskPUGDIXsQEz5Q) | Creative front-end development |
 | [JavaScript Mastery](https://www.youtube.com/c/JavaScriptMastery) | Build and deploy full-stack apps |
 | [Clever Programmer](https://www.youtube.com/c/CleverProgrammer) | Project-based learning, web dev |
-| [Ben Awad](https://www.youtube.com/c/BenAwad97) | React, GraphQL, full-stack tips |
 | [Code with Ania Kubów](https://www.youtube.com/@AniaKubow) | JavaScript & fun projects |
 | [The Coding Train](https://www.youtube.com/c/TheCodingTrain) | Creative coding & p5.js |
 | [CS50](https://www.youtube.com/channel/UCcabW7890RKJzL968QWEykA) | Harvard's Intro to Computer Science |
@@ -55,8 +90,9 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Tyler Potts](https://www.youtube.com/channel/UCBBGM84ZOs7z5jpTQAaZ_Hg) | Web development tutorials (HTML, CSS, JS) |
 | [All things JavaScript, LLC](https://www.youtube.com/channel/UCRQhZGXC0WK85YRXl7nGX0w) | JavaScript tutorials and projects |
 | [ProgrammingWithHarry](https://www.youtube.com/channel/UC7btqG2Ww0_2LwuQxpvo2HQ) | Hindi tutorials on web development, Python, and more |
----
+| [Tech With Tim](https://www.youtube.com/@TechWithTim) | Educational tech content without the fluff and noise |
 
+---
 ## Python Specific
 
 | Channel | Focus |
@@ -68,7 +104,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Python Engineer](https://www.youtube.com/channel/UCbXgNpp0jedKWcQiULLbDTA) | Python tutorials from beginner to advanced |
 
 ---
-
 ## Backend / DevOps
 
 | Channel | Focus |
@@ -76,7 +111,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Hussein Nasser](https://www.youtube.com/@hnasr) | Databases, networking, backend theory |
 | [Nick Chapsas](https://www.youtube.com/@nickchapsas) | .NET, C#, clean architecture |
 | [TechWorld with Nana](https://www.youtube.com/@TechWorldwithNana) | Kubernetes, Docker, DevOps |
-| [Theo – t3.gg](https://www.youtube.com/@t3dotgg) | TypeScript, tRPC, full-stack patterns |
 | [ThePrimeTime](https://www.youtube.com/@ThePrimeTimeagen) | Low-level systems, rust |
 | [Continuous Delivery](https://www.youtube.com/@ContinuousDelivery) | Software architecture, team organization |
 | [KodeKloud](https://www.youtube.com/user/mmumshad) | DevOps, Docker, Kubernetes |
@@ -84,7 +118,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Amigoscode](https://www.youtube.com/channel/UC2KfmYEM4KCuA1ZurravgYw) | Java, Spring, Full-stack |
 
 ---
-
 ## Networking & Protocols
 
 | Channel | Focus |
@@ -96,7 +129,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Ivan Pepelnjak (IPspace)](https://www.youtube.com/c/ipspace) | Routing, protocols, deep dives |
 
 ---
-
 ## Database
 
 | Channel | Focus |
@@ -108,7 +140,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [JavaBrains](https://www.youtube.com/channel/UCYt1sfh5464XaDBH0oH_o7Q) | Java, Kafka, Databases |
 
 ---
-
 ## Security / Ethical Hacking
 
 | Channel | Focus |
@@ -120,9 +151,9 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [IppSec](https://www.youtube.com/c/IppSec) | HackTheBox walkthroughs |
 | [Black Hills Information Security](https://www.youtube.com/@BHInfoSecurity) | Webinars, threat-hunting |
 | [Computerphile](https://www.youtube.com/c/Computerphile) | Security & CS concepts |
+| [Black Hat](https://www.youtube.com/@BlackHatOfficialYT) | Security conferences and talks |
 
 ---
-
 ## Game Development
 
 | Channel | Focus |
@@ -137,7 +168,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Jason Weimann](https://www.youtube.com/channel/UCX_b3NNQN5bzExm-22-NVVg) | Unity tutorials |
 
 ---
-
 ## Live Coding
 
 | Channel | Focus |
@@ -150,23 +180,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [anthonywritescode](https://www.youtube.com/channel/UC46xhU1EH7aywEgvA9syS3w) | Python, tooling, and open source |
 
 ---
-
-## Artificial Intelligence & Machine Learning
-
-| Channel | Focus |
-|---------|-------|
-| [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) | Math concepts for AI/ML |
-| [StatQuest with Josh Starmer](https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw) | Statistics and ML concepts |
-| [Two Minute Papers](https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg) | Summaries of AI research papers |
-| [Lex Fridman](https://www.youtube.com/user/lexfridman) | AI podcasts and interviews |
-| [Siraj Raval](https://www.youtube.com/channel/UCWN3xxRkmTPmbKwht9FuE5A) | AI projects and tutorials |
-| [Yannic Kilcher](https://www.youtube.com/channel/UCZHmQk67mSJgfCCTn7xBfew/featured) | AI paper explanations |
-| [Henry AI Labs](https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw) | AI research and discussions |
-| [DeepMind](https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A) | Research from DeepMind |
-| [TensorFlow](http://www.youtube.com/channel/UC0rqucBdTuFTjJiefW5t-IQ) | Official TensorFlow channel |
-
----
-
 ## Competitive Programming & Interview Prep
 
 | Channel | Focus |
@@ -180,7 +193,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [takeUforward](https://www.youtube.com/channel/UCJskGeByzRRSvmOyZOz61ig) | DSA and interview prep |
 
 ---
-
 ## Informational & Career
 
 | Channel | Focus |
@@ -207,19 +219,6 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 | [Adam Lyttle](https://www.youtube.com/@adamlyttleapps) | Building and marketing apps |
 | [CodingEntrepreneurs](https://www.youtube.com/user/CodingEntrepreneurs) | Building businesses with code |
 
----
-
-## Software & Programming Entertainment
-
-| Channel | Focus |
-|---------|-------|
-| [Michael Reeves](https://www.youtube.com/channel/UCtHaxi4GTYDpJgMSGy7AeSw/featured) | Comedy and engineering |
-| [Code Bullet](https://www.youtube.com/channel/UC0e3QhIYukixgh5VVpKHH9Q) | AI, games, and humor |
-| [LiveOverflow](https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w) | Hacking and security |
-| [KRAZAM](https://www.youtube.com/@KRAZAM) | Skits about software, startups, corporate life |
-| [Jabrils](https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg) | AI and creative coding |
-| [Programmers are also human](https://www.youtube.com/@programmersarealsohuman5909) | Skits about software engineering |
-
 
 ---
 
@@ -229,7 +228,7 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 2. **Save playlists** that align with your current learning goals.
 3. **Apply** knowledge by building projects or solving CTFs and coding challenges.
 
-> *Last updated: 2025-06-28*
+> *Last updated: 2026-06-19*
 
 
 

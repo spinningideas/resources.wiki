@@ -6,12 +6,45 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 
 A curated list of top IDE and CLI tools for AI-assisted software development. Pricing reflects publicly listed individual/pro tiers as of April-2026 and can change; always verify pricing and details on the vendor site.
 
+#### OpenCode
+
+- **Description:** Open-source, provider-agnostic AI coding agent that runs in the terminal, IDE, or desktop. Supports 75+ LLM providers via Models.dev (Claude, GPT, Gemini, local Ollama, etc.), includes LSP integration, multi-session parallel agents, and shareable session links. Privacy-first: no code or context stored by default.
+- **URL:** https://opencode.ai
+- **GitHub:** https://github.com/opencode-ai/opencode
+- **VS Code integration:** Available as a VS Code extension, desktop beta, or terminal CLI. Install via `curl -fsSL https://opencode.ai/install | bash` or download from the site.
+- **Free tier:** Yes - free and open source; use included free models or bring your own API keys.
+- **Paid:** OpenCode Zen provides managed, benchmarked models for coding agents (custom pricing).
+
+#### Devin Desktop (formerly Windsurf / Codeium)
+
+- **Description:** Agent-native IDE by Cognition (rebranded from Windsurf). Designed for managing fleets of local and cloud agents from one surface. Features "Cascade" multi-step agent, Supercomplete, Tab-to-Ship completions, deep context awareness, and all major model providers with effortless cloud handoff.
+- **URL:** https://devin.ai/desktop
+- **Download:** https://devin.ai/download
+- **Free tier:** Yes - Free plan with light agent quota, unlimited inline edits, and unlimited Tab completions.
+- **Paid:** Pro $20/mo; Max $200/mo; Teams $80/mo minimum + $40/mo per full seat; Enterprise custom.
+
 #### Cursor
 
 - **Description:** AI-first code editor (VS Code fork) with deep agent mode, multi-file edits, codebase indexing, and tab-completion powered by frontier models (Claude, GPT, Gemini). Industry-leading agentic coding experience inside an editor.
 - **URL:** https://cursor.com
 - **Free tier:** Yes - Hobby plan with limited slow requests and 2 weeks Pro trial.
 - **Paid:** Pro ~$20/mo; Business ~$40/user/mo; Ultra ~$200/mo.
+
+#### Continue
+
+- **Description:** Open-source AI code assistant extension for VS Code and JetBrains. Plug in any model (OpenAI, Anthropic, local Ollama, etc.) with full customization of rules, context providers, and slash commands.
+- **URL:** https://continue.dev
+- **VS Code integration:** Native extension. Install [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue) from the Marketplace, or run `code --install-extension Continue.continue`. Configure providers/models in `config.yaml`.
+- **Free tier:** Yes - fully free and open source (you pay only for the underlying model API).
+- **Paid:** Continue Hub Teams/Enterprise plans for shared assistants (custom pricing).
+
+#### OpenAI Codex
+
+- **Description:** OpenAI's coding agent integrated directly into VS Code, Cursor, Windsurf, JetBrains, and other VS Code-compatible editors. Provides an inline panel for chat, multi-file edits, and previews using context from opened files; can also delegate larger tasks to Codex in the cloud and review results without leaving the editor.
+- **URL:** https://developers.openai.com/codex/ide
+- **VS Code integration:** Install the [Codex extension](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) from the Marketplace or run `code --install-extension openai.chatgpt`. Sign in with a ChatGPT account.
+- **Free tier:** Yes - works with a free ChatGPT account (limited usage).
+- **Paid:** Included with ChatGPT Plus $20/mo, Pro $200/mo, Business $25/user/mo, Enterprise/Edu custom; or pay-as-you-go via OpenAI API.
 
 #### GitHub Copilot
 
@@ -28,13 +61,6 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - generous free preview tier with Gemini access during early availability.
 - **Paid:** Bundled with Google AI / Gemini Code Assist plans (Standard ~$19/user/mo, Enterprise ~$45/user/mo).
 
-#### Windsurf (formerly Codeium)
-
-- **Description:** Agentic IDE (VS Code fork) by the Windsurf team featuring "Cascade" multi-step agent, Supercomplete, and deep context awareness. Now part of Cognition (Devin).
-- **URL:** https://windsurf.com
-- **Free tier:** Yes - free plan with limited credits.
-- **Paid:** Pro $15/mo; Teams $30/user/mo; Enterprise custom.
-
 #### JetBrains AI Assistant + Junie
 
 - **Description:** Native AI integration across all JetBrains IDEs (IntelliJ, PyCharm, WebStorm, Rider, etc.). Junie is the autonomous coding agent that can plan and execute multi-step tasks inside the IDE.
@@ -49,13 +75,6 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - free to use; AI features available via BYO API keys or Zed Pro.
 - **Paid:** Zed Pro $20/mo for hosted model access.
 
-#### Continue
-
-- **Description:** Open-source AI code assistant extension for VS Code and JetBrains. Plug in any model (OpenAI, Anthropic, local Ollama, etc.) with full customization of rules, context providers, and slash commands.
-- **URL:** https://continue.dev
-- **VS Code integration:** Native extension. Install [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue) from the Marketplace, or run `code --install-extension Continue.continue`. Configure providers/models in `config.yaml`.
-- **Free tier:** Yes - fully free and open source (you pay only for the underlying model API).
-- **Paid:** Continue Hub Teams/Enterprise plans for shared assistants (custom pricing).
 
 ---
 
@@ -77,21 +96,14 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Tool is free and open source; requires OpenAI API key or ChatGPT plan.
 - **Paid:** Included with ChatGPT Plus $20/mo, Pro $200/mo, Business $25/user/mo, or pay-per-token via OpenAI API.
 
-#### OpenCode
+#### Antigravity CLI (formerly Gemini CLI)
 
-- **Description:** Open-source, provider-agnostic terminal-native AI coding agent (TUI). Works with Anthropic, OpenAI, Google, local models via Ollama, and many others. Great alternative to Claude Code / Codex CLI for those who want full model choice.
-- **URL:** https://opencode.ai
-- **Free tier:** Yes - tool is free and open source; pay only for the underlying model API.
-- **VS Code integration:** Runs in VS Code's integrated terminal - install the CLI via `npm install -g opencode-ai` or `curl -fsSL https://opencode.ai/install | bash`. No dedicated extension; use VS Code's terminal panel alongside the editor.
-- **Paid:** Optional OpenCode Zen managed inference; otherwise BYO-key.
-
-#### Gemini CLI
-
-- **Description:** Google's open-source terminal AI agent powered by Gemini. Supports tool use, MCP, large 1M-token context, file edits, and shell execution. Strong free quota for individuals via personal Google account.
-- **URL:** https://github.com/google-gemini/gemini-cli
-- **VS Code integration:** CLI runs in VS Code's terminal (`npm install -g @google/gemini-cli`). For a native experience, install the [Gemini Code Assist](https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist) extension or run `code --install-extension Google.geminicodeassist`.
-- **Free tier:** Yes - generous free quota (60 requests/min, 1,000/day) with a personal Google account.
-- **Paid:** Higher limits via Gemini Code Assist Standard ~$19/user/mo or Vertex AI pay-as-you-go.
+- **Description:** Google's new Go-built terminal AI agent and successor to Gemini CLI. Unified with the Antigravity 2.0 agent harness, supports asynchronous multi-agent workflows, Agent Skills, Hooks, Subagents, and Antigravity plugins. Consumer Gemini CLI stopped serving requests on June 18, 2026.
+- **URL:** https://antigravity.google/download
+- **GitHub:** https://github.com/google-antigravity/antigravity-cli
+- **VS Code integration:** CLI runs in VS Code's terminal. Download and install from https://antigravity.google/download.
+- **Free tier:** Yes - free plan available for individuals.
+- **Paid:** Bundled with Google AI / Antigravity plans (Standard ~$19/user/mo, Enterprise ~$45/user/mo) or via Google Cloud project billing.
 
 ### Specialized / Complementary Tools
 

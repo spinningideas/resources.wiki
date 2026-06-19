@@ -2,12 +2,13 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 # Comparisons
 
+- [drizzle](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM for SQL database
 * sequelize
 * prisma
 * typeorm
 * knex - ORM with Knex, use [Objection](https://vincit.github.io/objection.js/)
 
-- https://npmcompare.com/compare/knex,prisma,sequelize,typeorm
+- https://npmcompare.com/compare/knex,prisma,sequelize,typeorm,drizzle
 
 ## Other ORMs 
 
@@ -17,14 +18,22 @@ Below are other ORMs that are noteworthy but are not yet evaluated in the set be
 - [objection](https://vincit.github.io/objection.js/)
 - https://kysely.dev/ - The type-safe SQL
 query builder for TypeScript
-- [drizzle](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM for SQL database
 - https://www.atdatabases.org/
 - https://joist-orm.io/
 
 - [Other Reviews](https://www.prisma.io/dataguide/database-tools/top-nodejs-orms-query-builders-and-database-libraries)
 
----
 
+
+---
+# Drizzle
+
+- https://github.com/drizzle-team/drizzle-orm
+- https://orm.drizzle.team/
+
+Drizzle is a TypeScript ORM for SQL databases that provides a type-safe and flexible way to interact with your database.
+
+---
 # Sequelize
 
 - https://sequelize.org/

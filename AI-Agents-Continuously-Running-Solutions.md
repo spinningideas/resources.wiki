@@ -1,6 +1,6 @@
-# AI Agents ‐ Continuously Running Solutions
+# AI Agents - Continuously Running Solutions
 
-A curated survey of solutions for having a **Continuously** running AI agent (and tools from the "OpenClaw" ecosystem and adjacent projects). 
+A curated survey of solutions for having a **Continuously** (aka AFK or "Away From Keyboard") running AI agent (and tools from the "OpenClaw" ecosystem and adjacent projects). 
 
 Each entry covers how the solution works, how to get started, and a balanced assessment of pros and cons drawn from READMEs and community sources (Reddit, GitHub discussions, authoritative blogs). The list spans the full spectrum — from sub-1MB Zig binaries to full desktop GUI apps — and includes lightweight runtimes, multi-agent orchestrators, database-native agents, skill registries, and security tooling.
 
@@ -22,19 +22,23 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 ## Hosted Options
 
+### OpenClaw Variants
+
+- https://www.hostinger.com/openclaw
 - https://kilo.ai/kiloclaw - AMAZING
 - https://www.pinchclaw.com
 - https://www.daytona.io/docs/en/guides/openclaw/openclaw-run-secure-sandbox
 - https://github.com/cloudflare/moltworker
-
-## New Solutions (Not Yet Evaluated)
-
 - https://github.com/sachaa/openbrowserclaw
 - https://github.com/RightNow-AI/openfang
 - https://github.com/sebastianvkl/pizero-openclaw
 - https://github.com/nextlevelbuilder/goclaw
 - https://github.com/agentscope-ai/CoPaw
-- https://hermes-agent.nousresearch.com/ + https://github.com/0xNyk/awesome-hermes-agent
+
+### Hermes Agent
+
+- https://hermes-agent.nousresearch.com/+ https://github.com/NousResearch/hermes-agent
+- https://www.hostinger.com/applications/hermes-agent/1
 
 ## Other Directories
 
@@ -74,6 +78,8 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 | [24](#24-agent-zero)       | Agent-Zero       | Python               | Autonomous Agent         | Dynamic, self-learning, general-purpose open-source AI agent framework capable of executing complex tasks natively        |
 | [25](#25-pynchy)           | Pynchy           | Unknown              | Crypto Trading Agent     | Autonomous OpenClaw AI agent designed specifically for high-frequency algorithmic trading on the Solana blockchain        |
 | [26](#26-openbot)          | OpenBot          | TypeScript           | Multi-agent Orchestrator | Extensible, multi-agent AI sidekick designed as an orchestrator that delegates complex tasks to specialized workers       |
+| [27](#27-hermes-agent)     | Hermes Agent     | Python               | Autonomous Agent         | Self-improving open-source AI agent with persistent memory, scheduled automations, and multi-platform messaging reach      |
+| [28](#28-temm1e)           | TEMM1E           | Rust                 | Autonomous Agent         | Rust-first, resource-frugal solo-developer agent with λ-memory, stigmergic swarm, and finite-brain model                 |
 
 ---
 
@@ -84,6 +90,17 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 - Website: https://openclaw.ai/
 - Docs: https://docs.openclaw.ai/
 - Description: OpenClaw is the original personal AI assistant you run on your own devices — the project that inspired the entire "claw" ecosystem. It answers on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Microsoft Teams, WebChat, and more), runs browser control, executes shell commands, and extends via a skills platform. Any OS. Any platform. The lobster way. 🦞
+
+## Comparison snapshot
+
+| Dimension | Detail |
+| --- | --- |
+| **Origin & maintainer** | Peter Steinberger (ex-PSPDFKit founder). Launched Nov 2025 as "Clawdbot", renamed OpenClaw Jan 2026. Creator joined OpenAI Feb 2026; project migrating to independent OSS foundation. |
+| **Language & runtime** | TypeScript + Swift companion apps. Node.js 24 recommended; distributed via npm, Docker, Nix, Fly.io. |
+| **Agent loop** | Three-layer: Channel adapters → Gateway (control plane) → Agent runtime + Tools. ReAct-style ~7-stage inner loop. |
+| **Memory** | File-based workspace memory in `~/.openclaw`: `AGENTS.md`, `SOUL.md`, `TOOLS.md`. |
+| **Multi-agent / swarm** | Multi-agent routing: isolated workspaces per agent; Docker-sandboxed non-main sessions; `sessions_spawn` API. |
+| **Tools, skills & plugins** | 100+ built-in skills; `SKILL.md` format; community registry ClawHub; MCP support; rich tool families (browser, canvas, cron, shell, files). |
 
 ## How it works
 
@@ -1156,6 +1173,102 @@ OpenBot follows a "Manager-Agent" philosophy. A primary manager agent analyzes i
 
 - Managing a multi-agent orchestrated system can be more complex to debug than a single monolithic agent.
 - Reliance on many different modular agents might increase token consumption overall as context is passed back and forth.
+
+---
+
+# 27 Hermes Agent
+
+- REPO: https://github.com/NousResearch/hermes-agent
+- Website: https://hermes-agent.nousresearch.com/
+- Docs: https://hermes-agent.nousresearch.com/docs/
+- Description: The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
+
+## Comparison snapshot
+
+| Dimension | Detail |
+| --- | --- |
+| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family — but the agent is a distinct runtime, not the model. |
+| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows — WSL2 required. |
+| **Agent loop** | Synchronous `AIAgent` loop with iteration budget, tool registry (~40 tools), retries and context compression at ~50% window. Codex-style command-approval system with learned safe-command memory. |
+| **Memory** | `MEMORY.md` + `USER.md` curated facts; SQLite `SessionDB`; FTS5 full-text search over all prior sessions + LLM summarization. Pluggable providers including Honcho dialectic user model. |
+| **Multi-agent / swarm** | Subagent delegation with isolated conversations + terminals; Python RPC ("Programmatic Tool Calling") to collapse multi-step pipelines into zero-context-cost turns. |
+| **Tools, skills & plugins** | ~40–47 built-in tools; autonomous skill authoring after complex tasks (≥5 calls); progressive disclosure; MCP client; ACP server for Zed/VS Code/JetBrains; Python plugin hooks. |
+
+## How it works
+
+Hermes Agent is a Python-based autonomous agent with a closed learning loop. It uses agent-curated memory with periodic nudges, autonomous skill creation after complex tasks, and FTS5 session search with LLM summarization for cross-session recall. It integrates with Honcho for dialectic user modeling and is compatible with the agentskills.io open standard. It supports multiple terminal backends (local, Docker, SSH, Singularity, Modal, Daytona, Vercel Sandbox) and can run scheduled automations via built-in cron. It delegates work to isolated subagents and supports 200+ model providers via OpenRouter.
+
+## Getting Started
+
+1. Install via curl:
+   ```
+   curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash
+   ```
+2. Connect a model provider (Nous Portal, OpenRouter, or your own endpoint).
+3. Start the CLI: `hermes`
+4. Optionally configure Telegram, Discord, Slack, or WhatsApp via the gateway.
+
+## Pros
+
+- Self-improving skills and persistent memory across sessions
+- Runs on cheap VPS or serverless infrastructure
+- Multi-platform messaging support (Telegram, Discord, Slack, WhatsApp, Signal)
+- Wide model provider support (200+ models via OpenRouter)
+- Open source and free
+
+## Cons
+
+- Requires self-hosting setup
+- Young project (released February 2026), still maturing
+- Multi-platform setup can be complex
+
+---
+
+# 28 TEMM1E
+
+- REPO: https://github.com/temm1e-labs/temm1e
+- Website: https://temm1e.com/
+- Description: Rust-first, resource-frugal solo-developer agent with λ-memory, stigmergic swarm, and a finite-brain model. 160K lines of Rust across 25 crates, ~15 MB RAM, 31 ms cold start. Runs on Windows, macOS, and Linux.
+
+## Comparison snapshot
+
+| Dimension | Detail |
+| --- | --- |
+| **Origin & maintainer** | TEMM1E Labs, founded and maintained by @nagisanzenin. First release Mar 8, 2026. Solo-maintainer project; release commits automated via GitHub Actions. |
+| **Language & runtime** | Rust 1.82+ (~95%). Tokio async. Cargo workspace of 25 crates. Ships as a single static binary. First-class Windows, macOS, and Linux support. |
+| **Agent loop** | 4-phase CLASSIFY → CONTEXT BUILD → TOOL LOOP → POST-TASK with explicit token-budget dashboard in-context. "Finite brain" framing: context treated as working memory, not a log; bounded by `max_tool_iterations` (default 50). Witness verification is default-on for every finish. |
+| **Memory** | λ-Memory: decay-based scoring `importance × e^(-λt)`, tiered fidelity (full → summary → essence → hash) with hash-recall. 14 layers of self-learning including engram memory, blueprints, and Tem Anima user profiling. |
+| **Multi-agent / swarm** | "Many Tems" (v5.4+): JIT swarm coordinating via a shared SQLite Den with time-decaying pheromones — zero LLM-to-LLM chat tokens. Self-reported 5.86× speedup & 3.4× cost reduction on 12 independent functions. |
+| **Tools, skills & plugins** | 13–14 built-in tools (shell, stealth browser, files, web fetch, git, memory CRUD, λ-recall, key mgmt). Self-extension: agent writes its own Rust/bash/python/node tools and hot-reloads them; MCP client with 14-server registry. |
+
+## How it works
+
+TEMM1E is a Rust-first autonomous agent runtime designed for resource efficiency and continuous operation. It uses a finite-brain model where context is treated as working memory with explicit bounds. The λ-memory system decays importance over time and stores tiered-fidelity summaries, while a witness-verification layer checks every claimed task completion. The "Many Tems" JIT swarm coordinates via a shared SQLite database using time-decaying pheromones, avoiding LLM-to-LLM chat overhead. It ships as a single static binary and can self-extend by writing and hot-reloading its own tools. Cambium is the self-growth layer that lets the agent write and compile new Rust code, subject to safety gates.
+
+## Getting Started
+
+1. Download the latest static binary from the [releases page](https://github.com/temm1e-labs/temm1e/releases).
+2. Configure environment variables and a model provider (OpenAI-compatible, DeepSeek, Zhipu GLM, Kimi, Grok, etc.).
+3. Run `temm1e` to start the CLI.
+4. Optionally configure Telegram, Discord, WhatsApp, or Slack via the gateway.
+
+## Pros
+
+- Extremely resource-efficient Rust runtime (~15 MB RAM, 31 ms cold start)
+- Single static binary, easy to deploy on a $5 VPS
+- Innovative λ-memory, finite-brain context management, and witness verification
+- Stigmergic swarm coordination without LLM-to-LLM token overhead
+- Self-extending tool system and Cambium self-growth layer
+- First-class Windows, macOS, and Linux support
+- Free and open source
+
+## Cons
+
+- Solo-maintainer project with smaller community than OpenClaw/Hermes
+- Newer project (released March 2026), less battle-tested
+- Self-reported benchmarks (e.g., memory retention, swarm speedup) not independently replicated
+- Smaller built-in tool set compared to OpenClaw or Hermes Agent
+- The "sentient/immortal" marketing framing can be off-putting for enterprise evaluation
 
 ---
 
