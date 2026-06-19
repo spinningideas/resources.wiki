@@ -12,6 +12,8 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 ---
 ## Artificial Intelligence & Machine Learning
 
+See https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels
+
 | Channel | Focus |
 |---------|-------|
 | [AICodeKing](https://www.youtube.com/@AICodeKing) | AI information and news |

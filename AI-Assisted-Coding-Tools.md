@@ -216,3 +216,82 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - [Code Snippets AI](https://codesnippets.ai/) - Revolutionize your coding workflow
 - [Workik AI](https://workik.com/) - Code smarter with context-aware assistance
 
+---
+
+## Additional Tools to Consider
+
+Below are research notes on popular AI coding tools not yet evaluated as full sections above.
+
+#### Amazon Q Developer
+
+- **Description:** AWS's AI-powered coding assistant (successor to CodeWhisperer). Adds code completions, conversational AI, security scanning, and deep AWS expertise to IDEs and the CLI.
+- **URL:** https://aws.amazon.com/q/developer/
+- **Free tier:** Yes - 1,000 LOC/month per user.
+- **Paid:** Pro $19/user/mo.
+
+#### Augment Code
+
+- **Description:** Agentic software-development platform with a Context Engine that maps codebases by structure rather than keyword. Available via IDE extensions, the Auggie CLI, and a macOS orchestration workspace.
+- **URL:** https://www.augmentcode.com
+- **Free tier:** Trial with 30,000 credits.
+- **Paid:** Indie $20/mo; Standard $60/mo/dev; Max $200/mo/dev; Enterprise custom.
+
+#### Qwen Code
+
+- **Description:** Open-source terminal AI coding agent optimized for Qwen models. Supports custom workflows, cron tasks, subagents, and multi-platform access.
+- **URL:** https://qwen.ai/qwencode
+- **GitHub:** https://github.com/QwenLM/qwen-code
+- **Free tier:** Yes - free and open source.
+- **Paid:** None (BYO API key).
+
+#### Devin (Cognition cloud)
+
+- **Description:** Cloud-based AI software engineer by Cognition. Autonomous task delegation, planning, coding, and PR review. Separate from the Devin Desktop IDE.
+- **URL:** https://devin.ai
+- **Free tier:** Yes - limited agent quota.
+- **Paid:** Pro $20/mo; Max $200/mo; Teams; Enterprise custom.
+
+#### Kilo Code
+
+- **Description:** Open-source AI coding agent for VS Code, JetBrains, and the CLI. Supports 500+ models, switch models mid-task, and pay model providers at cost with zero markup.
+- **URL:** https://kilo.ai
+- **GitHub:** https://github.com/kilo-org/kilocode
+- **Free tier:** Yes - free and open source.
+- **Paid:** Pay-as-you-go hosted inference; Kilo Pass optional.
+
+#### Pieces
+
+- **Description:** AI-powered workflow context tool and snippet manager. Captures code, links, notes, and screenshots across the OS with on-device long-term memory and a Pieces Copilot.
+- **URL:** https://pieces.app
+- **Free tier:** Yes - full on-device AI, long-term memory, and IDE integrations.
+- **Paid:** Pro $18.99/mo for premium LLMs and extended memory.
+
+#### CodeRabbit
+
+- **Description:** AI code review agent for GitHub, GitLab, and Azure DevOps. Auto-reviews PRs, generates summaries, and includes an Issue Planner.
+- **URL:** https://www.coderabbit.ai
+- **Free tier:** Yes - for open-source public repos.
+- **Paid:** ~$24/mo/seat or $0.50/agent minute.
+
+#### Sourcery
+
+- **Description:** AI code review and real-time refactoring assistant for Python, JavaScript, and TypeScript. Reviews PRs and suggests clean-code improvements in the IDE.
+- **URL:** https://sourcery.ai
+- **Free tier:** Yes - for open-source projects.
+- **Paid:** Pro $10/mo; Team $30/mo.
+
+#### Blackbox AI
+
+- **Description:** Multi-agent coding platform with Chairman LLM arbitration (dispatches tasks to multiple agents and picks the best result). Includes a proprietary IDE, VS Code extension, CLI, cloud, API, and mobile apps.
+- **URL:** https://www.blackbox.ai
+- **Free tier:** Yes - basic tier.
+- **Paid:** Pro $10/mo; Pro Plus $20/mo; Pro Max $40/mo; Enterprise custom.
+
+#### Aider
+
+- **Description:** Terminal-based AI pair programming tool. Works with your local git repo, supports multiple models, and can edit files in place with automatic commits.
+- **URL:** https://aider.chat/
+- **GitHub:** https://github.com/paul-gauthier/aider
+- **Free tier:** Yes - free and open source.
+- **Paid:** None (BYO API key).
+
