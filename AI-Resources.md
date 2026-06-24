@@ -22,7 +22,7 @@ Below is a categorized list of the AI related resources
 * [AI Assisted UI Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
 * [AI Developer Tools](https://github.com/spinningideas/resources/wiki/AI-Developer-Tools)
 * [AI Development Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
-* [Townie AI](https://github.com/spinningideas/resources/wiki/Townie.AI)
+
 
 ### AI Models, Providers & Platforms
 * [AI Tools - Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)

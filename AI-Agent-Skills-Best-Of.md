@@ -5,6 +5,8 @@
 ---
 # Agent Markdown (eg Claude.md)
 
+Below is an agent markdown file that can be used as a template for global agent level configuration:
+
 - https://gist.github.com/spinningideas/1a6a31c2aa6b5e2e73e974513e72e814
 
 ---
@@ -22,6 +24,7 @@
 
 - https://github.com/ChristopherKahler/skillsmith
 - https://github.com/[bradautomates/second-brain](https://github.com/bradautomates/second-brain)
+- [More agent harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 
 ---
 

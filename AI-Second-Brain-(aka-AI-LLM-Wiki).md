@@ -40,7 +40,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 *   **[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills)**: Official skills developed by Obsidian CEO Steph Ango to teach Claude how to use Obsidian-specific syntax like wikilinks, callouts, and Canvas.
 *   **[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)**: A Claude Code plugin that provides slash commands like `/wiki`, `/save`, and `/autoresearch` for streamlined vault management.
 *   **[coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api)**: An Obsidian plugin that enables a local REST API and includes a built-in MCP server for advanced agent interactions.
-*   **[mcpvault](https://github.com/username/mcpvault)**: A well-maintained MCP server used to connect AI agents to Obsidian vaults.
+*   **[mcpvault](https://github.com/bitbonsai/mcpvault)**: A well-maintained MCP server used to connect AI agents to Obsidian vaults.
 *   **Wanderloots' Vibe Coding Repository**: A repository containing setup instructions, rules, and Python scripts for the LLM Wiki system. - https://github.com/wanderloots-tutorials/vibe-coding
 
 ---

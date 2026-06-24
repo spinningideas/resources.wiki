@@ -10,12 +10,10 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 # Skills Links
 
-- https://www.anthropic.com/news/skills + https://github.com/anthropics/skills +  https://github.com/anthropics/claude-cookbooks/tree/main/skills + https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
-- [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
-- https://github.com/lst97/claude-code-sub-agents
-- https://github.com/Njengah/claude-code-cheat-sheet + https://github.com/Njengah/claude-code-cheat-sheet/tree/main/subagents
-- https://github.com/buckstrdr/claude-workflow-system
-- https://github.com/forrestchang/andrej-karpathy-skills
+- https://www.anthropic.com/news/skills 
+- https://github.com/anthropics/skills 
+- https://github.com/anthropics/claude-cookbooks/tree/main/skills 
+
 
 # Skill Creation Tools
 
@@ -35,6 +33,7 @@ Sites with collections of skills that are searchable
 - https://skillsmp.com/
 - https://agentskillsrepo.com/
 - https://claudemarketplaces.com/skills
+- https://hermesatlas.com/lists/top-skills
 
 ### Github Skills Searches
 
@@ -53,10 +52,16 @@ Sites with collections of skills that are searchable
 
 ### General Skills
 
+- [JayZeeDesign/awesome-claude-skills](https://github.com/JayZeeDesign/awesome-claude-skills) + https://www.youtube.com/watch?v=1WImBwiA7RA
+- https://github.com/lst97/claude-code-sub-agents
+- https://github.com/Njengah/claude-code-cheat-sheet + https://github.com/Njengah/claude-code-cheat-sheet/tree/main/subagents
+- https://github.com/buckstrdr/claude-workflow-system
+- https://github.com/forrestchang/andrej-karpathy-skills
 - https://github.com/coreyhaines31/marketingskills/tree/main/skills
 - https://github.com/lyndonkl/claude/tree/main/skills 
 - https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills
 - https://github.com/affaan-m/ECC (Everything Claude Code)
+- https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
 
 ### More Tech/Programming Focused Skills
 

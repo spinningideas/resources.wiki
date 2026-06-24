@@ -3,7 +3,13 @@
 
 - https://stackoverflow.com/questions/14790910/stop-all-instances-of-node-js-server
 
+```
 cmd "/C TASKKILL /IM node.exe /F"
+```
+
+```
+bash -c "pkill -f 'node.*server.js'"
+```
 
 ## Typescript
 
