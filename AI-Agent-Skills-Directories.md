@@ -1,0 +1,6 @@
+- https://github.com/wondelai/skills
+- https://skills.sh/ - Vercels Open Agent Skills
+- https://skillsmp.com/
+- https://agentskillsrepo.com/
+- https://claudemarketplaces.com/skills
+- https://hermesatlas.com/lists/top-skills
