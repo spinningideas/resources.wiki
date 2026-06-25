@@ -29,11 +29,7 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 Sites with collections of skills that are searchable
 
-- https://skills.sh/ - Vercels Open Agent Skills
-- https://skillsmp.com/
-- https://agentskillsrepo.com/
-- https://claudemarketplaces.com/skills
-- https://hermesatlas.com/lists/top-skills
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Directories
 
 ### Github Skills Searches
 
