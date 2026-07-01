@@ -6,7 +6,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 - [AI-Agent-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
-- [AI-Agent-Markdown-(eg-Claude.md)](https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md))
+- [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 - [AI-Agent-Skills](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills)
 - [AI-Agent-Skills-Best-Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
@@ -20,14 +20,14 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Context-Engineering](https://github.com/spinningideas/resources/wiki/AI-Context-Engineering)
 - [AI-Developer-Tools](https://github.com/spinningideas/resources/wiki/AI-Developer-Tools)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
-- [AI-First-Business-(aka-AI-Enabled-Company)](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company))
+- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
 - [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
 - [AI-MCP-Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki))
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
 - [AI-System-Prompts](https://github.com/spinningideas/resources/wiki/AI-System-Prompts)
 - [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
 - [AI-Tools-Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)
@@ -50,13 +50,14 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Video-Resources](https://github.com/spinningideas/resources/wiki/AI-Video-Resources)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
 - [Prompt-Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
+- [AI-Tools-GeoData](https://github.com/spinningideas/resources/wiki/AI-Tools-GeoData)
 
 ## Machine Learning, Data & MLOps
 
 - [AIML-Papers](https://github.com/spinningideas/resources/wiki/AIML-Papers)
 - [AIML-Resources](https://github.com/spinningideas/resources/wiki/AIML-Resources)
 - [Analytics](https://github.com/spinningideas/resources/wiki/Analytics)
-- [Large-Language-Models-(LLMs)-Locally](https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally)
+- [Large-Language-Models-(LLMs)-Locally](<https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally>)
 - [Machine-Learning-101](https://github.com/spinningideas/resources/wiki/Machine-Learning-101)
 - [Machine-Learning-Data-Sets](https://github.com/spinningideas/resources/wiki/Machine-Learning-Data-Sets)
 - [Machine-Learning-Learning-Path](https://github.com/spinningideas/resources/wiki/Machine-Learning-Learning-Path)
@@ -65,7 +66,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Machine-Learning-Use-Cases](https://github.com/spinningideas/resources/wiki/Machine-Learning-Use-Cases)
 - [Machine-Learning-Workbenches](https://github.com/spinningideas/resources/wiki/Machine-Learning-Workbenches)
 - [MLOps](https://github.com/spinningideas/resources/wiki/MLOps)
-- [Natural-Language-Processing-(NLP)](https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP))
+- [Natural-Language-Processing-(NLP)](<https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)>)
 - [PyTorch](https://github.com/spinningideas/resources/wiki/PyTorch)
 - [Tensor-Flow](https://github.com/spinningideas/resources/wiki/Tensor-Flow)
 - [Vector-Databases](https://github.com/spinningideas/resources/wiki/Vector-Databases)
@@ -148,7 +149,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Browserlist-Notes](https://github.com/spinningideas/resources/wiki/Browserlist-Notes)
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
 - [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
-- [Identity-Management-(IDM)](https://github.com/spinningideas/resources/wiki/Identity-Management-(IDM))
+- [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-(IDM)>)
 - [Optimization-Tools](https://github.com/spinningideas/resources/wiki/Optimization-Tools)
 - [Payments-Polar.sh-vs-Stripe-Payments](https://github.com/spinningideas/resources/wiki/Payments-Polar.sh-vs-Stripe-Payments)
 - [Payments-Recipe-Polar.sh](https://github.com/spinningideas/resources/wiki/Payments-Recipe-Polar.sh)
@@ -175,11 +176,14 @@ A curated index of all pages in this wiki, grouped by category.
 - [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
 - [YouTube-Channels](https://github.com/spinningideas/resources/wiki/YouTube-Channels)
 
+## Geospatial
+
+- [GeoData](https://github.com/spinningideas/resources/wiki/GeoData)
+- [AI-Tools-GeoData](https://github.com/spinningideas/resources/wiki/AI-Tools-GeoData)
+
 ## Other Resources
 
 - [Awesome List](https://github.com/sindresorhus/awesome)
 - [Device-View-Port-Test-Matrix](https://github.com/spinningideas/resources/wiki/Device-View-Port-Test-Matrix)
 - [PagedList](https://github.com/spinningideas/resources/wiki/PagedList)
 - [Paging-Data](https://github.com/spinningideas/resources/wiki/Paging-Data)
-
-
