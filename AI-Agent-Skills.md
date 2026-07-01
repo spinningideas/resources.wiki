@@ -73,6 +73,7 @@ Sites with collections of skills that are searchable
 - https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
 - https://github.com/MiniMax-AI/skills
 - https://github.com/Agents365-ai?tab=repositories
+- https://github.com/danielvm-git/bigpowers
 
 # Skills Articles
 

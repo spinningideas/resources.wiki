@@ -6,3 +6,4 @@ Sites with collections of skills that are searchable
 - https://agentskillsrepo.com/
 - https://claudemarketplaces.com/skills
 - https://hermesatlas.com/lists/top-skills
+- https://github.com/danielvm-git/bigpowers

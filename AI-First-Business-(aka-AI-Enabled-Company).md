@@ -61,20 +61,26 @@ Any software built to support this organization must enforce these paradigm shif
 ---
 ## Resources
 
+### Solutions/Products
+
+Companies that provide solutions for AI-first businesses:
+
+- https://withbase.ai/
+- https://www.result.dev/ + https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built
+- https://www.crewlet.io/
+
+
 #### High Level
 
 - https://online.hbs.edu/blog/post/ai-first (How to Create an AI-First Company - Harvard)
 - https://pub.towardsai.net/the-ai-first-company-why-everybody-with-a-computer-at-work-is-about-to-become-a-software-factory-5033119db9ab
 
-#### Systems
+#### General Systems And Frameworks
 
-- https://www.result.dev/ + https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built
-- https://www.crewlet.io/
 - https://github.com/skalesapp/skales
 - https://www.anthropic.com/product/claude-cowork
 - https://github.com/garrytan/gstack
-- https://github.com/superdesigndev/loopany 
-- https://www.conductor.build/
+
 
 ### Skills
 
