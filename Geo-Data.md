@@ -1,47 +1,26 @@
 Below is information on Geography related tools and datasets to aid efforts to produce solutions that have some form of map or geography related aspect
 
-# Lists and Curated Resources
+## Lists and Curated Resources
 
 - https://github.com/sacridini/Awesome-Geospatial
 
-# Geo Data Tools
+## Geo Data Tools
 
 - https://maphub.net/
 - https://mapshaper.org/ (good editor)
 - https://mapbox.com (awesome editor and data set management - has paid element)
 - https://mapsvg.com/maps
 
-# Geo Json
+## Geo Json
 
 - https://geo-json.com/
 - https://github.com/tmcw/awesome-geojson
 - http://geojson.tools/
 - http://geojson.io/
 
-# Geo Coding
+## Geo Coding
 
 - https://www.latlong.net/
-
-# Wide-Area Motion Imagery (WAMI)
-
-Wide-Area Motion Imagery (WAMI) is an airborne persistent surveillance technology that captures continuous video over city-sized areas (kilometers in diameter). Unlike standard drone cameras, WAMI tracks every moving vehicle and person in its entire field of view, archiving the data for real-time and forensic "time machine"
-
-- https://en.wikipedia.org/wiki/Wide-area_motion_imagery
-- https://transparentsky.com/
-- https://www.youtube.com/watch?v=cWbBsfwtCIo — Bilawal Sidhu video on aerial surveillance
-
-## Historical Programs
-
-- **ARGUS-IS** - DARPA + BAE Systems - 2007–2010, public demo around 2013, operationally transitioned around 2014.
-- **Gorgon Stare Increment 2** - US Air Force + Sierra Nevada Corporation, using ARGUS-derived tech - 2011–2014.
-- **AWARE / AWARE-2** - DARPA + Duke University consortium - roughly 2009–2013.
-- **MOIRE** - DARPA + Ball Aerospace - roughly 2010–2013, space-based real-time imaging concept.
-- **Persistics** - Lawrence Livermore National Laboratory - around 2011, video compression / tracking / exploitation pipeline.
-- **Persistent Surveillance Systems / HawkEye** — PSS, Ross McNutt — 2006–2021+, city-wide airborne surveillance used in places like Baltimore.
-
-# 3D Gaussian Splatting
-
-- [GeoData-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/GeoData-Gaussian-Splatting)
 
 
 ## Data Sets
@@ -186,3 +165,24 @@ https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-
 | 6 | 0.000001 |  0.111 m |
 | 7 |  0.000001 |  1.11&nbsp;cm |
 | 8 | 0.00000001 | 1.11&nbsp;mm  |
+
+## Wide-Area Motion Imagery (WAMI)
+
+Wide-Area Motion Imagery (WAMI) is an airborne persistent surveillance technology that captures continuous video over city-sized areas (kilometers in diameter). Unlike standard drone cameras, WAMI tracks every moving vehicle and person in its entire field of view, archiving the data for real-time and forensic "time machine"
+
+- https://en.wikipedia.org/wiki/Wide-area_motion_imagery
+- https://transparentsky.com/
+- https://www.youtube.com/watch?v=cWbBsfwtCIo — Bilawal Sidhu video on aerial surveillance
+
+## Historical Programs
+
+- **ARGUS-IS** - DARPA + BAE Systems - 2007–2010, public demo around 2013, operationally transitioned around 2014.
+- **Gorgon Stare Increment 2** - US Air Force + Sierra Nevada Corporation, using ARGUS-derived tech - 2011–2014.
+- **AWARE / AWARE-2** - DARPA + Duke University consortium - roughly 2009–2013.
+- **MOIRE** - DARPA + Ball Aerospace - roughly 2010–2013, space-based real-time imaging concept.
+- **Persistics** - Lawrence Livermore National Laboratory - around 2011, video compression / tracking / exploitation pipeline.
+- **Persistent Surveillance Systems / HawkEye** — PSS, Ross McNutt — 2006–2021+, city-wide airborne surveillance used in places like Baltimore.
+
+## 3D Gaussian Splatting
+
+- [GeoData-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/GeoData-Gaussian-Splatting)
