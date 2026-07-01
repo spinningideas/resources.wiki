@@ -73,6 +73,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## Development, Engineering & Architecture
 
+- [APIs](https://github.com/spinningideas/resources/wiki/APIs)
 - [Architecture](https://github.com/spinningideas/resources/wiki/Architecture)
 - [Architecture-Principles](https://github.com/spinningideas/resources/wiki/Architecture-Principles)
 - [Back-End-Development](https://github.com/spinningideas/resources/wiki/Back-End-Development)
@@ -118,6 +119,9 @@ A curated index of all pages in this wiki, grouped by category.
 - [Typescript](https://github.com/spinningideas/resources/wiki/Typescript)
 - [Useful-Programming-Info](https://github.com/spinningideas/resources/wiki/Useful-Programming-Info)
 - [Vue-JS](https://github.com/spinningideas/resources/wiki/Vue-JS)
+- [OSINT](https://github.com/spinningideas/resources/wiki/OSINT)
+- [Repositories](https://github.com/spinningideas/resources/wiki/Repositories)
+- [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
 
 ## Frontend, Design & UI/UX
 
@@ -144,7 +148,6 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## Tools, Services & Platforms
 
-- [APIs](https://github.com/spinningideas/resources/wiki/APIs)
 - [AWS](https://github.com/spinningideas/resources/wiki/AWS)
 - [Browserlist-Notes](https://github.com/spinningideas/resources/wiki/Browserlist-Notes)
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
@@ -171,14 +174,11 @@ A curated index of all pages in this wiki, grouped by category.
 
 - [Books](https://github.com/spinningideas/resources/wiki/Books)
 - [Knowledge-Management](https://github.com/spinningideas/resources/wiki/Knowledge-Management)
-- [OSINT](https://github.com/spinningideas/resources/wiki/OSINT)
-- [Repositories](https://github.com/spinningideas/resources/wiki/Repositories)
-- [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
 - [YouTube-Channels](https://github.com/spinningideas/resources/wiki/YouTube-Channels)
 
 ## Geospatial
 
-- [GeoData](https://github.com/spinningideas/resources/wiki/GeoData)
+- [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
 - [AI-Tools-GeoData](https://github.com/spinningideas/resources/wiki/AI-Tools-GeoData)
 
 ## Other Resources
