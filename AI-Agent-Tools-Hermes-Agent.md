@@ -5,6 +5,15 @@
 - **Docs:** https://hermes-agent.nousresearch.com/docs/
 - **Description:** The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
 
+## Options
+
+- https://hermes-agent.nousresearch.com/
+- https://hermes-agent.nousresearch.com/docs/user-guide/features/web-dashboard
+- https://hermes-agent.nousresearch.com/docs/user-guide/desktop
+- https://github.com/fathah/hermes-desktop
+- https://github.com/nesquena/hermes-webui + https://get-hermes.ai/ + https://www.reddit.com/r/hermesagent/comments/1ts21bm/best_webui_for_hermes/
+
+
 ## Comparison snapshot
 
 | Dimension | Detail |
