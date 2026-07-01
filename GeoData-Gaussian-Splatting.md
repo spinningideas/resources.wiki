@@ -8,6 +8,7 @@
 - https://www.maptiler.com/geosplats/
 - https://spla-tam.github.io/
 - https://swyvl.io/blog/best-gaussian-splat-viewers/
+- https://www.aholo3d.com/ + https://github.com/manycoretech/aholo-viewer + https://aholojs.dev/en-US/
 
 ## Gaussian Splatting Resources
 
