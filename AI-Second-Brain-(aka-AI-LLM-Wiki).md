@@ -5,6 +5,10 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 
 - Andrew Karpathy Gist - https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 
+## Example Repo/Structure
+
+- https://github.com/BuildGreatProducts/SimpleBrain
+
 ---
 ### **YouTube Videos**
 
@@ -36,6 +40,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 ---
 ### **GitHub Repositories**
 
+- https://github.com/BuildGreatProducts/SimpleBrain
 *   **[coleam00/second-brain-starter](https://github.com/coleam00/second-brain-starter)**: A starter kit that includes a skill for Claude Code to generate personalized Product Requirements Documents (PRDs) for proactive AI assistants.
 *   **[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills)**: Official skills developed by Obsidian CEO Steph Ango to teach Claude how to use Obsidian-specific syntax like wikilinks, callouts, and Canvas.
 *   **[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)**: A Claude Code plugin that provides slash commands like `/wiki`, `/save`, and `/autoresearch` for streamlined vault management.
