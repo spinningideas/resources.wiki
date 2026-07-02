@@ -4,11 +4,19 @@
 
 ## Gaussian Splatting Tools
 
-- https://superspl.at/
+- https://elemnt.earth/
+- https://lichtfeld.io/
+- https://superspl.at/ + https://github.com/playcanvas/supersplat
 - https://www.maptiler.com/geosplats/
 - https://spla-tam.github.io/
 - https://swyvl.io/blog/best-gaussian-splat-viewers/
 - https://www.aholo3d.com/ + https://github.com/manycoretech/aholo-viewer + https://aholojs.dev/en-US/
+- https://github.com/Nyveon/Splatour
+- https://opengeos.org/maplibre-gl-splat/
+- https://cesium.com/platform/cesium-for-o3de/
+- https://github.com/playcanvas/supersplat-viewer
+- https://github.com/hridaew/savor
+- https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM
 
 ## Gaussian Splatting Resources
 
@@ -19,6 +27,12 @@
 - https://www.inria.fr/en/creating-stunning-real-time-3d-scenes-breakthrough-3d-gaussian-splatting — INRIA article on the breakthrough
 - https://github.com/graphdeco-inria/gaussian-splatting — Official reference implementation (CUDA, non-commercial license)
 - Peter Aldhous (JOURNALIST BUZZFEED NEWS) - https://www.buzzfeed.com/ca/tag/aerial-surveillance
+
+
+# Skills
+
+- https://github.com/jaccen/Awesome-Gaussian-Skills
+
 
 ## YouTube Channels
 
