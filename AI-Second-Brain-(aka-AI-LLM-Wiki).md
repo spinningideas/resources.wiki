@@ -8,6 +8,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 ## Example Repo/Structure
 
 - https://github.com/BuildGreatProducts/SimpleBrain
+- https://github.com/atomicstrata/llm-wiki-compiler
 
 ---
 ### **YouTube Videos**
