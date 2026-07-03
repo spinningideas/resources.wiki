@@ -28,7 +28,7 @@ One plans, one implements, one validates, and if everything passes you open a pu
 That second level is the real future of agentic engineering. The models and the tools keep getting better, and the way you scale alongside them is the harness you build around them.
 
 ---
-## Frameworks:
+## Frameworks
 
 There are a number of "Agentic Harness" frameworks:
 
@@ -45,7 +45,7 @@ There are a number of "Agentic Harness" frameworks:
 
 ---
 
-## General Links:
+## General Links
 
 - https://www.anthropic.com/engineering/harness-design-long-running-apps
 - https://github.com/walkinglabs/awesome-harness-engineering
@@ -54,7 +54,6 @@ There are a number of "Agentic Harness" frameworks:
 - https://github.com/walkinglabs/learn-harness-engineering
 - https://github.com/earendil-works/pi (pi agent based)
 - https://github.com/yzddp/harnesscode
-- https://github.com/atomicstrata/llm-wiki-compiler
 
 ## AI-Assisted-Product-Development
 
