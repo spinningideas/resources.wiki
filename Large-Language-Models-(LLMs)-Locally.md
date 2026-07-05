@@ -1,5 +1,9 @@
 Below is a list of ways to run ML Models Locally
 
+## Goat
+
+- https://github.com/jamesob/local-llm
+
 ## Best
 
 - https://github.com/spinningideas/resources/wiki/ollama-openwebui
