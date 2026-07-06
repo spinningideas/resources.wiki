@@ -1,4 +1,4 @@
-https://github.com/ToseaAI/awesome-html-slide-skills - directory of skills
+https://github.com/ToseaAI/awesome-html-slide-skills - directory of skills for generating beautiful, single-file HTML presentations
 
 https://tosea.ai/slide-skills
 
