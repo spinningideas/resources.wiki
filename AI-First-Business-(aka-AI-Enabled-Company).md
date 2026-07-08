@@ -7,7 +7,7 @@ The foundational shift in an AI-first organization is transitioning from treatin
 
 ## 2. Core Architectural Concepts
 
-An process supporting an AI-first business must be built to support three foundational mechanisms: closed loops, business brains, and test harnesses.
+Any process supporting an AI-first business must be built to support three foundational mechanisms: closed loops, "business brains", and test harnesses.
 
 ### A. Closed Loops vs. Open Loops
 * **Open Loops (Legacy):** Decisions are made and executed without systematic feedback mechanisms. They are "lossy," meaning insights often fall through the cracks.
