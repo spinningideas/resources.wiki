@@ -50,9 +50,10 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 *   **Wanderloots' Vibe Coding Repository**: A repository containing setup instructions, rules, and Python scripts for the LLM Wiki system. - https://github.com/wanderloots-tutorials/vibe-coding
 
 ---
-### **Hosted Solutions**
+### **Solutions**
 
 - https://tolaria.md/
+- https://github.com/Lumen-Labs/brainapi2
 
 ---
 
