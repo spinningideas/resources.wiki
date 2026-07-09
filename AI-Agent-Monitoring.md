@@ -217,3 +217,10 @@ For a vendor-neutral stack, combine **OpenTelemetry instrumentation** with a bac
 21. GitHub – *AntigravityQuotaWatcher* – https://github.com/wusimpl/AntigravityQuotaWatcher
 22. GitHub – *antigravity-claude-proxy* – https://github.com/badrisnarayanan/antigravity-claude-proxy
 23. GitHub – *crabwalk* – https://github.com/luccast/crabwalk
+
+---
+# Solutions
+
+- https://langfuse.com/
+- https://github.com/Clawdlinux/agentic-operator-core
+
