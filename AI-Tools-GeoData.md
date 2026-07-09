@@ -9,13 +9,14 @@ Below is a list of AI powered geodata tools
 
 ## World Monitor
 
-- WEB: https://www.worldmonitor.app/ 
 - REPO: https://github.com/koala73/worldmonitor 
+- WEB: https://www.worldmonitor.app/
 
 ## Global Threat Map
 
-- https://www.reddit.com/r/osinttools/comments/1qne5my/i_built_an_open_source_global_threat_map/
 - REPO: https://github.com/unicodeveloper/globalthreatmap
+- WEB: No public url exists?
+- https://www.reddit.com/r/osinttools/comments/1qne5my/i_built_an_open_source_global_threat_map/
 
 ## bilawal sidhu
 
@@ -89,6 +90,12 @@ Tech creator, TED technology curator/host, and a16z venture scout. Former Google
 
 - WEB: https://www.esri.com/
 - AI-powered assistants across ArcGIS products: Arcade assistant (generate expressions from natural language), Business Analyst assistant (reports, color-coded maps, site comparison), Hub assistant (natural language open data queries), Pro assistant (conversational GIS, SQL/graph query generation), StoryMaps assistant (summaries, alt text, theme generation). Integrates Microsoft Azure OpenAI Service. 90+ pretrained deep learning models in GeoAI toolbox.
+
+## mazzap 
+
+Mazzap v2 turns a patch of real ground into a VEIL — a Virtually Embodied Intelligent Land: a standalone, fully georeferenced 3D digital twin that Mazzap models and instantiates from open geospatial data. Open it in a browser, click to read true GPS coordinates, drape your own map layers onto the terrain, simulate the processes that move water and fire across it, and ask questions about it in natural language.
+
+- https://github.com/zymazza/mazzap
 
 ## Mapbox
 
