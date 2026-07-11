@@ -50,7 +50,6 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Video-Resources](https://github.com/spinningideas/resources/wiki/AI-Video-Resources)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
 - [Prompt-Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
-- [AI-Tools-GeoData](https://github.com/spinningideas/resources/wiki/AI-Tools-GeoData)
 
 ## Machine Learning, Data & MLOps
 
@@ -179,7 +178,8 @@ A curated index of all pages in this wiki, grouped by category.
 ## Geospatial
 
 - [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
-- [AI-Tools-GeoData](https://github.com/spinningideas/resources/wiki/AI-Tools-GeoData)
+- [Geo-Data-Visualization](https://github.com/spinningideas/resources/wiki/Geo-Data-Visualization)
+- [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)
 
 ## Other Resources
 

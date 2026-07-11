@@ -1,13 +1,14 @@
-Below is information on Geography related tools and datasets to aid efforts to produce solutions that have some form of map or geography related aspect
+Below is information on Geography related tools and datasets to aid efforts to produce solutions that have some form of map or geography related feature set.
+
+NOTE: The data linked to below may be inaccurate, incomplete, or just plain wrong. As always, critically examine the data you are using, look at what organisation produced it and what agenda they may have, and beware that there are disputes over some of the data (particularly country boundaries). Also note that offerings and pricing listed may have changed.
 
 ## Lists and Curated Resources
 
 - https://github.com/sacridini/Awesome-Geospatial
 
-## Visualization Tools
+## 3D Visualization Tools
 
-- https://cesium.com/learn/ion-sdk/ref-doc/Ion.html
-- https://cesium.com/platform/cesiumJS/examples/
+- https://github.com/spinningideas/resources/wiki/Geo-Data-Visualization
 
 ## Geo Data Tools (Editing)
 
@@ -22,26 +23,43 @@ Below is information on Geography related tools and datasets to aid efforts to p
 - https://github.com/tmcw/awesome-geojson
 - http://geojson.tools/
 - http://geojson.io/
+- https://github.com/topojson/world-atlas
 
-## Geo Coding
+### Geocoding
 
-- https://www.latlong.net/
--
+Below are resources that specifically deal with geocoding locations.
+
+#### Free & Open APIs (No Credit Card / Self-Hostable)
+
+- [OpenStreetMap Nominatim](https://nominatim.org/) - 100% Free (Open source, rate-limited to 1 request/second, requires a descriptive User-Agent and attribution).
+- [Photon by Komoot](https://photon.komoot.io/) - 100% Free search-as-you-type API powered by OpenStreetMap. Highly scalable and can be self-hosted.
+- [US Census Bureau Geocoder](https://geocoding.geo.census.gov/) - 100% Free. No API key required, but strictly limited to United States addresses and geographies.
+- [Open-Meteo Geocoding API](https://geocoding-api.open-meteo.com) - Free for non-commercial use (up to 10,000 requests/day). No API key required.
+- [LatLong.net](https://www.latlong.net/) - Free online tool to look up latitude and longitude coordinates of places.
+
+#### Freemium APIs (Generous Free Tiers)
+
+- [Geocode.maps.co](https://geocode.maps.co/) - Free tier provides 1 request/second. Paid plans start at $15/month for higher limits.
+- [Positionstack](https://positionstack.com/) - Free tier allows 25,000 requests/month (personal/non-commercial). Paid plans start at $9.99/month.
+- [Geoapify](https://www.geoapify.com/geocoding-api) - Free tier provides 3,000 credits/day (typically 1 request = 1 credit). Paid plans start at €49/month.
+- [LocationIQ](https://locationiq.com/) - Free tier provides 5,000 requests/day (limited to 2 requests/second). Paid plans start at $49/month.
+- [Radar Geocoding](https://radar.com/documentation/api#geocoding) - Free tier provides 100,000 requests/month. Paid plans start at $29/month.
+- [Geocod.io](https://www.geocod.io/) - Free tier provides 2,500 lookups/day (US, Canada, and UK only). Paid tiers are pay-as-you-go ($1.00 per 1,000 lookups).
+- [OpenCage Geocoding](https://opencagedata.com/) - Free tier provides 2,500 requests/day (no credit card required). Paid plans start at $25/month.
+
+#### Premium & Commercial APIs
+
+- [Google Maps Platform Geocoding](https://developers.google.com/maps/documentation/geocoding/overview) - Provides a $200 monthly free credit (approx. 40,000 requests/month). Costs $5.00 per 1,000 requests thereafter.
+- [Mapbox Geocoding API](https://docs.mapbox.com/api/search/geocoding/) - Free tier provides 100,000 temporary requests/month. Costs $0.75 per 1,000 requests thereafter. Permanent storage requires a paid/enterprise plan.
+- [TomTom Geocoding API](https://developer.tomtom.com/geocoding-api/documentation/product-information/introduction) - Free tier provides 2,500 requests/day. Pay-as-you-go starts at $0.50 per 1,000 requests.
+- [HERE Geocoding API](https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-geocode-brief.html) - Free tier provides 30,000 transactions/month. Pay-as-you-go starts at $1.00 per 1,000 transactions.
+- [ArcGIS World Geocoding Service](https://developers.arcgis.com/documentation/mapping-apis-and-services/search-and-geocoding/) - Free tier provides 20,000 requests/month (temporary/non-stored). Costs $0.25 per 1,000 geocodes thereafter.
 
 ## Data Sets
-
-NOTE: The data linked to below may be inaccurate, incomplete, or just plain wrong. As always, critically examine the data you are using, look at what organisation produced it and what agenda they may have, and beware that there are disputes over some of the data (particularly country boundaries).
 
 ### Global Data Sources
 
 Below are 65+ external providers and APIs across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence — surfaced through 500+ curated feeds. Full catalog at https://www.worldmonitor.app/docs/data-sources
-
-### Geocoding
-
-Below are resources that specifically deal with geocoding locations
-
-- https://open-meteo.com + https://geocoding-api.open-meteo.com
-- https://developers.google.com/maps/documentation/geocoding/guides-v3/overview
 
 #### Energy & Commodities
 
@@ -254,4 +272,4 @@ Wide-Area Motion Imagery (WAMI) is an airborne persistent surveillance technolog
 
 ## 3D Gaussian Splatting
 
-- [GeoData-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/GeoData-Gaussian-Splatting)
+- [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)

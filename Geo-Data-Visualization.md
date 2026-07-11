@@ -1,6 +1,10 @@
-# AI Powered GeoData Tools
+# Geo Data Visualization Tools
 
-Below is a list of AI powered geo spatial data tools that allow visualizing geographic data sets.
+Below is a list of geospatial data tools that allow visualizing geographic data sets. Some tools leverage AI and various providers
+
+## 3D Gaussian Splatting
+
+- [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)
 
 ## Geospatial Data Sources
 
@@ -153,3 +157,28 @@ Mazzap v2 turns a patch of real ground into a VEIL — a Virtually Embodied Inte
 - WEB: https://www.mapbox.com/
 - WEB: https://www.mapbox.com/location-ai
 - Mapping platform with Mapbox Location AI for equipping AI agents and LLMs with geospatial skills. Mapbox MCP DevKit integrates with AI coding tools for Mapbox development. 3D Globe View, extensive customization, Snowflake integration for geospatial analysis.
+
+## 3D Visualization Tools
+
+### Open-Source & Free Tools
+
+- [CesiumJS](https://cesium.com/platform/cesiumjs/) - The leading open-source JavaScript library for world-class 3D globes and maps. High-performance, cross-platform rendering of 3D tiles, terrain, and vectors.
+- [deck.gl](https://deck.gl/) - Open-source, WebGL2/WebGPU-powered framework optimized for high-performance 3D visual analysis of large-scale geospatial datasets.
+- [MapLibre GL JS](https://maplibre.org/) - Open-source, community-led mapping library supporting fast GPU-accelerated rendering of 3D terrain, 3D buildings, and custom 3D layers.
+- [Kepler.gl](https://kepler.gl/) - A high-performance, open-source 3D geospatial analysis tool built on top of deck.gl, optimized for visualizing large geo-datasets.
+- [OSM2World](https://osm2world.org/) - Open-source generator that converts 2D/3D OpenStreetMap data into 3D models (supports exports to glTF, OBJ, and WebGL).
+- [Streets GL](https://github.com/strandrover/streets-gl) - A WebGL2-based real-time 3D map renderer designed specifically for rendering OpenStreetMap data (buildings, terrain, trees, roads).
+- [OSM Buildings](https://osmbuildings.org/) - A free frontend JavaScript library optimized for rendering 3D building geometry dynamically over 2D web maps (like Leaflet or OpenLayers).
+
+### Commercial & Premium Tools
+
+- [Cesium ion](https://cesium.com/platform/cesium-ion/) - Cloud-based platform for tiling, optimizing, hosting, and streaming massive 3D geospatial data.
+  - _Pricing:_ Free Community tier (up to 5GB storage, 50GB streaming/month). Paid commercial tiers start at $149/month.
+- [Google Maps Platform (Photorealistic 3D Tiles)](https://developers.google.com/maps/documentation/tile/3d-tiles) - Immersive, high-resolution 3D mesh models of the real world for custom rendering.
+  - _Pricing:_ Volume-based pricing starting at $6.00 per 1,000 tiles (drops to $2.40/1,000 at scale). Includes a free tier of 1,000 tile requests/month.
+- [Google Earth Engine](https://earthengine.google.com/) - Scientific cloud platform for petabyte-scale planetary data analysis and 3D visualization.
+  - _Pricing:_ Free for research, education, and non-commercial use. Commercial usage requires subscription plans starting with compute costs at $0.40 per EECU-hour (down to $0.16 at volume) plus storage.
+- [Mapbox GL JS (v3)](https://www.mapbox.com/mapbox-gl-js) - Premium WebGL-based library featuring 3D terrain, globe views, photorealistic buildings, and custom 3D models.
+  - _Pricing:_ Free tier covers up to 50,000 monthly active users (MAUs). Starts at $5.00 per 1,000 MAUs thereafter.
+- [F4map](https://www.f4map.com/) - A high-fidelity, interactive 3D web viewer built on OpenStreetMap data featuring dynamic shadows, lighting, and weather effects.
+  - _Pricing:_ Free interactive web viewer; commercial licenses and integration features are customized (contact sales).
