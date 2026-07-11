@@ -1,4 +1,4 @@
-
+Below are resources related to freelance software development
 
 # Resources
 

@@ -17,22 +17,24 @@ Below are various resources related to gitflow
 
 # Feature Branches
 
- - https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
+- https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
 
 ## Steps
 
-1. Pull down the remote repository using git clone command where <github_repo_url> is your project repository on github (eg https://github.com/YOUR-REPOSITORY). See steps: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository. Note that you probably only need to clone the branch you are using as starting point (eg **development** branch) 
+1. Pull down the remote repository using git clone command where <github_repo_url> is your project repository on github (eg https://github.com/YOUR-REPOSITORY). See steps: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository. Note that you probably only need to clone the branch you are using as starting point (eg **development** branch or "main" depending on your repo and flow)
 
 ```
 git clone -branch **development** https://github.com//YOUR-REPOSITORY
 ```
 
-2. Create feature branch from development or master branch depending on agreed upon flow
+2. Create feature branch from development or "main" branch depending on agreed upon flow
+
 ```
 git checkout -b "feature/your-feature"
 ```
 
 3. After finish feature push feature branch to remote
+
 ```
 git push origin feature/your-feature
 ```
