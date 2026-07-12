@@ -29,6 +29,7 @@ https://www.interdb.jp/pg/index.html
 
 ## Tuning/Admin/Tips
 
+- https://pganalyze.com/postgresql-database-performance-visualization
 - https://blog.crunfive-tips-for-a-healthier-postgres-database-in-the-new-year
 - https://www.shayon.dev/post/2022/17/why-i-enjoy-postgresql-infrastructure-engineers-perspective/
 
@@ -54,7 +55,12 @@ https://www.interdb.jp/pg/index.html
 
 - https://supabase.com/blog/2021/12/03/pg-graphql
 
-## Machine Learning 
+## Machine Learning
 
 - https://postgresml.org/ - Train and deploy models to make online predictions using only SQL, with an open source extension for Postgres
 - https://www.crunchydata.com/blog/recommendation_engine_in_postgres_with_pandas_and_python
+
+## Monitoring
+
+- https://pganalyze.com/postgresql-database-performance-visualization
+- https://uptrace.dev/tools/postgresql-monitoring-tools

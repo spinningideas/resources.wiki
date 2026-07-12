@@ -28,23 +28,20 @@
 - https://github.com/graphdeco-inria/gaussian-splatting — Official reference implementation (CUDA, non-commercial license)
 - Peter Aldhous (JOURNALIST BUZZFEED NEWS) - https://www.buzzfeed.com/ca/tag/aerial-surveillance
 
-
 # Skills
 
 - https://github.com/jaccen/Awesome-Gaussian-Skills
-
 
 ## YouTube Channels
 
 - Bilawal Sidhu - https://www.youtube.com/@BilawalSidhu
 - Radiance Fields - https://www.youtube.com/@RadianceFields
 
-
 ## Video Explainers
 
-- 3D Gaussian Splatting Explained (Bilawal Sidhu deep dive): https://www.youtube.com/watch?v=3D-GS4DdJ0k
-- https://www.youtube.com/watch?v=KWXuxfdZhwk
-- The Hidden 3D Inside Google Maps (Gaussian Splatting) - https://www.youtube.com/watch?v=gXug7Kb3p4I 
+- 3D Gaussian Splatting Explained (Bilawal Sidhu deep dive): https://www.youtube.com/watch?v=3BsKFoU3ucg
+- The Internet's Hidden 3D Model of the World - https://www.youtube.com/watch?v=KWXuxfdZhwk
+- The Hidden 3D Inside Google Maps (Gaussian Splatting) - https://www.youtube.com/watch?v=gXug7Kb3p4I
 
 ## Open Standards
 
@@ -101,14 +98,14 @@
 
 ### Splat File Formats
 
-| Format | Extension | Description |
-|--------|-----------|-------------|
-| PLY | `.ply` | Standard point cloud format with splat data (uncompressed) |
-| Splat | `.splat` | Standard Gaussian splat format (stripped down) |
-| KSplat | `.ksplat` | Compressed format from GaussianSplats3D |
-| SPZ | `.spz` | Niantic compressed format (90% reduction vs PLY) |
-| SOG | `.sog` | PlayCanvas Spatially Ordered Gaussians (15-20x compression vs PLY) |
-| glTF+KHR | `.gltf`/`.glb` | Khronos standard with `KHR_gaussian_splatting` extension |
+| Format   | Extension      | Description                                                        |
+| -------- | -------------- | ------------------------------------------------------------------ |
+| PLY      | `.ply`         | Standard point cloud format with splat data (uncompressed)         |
+| Splat    | `.splat`       | Standard Gaussian splat format (stripped down)                     |
+| KSplat   | `.ksplat`      | Compressed format from GaussianSplats3D                            |
+| SPZ      | `.spz`         | Niantic compressed format (90% reduction vs PLY)                   |
+| SOG      | `.sog`         | PlayCanvas Spatially Ordered Gaussians (15-20x compression vs PLY) |
+| glTF+KHR | `.gltf`/`.glb` | Khronos standard with `KHR_gaussian_splatting` extension           |
 
 ### Browser-Based Editing & Conversion
 

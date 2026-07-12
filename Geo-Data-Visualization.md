@@ -2,15 +2,23 @@
 
 Below is a list of geospatial data tools that allow visualizing geographic data sets. Some tools leverage AI and various providers
 
-## 3D Gaussian Splatting
+## OSIRIS AI
 
-- [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)
+Open source solution that has a wide set of data sources
 
-## Geospatial Data Sources
+- REPO: https://github.com/simplifaisoul/osiris
+- WEB: https://osirisai.live/
+- DATA SOURCES: https://github.com/simplifaisoul/osiris#key-capabilities
+- VIDEOS: https://youtu.be/uayYPAW4C94?si=n9-LvqiCVKISLPmp
 
-Data specific resources
+# WorldWideView
 
-- [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
+Open source solution developed by a single developer with a plugin and marketplace architecture to allow extensibility for data sources
+
+- REPO: https://github.com/silvertakana
+- WEB: https://worldwideview.dev/
+- VIDEO: https://youtu.be/p1iu62t8Ay4?si=j4QU2KDsoSCZzf1k
+- DATA SOURCES: https://github.com/silvertakana/wwv-data-engine + https://github.com/silvertakana/worldwideview-marketplace
 
 ## Third-Eye
 
@@ -77,6 +85,7 @@ About 65+ external providers and APIs across geopolitics, finance, energy, clima
 
 Tech creator, TED technology curator/host, and a16z venture scout. Former Google Senior PM (6 years) who worked on 3D Maps, ARCore, and YouTube VR for 1B+ users. Re-mapped the world in 3D using satellite, aerial & ground-level sensors, and shipped Google Maps Immersive View. 1.6M+ subscribers and 500M+ views across platforms. Covers AI, spatial computing, geospatial 3D mapping, AR/VR, and robotics. Built "WorldView" / "God's Eye View" — a Palantir-like geospatial intelligence dashboard using AI agents, Google 3D tiles, live satellite tracking, ADS-B flight data, CCTV, and maritime tracking.
 
+- REPO: https://github.com/bilawalsidhu/gods-eye-view (pre-release placeholder as of July 2026)
 - WEB: https://bilawal.ai/
 - WEB: https://www.spatialintelligence.ai/ — Substack: "Map the World"
 - WEB: https://www.youtube.com/@bilawalsidhu — YouTube channel (1.6M+ subscribers)
@@ -92,59 +101,73 @@ Tech creator, TED technology curator/host, and a16z venture scout. Former Google
 
 ## Microsoft Planetary Explorer
 
-- REPO: https://github.com/microsoft/Planetary-Explorer
 - AI-powered geospatial app for exploring and visualizing Earth science data using natural language. Multi-agent architecture built on Microsoft Agent Framework, Azure AI Agent Service, and Semantic Kernel. Supports 130+ STAC collections, MCP server, Teams/M365 Copilot integration.
+
+- REPO: https://github.com/microsoft/Planetary-Explorer
 
 ## Microsoft Earth Copilot
 
-- REPO: https://github.com/microsoft/Earth-Copilot
 - AI-powered geospatial application to explore and visualize Earth science data using natural language. Generates STAC API queries, renders satellite data on Azure Maps. Inspired by NASA/Microsoft Earth Copilot prototype.
+
+- REPO: https://github.com/microsoft/Earth-Copilot
 
 ## Microsoft GeoFaham
 
-- REPO: https://github.com/microsoft/GeoFaham
 - AI-powered geospatial analysis platform using Microsoft AutoGen multi-agent architecture. Natural language queries for satellite imagery (Sentinel-2, Landsat, SAR), OpenStreetMap features, PostGIS spatial queries, and raster analysis with automated Python code generation. Interactive map visualization via Leaflet.js.
+
+- REPO: https://github.com/microsoft/GeoFaham
 
 ## CARTO Builder
 
-- WEB: https://carto.com/builder/
 - Cloud-native maps & data visualization with AI Agents. Translates natural-language prompts into map actions. Handles billions of points, polygons, and lines inside your cloud data lakehouse. No-code drag-and-drop interface with SQL Parameters for advanced users.
+
+- WEB: https://carto.com/builder/
 
 ## Felt
 
-- WEB: https://felt.com/
 - Cloud-native GIS platform with Felt AI. Build interactive map dashboards in seconds with no code. Supports all vector formats (up to 5GB), live connections to Postgres/PostGIS, Snowflake, Databricks, BigQuery, Redshift. H3 visualization support. Embeddable in Tableau, Power BI, Retool.
+
+- WEB: https://felt.com/
+
 
 ## Kepler.gl
 
+- Open source, WebGL-powered geospatial data visualization tool for large-scale datasets. Built on deck.gl and Mapbox GL. Now includes AI-powered assistance and DuckDB-enabled in-browser spatial analytics. Data-agnostic, can render millions of points. Jupyter notebook integration available.
+
 - WEB: https://kepler.gl/
 - REPO: https://github.com/keplergl/kepler.gl
-- Open source, WebGL-powered geospatial data visualization tool for large-scale datasets. Built on deck.gl and Mapbox GL. Now includes AI-powered assistance and DuckDB-enabled in-browser spatial analytics. Data-agnostic, can render millions of points. Jupyter notebook integration available.
 
 ## HEAVY.AI
 
-- WEB: https://www.heavy.ai/
 - GPU-accelerated geospatial data platform with HeavyIQ AI-powered conversational analytics. Visualize and cross-filter billions of data points with zero latency. Native OGC compliant SQL, multi-layer geo charts, supports shapefile, GDB, KML, GeoJSON, WKT CSV, PostGIS. Server-side rendering via Vega engine.
+
+- WEB: https://www.heavy.ai/
 
 ## ELEMNT
 
-- WEB: https://elemnt.earth/
 - AI-native geospatial data platform with native Model Context Protocol (MCP) support. Built for Claude, ChatGPT, and Gemini. Unified datastore (vector, raster, tile) via one OGC API. DuckDB + Apache Sedona for planetary-scale analytics. OpenStreetMap and Overture data built in.
+
+- WEB: https://elemnt.earth/
 
 ## FlyPix AI
 
-- WEB: https://flypix.ai/
 - AI agent-based geospatial analytics platform for satellite, aerial, and drone imagery analysis. Smart annotation toolkit for training AI models on your data. Object detection, change/anomaly detection, topographic analysis. Desktop app available for Mac and Windows.
+
+- WEB: https://flypix.ai/
 
 ## Google Earth Engine
 
-- WEB: https://earthengine.google.com/
 - Planetary-scale geospatial analysis platform with 90+ petabytes of satellite imagery and 1,000+ curated datasets. Now features AlphaEarth Foundations (Google DeepMind) - AI-powered Satellite Embedding dataset with 64-dimensional geospatial embeddings at 10m resolution. Python API with geemap library for visual workflows. Vertex AI model integration for predictions.
+
+- WEB: https://earthengine.google.com/
+
 
 ## Esri ArcGIS AI Assistants
 
-- WEB: https://www.esri.com/
 - AI-powered assistants across ArcGIS products: Arcade assistant (generate expressions from natural language), Business Analyst assistant (reports, color-coded maps, site comparison), Hub assistant (natural language open data queries), Pro assistant (conversational GIS, SQL/graph query generation), StoryMaps assistant (summaries, alt text, theme generation). Integrates Microsoft Azure OpenAI Service. 90+ pretrained deep learning models in GeoAI toolbox.
+
+- WEB: https://www.esri.com/
+
 
 ## mazzap
 
@@ -154,9 +177,10 @@ Mazzap v2 turns a patch of real ground into a VEIL — a Virtually Embodied Inte
 
 ## Mapbox
 
+- Mapping platform with Mapbox Location AI for equipping AI agents and LLMs with geospatial skills. Mapbox MCP DevKit integrates with AI coding tools for Mapbox development. 3D Globe View, extensive customization, Snowflake integration for geospatial analysis.
+
 - WEB: https://www.mapbox.com/
 - WEB: https://www.mapbox.com/location-ai
-- Mapping platform with Mapbox Location AI for equipping AI agents and LLMs with geospatial skills. Mapbox MCP DevKit integrates with AI coding tools for Mapbox development. 3D Globe View, extensive customization, Snowflake integration for geospatial analysis.
 
 ## 3D Visualization Tools
 
@@ -182,3 +206,17 @@ Mazzap v2 turns a patch of real ground into a VEIL — a Virtually Embodied Inte
   - _Pricing:_ Free tier covers up to 50,000 monthly active users (MAUs). Starts at $5.00 per 1,000 MAUs thereafter.
 - [F4map](https://www.f4map.com/) - A high-fidelity, interactive 3D web viewer built on OpenStreetMap data featuring dynamic shadows, lighting, and weather effects.
   - _Pricing:_ Free interactive web viewer; commercial licenses and integration features are customized (contact sales).
+
+## 3D Gaussian Splatting
+
+- [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)
+
+## Wide-Area Motion Imagery (WAMI)
+
+- [Geo-Data-WAMI](https://github.com/spinningideas/resources/wiki/Geo-Data-WAMI)
+
+## Geospatial Data Sources
+
+Data specific resources
+
+- [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
