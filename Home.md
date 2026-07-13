@@ -4,52 +4,66 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## AI & Agentic Tools
 
+### AI Agents, Frameworks & Agentic Development Systems
+
 - [AI-Agent-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
+- [AI-Agents-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agents-Continuously-Running-Solutions)
+- [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
+- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
+- [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
+
+### AI Tools - Skills & Plugins & MCPs
+
 - [AI-Agent-Skills](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills)
 - [AI-Agent-Skills-Best-Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
 - [AI-Agent-Skills-Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design)
 - [AI-Agent-Tools-Skills-Slide-Generation](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Skills-Slide-Generation)
-- [AI-Agents-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agents-Continuously-Running-Solutions)
+- [AI-MCP-Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
+- [AI-Tools-Plugins](https://github.com/spinningideas/resources/wiki/AI-Tools-Plugins)
+
+### AI-Assisted Coding & Developer Tools
+
 - [AI-Assisted-Coding-Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
 - [AI-Assisted-Product-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development)
 - [AI-Assisted-UI-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
-- [AI-Automation-Tools-List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
 - [AI-Context-Engineering](https://github.com/spinningideas/resources/wiki/AI-Context-Engineering)
 - [AI-Developer-Tools](https://github.com/spinningideas/resources/wiki/AI-Developer-Tools)
-- [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
-- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
-- [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
-- [AI-MCP-Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
-- [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
-- [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
-- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
-- [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
 - [AI-System-Prompts](https://github.com/spinningideas/resources/wiki/AI-System-Prompts)
-- [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
+- [AI-Tools-Claude-Code-Setup](https://github.com/spinningideas/resources/wiki/AI-Tools-Claude-Code-Setup)
+- [AI-Tools-Design](https://github.com/spinningideas/resources/wiki/AI-Tools-Design)
+- [AI-Tools-Team-Development](https://github.com/spinningideas/resources/wiki/AI-Tools-Team-Development)
+- [Prompt-Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
+
+### AI Models, Platforms & Providers
+
 - [AI-Tools-Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)
 - [AI-Tools-Anthropic-Claude](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude)
 - [AI-Tools-Anthropic-Claude-Cowork](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude-Cowork)
 - [AI-Tools-Anthropic-Solution-Offerings](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Solution-Offerings)
-- [AI-Tools-Claude-Code-Setup](https://github.com/spinningideas/resources/wiki/AI-Tools-Claude-Code-Setup)
 - [AI-Tools-Comparision](https://github.com/spinningideas/resources/wiki/AI-Tools-Comparision)
-- [AI-Tools-Design](https://github.com/spinningideas/resources/wiki/AI-Tools-Design)
-- [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Google](https://github.com/spinningideas/resources/wiki/AI-Tools-Google)
 - [AI-Tools-Google-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Google-AI)
-- [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Tools-Models](https://github.com/spinningideas/resources/wiki/AI-Tools-Models)
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)
-- [AI-Tools-Plugins](https://github.com/spinningideas/resources/wiki/AI-Tools-Plugins)
-- [AI-Tools-Team-Development](https://github.com/spinningideas/resources/wiki/AI-Tools-Team-Development)
+- [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
+
+### AI Applications, Media & General Resources
+
+- [AI-Automation-Tools-List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
+- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
+- [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
+- [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
+- [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
+- [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
+- [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
+- [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
 - [AI-Video-Image-Generation-Providers](https://github.com/spinningideas/resources/wiki/AI-Video-Image-Generation-Providers)
 - [AI-Video-Resources](https://github.com/spinningideas/resources/wiki/AI-Video-Resources)
-- [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
-- [Prompt-Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
 
 ## Machine Learning, Data & MLOps
 
