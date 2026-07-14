@@ -42,6 +42,7 @@ There are a number of "Agentic Harness" frameworks:
 - https://github.com/openai/symphony
 - https://github.com/enmanuelmag/agent-harness-kit
 - https://www.builder-os.dev/
+- https://github.com/garrytan/gstack
 
 ---
 
