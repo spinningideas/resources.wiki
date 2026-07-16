@@ -1,10 +1,12 @@
 # "Agentic Harness" Frameworks
 
-Below is a collection of AI agent orchestration systems that enable creating and running a "harness" that powers agentic development flows (or any effort that uses an AI Model that requires multi-step reasoning and tool use done in a structured way with some form of verification to get to "done")
+Below is a collection of information about "AI Agent" orchestration systems that enable creating and running a "harness" that powers agentic development flows (or any effort that uses an AI Model that requires multi-step reasoning and tool use done in a structured way with some form of verification to get to "done")
 
-High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ + https://ai.gopubby.com/harness-engineering-what-every-ai-engineer-needs-to-know-in-2026-0ab649e5686a
+## TLDR
 
-- https://github.com/walkinglabs/awesome-harness-engineering
+High Level TLDR: 
+
+- https://addyosmani.com/blog/agent-harness-engineering/ + https://ai.gopubby.com/harness-engineering-what-every-ai-engineer-needs-to-know-in-2026-0ab649e5686a
 
 ---
 
@@ -34,10 +36,9 @@ That second level is the real future of agentic engineering. The models and the 
 
 High level guides and resources
 
-- https://www.anthropic.com/engineering/harness-design-long-running-apps
-- https://github.com/walkinglabs/awesome-harness-engineering
-- https://github.com/walkinglabs/learn-harness-engineering
-- https://www.philschmid.de/agent-harness-2026
+- https://github.com/walkinglabs/awesome-harness-engineering - Comprehensive collection of harness engineering resources
+- https://www.anthropic.com/engineering/harness-design-long-running-apps - Anthropic's guide on designing harnesses for long-running applications
+- https://www.philschmid.de/agent-harness-2026 - Phil Schmid's guide on agent harness engineering in 2026
 - https://medium.com/@bijit211987/agent-harness-b1f6d5a7a1d1 (contains example python code for a basic harness)
 - https://www.decodingai.com/p/agentic-harness-engineering
 - https://github.com/RUCAIBox/awesome-agent-harness - Great high level overview of agentic harness and its history/evolution
