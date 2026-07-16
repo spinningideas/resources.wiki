@@ -34,7 +34,7 @@
 - [React MapLibre Deprecated](https://visgl.github.io/react-maplibre/)
 - [Great YouTube React Maps Video](https://www.youtube.com/watch?v=UAQogFwyna0&t=1334s)
 - https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
-- https://blog.jawg.io/maplibre-gl-vs-leaflet-choosing-the-right-tool-for-your-interactive-map/
+- https://www.mapcn.dev/ - MapLibre React component 
 
 ### React Maps Examples
 
