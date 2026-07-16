@@ -22,13 +22,14 @@ The AI layer: your rules, skills, MCP servers, hooks, LSP, and subagents. Think 
 
 ## 2) Orchestration layer
 
-The second level is orchestrating multiple coding agent sessions into one workflow (think Ralph loop - see https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique). Given the context window restrictions of many models you should not hand a massive PRD to a single session and hope it can dissect it all. Instead, break it down into smaller, focused tasks and hand each task to a separate agent so that each agent has a fresh, clear, and focused context window to work with. 
+The second level is orchestrating multiple coding agent sessions into one workflow (think Ralph loop - see https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique). Given the context window restrictions of many models you should not hand a massive PRD to a single session and hope it can dissect it all. Instead, break it down into smaller, focused tasks and hand each task to a separate agent so that each agent has a fresh, clear, and focused context window to work with.
 
 The orchestration flow breaks up the work in to multiple agents: One coordinates, one plans, one implements, one validates, and if everything passes the coordinator opens a pull request. Automate those handoffs and you get something like the [Ralph loop](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique), where the work is split into tasks and fresh sessions are run until the work is done and validated. That is how you take on larger tasks reliably without babysitting every step.
 
 That second level is the real future of agentic engineering. The models and the tools keep getting better, and the way you scale alongside them is the harness you build around them.
 
 ---
+
 ## Guides
 
 High level guides and resources
@@ -40,7 +41,7 @@ High level guides and resources
 - https://medium.com/@bijit211987/agent-harness-b1f6d5a7a1d1 (contains example python code for a basic harness)
 - https://www.decodingai.com/p/agentic-harness-engineering
 - https://github.com/RUCAIBox/awesome-agent-harness - Great high level overview of agentic harness and its history/evolution
-  
+
 ## Video Explainers
 
 - https://www.youtube.com/watch?v=nBH07G-zayk - video explaining highlevel usage of "Agentic Harness" frameworks
@@ -63,9 +64,9 @@ We can visualize this by comparing it to a computer:
 
 # Agentic Harness Examples
 
-The Agent harness implements "Context Engineering" strategies like reducing context via compaction, offloading state to storage, or isolating tasks into sub-agents. 
+The Agent harness implements "Context Engineering" strategies like reducing context via compaction, offloading state to storage, or isolating tasks into sub-agents.
 
- Claude Code is a prime example of this emerging category, attempting to standardize with the Claude Agent SDK or LangChain DeepAgents. However, one could argue that all coding CLIs are, in a way, specialized agent harnesses.
+Claude Code is a prime example of this emerging category, but there are a number of other frameworks and efforts emerging, and one could argue that all coding CLIs are, in a way, specialized agent harnesses given proper setup and a process calling them in a loop in a structured way.
 
 ## Agent Harness Examples
 
@@ -76,7 +77,7 @@ Specific toolkits and libraries to help build harnesses
 - Claude Code - https://github.com/claude-dev/ + [claude-code CLI](https://claude.ai/code) - this CLI tool can be used as a harness given correct setup of tools and permissions
 - pi.dev - https://pi.dev - this "minimal agent harness" can be used as a harness given correct setup of tools and permissions
 - https://github.com/earendil-works/pi - (AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI that leverages pi agent framework)
-- https://github.com/yzddp/harnesscode - (  code toolkit that leverages OpenCode or Claude Code)
+- https://github.com/yzddp/harnesscode - ( code toolkit that leverages OpenCode or Claude Code)
 - https://gist.github.com/amazingvince/52158d00fb8b3ba1b8476bc62bb562e3 - contains full recipe with example code
 - LangChain DeepAgents - https://github.com/langchain-ai/langchain/tree/master/libs/langchain/langchain/deepagents
 
@@ -107,4 +108,3 @@ There are a number of efforts that could also be considered some form of an "Age
 ## AI-Assisted-Development-Tools
 
 - https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
-
