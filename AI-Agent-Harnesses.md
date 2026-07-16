@@ -1,6 +1,6 @@
 # "Agentic Harness" Frameworks
 
-Below is a collection of multi-agent orchestration systems that enable creating and running a "harness" that powers agentic development flows
+Below is a collection of AI agent orchestration systems that enable creating and running a "harness" that powers agentic development flows (or any effort that uses an AI Model that requires multi-step reasoning and tool use done in a structured way with some form of verification to get to "done")
 
 High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ + https://ai.gopubby.com/harness-engineering-what-every-ai-engineer-needs-to-know-in-2026-0ab649e5686a
 
@@ -10,7 +10,7 @@ High Level TLDR: https://addyosmani.com/blog/agent-harness-engineering/ + https:
 
 # Summary
 
-A coding agent is two things: the model, and the harness wrapped around it. The model reasons. The harness gives it your context, your tools, and your process. One teardown of Claude Code found roughly 98% of it is the harness, not the model. The harness is your true leverage - the model is becoming a commodity
+A coding agent is two things: the model, and the harness wrapped around it. The model reasons. The harness gives it your context, your tools, and your process. One teardown of Claude Code found roughly 98% of it is the harness, not the model. The code analysis showed that the harness huge part of the "magic" of Claude Code  and this is your true leverage - the model is becoming a commodity or can be substituted to some degree.
 
 There are two levels to building a harness.
 
