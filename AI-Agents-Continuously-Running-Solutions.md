@@ -22,6 +22,11 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 ## Hosted Options
 
+### Hermes Agent
+
+- https://hermes-agent.nousresearch.com/+ https://github.com/NousResearch/hermes-agent
+- https://www.hostinger.com/applications/hermes-agent/1
+
 ### OpenClaw Variants
 
 - https://www.hostinger.com/openclaw
@@ -35,10 +40,6 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 - https://github.com/nextlevelbuilder/goclaw
 - https://github.com/agentscope-ai/CoPaw
 
-### Hermes Agent
-
-- https://hermes-agent.nousresearch.com/+ https://github.com/NousResearch/hermes-agent
-- https://www.hostinger.com/applications/hermes-agent/1
 
 ## Other Directories
 
@@ -52,7 +53,8 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 | #                          | Name             | Language             | Type                     | Description                                                                                                               |
 | -------------------------- | ---------------- | -------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| [1](#1-openclaw)           | openclaw         | Node.js / TypeScript | Personal AI assistant    | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞                    |
+| [1](#27-hermes-agent)     | Hermes Agent     | Python               | Autonomous Agent         | Self-improving open-source AI agent with persistent memory, scheduled automations, and multi-platform messaging reach      |
+| [2](#1-openclaw)           | openclaw         | Node.js / TypeScript | Personal AI assistant    | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞                    |
 | [2](#2-picoclaw)           | picoclaw         | Go                   | Lightweight runtime      | Ultra-lightweight AI assistant binary; self-bootstrapped from OpenClaw                                                    |
 | [3](#3-zeroclaw)           | zeroclaw         | Rust                 | Lightweight runtime      | Swappable trait-based AI assistant; secure by design                                                                      |
 | [4](#4-nanobot)            | nanobot          | Python               | Lightweight runtime      | 4,000-line OpenClaw reimplementation from HKU research lab                                                                |
@@ -78,8 +80,59 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 | [24](#24-agent-zero)       | Agent-Zero       | Python               | Autonomous Agent         | Dynamic, self-learning, general-purpose open-source AI agent framework capable of executing complex tasks natively        |
 | [25](#25-pynchy)           | Pynchy           | Unknown              | Crypto Trading Agent     | Autonomous OpenClaw AI agent designed specifically for high-frequency algorithmic trading on the Solana blockchain        |
 | [26](#26-openbot)          | OpenBot          | TypeScript           | Multi-agent Orchestrator | Extensible, multi-agent AI sidekick designed as an orchestrator that delegates complex tasks to specialized workers       |
-| [27](#27-hermes-agent)     | Hermes Agent     | Python               | Autonomous Agent         | Self-improving open-source AI agent with persistent memory, scheduled automations, and multi-platform messaging reach      |
 | [28](#28-temm1e)           | TEMM1E           | Rust                 | Autonomous Agent         | Rust-first, resource-frugal solo-developer agent with λ-memory, stigmergic swarm, and finite-brain model                 |
+
+---
+
+---
+
+# 27 Hermes Agent
+
+[AI-Agent-Tools-Hermes-Agent.md](https://github.com/spinningideas/Code/blob/main/resources.wiki/AI-Agent-Tools-Hermes-Agent.md)
+
+- REPO: https://github.com/NousResearch/hermes-agent
+- Website: https://hermes-agent.nousresearch.com/
+- Docs: https://hermes-agent.nousresearch.com/docs/
+- Description: The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
+
+## Comparison snapshot
+
+| Dimension | Detail |
+| --- | --- |
+| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family — but the agent is a distinct runtime, not the model. |
+| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows — WSL2 required. |
+| **Agent loop** | Synchronous `AIAgent` loop with iteration budget, tool registry (~40 tools), retries and context compression at ~50% window. Codex-style command-approval system with learned safe-command memory. |
+| **Memory** | `MEMORY.md` + `USER.md` curated facts; SQLite `SessionDB`; FTS5 full-text search over all prior sessions + LLM summarization. Pluggable providers including Honcho dialectic user model. |
+| **Multi-agent / swarm** | Subagent delegation with isolated conversations + terminals; Python RPC ("Programmatic Tool Calling") to collapse multi-step pipelines into zero-context-cost turns. |
+| **Tools, skills & plugins** | ~40–47 built-in tools; autonomous skill authoring after complex tasks (≥5 calls); progressive disclosure; MCP client; ACP server for Zed/VS Code/JetBrains; Python plugin hooks. |
+
+## How it works
+
+Hermes Agent is a Python-based autonomous agent with a closed learning loop. It uses agent-curated memory with periodic nudges, autonomous skill creation after complex tasks, and FTS5 session search with LLM summarization for cross-session recall. It integrates with Honcho for dialectic user modeling and is compatible with the agentskills.io open standard. It supports multiple terminal backends (local, Docker, SSH, Singularity, Modal, Daytona, Vercel Sandbox) and can run scheduled automations via built-in cron. It delegates work to isolated subagents and supports 200+ model providers via OpenRouter.
+
+## Getting Started
+
+1. Install via curl:
+   ```
+   curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash
+   ```
+2. Connect a model provider (Nous Portal, OpenRouter, or your own endpoint).
+3. Start the CLI: `hermes`
+4. Optionally configure Telegram, Discord, Slack, or WhatsApp via the gateway.
+
+## Pros
+
+- Self-improving skills and persistent memory across sessions
+- Runs on cheap VPS or serverless infrastructure
+- Multi-platform messaging support (Telegram, Discord, Slack, WhatsApp, Signal)
+- Wide model provider support (200+ models via OpenRouter)
+- Open source and free
+
+## Cons
+
+- Requires self-hosting setup
+- Young project (released February 2026), still maturing
+- Multi-platform setup can be complex
 
 ---
 
@@ -1173,54 +1226,6 @@ OpenBot follows a "Manager-Agent" philosophy. A primary manager agent analyzes i
 
 - Managing a multi-agent orchestrated system can be more complex to debug than a single monolithic agent.
 - Reliance on many different modular agents might increase token consumption overall as context is passed back and forth.
-
----
-
-# 27 Hermes Agent
-
-- REPO: https://github.com/NousResearch/hermes-agent
-- Website: https://hermes-agent.nousresearch.com/
-- Docs: https://hermes-agent.nousresearch.com/docs/
-- Description: The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
-
-## Comparison snapshot
-
-| Dimension | Detail |
-| --- | --- |
-| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family — but the agent is a distinct runtime, not the model. |
-| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows — WSL2 required. |
-| **Agent loop** | Synchronous `AIAgent` loop with iteration budget, tool registry (~40 tools), retries and context compression at ~50% window. Codex-style command-approval system with learned safe-command memory. |
-| **Memory** | `MEMORY.md` + `USER.md` curated facts; SQLite `SessionDB`; FTS5 full-text search over all prior sessions + LLM summarization. Pluggable providers including Honcho dialectic user model. |
-| **Multi-agent / swarm** | Subagent delegation with isolated conversations + terminals; Python RPC ("Programmatic Tool Calling") to collapse multi-step pipelines into zero-context-cost turns. |
-| **Tools, skills & plugins** | ~40–47 built-in tools; autonomous skill authoring after complex tasks (≥5 calls); progressive disclosure; MCP client; ACP server for Zed/VS Code/JetBrains; Python plugin hooks. |
-
-## How it works
-
-Hermes Agent is a Python-based autonomous agent with a closed learning loop. It uses agent-curated memory with periodic nudges, autonomous skill creation after complex tasks, and FTS5 session search with LLM summarization for cross-session recall. It integrates with Honcho for dialectic user modeling and is compatible with the agentskills.io open standard. It supports multiple terminal backends (local, Docker, SSH, Singularity, Modal, Daytona, Vercel Sandbox) and can run scheduled automations via built-in cron. It delegates work to isolated subagents and supports 200+ model providers via OpenRouter.
-
-## Getting Started
-
-1. Install via curl:
-   ```
-   curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash
-   ```
-2. Connect a model provider (Nous Portal, OpenRouter, or your own endpoint).
-3. Start the CLI: `hermes`
-4. Optionally configure Telegram, Discord, Slack, or WhatsApp via the gateway.
-
-## Pros
-
-- Self-improving skills and persistent memory across sessions
-- Runs on cheap VPS or serverless infrastructure
-- Multi-platform messaging support (Telegram, Discord, Slack, WhatsApp, Signal)
-- Wide model provider support (200+ models via OpenRouter)
-- Open source and free
-
-## Cons
-
-- Requires self-hosting setup
-- Young project (released February 2026), still maturing
-- Multi-platform setup can be complex
 
 ---
 
