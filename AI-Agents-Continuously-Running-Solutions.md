@@ -88,7 +88,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 
 # 1 Hermes Agent
 
-See [AI-Agent-Tools-Hermes-Agent.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Hermes-Agent)
+See [AI-Agent-Tools-Hermes-Agent](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Hermes-Agent)
 
 - REPO: https://github.com/NousResearch/hermes-agent
 - Website: https://hermes-agent.nousresearch.com/
