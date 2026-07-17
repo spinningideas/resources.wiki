@@ -6,11 +6,14 @@ This document provides a high-level summary of the sequenced process and profess
 Successful development follows the **PIVI Model (Plan, Implement, Validate, and Iterate)**.
 
 ### Phase 1: Research & Branding Extraction
-*   **Technique:** Extract brand identity from existing websites or reference materials to create a "source of truth".
+*   **Technique:** Extract brand identity from existing websites or reference materials to create a "source of truth". There are tools that allow putting in the url of existing sites if you have them, or you can use screenshots and other reference materials.
 *   **Tools:** 
+    * https://www.design-extractor.com/
     *   **[Firecrawl Branding Mode](https://www.firecrawl.dev):** Extracts primary colors, border radii, fonts, and spacing from any URL.
     *   **Go Full Page:** Chrome extension to capture full-page reference screenshots.
     *   **Dribbble:** For visual inspiration and "vibe" selection.
+    * https://www.aligndev.dev/ + https://github.com/razr001/align-dev
+    * https://getdesign.md/design-md + https://www.design-extractor.com/
 
 ### Phase 2: Visual Concepting & Design Planning
 *   **Technique:** Use "Design Thinking" to commit to a bold aesthetic direction (e.g., minimalist, maximalist, retro-futuristic) before writing any code.
