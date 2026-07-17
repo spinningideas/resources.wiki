@@ -5,21 +5,26 @@ This document outlines the high-level principles of software architecture, desig
 ---
 
 ## Table of Contents
-1. [Core Design Philosophies](#1-core-design-philosophies)
-   - [KISS (Keep It Simple, Stupid)](#kiss-keep-it-simple-stupid)
-   - [DRY (Don't Repeat Yourself) / AHA (Avoid Hasty Abstractions)](#dry-dont-repeat-yourself--aha-avoid-hasty-abstractions)
-   - [YAGNI (You Aren't Gonna Need It)](#yagni-you-arent-gonna-need-it)
-   - [Composition over Inheritance](#composition-over-inheritance)
-2. [Object-Oriented & Modular Design](#2-object-oriented--modular-design)
-   - [SOLID Principles](#solid-principles)
-   - [Ports & Adapters (Hexagonal Architecture)](#ports--adapters-hexagonal-architecture)
-   - [Domain-Driven Design (DDD) Lite](#domain-driven-design-ddd-lite)
-3. [Codebase Organization & Health](#3-codebase-organization--health)
-   - [Screaming Architecture & Feature-First Folder Structure](#screaming-architecture--feature-first-folder-structure)
-   - [Code Conventions & Automated Quality Gateways](#code-conventions--automated-quality-gateways)
-4. [Modern Cloud-Native Delivery](#4-modern-cloud-native-delivery)
-   - [The Twelve-Factor App Methodology](#the-twelve-factor-app-methodology)
-   - [Testability & The Test-First Mindset](#testability--the-test-first-mindset)
+- [Software Architecture \& Design Principles](#software-architecture--design-principles)
+  - [Table of Contents](#table-of-contents)
+  - [1. Core Design Philosophies](#1-core-design-philosophies)
+    - [KISS (Keep It Simple, Stupid)](#kiss-keep-it-simple-stupid)
+    - [DRY (Don't Repeat Yourself) / AHA (Avoid Hasty Abstractions)](#dry-dont-repeat-yourself--aha-avoid-hasty-abstractions)
+    - [YAGNI (You Aren't Gonna Need It)](#yagni-you-arent-gonna-need-it)
+    - [Composition over Inheritance](#composition-over-inheritance)
+  - [2. Object-Oriented \& Modular Design](#2-object-oriented--modular-design)
+    - [SOLID Principles](#solid-principles)
+    - [Ports \& Adapters (Hexagonal Architecture)](#ports--adapters-hexagonal-architecture)
+    - [Service-Oriented Architecture (SOA)](#service-oriented-architecture-soa)
+    - [Domain-Driven Design (DDD) Lite](#domain-driven-design-ddd-lite)
+  - [3. Codebase Organization \& Health](#3-codebase-organization--health)
+    - [Screaming Architecture \& Feature-First Folder Structure](#screaming-architecture--feature-first-folder-structure)
+    - [Code Conventions \& Automated Quality Gateways](#code-conventions--automated-quality-gateways)
+  - [4. Modern Cloud-Native Delivery](#4-modern-cloud-native-delivery)
+    - [The Twelve-Factor App Methodology](#the-twelve-factor-app-methodology)
+    - [Testability \& The Test-First Mindset](#testability--the-test-first-mindset)
+- [Service-Oriented Architecture (SOA)](#service-oriented-architecture-soa-1)
+- [Ports and Adapters (Hexagonal Architecture)](#ports-and-adapters-hexagonal-architecture)
 
 ---
 
@@ -114,12 +119,25 @@ This document outlines the high-level principles of software architecture, desig
 *   **In Python**: Define ports using Abstract Base Classes (`abc.ABC`) or `typing.Protocol` to enforce structural typing. Concrete implementations subclass the ABCs and are passed to domain services at runtime.
 *   **Deep-Dive Resources**:
     *   [Hexagonal Architecture by Alistair Cockburn](https://alistair.cockburn.us/hexagonal-architecture/)
+    *   [Hexagonal architecture (Wikipedia)](https://en.wikipedia.org/wiki/Ports_and_adapters_architecture)
     *   [Ready for Changes with Hexagonal Architecture (Netflix Tech Blog)](https://netflixtechblog.com/ready-for-changes-with-hexagonal-architecture-b315ec967749)
+
+### Service-Oriented Architecture (SOA)
+*Structure applications as a collection of loosely coupled, self-contained services that expose business capabilities through well-defined interfaces.*
+
+*   **The Philosophy**: Services are autonomous, reusable units of functionality with explicit contracts. Consumers interact only through the contract, hiding implementation details. This promotes interoperability, composability, and loose coupling across platforms and languages.
+*   **In JavaScript/TypeScript**: Expose business capabilities via HTTP/gRPC/GraphQL APIs or message queues; define service contracts with OpenAPI or GraphQL schemas. Use an API gateway or BFF to compose services without leaking consumer logic into the domain.
+*   **In Python**: Build services as standalone deployable modules (e.g., FastAPI/Flask microservices, Celery workers) and publish their interfaces clearly. Avoid sharing domain models across service boundaries; instead, share versioned contract schemas.
+*   **Deep-Dive Resources**:
+    *   [What is Service-Oriented Architecture? (TechTarget)](https://www.techtarget.com/searchapparchitecture/definition/service-oriented-architecture-SOA)
+    *   [Reference Model for SOA v1.0 (OASIS)](https://docs.oasis-open.org/soa-rm/v1.0/soa-rm.html)
+    *   [SOA Source Book (Open Group)](https://collaboration.opengroup.org/projects/soa-book/pages.php?action=show&ggid=1314)
+    *   [Service-oriented architecture (Wikipedia)](https://en.wikipedia.org/wiki/Service-Oriented_Architecture)
 
 ### Domain-Driven Design (DDD) Lite
 *Align your codebase with the real-world business context and vocabulary (Ubiquitous Language).*
 
-*   **The Philosophy**: Focus on capturing domain rules cleanly. Avoid leaking framework details (such as database schemas, ORM objects like SQLAlchemy models or Mongoose models, or HTTP request parameters) into core business functions.
+*   **The Philosophy**: Focus on capturing domain rules cleanly. Avoid leaking framework details (such as database schemas, ORM objects like framework implementation specific models, or HTTP request parameters) into core business functions.
 *   **Entities & Value Objects**: Entities have a distinct identity that persists over time (e.g., a `User` with a unique ID). Value Objects have no identity and are defined entirely by their attributes; they are immutable (e.g., an `Address` or a `Money` object representing amount and currency).
 *   **In JavaScript/TypeScript**: Model domain logic with pure TypeScript classes or immutable objects, and validate schemas using toolkits like **Zod**.
 *   **In Python**: Leverage Python `dataclasses` (preferably with `frozen=True`) or **Pydantic** models to implement type-safe, immutable Value Objects and Entities.
@@ -214,3 +232,29 @@ This document outlines the high-level principles of software architecture, desig
     *   [The Practical Test Pyramid by Ham Vocke](https://martinfowler.com/articles/practical-test-pyramid.html)
     *   [Pytest Guide (Real Python)](https://realpython.com/pytest-python-testing/)
     *   [Testing React Apps (Testing Library)](https://testing-library.com/docs/react-testing-library/intro/)
+
+
+# Service-Oriented Architecture (SOA)
+
+*An architectural style that structures applications as a collection of loosely coupled, self-contained services that communicate through well-defined interfaces.*
+
+- **Core idea**: Business capabilities are exposed as reusable services with standard contracts. Consumers interact with services without knowing their internal implementation, enabling interoperability across platforms and languages.
+- **Key principles**: Loose coupling, service abstraction, reusability, composability, discoverability, and statelessness.
+- **Common implementation**: Services communicate over protocols such as REST, SOAP, gRPC, or message queues; an Enterprise Service Bus (ESB) may coordinate routing and transformation.
+- **Sources**:
+  - [What is Service-Oriented Architecture? (TechTarget)](https://www.techtarget.com/searchapparchitecture/definition/service-oriented-architecture-SOA)
+  - [Reference Model for SOA v1.0 (OASIS)](https://docs.oasis-open.org/soa-rm/v1.0/soa-rm.html)
+  - [SOA Source Book (Open Group)](https://collaboration.opengroup.org/projects/soa-book/pages.php?action=show&ggid=1314)
+  - [Service-oriented architecture (Wikipedia)](https://en.wikipedia.org/wiki/Service-Oriented_Architecture)
+
+# Ports and Adapters (Hexagonal Architecture)
+
+*An architectural style that isolates the core application logic from external technologies through "ports" and "adapters".*
+
+- **Core idea**: The application core exposes ports (abstract interfaces) for the capabilities it needs or provides. External concerns — UI, database, APIs, tests — connect through adapters that implement those ports.
+- **Benefits**: Core logic can be developed and tested in isolation; adapters can be swapped without changing the domain; prevents leakage of business logic into infrastructure and vice versa.
+- **Naming**: Called "Hexagonal" because the visual metaphor gives room for multiple ports around the core, not because there are exactly six sides.
+- **Sources**:
+  - [Hexagonal Architecture (Alistair Cockburn)](https://alistair.cockburn.us/hexagonal-architecture)
+  - [Hexagonal architecture (Wikipedia)](https://en.wikipedia.org/wiki/Ports_and_adapters_architecture)
+  - [Ready for Changes with Hexagonal Architecture (Netflix Tech Blog)](https://netflixtechblog.com/ready-for-changes-with-hexagonal-architecture-b315ec967749)

@@ -2,9 +2,9 @@ Skills can be used to improve how an AI agent or process performs specific tasks
 
 AI agents will only access a skill when it's relevant to the task at hand. When used, skills make AI agents better at specialized tasks like working with Excel or following your organization's brand guidelines.
 
-Skills acts as intermediary between custom slash commands and subagents. They can contain more persistent context more and can power autonomous commands for injection and usage of said context, thus allowing for creation of useful automated workflows. Skills provide another set of contexts the agent can tap into which persists and evolves across sessions. 
+Skills acts as intermediary between custom slash commands and subagents. They can contain more persistent context more and can power autonomous commands for injection and usage of said context, thus allowing for creation of useful automated workflows. Skills provide another set of contexts the agent can tap into which persists and evolves across sessions.
 
-Another interesting part about SKILLS that is it can run bash commands and such. This makes it so that files in persistent memory folders like templates, rules and scripts, as well as some multi-step tasks that can be assigned and performed by a subagent to do, can ALL go into the SKILLS, meaning that this automatically reduces context window. Some mcps can be made out of a SKILL as well. 
+Another interesting part about SKILLS that is it can run bash commands and such. This makes it so that files in persistent memory folders like templates, rules and scripts, as well as some multi-step tasks that can be assigned and performed by a subagent to do, can ALL go into the SKILLS, meaning that this automatically reduces context window. Some mcps can be made out of a SKILL as well.
 
 Furthermore, since skills data is portable and composable, its easier to share this amongst a team or organization to make sure everyone are adhering to procedures. This data set can also be used across anthropic products or potentially with others.
 
@@ -16,16 +16,32 @@ Furthermore, since skills data is portable and composable, its easier to share t
 
 # Skill Directories & Marketplaces
 
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Directories
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Best-Of
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Design
-- https://officialskills.sh/
+Sites with collections of skills that are searchable
+
+## Official Skill Directories
+
 - https://skills.sh/ - Vercels Open Agent Skills
+- https://officialskills.sh/
 - https://skillsmp.com/
-- https://github.com/VoltAgent/awesome-agent-skills
-- https://github.com/wondelai/skills + https://hermesatlas.com/lists/top-skills
 - https://agentskillsrepo.com/
 - https://claudemarketplaces.com/skills
+-
+
+## Misc Skill Directories
+
+- https://github.com/VoltAgent/awesome-agent-skills
+- https://github.com/wondelai/skills + https://hermesatlas.com/lists/top-skills
+- https://hermesatlas.com/lists/top-skills - hermes agent skills that can be used elsewhere
+- https://github.com/danielvm-git/bigpowers - 72 agent skills synthesizing 17 years of software engineering discipline into a prescriptive methodology for solo developers
+- https://github.com/coreyhaines31/makerskills - personal operator's craft skills for decisions, research, second-brain, content rotation, scenario modeling
+
+# Best Of Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Best-Of
+
+# Design/UX Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Design
 
 ### GitHub Skills Searches
 
@@ -182,7 +198,7 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 
 # Self-Hosted Tools & Platforms
 
-*The items below are self-hosted applications and platforms, not agent skills. They were previously in `# Under Review` and are grouped here by domain. Consider moving them to a dedicated self-hosted tools page.*
+_The items below are self-hosted applications and platforms, not agent skills. They were previously in `# Under Review` and are grouped here by domain. Consider moving them to a dedicated self-hosted tools page._
 
 ## Business & Operations
 

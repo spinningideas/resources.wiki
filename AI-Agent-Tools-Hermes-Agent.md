@@ -148,3 +148,7 @@ Hermes native memory is still useful for stable facts, but the Brain gives it hi
 - [Hermes Agent memory providers docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers)
 - [r/hermesagent: How I multiplied Hermes Agent’s memory with a “second brain”](https://www.reddit.com/r/hermesagent/comments/1ue9imf/how_i_multiplied_hermes_agents_memory_with_a/)
 - [Hostinger Hermes Agent tutorial](https://www.hostinger.com/applications/hermes-agent/1)
+
+---
+## Hermes Skills
+- https://hermesatlas.com/lists/top-skills - hermes agent skills that can be used elsewhere
