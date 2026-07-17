@@ -126,7 +126,9 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 
 # Writing, Content & Communication Skills
 
+- https://github.com/blader/humanizer - removes signs of AI-generated writing from text
 - [plain-writing-skill](https://github.com/shreyashankar/plain-writing-skill) - Plain-language writing skill for AI agents with a revision view that shows what changed.
+- https://github.com/conorbronsdon/avoid-ai-writing - helps avoid AI writing patterns
 - [directional-prompting](https://github.com/kingbootoshi/directional-prompting) - Two-layer skill for writing prompts and agent directives with outcome-first and directional language.
 
 # Research, Learning & Knowledge Management Skills
