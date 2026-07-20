@@ -14,8 +14,10 @@ Below are resources related to AI Design Skills and systems to produce better re
 - https://github.com/rohitg00/awesome-claude-design
 - https://impeccable.style/ + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
 - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- https://github.com/leonxlnx/taste-skill
+- https://github.com/leonxlnx/taste-skill - Bans purple and blue "ai aesthetic", bans centered hero sections, bans the font "inter" for anything creative. Tunable dials for design variance, motion, and density.
+- https://github.com/nutlope/hallmark - ANTI AI SLOP skill, has a different rule set to the taste skill, so you can run it alongside the taste skill 
 - https://github.com/ZeroZ-lab/cc-design
+
 
 
 ## Design Systems and Tools
