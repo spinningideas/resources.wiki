@@ -1,6 +1,6 @@
 # Geo Data Visualization Tools
 
-Below is a list of geospatial data tools that allow visualizing geographic data sets. Some tools leverage AI and various providers
+Below is a list of geospatial data tools that allow visualizing geographic data sets. Some tools leverage AI and various providers. The top tools are open source and have a wide set of data sources and also provide modern UI/UX and highly interactive features to allow exploration and analysis of global datasets and events.
 
 ## OSIRIS AI
 

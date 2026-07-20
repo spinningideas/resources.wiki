@@ -121,3 +121,63 @@ The model is becoming a commodity fast. What grows in value is the system you wr
 - [Michaelliv/pi-goal on GitHub](https://github.com/Michaelliv/pi-goal)
 - [OpenAI Codex Cookbook — Using Goals in Codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
 - [Lenny's Newsletter — The Codex Feature That Works While You Sleep](https://www.lennysnewsletter.com/p/the-codex-feature-that-works-while)
+- https://youtu.be/4biXYSNkn9Y?si=gt8eca-AlvZM-zvt - Loop Engineering explained in 8min by
+  [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode)
+
+# Goal Examples
+
+The goal command is a powerful feature that allows you to set a goal for the agent to achieve. It is available in Claude Code, Pi.dev, and OpenAI Codex. It also represents an example of the "loop" concept in AI agent engineering.
+
+Below are concrete examples of the `/goal` primitive across the three main agentic coding tools mentioned earlier.
+
+## Claude Code
+
+Claude Code's `/goal` command is available from v2.1.139 and turns a stop condition into a session-scoped loop. After each turn, a small fast evaluator model (default Haiku) checks whether the condition is satisfied against the conversation transcript. If not, Claude starts another turn automatically.
+
+- Set a goal: `/goal all tests in test/auth pass`
+- Check status: `/goal`
+- Clear a goal: `/goal clear`
+- Add a turn cap: `/goal get the homepage Lighthouse score to 90 or above, stop after 5 tries.`
+
+A good condition is something Claude's own output can demonstrate, such as a test exit code or a build result. The evaluator does not run commands independently, so the proof must land in the transcript.
+
+## Pi.dev
+
+Pi.dev supports long-running goals through extensions such as `pi-goal`, `Pi-Agent-Goal`, and `@narumitw/pi-goal`. A `/goal` creates a persistent, branch-aware objective that survives reloads and resumes. The agent first proposes a draft objective and acceptance criteria for review, then can auto-continue across turns until completion, pause, or a token budget is hit.
+
+Common commands:
+
+- `/goal <objective>` — start a goal; review the agent's draft, then approve
+- `/goal status` — show objective, criteria, constraints, progress, and blockers
+- `/goal import <path>` — pull in a PRD or docs folder as goal context
+- `/goal pause` / `/goal resume` — control execution
+- `/goal complete` / `/goal clear` — finish or remove the goal
+
+Example: `/goal refactor the auth service so all unit tests pass and no public API signatures change`, review the draft, then run `/goal start` (or approve in the UI) and let Pi iterate.
+
+## OpenAI Codex
+
+Codex Goals are persistent objectives available from Codex 0.128.0. Enable them with `features.goals = true` in `config.toml` or by running `codex features enable goals`. Once active, `/goal` keeps Codex working across turns, evaluating the thread's own evidence after each step.
+
+A strong Codex goal defines six things:
+
+1. **Outcome:** what should be true when done
+2. **Verification surface:** the test, benchmark, report, or artifact that proves it
+3. **Constraints:** what must not regress
+4. **Boundaries:** which files, tools, or data Codex may use
+5. **Iteration policy:** how to choose the next action after each attempt
+6. **Blocked stop condition:** when to stop and report that no defensible path remains
+
+Template:
+
+```text
+/goal <desired end state> verified by <specific evidence> while preserving <constraints>. Use <allowed inputs, tools, or boundaries>. Between iterations, <how Codex should choose the next best action>. If blocked or no valid paths remain, <what Codex should report and what would unlock progress>.
+```
+
+Example:
+
+```text
+/goal Migrate this codebase from JavaScript to TypeScript. The app should compile in strict mode without explicit `any` type definitions.
+```
+
+Codex will inspect the code, make changes, run the build, and keep iterating until the condition is met, paused, blocked, or the budget runs out.

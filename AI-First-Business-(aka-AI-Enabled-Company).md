@@ -65,6 +65,7 @@ Any software built to support this organization must enforce these paradigm shif
 
 Companies that provide solutions for AI-first businesses:
 
+- https://paperclip.ing/
 - https://withbase.ai/
 - https://www.result.dev/ + https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built
 - https://www.crewlet.io/

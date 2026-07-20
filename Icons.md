@@ -2,6 +2,10 @@
 
 A curated collection of high-quality, open-source icon libraries for web development.
 
+## Icon Directories
+
+- https://icons0.dev/ - icon search with 200k+ icons and 150+ collections·
+
 ## Popular Libraries
 
 | Library                                                   | Icons       | Highlights                                           | License    |

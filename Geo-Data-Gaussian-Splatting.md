@@ -17,6 +17,7 @@
 - https://github.com/playcanvas/supersplat-viewer
 - https://github.com/hridaew/savor
 - https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM
+- https://github.com/factory360org/f360-vision
 
 ## Gaussian Splatting Resources
 
