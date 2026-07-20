@@ -65,6 +65,7 @@ Any software built to support this organization must enforce these paradigm shif
 
 Companies that provide solutions for AI-first businesses:
 
+- https://paperclip.ing/
 - https://withbase.ai/ - Base sets up your business and runs it for you. So you can focus on building it.
 - https://paperclip.ing/ - Paperclip is the app people use
 to manage AI agents for work.
