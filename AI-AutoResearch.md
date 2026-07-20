@@ -1,6 +1,6 @@
 # AutoResearch: The Skill That Improves All Skills
 
-> Andrej Karpathy's AutoResearch project proposes an autonomous research loop - an LLM-driven system that iteratively searches, reads, synthesizes, and improves its own outputs. It is a practical implementation of the idea that learning to learn is the highest-leverage skill.
+Andrej Karpathy's AutoResearch project proposes an autonomous research loop - an LLM-driven system that iteratively searches, reads, synthesizes, and improves its own outputs. It is a practical implementation of the idea that learning to learn is the highest-leverage skill.
 
 Andrej Karpathy's *AutoResearch* is a small but thought-provoking open-source project that puts a concrete shape on an idea that has been circulating in AI circles: what if an LLM could run its own research loop?
 

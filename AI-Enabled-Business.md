@@ -1,10 +1,6 @@
 # AI-First Business: Building a Company Where AI Is the Operating System
 
-> Using AI for isolated tasks like writing emails or adding a chatbot plateaus fast. The tasks stay manual because they are disconnected from previous runs and from the larger business context. An AI-first organization restructures the business itself around AI, turning every process into a self-improving loop that draws on a curated knowledge base specific to the business.
-
-*Date: 2026-07-01*  
-*Read time: 8 min read*  
-*Tags: AI, AI-First, Business Strategy, Agents, Automation*
+Using AI for isolated tasks like writing emails or adding a chatbot plateaus fast. The tasks stay manual because they are disconnected from previous runs and from the larger business context. An AI-first organization restructures the business itself around AI, turning every process into a self-improving loop that draws on a curated knowledge base specific to the business.
 
 Most companies use AI as a tool. A chatbot added to support, a copilot added to engineering, a summarizer added to meetings. Each is useful on its own, and each one plateaus, because the workflow around it is still manual and disconnected. An AI-first organization takes a different approach. It restructures operations so AI is the operating system, not an add-on.
 

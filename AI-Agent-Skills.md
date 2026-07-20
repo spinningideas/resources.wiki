@@ -165,6 +165,11 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - [session-viewer](https://github.com/openclaw/agent-skills/blob/main/skills/session-viewer/SKILL.md) - Local searchable HTML viewer for agent session JSONL.
 - [dzhng/skills](https://github.com/dzhng/skills) - Skills for building software factories.
 
+# HR and Hiring
+
+- https://github.com/michaljuhas/recruiting-skills + https://github.com/michaljuhas/recruiting-with-claude
+- https://github.com/michaljuhas/workshop-ai-in-recruiting
+
 # Presentations & Media Skills
 
 ## Slides / PowerPoint
