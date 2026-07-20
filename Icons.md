@@ -2,23 +2,27 @@
 
 A curated collection of high-quality, open-source icon libraries for web development.
 
+## Icon Directories
+
+- https://icons0.dev/ - icon search with 200k+ icons and 150+ collections·
+
 ## Popular Libraries
 
-| Library                                                   | Icons  | Highlights                                           | License    |
-| --------------------------------------------------------- | ------ | ---------------------------------------------------- | ---------- |
-| [Lucide Icons](https://lucide.dev/icons/)                 | 1,500+ | Fork of Feather, 20k+ GitHub stars, React/Vue/Svelte | MIT        |
-| [Heroicons](https://heroicons.com/)                       | 316    | By Tailwind CSS team, outline & solid styles         | MIT        |
-| [Material Icons](https://material.io/resources/icons/)    | 2,500+ | Google's official, 51k+ GitHub stars, variable fonts | Apache 2.0 |
-| [The Noun Project](https://thenounproject.com/)           | 5M+    | Massive community-driven, attribution required       | Mixed      |
-| [Material Design Icons](https://materialdesignicons.com/) | 7,000+ | Community-extended Material icons                    | Apache 2.0 |
-| [Tabler Icons](https://tabler-icons.io/)                  | 5,500+ | 24x24 grid, stroke customizable                      | MIT        |
-| [Simple Icons](https://simpleicons.org/)                  | 3,000+ | Brand/logo icons, SVG only                           | CC0 1.0    |
-| [Iconsax](https://iconsax.io/)                            | 6,000+ | Modern, 6 styles, React/Vue packages                 | Mixed      |
-| [Phosphor Icons](https://phosphoricons.com/)              | 1,200+ | 6 weights (Thin→Duotone), React/Vue packages         | MIT        |
-| [Remix Icon](https://remixicon.com/)                      | 3,000+ | Neutral style, outlined & filled, 24x24 grid         | Apache 2.0 |
-| [Ionicons](https://ionic.io/ionicons)                     | 1,300+ | iOS/Android/Web optimized, premium quality           | MIT        |
-| [Font Awesome](https://fontawesome.com/) | 2,000+ free | Most popular, 33k icons in Pro, extensive docs | CC BY 4.0 |
-| [Iconoir](https://iconoir.com/)          | 1,500+      | Minimalist, multi-framework support            | MIT       |
+| Library                                                   | Icons       | Highlights                                           | License    |
+| --------------------------------------------------------- | ----------- | ---------------------------------------------------- | ---------- |
+| [Lucide Icons](https://lucide.dev/icons/)                 | 1,500+      | Fork of Feather, 20k+ GitHub stars, React/Vue/Svelte | MIT        |
+| [Heroicons](https://heroicons.com/)                       | 316         | By Tailwind CSS team, outline & solid styles         | MIT        |
+| [Material Icons](https://material.io/resources/icons/)    | 2,500+      | Google's official, 51k+ GitHub stars, variable fonts | Apache 2.0 |
+| [The Noun Project](https://thenounproject.com/)           | 5M+         | Massive community-driven, attribution required       | Mixed      |
+| [Material Design Icons](https://materialdesignicons.com/) | 7,000+      | Community-extended Material icons                    | Apache 2.0 |
+| [Tabler Icons](https://tabler-icons.io/)                  | 5,500+      | 24x24 grid, stroke customizable                      | MIT        |
+| [Simple Icons](https://simpleicons.org/)                  | 3,000+      | Brand/logo icons, SVG only                           | CC0 1.0    |
+| [Iconsax](https://iconsax.io/)                            | 6,000+      | Modern, 6 styles, React/Vue packages                 | Mixed      |
+| [Phosphor Icons](https://phosphoricons.com/)              | 1,200+      | 6 weights (Thin→Duotone), React/Vue packages         | MIT        |
+| [Remix Icon](https://remixicon.com/)                      | 3,000+      | Neutral style, outlined & filled, 24x24 grid         | Apache 2.0 |
+| [Ionicons](https://ionic.io/ionicons)                     | 1,300+      | iOS/Android/Web optimized, premium quality           | MIT        |
+| [Font Awesome](https://fontawesome.com/)                  | 2,000+ free | Most popular, 33k icons in Pro, extensive docs       | CC BY 4.0  |
+| [Iconoir](https://iconoir.com/)                           | 1,500+      | Minimalist, multi-framework support                  | MIT        |
 
 ---
 
@@ -73,14 +77,18 @@ A curated collection of high-quality, open-source icon libraries for web develop
 
 ### Map & Location Icons
 
-| Library                                                                  | Icons | Highlights                                        | License |
-| ------------------------------------------------------------------------ | ----- | ------------------------------------------------- | ------- |
-| [MapGlyphs](https://mapglyphs.com/)                                      | 200+  | Map-specific symbols, POI markers                 | Free    |
-| [Maki Icons](https://labs.mapbox.com/maki-icons/)                        | 200+  | By Mapbox, POI icons for cartography, 15x15 SVG   | CC0     |
-| [Temaki](https://github.com/ideditor/temaki)                             | 200+  | Expansion pack for Maki, additional map symbols   | CC0     |
-| [freesvgmaps](https://freesvgmaps.com/)                                                | 200+  | Customizable world, country and state maps   | Free    |
+| Library                                           | Icons | Highlights                                      | License |
+| ------------------------------------------------- | ----- | ----------------------------------------------- | ------- |
+| [MapGlyphs](https://mapglyphs.com/)               | 200+  | Map-specific symbols, POI markers               | Free    |
+| [Maki Icons](https://labs.mapbox.com/maki-icons/) | 200+  | By Mapbox, POI icons for cartography, 15x15 SVG | CC0     |
+| [Temaki](https://github.com/ideditor/temaki)      | 200+  | Expansion pack for Maki, additional map symbols | CC0     |
+| [freesvgmaps](https://freesvgmaps.com/)           | 200+  | Customizable world, country and state maps      | Free    |
 
+### AI Provider Icons
 
+1575+ free vector icons, covering major AI brands and models, supporting React / SVG / PNG / WebP
+
+- [AI Provider Icons](https://lobehub.com/icons)
 
 ---
 

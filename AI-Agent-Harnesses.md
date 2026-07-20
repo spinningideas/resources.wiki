@@ -75,6 +75,9 @@ Claude Code is a prime example of this emerging category, but there are a number
 
 Specific toolkits and libraries to help build harnesses
 
+- https://github.com/kdlbs/kandev
+- https://www.onorca.dev/ - Run Claude Code, Codex, OpenCode, and more side by side in isolated worktrees.
+- https://www.glean.com/ - Work AI that understands your company
 - Claude Code - https://github.com/claude-dev/ + [claude-code CLI](https://claude.ai/code) - this CLI tool can be used as a harness given correct setup of tools and permissions
 - pi.dev - https://pi.dev - this "minimal agent harness" can be used as a harness given correct setup of tools and permissions
 - https://github.com/earendil-works/pi - (AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI that leverages pi agent framework)

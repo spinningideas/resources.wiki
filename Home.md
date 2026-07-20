@@ -11,9 +11,13 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 - [AI-Agents-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agents-Continuously-Running-Solutions)
+- [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
 - [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
 - [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
+- [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
+- [AI-Enabled-Business](https://github.com/spinningideas/resources/wiki/AI-Enabled-Business)
+- [Software-Ontologies](https://github.com/spinningideas/resources/wiki/Software-Ontologies)
 
 ### AI Tools - Skills & Plugins & MCPs
 
@@ -44,7 +48,6 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Tools-Anthropic-Claude-Cowork](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude-Cowork)
 - [AI-Tools-Anthropic-Solution-Offerings](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Solution-Offerings)
 - [AI-Tools-Comparision](https://github.com/spinningideas/resources/wiki/AI-Tools-Comparision)
-- [AI-Tools-Google](https://github.com/spinningideas/resources/wiki/AI-Tools-Google)
 - [AI-Tools-Google-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Google-AI)
 - [AI-Tools-Models](https://github.com/spinningideas/resources/wiki/AI-Tools-Models)
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)

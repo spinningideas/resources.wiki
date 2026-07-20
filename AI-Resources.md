@@ -26,7 +26,6 @@ Below is a categorized list of the AI related resources
 
 ### AI Models, Providers & Platforms
 * [AI Tools - Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)
-* [AI Tools - Google](https://github.com/spinningideas/resources/wiki/AI-Tools-Google)
 * [AI Tools - Anthropic - Solution Offerings](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Solution-Offerings)
 * [AI Tools - Anthropic - Claude Cowork](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude-Cowork)
 * [AI Tools - Anthropic - Claude](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude)
@@ -54,6 +53,7 @@ Below is a categorized list of the AI related resources
 * [AI System Prompts](https://github.com/spinningideas/resources/wiki/AI-System-Prompts)
 * [AI Ralph Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
 * [Prompt Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
+- [Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
 
 ### Media Generation (Video/Audio/Image)
 * [AI Music Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)

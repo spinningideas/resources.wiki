@@ -25,23 +25,23 @@ Sites with collections of skills that are searchable
 - https://skillsmp.com/
 - https://agentskillsrepo.com/
 - https://claudemarketplaces.com/skills
--
 
-## Misc Skill Directories
+## Misc Skill Directories (Good Ones...)
 
 - https://github.com/VoltAgent/awesome-agent-skills
-- https://github.com/wondelai/skills + https://hermesatlas.com/lists/top-skills
+- https://github.com/wondelai/skills
 - https://hermesatlas.com/lists/top-skills - hermes agent skills that can be used elsewhere
 - https://github.com/danielvm-git/bigpowers - 72 agent skills synthesizing 17 years of software engineering discipline into a prescriptive methodology for solo developers
 - https://github.com/coreyhaines31/makerskills - personal operator's craft skills for decisions, research, second-brain, content rotation, scenario modeling
+- https://github.com/mattpocock/skills/tree/main/skills
 
 # Best Of Skills
 
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Best-Of
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of
 
 # Design/UX Skills
 
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-%E2%80%90-Design
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
 
 ### GitHub Skills Searches
 
