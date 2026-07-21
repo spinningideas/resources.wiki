@@ -1,5 +1,11 @@
 # AI Slide Generation
 
+## Slide Generation Tools
+
+### Bolt Slides
+
+- https://github.com/stackblitz/bolt-slides
+
 ## Curated Directories
 
 ### ToseaAI

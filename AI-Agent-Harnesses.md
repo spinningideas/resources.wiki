@@ -36,13 +36,24 @@ That second level is the real future of agentic engineering. The models and the 
 
 High level guides and resources
 
-- https://github.com/walkinglabs/awesome-harness-engineering - Comprehensive collection of harness engineering resources
+### Guides
+
+Articles with general guides and high level overviews
+
 - https://www.anthropic.com/engineering/harness-design-long-running-apps - Anthropic's guide on designing harnesses for long-running applications
 - https://www.philschmid.de/agent-harness-2026 - Phil Schmid's guide on agent harness engineering in 2026
 - https://medium.com/@bijit211987/agent-harness-b1f6d5a7a1d1 (contains example python code for a basic harness)
 - https://www.decodingai.com/p/agentic-harness-engineering
+
+### Repositories
+
+Various repositories with harness implementations and examples
+
+- https://github.com/walkinglabs/awesome-harness-engineering - Comprehensive collection of harness engineering resources
 - https://github.com/RUCAIBox/awesome-agent-harness - Great high level overview of agentic harness and its history/evolution
 - https://github.com/lopopolo/harness-engineering - Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering
+- https://github.com/Archive228/loopkit - 33 battle-tested skills + minimal .claude harness for any coding agent (Claude Code, Cursor, Codex, Gemini CLI).
+- https://github.com/ray-r-ren/agent-apprenticeship
 
 ## Video Explainers
 

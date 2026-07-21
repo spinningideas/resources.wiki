@@ -1,5 +1,10 @@
 Below are resources related to AI Design Skills and systems to produce better results via AI enabled UX design processes
 
+# AI Agent Design Skills - Tools
+
+- https://impeccable.style/
+- https://github.com/pixel-point/toolcraft
+- https://getdesign.md
 
 # AI Agent Design Skills - Directories
 
