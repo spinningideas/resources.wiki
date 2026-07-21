@@ -23,7 +23,7 @@ Below are the primary web-based AI tools offered by Google as of late 2025.
 
 - [antigravity](https://antigravity.withgoogle.com/)
 - [aistudio](https://aistudio.google.com/app/)
-- [Model Garden](https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/)
+- https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=node  
 
 ## Models
 
@@ -31,7 +31,6 @@ Below are the primary web-based AI tools offered by Google as of late 2025.
 
 - https://ai.google.dev/gemini-api
 - https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=node
-- https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/gemini-1.5-pro-001
 
 ### Gemma
 
