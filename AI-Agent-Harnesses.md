@@ -42,6 +42,7 @@ High level guides and resources
 - https://medium.com/@bijit211987/agent-harness-b1f6d5a7a1d1 (contains example python code for a basic harness)
 - https://www.decodingai.com/p/agentic-harness-engineering
 - https://github.com/RUCAIBox/awesome-agent-harness - Great high level overview of agentic harness and its history/evolution
+- https://github.com/lopopolo/harness-engineering - Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering
 
 ## Video Explainers
 
