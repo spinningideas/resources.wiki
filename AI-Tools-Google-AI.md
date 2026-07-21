@@ -2,7 +2,7 @@
 
 Below are the primary web-based AI tools offered by Google as of late 2025.
 
-# Platform Options
+# Developer Platform Options
 
 - https://ai.google.dev/
 - https://ai.google/build
@@ -21,6 +21,7 @@ Below are the primary web-based AI tools offered by Google as of late 2025.
 
 ## Development Tools
 
+- [antigravity](https://antigravity.withgoogle.com/)
 - [aistudio](https://aistudio.google.com/app/)
 - [Model Garden](https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/)
 
