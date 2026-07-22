@@ -126,13 +126,19 @@ A curated index of all pages in this wiki, grouped by category.
 - [PagedList](https://github.com/spinningideas/resources/wiki/PagedList)
 - [Paging-Data](https://github.com/spinningideas/resources/wiki/Paging-Data)
 
-## Frontend, Design & UI/UX
+## UI/UX Design
 
-- [Audio-Instrument-App-Examples](https://github.com/spinningideas/resources/wiki/Audio-Instrument-App-Examples)
-- [D3](https://github.com/spinningideas/resources/wiki/D3)
+- [AI-Assisted-UI-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
+- [AI-Agent-Skills-Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design)
+- [AI-Agent-Tools-Skills-Slide-Generation](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Skills-Slide-Generation)
 - [Design-Resources](https://github.com/spinningideas/resources/wiki/Design-Resources)
 - [Design-Sites-With-Inspiring-UX](https://github.com/spinningideas/resources/wiki/Design-Sites-With-Inspiring-UX)
 - [Design-UX-Templates](https://github.com/spinningideas/resources/wiki/Design-UX-Templates)
+
+## Frontend Development
+
+- [Audio-Instrument-App-Examples](https://github.com/spinningideas/resources/wiki/Audio-Instrument-App-Examples)
+- [D3](https://github.com/spinningideas/resources/wiki/D3)
 - [Flexbox](https://github.com/spinningideas/resources/wiki/Flexbox)
 - [Icons](https://github.com/spinningideas/resources/wiki/Icons)
 - [React-Tailwind-ShadCN-UI-Libraries](https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries)
@@ -164,6 +170,15 @@ A curated index of all pages in this wiki, grouped by category.
 - [PostgreSQL](https://github.com/spinningideas/resources/wiki/PostgreSQL)
 - [TSQL-Interview-Questions](https://github.com/spinningideas/resources/wiki/TSQL-Interview-Questions)
 
+## Payments & Subscriptions (SaaS)
+
+- [Payments-Polar.sh-vs-Stripe-Payments](https://github.com/spinningideas/resources/wiki/Payments-Polar.sh-vs-Stripe-Payments)
+- [Payments-Recipe-Polar.sh](https://github.com/spinningideas/resources/wiki/Payments-Recipe-Polar.sh)
+- [Payments-Recipe-Stripe](https://github.com/spinningideas/resources/wiki/Payments-Recipe-Stripe)
+- [Saas-Starter-Kits](https://github.com/spinningideas/resources/wiki/Saas-Starter-Kits)
+- [Subscriptions-Solutions](https://github.com/spinningideas/resources/wiki/Subscriptions-Solutions)
+
+
 ## Tools, Services & Platforms
 
 - [AWS](https://github.com/spinningideas/resources/wiki/AWS)
@@ -171,11 +186,6 @@ A curated index of all pages in this wiki, grouped by category.
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
 - [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-(IDM)>)
 - [Optimization-Tools](https://github.com/spinningideas/resources/wiki/Optimization-Tools)
-- [Payments-Polar.sh-vs-Stripe-Payments](https://github.com/spinningideas/resources/wiki/Payments-Polar.sh-vs-Stripe-Payments)
-- [Payments-Recipe-Polar.sh](https://github.com/spinningideas/resources/wiki/Payments-Recipe-Polar.sh)
-- [Payments-Recipe-Stripe](https://github.com/spinningideas/resources/wiki/Payments-Recipe-Stripe)
-- [Saas-Starter-Kits](https://github.com/spinningideas/resources/wiki/Saas-Starter-Kits)
-- [Subscriptions-Solutions](https://github.com/spinningideas/resources/wiki/Subscriptions-Solutions)
 - [Useful-Online-Tools](https://github.com/spinningideas/resources/wiki/Useful-Online-Tools)
 - [Useful-Programs](https://github.com/spinningideas/resources/wiki/Useful-Programs)
 

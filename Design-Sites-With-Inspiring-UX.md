@@ -9,3 +9,4 @@
 - https://www.itsdart.com/
 - https://stagewise.io/
 - https://www.polymet.ai/
+- https://jobbie.bot/
