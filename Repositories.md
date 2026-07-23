@@ -2,6 +2,17 @@
 
 The repository pattern is a design pattern that isolates data access logic behind an abstraction, usually an interface or abstract class. It exposes data operations-such as querying, adding, updating, and deleting-through a collection-like API while hiding the underlying persistence technology. This separation keeps business logic independent of database details, making the code easier to test, maintain, and evolve.
 
+## History
+
+The repository pattern has roots in software architecture research that predates many modern frameworks. One of the earliest published descriptions appears in *An Introduction to Software Architecture* by David Garlan and Mary Shaw (1994), where a repository is discussed as a central data store accessed by independent components.
+
+The pattern later gained widespread attention through:
+
+- **Patterns of Enterprise Application Architecture** by Martin Fowler (2003) - Fowler described the Repository as a layer that mediates between the domain and data-mapping layers, presenting a collection-like interface for accessing domain objects and concentrating query construction code in one place.
+- **Domain-Driven Design** by Eric Evans (2004) - Evans positioned the Repository as a tactical building block that models access to aggregates as if they were in-memory collections, keeping persistence concerns out of the domain layer.
+
+Using an interface for a repository became common practice because it decouples the domain/application code from the concrete persistence technology, making the system easier to test, replace, and evolve.
+
 ## Benefits
 
 - **Separation of Concerns**: Business logic is separated from data access logic.
