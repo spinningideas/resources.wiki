@@ -14,6 +14,8 @@ Use these playlists to stay current, learn new skills, and deepen your expertise
 
 See https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels
 
+- https://github.com/benthecoder/yt-channels-DS-AI-ML-CS - A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engineering, etc.
+
 | Channel | Focus |
 |---------|-------|
 | [AICodeKing](https://www.youtube.com/@AICodeKing) | AI tools and coding content that is useful and often free |

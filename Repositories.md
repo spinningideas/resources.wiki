@@ -1,37 +1,22 @@
-Below are examples of use of Repository Pattern in different languages.
+# Repository Pattern
 
-# General Examples
+The repository pattern is a design pattern that isolates data access logic behind an abstraction, usually an interface or abstract class. It exposes data operations—such as querying, adding, updating, and deleting—through a collection-like API while hiding the underlying persistence technology. This separation keeps business logic independent of database details, making the code easier to test, maintain, and evolve.
 
-- https://github.com/topics/repository-pattern
-- https://github.com/spinningideas/resources/wiki/Repository-Interfaces
+---
 
-## C#
+# Ports and Adapters / Hexagonal Architecture
 
-- https://www.codeguru.com/csharp/repository-pattern-c-sharp/
-- https://learn.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application
+The repository pattern fits naturally into **Hexagonal Architecture** (also called **Ports and Adapters**), an architectural style formalized by Alistair Cockburn. The application core exposes *ports* (interfaces), and external concerns plug in through *adapters* (concrete implementations). A repository interface is a typical data-side port; SQL, file, or in-memory repositories are adapters.
 
-## node js
+## History
 
-- https://github.com/blugavere/node-repositories
-- https://github.com/claclacla/Building-a-Node-Express.js-Rest-API-server-using-a-repository-pattern
-- https://github.com/ErickWendel/generic-repository-nodejs-typescript-article/blob/master/repositories/base/BaseRepository.ts
+Cockburn first drew the hexagonal shape in the mid-1990s, wrote it up on the Portland Pattern Repository wiki around 2004, and formalized it as "Ports and Adapters" in 2005. The goal was to let an application be driven equally by users, automated tests, batch scripts, or other systems without changing the core domain logic.
 
-## go
+## Relation to Repositories
 
-- https://github.com/2yuri/repository-pattern-go
-- https://github.com/hendratommy/repository-pattern
+By depending on repository *interfaces* rather than concrete data-access classes, the domain layer stays inside the hexagon and can be tested with in-memory adapters. When the real database is unavailable or the storage technology changes, only the adapter implementation changes.
 
-## Python
-
-- https://gist.github.com/Greyvend/b56baa53b96e5bbfa7b650c3e6b69d40
-
-## Java
-
-- https://github.com/JAVA-MSDT/repository-design-pattern
-
-## Elf
-
-- https://ngneat.github.io/elf/docs/repository/
+For language-specific repository interface examples, see [Repository Interfaces](Repository-Interfaces.md).
 
 
 

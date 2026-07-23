@@ -142,6 +142,10 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
 - https://www.fast.ai/
+- https://github.com/dreddnafious/thereisnospoon
+- https://github.com/abhishek-ch/around-dataengineering
+- https://github.com/snird/awesome-data-engineering-learning
+- https://github.com/leehanchung/awesome-full-stack-machine-learning-courses
 
 ## Machine Learning - Books
 
