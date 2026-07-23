@@ -37,7 +37,7 @@ By depending on repository *interfaces* rather than concrete data-access classes
 
 ## Repository Interfaces
 
-For language-specific repository interface examples, see [Repository Interfaces](https://github.com/spinningideas/resources.wiki/blob/main/Repository-Interfaces.md).
+For language-specific repository interface examples, see  [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces).
 
 
 
