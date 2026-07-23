@@ -2,6 +2,25 @@
 
 The repository pattern is a design pattern that isolates data access logic behind an abstraction, usually an interface or abstract class. It exposes data operations-such as querying, adding, updating, and deleting-through a collection-like API while hiding the underlying persistence technology. This separation keeps business logic independent of database details, making the code easier to test, maintain, and evolve.
 
+## Benefits
+
+- **Separation of Concerns**: Business logic is separated from data access logic.
+- **Testability**: Repositories can be mocked for unit testing.
+- **Flexibility**: Easy to switch between different data sources (e.g., SQL, NoSQL, in-memory).
+- **Maintainability**: Changes to data access logic don't affect business logic.
+
+## SOLID Principles
+
+The repository pattern helps fulfill several SOLID principles, especially when combined with interfaces:
+
+- **S**ingle Responsibility Principle (SRP) - Repositories isolate data-access logic from business logic, giving each layer one reason to change.
+- **O**pen/Closed Principle (OCP) - New storage technologies are added through new adapter implementations, not by editing the domain code.
+- **L**iskov Substitution Principle (LSP) - Different repository implementations (SQL, in-memory, file) can be substituted without altering the application.
+- **I**nterface Segregation Principle (ISP) - Small, focused repository interfaces avoid forcing clients to depend on methods they do not use.
+- **D**ependency Inversion Principle (DIP) - Application code depends on repository abstractions (interfaces), not on concrete persistence classes.
+
+The strongest benefits show up for SRP, OCP, LSP, and DIP.
+
 ---
 
 # Ports and Adapters / Hexagonal Architecture
@@ -18,7 +37,7 @@ By depending on repository *interfaces* rather than concrete data-access classes
 
 ## Repository Interfaces
 
-For language-specific repository interface examples, see [Repository Interfaces](Repository-Interfaces.md).
+For language-specific repository interface examples, see [Repository Interfaces](https://github.com/spinningideas/resources.wiki/blob/main/Repository-Interfaces.md).
 
 
 

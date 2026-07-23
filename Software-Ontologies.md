@@ -1,6 +1,6 @@
 # Software Ontologies: The Semantic Foundation Your AI Projects Are Missing
 
-> An ontology is a formal description of the concepts, relationships, and rules that define a domain, written in a format that software can read. When tools and agents can read that description directly it can improve their understanding of a domain. By using the defined processes or events for the objects in the ontology the AI can understand the verbs of the domain and thus understand exactly how objects can be modified via processes or events.
+An ontology is a formal description of the concepts, relationships, and rules that define a domain, written in a format that software can read. When tools and agents can read that description directly it can improve their understanding of a domain. By using the defined processes or events for the objects in the ontology the AI can understand the verbs of the domain and thus understand exactly how objects can be modified via processes or events.
 
 Most software systems share data through APIs and databases but do not share meaning. Two systems can exchange the word "customer" and mean different things. One tracks billing accounts, and the other tracks registered users. Ontologies exist to solve that problem.
 
