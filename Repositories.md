@@ -16,6 +16,8 @@ Cockburn first drew the hexagonal shape in the mid-1990s, wrote it up on the Por
 
 By depending on repository *interfaces* rather than concrete data-access classes, the domain layer stays inside the hexagon and can be tested with in-memory adapters. When the real database is unavailable or the storage technology changes, only the adapter implementation changes.
 
+## Repository Interfaces
+
 For language-specific repository interface examples, see [Repository Interfaces](Repository-Interfaces.md).
 
 
