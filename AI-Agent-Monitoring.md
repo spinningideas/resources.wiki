@@ -2,7 +2,7 @@
 
 A structured reference for monitoring AI agents that run locally, in the cloud, or across multiple providers. It covers telemetry standards, cost tracking, execution tracing, and provider-specific observability stacks.
 
-> **Scope:** The focus is on practical observability—what to collect, how to collect it, and where to analyze it—whether you are self-hosting on a laptop or running managed agents on AWS, Azure, or Google Cloud.
+> **Scope:** The focus is on practical observability-what to collect, how to collect it, and where to analyze it-whether you are self-hosting on a laptop or running managed agents on AWS, Azure, or Google Cloud.
 
 ---
 

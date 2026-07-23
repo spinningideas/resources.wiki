@@ -52,4 +52,4 @@ For a longer discussion of the ideas behind the project and how it fits into a b
 ## References & Resources
 
 - [karpathy/autoresearch on GitHub](https://github.com/karpathy/autoresearch)
-- [AIMaker Substack — How I Built the Skill That Improves All Skills: Karpathy's AutoResearch Loop](https://aimaker.substack.com/p/how-i-built-skill-improves-all-skills-karpathy-autoresearch-loop)
+- [AIMaker Substack - How I Built the Skill That Improves All Skills: Karpathy's AutoResearch Loop](https://aimaker.substack.com/p/how-i-built-skill-improves-all-skills-karpathy-autoresearch-loop)

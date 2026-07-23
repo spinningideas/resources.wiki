@@ -1,7 +1,7 @@
 
 ## What is a Repository Interface?
 
-A repository interface defines the contract between an application and its data-access layer. It abstracts the details of how data is stored or queried, exposing only the operations the application needs—such as create, read, update, and delete. Implementations of the interface can then be swapped without changing the business logic.
+A repository interface defines the contract between an application and its data-access layer. It abstracts the details of how data is stored or queried, exposing only the operations the application needs-such as create, read, update, and delete. Implementations of the interface can then be swapped without changing the business logic.
 
 ## History
 
@@ -9,8 +9,8 @@ The repository pattern has roots in software architecture research that predates
 
 The pattern later gained widespread attention through:
 
-- **Patterns of Enterprise Application Architecture** by Martin Fowler (2003) — Fowler described the Repository as a layer that mediates between the domain and data-mapping layers, presenting a collection-like interface for accessing domain objects and concentrating query construction code in one place.
-- **Domain-Driven Design** by Eric Evans (2004) — Evans positioned the Repository as a tactical building block that models access to aggregates as if they were in-memory collections, keeping persistence concerns out of the domain layer.
+- **Patterns of Enterprise Application Architecture** by Martin Fowler (2003) - Fowler described the Repository as a layer that mediates between the domain and data-mapping layers, presenting a collection-like interface for accessing domain objects and concentrating query construction code in one place.
+- **Domain-Driven Design** by Eric Evans (2004) - Evans positioned the Repository as a tactical building block that models access to aggregates as if they were in-memory collections, keeping persistence concerns out of the domain layer.
 
 Using an interface for a repository became common practice because it decouples the domain/application code from the concrete persistence technology, making the system easier to test, replace, and evolve.
 

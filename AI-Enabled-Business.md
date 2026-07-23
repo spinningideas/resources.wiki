@@ -73,10 +73,10 @@ The dividing line is not which company has access to the best model. Everyone do
 
 ## References & Resources
 
-- [Harvard Business School — What Is AI-First?](https://online.hbs.edu/blog/post/ai-first)
-- [Towards AI — The AI-First Company](https://pub.towardsai.net/the-ai-first-company-why-everybody-with-a-computer-at-work-is-about-to-become-a-software-factory-5033119db9ab)
+- [Harvard Business School - What Is AI-First?](https://online.hbs.edu/blog/post/ai-first)
+- [Towards AI - The AI-First Company](https://pub.towardsai.net/the-ai-first-company-why-everybody-with-a-computer-at-work-is-about-to-become-a-software-factory-5033119db9ab)
 - [Result](https://www.result.dev/)
-- [Y Combinator — Result: where businesses get built](https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built)
+- [Y Combinator - Result: where businesses get built](https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built)
 - [Crewlet](https://www.crewlet.io/)
 - [Skales on GitHub](https://github.com/skalesapp/skales)
 - [Claude Cowork](https://www.anthropic.com/product/claude-cowork)

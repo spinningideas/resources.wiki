@@ -251,7 +251,7 @@ This document outlines the high-level principles of software architecture, desig
 
 *An architectural style that isolates the core application logic from external technologies through "ports" and "adapters".*
 
-- **Core idea**: The application core exposes ports (abstract interfaces) for the capabilities it needs or provides. External concerns — UI, database, APIs, tests — connect through adapters that implement those ports.
+- **Core idea**: The application core exposes ports (abstract interfaces) for the capabilities it needs or provides. External concerns - UI, database, APIs, tests - connect through adapters that implement those ports.
 - **Benefits**: Core logic can be developed and tested in isolation; adapters can be swapped without changing the domain; prevents leakage of business logic into infrastructure and vice versa.
 - **Naming**: Called "Hexagonal" because the visual metaphor gives room for multiple ports around the core, not because there are exactly six sides.
 - **Sources**:

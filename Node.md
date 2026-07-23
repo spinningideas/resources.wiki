@@ -26,7 +26,7 @@ Node.js v22+ can run `.ts` files directly by stripping type annotations at the t
   node app.ts
   ```
 - **Limitations:**
-  - Does **not** type-check — use `tsc --noEmit` separately for that.
+  - Does **not** type-check - use `tsc --noEmit` separately for that.
   - Ignores `tsconfig.json` entirely.
   - Only supports "erasable" TypeScript syntax. The following are **not** supported: `enum`, `namespace`, `parameter properties`, decorators that require code generation, and path aliases.
 - **Best for:** Scripts, small utilities, quick prototypes.
@@ -140,7 +140,7 @@ For production deployments, the canonical approach is to compile TypeScript to J
 
 ### References
 
-- https://nodejs.org/en/learn/typescript/run-natively — Official Node.js TypeScript docs
-- https://tsx.is/ — tsx runner
-- https://www.typescriptlang.org/tsconfig/ — tsconfig reference
-- https://brianflove.com/2017/03/22/express-cors-typescript/ — Express + CORS + TypeScript (older reference)
+- https://nodejs.org/en/learn/typescript/run-natively - Official Node.js TypeScript docs
+- https://tsx.is/ - tsx runner
+- https://www.typescriptlang.org/tsconfig/ - tsconfig reference
+- https://brianflove.com/2017/03/22/express-cors-typescript/ - Express + CORS + TypeScript (older reference)

@@ -2,7 +2,7 @@
 
 # Database Types
 
-- Relational databases: Organizes data into tables which can be linked—or related based on data common to each. Tables consist of rows and columns that define the schema. Supports ACID (atomicity, consistency, isolation, and durability). This type of database uses SQL (Structured Query Language) to access and write data. Oracle, SQL Server, MySQL and PostGreSQL are examples. 
+- Relational databases: Organizes data into tables which can be linked-or related based on data common to each. Tables consist of rows and columns that define the schema. Supports ACID (atomicity, consistency, isolation, and durability). This type of database uses SQL (Structured Query Language) to access and write data. Oracle, SQL Server, MySQL and PostGreSQL are examples. 
 - Document databases: Unstructured and schema-less provides a collection and document model. Doesn’t support joins. Writing and updating data is a bit complex. Generally used for content management and more dynamic data sets, etc. DynamoDB, MongoDB are good examples. 
 - Key-Value databases: Data is stored in simple “key-value” format that is optimized for reading and writing that data. The data is fetched by a unique key or a number of unique keys to retrieve the associated value with each key. The values can be simple data types like strings and numbers or complex objects. SET/GET command provides an ability to modify or retrieve data. This data modeling option is very fast but does not provide a query mechanism. Generally, this model is used for caching and super fast access to data. Redis and Memcache are good examples. 
 - Wide column databases: A wide-column database is a NoSQL database that organizes data storage into flexible columns that can be spread across multiple servers or database nodes, using multi-dimensional mapping to reference data by column, row, and timestamp. It is schema-less, scales horizontally, useful for time-series data. Provides a CQL to query for data. Cassandra/Apache HBASE are good examples.  [More Info](https://www.scylladb.com/glossary/wide-column-database/)
@@ -48,7 +48,7 @@
 
 ## MongoDB
 
-- [MongoDB Atlas](https://www.mongodb.com/atlas/database) — one of the most popular NoSQL databases. The free tier offers 512 MB of free storage.
+- [MongoDB Atlas](https://www.mongodb.com/atlas/database) - one of the most popular NoSQL databases. The free tier offers 512 MB of free storage.
 
 ## SQL Lite
 

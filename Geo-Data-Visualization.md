@@ -47,17 +47,17 @@ Third-Eye provides 16 live data layers with real-time geospatial visualization. 
 
 **Key data source links:**
 
-- https://opensky-network.org/ — OpenSky Network (aviation tracking)
-- https://earthquake.usgs.gov/ — USGS earthquakes
-- https://firms.modaps.eosdis.nasa.gov/ — NASA FIRMS fire data
-- https://eonet.gsfc.nasa.gov/ — NASA EONET natural events
-- https://www.n2yo.com/ — N2YO satellite tracking
-- https://www.swpc.noaa.gov/ — NOAA Space Weather Prediction Center
-- https://nvd.nist.gov/ — NIST National Vulnerability Database (CVE)
-- https://blockstream.info/ — Blockstream Esplora (BTC blockchain API)
-- https://blockscout.com/ — Blockscout (ETH blockchain explorer)
-- https://www.opensanctions.org/ — OpenSanctions (OFAC SDN data)
-- https://t.me/s/ — Telegram public channel web preview (OSINT)
+- https://opensky-network.org/ - OpenSky Network (aviation tracking)
+- https://earthquake.usgs.gov/ - USGS earthquakes
+- https://firms.modaps.eosdis.nasa.gov/ - NASA FIRMS fire data
+- https://eonet.gsfc.nasa.gov/ - NASA EONET natural events
+- https://www.n2yo.com/ - N2YO satellite tracking
+- https://www.swpc.noaa.gov/ - NOAA Space Weather Prediction Center
+- https://nvd.nist.gov/ - NIST National Vulnerability Database (CVE)
+- https://blockstream.info/ - Blockstream Esplora (BTC blockchain API)
+- https://blockscout.com/ - Blockscout (ETH blockchain explorer)
+- https://www.opensanctions.org/ - OpenSanctions (OFAC SDN data)
+- https://t.me/s/ - Telegram public channel web preview (OSINT)
 
 ## World Monitor
 
@@ -66,7 +66,7 @@ Third-Eye provides 16 live data layers with real-time geospatial visualization. 
 
 ### World Monitor Data Sources
 
-About 65+ external providers and APIs across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence — surfaced through 500+ curated feeds. Full catalog at https://www.worldmonitor.app/docs/data-sources
+About 65+ external providers and APIs across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence - surfaced through 500+ curated feeds. Full catalog at https://www.worldmonitor.app/docs/data-sources
 
 ## Global Threat Map
 
@@ -83,15 +83,15 @@ About 65+ external providers and APIs across geopolitics, finance, energy, clima
 
 ## "WorldView" - Bilawal Sidhu
 
-Tech creator, TED technology curator/host, and a16z venture scout. Former Google Senior PM (6 years) who worked on 3D Maps, ARCore, and YouTube VR for 1B+ users. Re-mapped the world in 3D using satellite, aerial & ground-level sensors, and shipped Google Maps Immersive View. 1.6M+ subscribers and 500M+ views across platforms. Covers AI, spatial computing, geospatial 3D mapping, AR/VR, and robotics. Built "WorldView" / "God's Eye View" — a Palantir-like geospatial intelligence dashboard using AI agents, Google 3D tiles, live satellite tracking, ADS-B flight data, CCTV, and maritime tracking.
+Tech creator, TED technology curator/host, and a16z venture scout. Former Google Senior PM (6 years) who worked on 3D Maps, ARCore, and YouTube VR for 1B+ users. Re-mapped the world in 3D using satellite, aerial & ground-level sensors, and shipped Google Maps Immersive View. 1.6M+ subscribers and 500M+ views across platforms. Covers AI, spatial computing, geospatial 3D mapping, AR/VR, and robotics. Built "WorldView" / "God's Eye View" - a Palantir-like geospatial intelligence dashboard using AI agents, Google 3D tiles, live satellite tracking, ADS-B flight data, CCTV, and maritime tracking.
 
 - REPO: https://github.com/bilawalsidhu/gods-eye-view (pre-release placeholder as of July 2026)
 - WEB: https://bilawal.ai/
-- WEB: https://www.spatialintelligence.ai/ — Substack: "Map the World"
-- WEB: https://www.youtube.com/@bilawalsidhu — YouTube channel (1.6M+ subscribers)
+- WEB: https://www.spatialintelligence.ai/ - Substack: "Map the World"
+- WEB: https://www.youtube.com/@bilawalsidhu - YouTube channel (1.6M+ subscribers)
 - VIDEO: https://www.youtube.com/watch?v=0p8o7AeHDzg
-- VIDEO: https://www.youtube.com/watch?v=rXvU7bPJ8n4 — Ex-Google Maps PM Vibe Coded Palantir In a Weekend (WorldView demo)
-- VIDEO: https://www.youtube.com/watch?v=ccZzOGnT4Cg — Ex-Google PM Uses God's Eye to Reveal Iran's Chokehold on the World's Oil
+- VIDEO: https://www.youtube.com/watch?v=rXvU7bPJ8n4 - Ex-Google Maps PM Vibe Coded Palantir In a Weekend (WorldView demo)
+- VIDEO: https://www.youtube.com/watch?v=ccZzOGnT4Cg - Ex-Google PM Uses God's Eye to Reveal Iran's Chokehold on the World's Oil
 
 ## GeoAI
 
@@ -171,7 +171,7 @@ Tech creator, TED technology curator/host, and a16z venture scout. Former Google
 
 ## mazzap
 
-Mazzap v2 turns a patch of real ground into a VEIL — a Virtually Embodied Intelligent Land: a standalone, fully georeferenced 3D digital twin that Mazzap models and instantiates from open geospatial data. Open it in a browser, click to read true GPS coordinates, drape your own map layers onto the terrain, simulate the processes that move water and fire across it, and ask questions about it in natural language.
+Mazzap v2 turns a patch of real ground into a VEIL - a Virtually Embodied Intelligent Land: a standalone, fully georeferenced 3D digital twin that Mazzap models and instantiates from open geospatial data. Open it in a browser, click to read true GPS coordinates, drape your own map layers onto the terrain, simulate the processes that move water and fire across it, and ask questions about it in natural language.
 
 - https://github.com/zymazza/mazzap
 

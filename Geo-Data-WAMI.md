@@ -4,7 +4,7 @@ Wide-Area Motion Imagery (WAMI) is an airborne persistent surveillance technolog
 
 - https://en.wikipedia.org/wiki/Wide-area_motion_imagery
 - https://transparentsky.com/
-- https://www.youtube.com/watch?v=cWbBsfwtCIo — Bilawal Sidhu video on aerial surveillance
+- https://www.youtube.com/watch?v=cWbBsfwtCIo - Bilawal Sidhu video on aerial surveillance
 
 ## Historical Programs
 
@@ -13,4 +13,4 @@ Wide-Area Motion Imagery (WAMI) is an airborne persistent surveillance technolog
 - **AWARE / AWARE-2** - DARPA + Duke University consortium - roughly 2009–2013.
 - **MOIRE** - DARPA + Ball Aerospace - roughly 2010–2013, space-based real-time imaging concept.
 - **Persistics** - Lawrence Livermore National Laboratory - around 2011, video compression / tracking / exploitation pipeline.
-- **Persistent Surveillance Systems / HawkEye** — PSS, Ross McNutt — 2006–2021+, city-wide airborne surveillance used in places like Baltimore.
+- **Persistent Surveillance Systems / HawkEye** - PSS, Ross McNutt - 2006–2021+, city-wide airborne surveillance used in places like Baltimore.

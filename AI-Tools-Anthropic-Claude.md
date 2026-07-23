@@ -66,7 +66,7 @@ Claude.ai is the web-based chat interface for Anthropic’s Claude models (Claud
 ## Claude Artifacts
 
 **Description**
-Artifacts turns Claude from a chat bot into a collaborative work environment. When Claude generates substantial content—like code, documents, or designs—it opens a dedicated window side-by-side with your conversation. This allows you to view, edit, and iterate on creation without losing your chat context.
+Artifacts turns Claude from a chat bot into a collaborative work environment. When Claude generates substantial content-like code, documents, or designs-it opens a dedicated window side-by-side with your conversation. This allows you to view, edit, and iterate on creation without losing your chat context.
 
 **Supported Types**
 

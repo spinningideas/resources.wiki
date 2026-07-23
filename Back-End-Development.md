@@ -19,7 +19,7 @@ Core areas:
 
 Resources:
 
-- [Backend Engineer Roadmap — HTTP to distributed systems](https://semicolony.dev/roadmap/backend)
+- [Backend Engineer Roadmap - HTTP to distributed systems](https://semicolony.dev/roadmap/backend)
 - [The Backend Developer Fundamentals Guide](https://dev.to/edriso/the-backend-developer-fundamentals-guide-3j55)
 - [The Ultimate Backend Developer Roadmap (2026 Edition)](https://medium.com/javarevisited/the-ultimate-backend-developer-roadmap-2026-edition-e1cd40d3e3f4)
 
@@ -35,10 +35,10 @@ Node.js runs the V8 engine outside the browser, enabling JavaScript on the serve
 
 Resources:
 
-- [Node.js Learn — Introduction to Node.js](https://nodejs.org/learn/getting-started/introduction-to-nodejs)
+- [Node.js Learn - Introduction to Node.js](https://nodejs.org/learn/getting-started/introduction-to-nodejs)
 - [Node.js API documentation](https://nodejs.org/dist/latest/docs/api/)
-- [Node.js modules — CommonJS](https://nodejs.org/docs/latest/api/modules.html)
-- [Node.js modules — ECMAScript modules](https://nodejs.org/api/esm.md)
+- [Node.js modules - CommonJS](https://nodejs.org/docs/latest/api/modules.html)
+- [Node.js modules - ECMAScript modules](https://nodejs.org/api/esm.md)
 - Internal wiki: [JavaScript](https://github.com/spinningideas/resources/wiki/Javascript)
 
 # JavaScript Libraries and Backend Frameworks (Node, Express, ORMs)
@@ -106,7 +106,7 @@ Resources:
 
 - [Git official documentation](https://git-scm.com/docs/git.html)
 - [Pro Git book](https://git-scm.com/book/en/v2)
-- [Git — About Version Control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control.html)
+- [Git - About Version Control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control.html)
 - Internal wiki: [GitFlow](https://github.com/spinningideas/resources/wiki/GitFlow)
 
 # Build Tools and Task Runners (Vite/Webpack)
@@ -151,7 +151,7 @@ Postman features:
 Resources:
 
 - [Postman documentation overview](https://learning.postman.com/docs/introduction/overview)
-- [Postman API Platform — API test automation](https://www.postman.com/api-platform/api-test-automation/)
+- [Postman API Platform - API test automation](https://www.postman.com/api-platform/api-test-automation/)
 - [Postman API developer docs](https://learning.postman.com/docs/developer/postman-api/intro-api)
 
 # Performance Optimization/Tuning
@@ -171,9 +171,9 @@ Key techniques:
 
 Resources:
 
-- [Database Performance Tuning — Complete Guide 2026](https://www.softomatesolutions.com/blog/database-performance-tuning-guide/)
+- [Database Performance Tuning - Complete Guide 2026](https://www.softomatesolutions.com/blog/database-performance-tuning-guide/)
 - [How to build a backend that scales](https://appwrite.io/blog/post/backend-that-scales)
-- [Database Optimization — Complete Guide 2026](https://fucoder.com/database-optimization/)
+- [Database Optimization - Complete Guide 2026](https://fucoder.com/database-optimization/)
 - [Database Indexing for Read-Heavy Apps: 2026 Reference](https://www.digitalapplied.com/blog/database-indexing-read-heavy-apps-2026-engineering-reference)
 
 # Continuous Integration and Deployment (Pipelines and GitHub Actions)

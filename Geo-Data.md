@@ -59,58 +59,58 @@ Below are resources that specifically deal with geocoding locations.
 
 ### Global Data Sources
 
-Below are 65+ external providers and APIs across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence — surfaced through 500+ curated feeds. Full catalog at https://www.worldmonitor.app/docs/data-sources
+Below are 65+ external providers and APIs across geopolitics, finance, energy, climate, aviation, cyber, military, infrastructure, and news intelligence - surfaced through 500+ curated feeds. Full catalog at https://www.worldmonitor.app/docs/data-sources
 
 #### Energy & Commodities
 
-- https://agsi.gie.eu/ — EU gas storage/inventory (AGSI)
-- https://www.eia.gov/opendata/ — US Energy Information Administration API
+- https://agsi.gie.eu/ - EU gas storage/inventory (AGSI)
+- https://www.eia.gov/opendata/ - US Energy Information Administration API
 
 #### Finance & Economics
 
-- https://data-api.ecb.europa.eu/ — European Central Bank rates
-- https://ec.europa.eu/eurostat — Eurostat statistics
-- https://fred.stlouisfed.org/ — Federal Reserve Economic Data (FRED)
-- https://data.worldbank.org/ — World Bank Open Data
-- https://stats.bis.org/ — Bank for International Settlements
-- https://www.bls.gov/developers/ — US Bureau of Labor Statistics
-- https://api.usaspending.gov/ — US federal spending data
-- https://comtradeapi.un.org/ — UN Comtrade international trade
-- https://www.coingecko.com/ — Crypto market data
+- https://data-api.ecb.europa.eu/ - European Central Bank rates
+- https://ec.europa.eu/eurostat - Eurostat statistics
+- https://fred.stlouisfed.org/ - Federal Reserve Economic Data (FRED)
+- https://data.worldbank.org/ - World Bank Open Data
+- https://stats.bis.org/ - Bank for International Settlements
+- https://www.bls.gov/developers/ - US Bureau of Labor Statistics
+- https://api.usaspending.gov/ - US federal spending data
+- https://comtradeapi.un.org/ - UN Comtrade international trade
+- https://www.coingecko.com/ - Crypto market data
 
 #### Geopolitics & Conflict
 
-- https://acleddata.com/ — Armed Conflict Location & Event Data (ACLED)
-- https://ucdp.uu.se/ — Uppsala Conflict Data Program (UCDP)
-- https://www.gdeltproject.org/ — Global Database of Events, Language, and Tone (GDELT)
-- https://portwatch.imf.org/ — IMF port monitoring
+- https://acleddata.com/ - Armed Conflict Location & Event Data (ACLED)
+- https://ucdp.uu.se/ - Uppsala Conflict Data Program (UCDP)
+- https://www.gdeltproject.org/ - Global Database of Events, Language, and Tone (GDELT)
+- https://portwatch.imf.org/ - IMF port monitoring
 
 #### Environment & Disasters
 
-- https://earthquake.usgs.gov/ — USGS real-time earthquake data (M2.5+)
-- https://firms.modaps.eosdis.nasa.gov/ — NASA FIRMS active fire/hotspot data
-- https://eonet.gsfc.nasa.gov/ — NASA Earth Observatory Natural Event Tracker (EONET)
-- https://www.gdacs.org/ — Global Disaster Alert and Coordination System
-- https://open-meteo.com/ — Open-Meteo weather API
+- https://earthquake.usgs.gov/ - USGS real-time earthquake data (M2.5+)
+- https://firms.modaps.eosdis.nasa.gov/ - NASA FIRMS active fire/hotspot data
+- https://eonet.gsfc.nasa.gov/ - NASA Earth Observatory Natural Event Tracker (EONET)
+- https://www.gdacs.org/ - Global Disaster Alert and Coordination System
+- https://open-meteo.com/ - Open-Meteo weather API
 
 #### Infrastructure & Cyber
 
-- https://radar.cloudflare.com/ — Cloudflare Radar (internet traffic, outages)
-- https://www.submarinecablemap.com/ — Submarine cable map (TeleGeography)
-- https://www.abuseipdb.com/ — AbuseIPDB (IP threat reputation)
-- https://celestrak.org/ — CelesTrak (satellite/orbital tracking)
+- https://radar.cloudflare.com/ - Cloudflare Radar (internet traffic, outages)
+- https://www.submarinecablemap.com/ - Submarine cable map (TeleGeography)
+- https://www.abuseipdb.com/ - AbuseIPDB (IP threat reputation)
+- https://celestrak.org/ - CelesTrak (satellite/orbital tracking)
 
 #### Aviation
 
-- https://wingbits.com/ — Wingbits ADS-B flight data
-- https://opensky-network.org/ — OpenSky Network (flight tracking)
-- https://nasstatus.faa.gov/ — FAA NAS status (delays, NOTAMs)
-- https://www.icao.int/ — ICAO aviation data
+- https://wingbits.com/ - Wingbits ADS-B flight data
+- https://opensky-network.org/ - OpenSky Network (flight tracking)
+- https://nasstatus.faa.gov/ - FAA NAS status (delays, NOTAMs)
+- https://www.icao.int/ - ICAO aviation data
 
 #### Intelligence Feeds
 
-- https://oref.org.il/ — OREF rocket alert integration (Israel)
-- https://gpsjam.org/ — GPS/GNSS interference detection
+- https://oref.org.il/ - OREF rocket alert integration (Israel)
+- https://gpsjam.org/ - GPS/GNSS interference detection
 
 #### Weather Feeds
 

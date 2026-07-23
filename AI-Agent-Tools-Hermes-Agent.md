@@ -3,7 +3,7 @@
 - **Repository:** https://github.com/NousResearch/hermes-agent
 - **Website:** https://hermes-agent.nousresearch.com/
 - **Docs:** https://hermes-agent.nousresearch.com/docs/
-- **Description:** The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
+- **Description:** The self-improving AI agent built by Nous Research. It has a built-in learning loop - creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
 
 ## Options
 
@@ -18,8 +18,8 @@
 
 | Dimension | Detail |
 | --- | --- |
-| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family — but the agent is a distinct runtime, not the model. |
-| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows — WSL2 required. |
+| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family - but the agent is a distinct runtime, not the model. |
+| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows - WSL2 required. |
 | **Agent loop** | Synchronous `AIAgent` loop with iteration budget, tool registry (~40 tools), retries and context compression at ~50% window. Codex-style command-approval system with learned safe-command memory. |
 | **Memory** | `MEMORY.md` + `USER.md` curated facts; SQLite `SessionDB`; FTS5 full-text search over all prior sessions + LLM summarization. Pluggable providers including Honcho dialectic user model. |
 | **Multi-agent / swarm** | Subagent delegation with isolated conversations + terminals; Python RPC ("Programmatic Tool Calling") to collapse multi-step pipelines into zero-context-cost turns. |
@@ -61,7 +61,7 @@ A company-level use case from r/hermesagent: [*“How I multiplied Hermes Agent�
 
 The core idea is to keep two memory layers:
 
-- **Hermes native memory** (`MEMORY.md` / `USER.md`): stable, short facts — tone preferences, rules, folder paths, conventions.
+- **Hermes native memory** (`MEMORY.md` / `USER.md`): stable, short facts - tone preferences, rules, folder paths, conventions.
 - **The Brain**: a structured, external folder tree that holds the living history of the company.
 
 #### Brain folder structure
@@ -113,7 +113,7 @@ When Hermes opens a file, it immediately knows what kind of information it is re
 The author uses three retrieval modes instead of giving Hermes the same context every time:
 
 1. **Quick question**: Hermes reads the minimum (e.g., the latest status of a prospect).
-2. **Focused work**: Hermes reads a few precise sources — client file, latest call, related proposal, timeline.
+2. **Focused work**: Hermes reads a few precise sources - client file, latest call, related proposal, timeline.
 3. **Full mission**: Hermes searches more broadly, but step by step: identify the right files, then read only what is useful.
 
 This balances depth, latency, and cost.
@@ -138,7 +138,7 @@ The goal is not to make Hermes remember everything. The goal is to make it know:
 - when to dig deeper
 - when to ask for human validation
 
-Hermes native memory is still useful for stable facts, but the Brain gives it history, structure, and sources — and that combination is what multiplies its usefulness in daily work.
+Hermes native memory is still useful for stable facts, but the Brain gives it history, structure, and sources - and that combination is what multiplies its usefulness in daily work.
 
 ## References
 

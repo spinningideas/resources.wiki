@@ -2,7 +2,7 @@
 
 A curated survey of solutions for having a **Continuously** (aka AFK or "Away From Keyboard") running AI agent (and tools from the "OpenClaw" ecosystem and adjacent projects). 
 
-Each entry covers how the solution works, how to get started, and a balanced assessment of pros and cons drawn from READMEs and community sources (Reddit, GitHub discussions, authoritative blogs). The list spans the full spectrum — from sub-1MB Zig binaries to full desktop GUI apps — and includes lightweight runtimes, multi-agent orchestrators, database-native agents, skill registries, and security tooling.
+Each entry covers how the solution works, how to get started, and a balanced assessment of pros and cons drawn from READMEs and community sources (Reddit, GitHub discussions, authoritative blogs). The list spans the full spectrum - from sub-1MB Zig binaries to full desktop GUI apps - and includes lightweight runtimes, multi-agent orchestrators, database-native agents, skill registries, and security tooling.
 
 The AI world moves fast, and OpenClaw's alternatives exist (security researchers' words: shell access + plaintext API keys + unrestricted local exec) has quietly pushed a lot of developers to start looking around.
 
@@ -54,7 +54,7 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 | #                          | Name             | Language             | Type                     | Description                                                                                                               |
 | -------------------------- | ---------------- | -------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
 | [1](#27-hermes-agent)     | Hermes Agent     | Python               | Autonomous Agent         | Self-improving open-source AI agent with persistent memory, scheduled automations, and multi-platform messaging reach      |
-| [2](#1-openclaw)           | openclaw         | Node.js / TypeScript | Personal AI assistant    | The original OpenClaw — local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞                    |
+| [2](#1-openclaw)           | openclaw         | Node.js / TypeScript | Personal AI assistant    | The original OpenClaw - local-first Gateway, 13+ channels, browser control, skills platform. Any OS. 🦞                    |
 | [2](#2-picoclaw)           | picoclaw         | Go                   | Lightweight runtime      | Ultra-lightweight AI assistant binary; self-bootstrapped from OpenClaw                                                    |
 | [3](#3-zeroclaw)           | zeroclaw         | Rust                 | Lightweight runtime      | Swappable trait-based AI assistant; secure by design                                                                      |
 | [4](#4-nanobot)            | nanobot          | Python               | Lightweight runtime      | 4,000-line OpenClaw reimplementation from HKU research lab                                                                |
@@ -69,8 +69,8 @@ As part of evaluating OpenClaw alternatives for the past few weeks here's what I
 | [13](#13-clawlet)          | clawlet          | Go                   | Lightweight runtime      | Static binary with bundled SQLite + sqlite-vec semantic memory                                                            |
 | [14](#14-clawe)            | clawe            | Next.js + Convex     | Multi-agent orchestrator | Trello-style task board for coordinating squads of AI agents                                                              |
 | [15](#15-clawsec)          | clawsec          | Skill suite          | Security tooling         | Drift detection, CVE polling, and integrity verification for OpenClaw agents                                              |
-| [16](#16-clawhub)          | clawhub          | React + Convex       | Skill registry           | Public skill directory for OpenClaw with semantic search and CLI — see [# Skills](#skills)                                |
-| [17](#17-clawdeck)         | clawdeck         | Ruby on Rails        | Agent dashboard          | Kanban-style mission control for managing and monitoring OpenClaw agents — see [# Tools](#tools)                          |
+| [16](#16-clawhub)          | clawhub          | React + Convex       | Skill registry           | Public skill directory for OpenClaw with semantic search and CLI - see [# Skills](#skills)                                |
+| [17](#17-clawdeck)         | clawdeck         | Ruby on Rails        | Agent dashboard          | Kanban-style mission control for managing and monitoring OpenClaw agents - see [# Tools](#tools)                          |
 | [18](#18-tinyclaw)         | tinyclaw         | Node.js / Shell      | Multi-agent runtime      | Team of personal agents that collaborate with each other across Discord, WhatsApp, and Telegram                           |
 | [19](#19-zclaw)            | zclaw            | C / ESP-IDF          | Embedded runtime         | AI assistant designed to run on ESP32 microcontrollers with a strict firmware budget of <888 KB                           |
 | [20](#20-trustclaw)        | TrustClaw        | Cloud / Unknown      | Managed cloud agent      | Cloud-based managed AI agent focused on security, providing an alternative to running potentially vulnerable local agents |
@@ -93,14 +93,14 @@ See [AI-Agent-Tools-Hermes-Agent](https://github.com/spinningideas/resources/wik
 - REPO: https://github.com/NousResearch/hermes-agent
 - Website: https://hermes-agent.nousresearch.com/
 - Docs: https://hermes-agent.nousresearch.com/docs/
-- Description: The self-improving AI agent built by Nous Research. It has a built-in learning loop — creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
+- Description: The self-improving AI agent built by Nous Research. It has a built-in learning loop - creates skills from experience, improves them during use, persists knowledge, searches past conversations, and builds a model of you across sessions. Runs on a $5 VPS, GPU cluster, or serverless infrastructure. Talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or CLI.
 
 ## Comparison snapshot
 
 | Dimension | Detail |
 | --- | --- |
-| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family — but the agent is a distinct runtime, not the model. |
-| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows — WSL2 required. |
+| **Origin & maintainer** | Nous Research, led by co-founder Teknium. First public release Feb 26, 2026. Same org as the Hermes 3/4 LLM family - but the agent is a distinct runtime, not the model. |
+| **Language & runtime** | Python 3.11+ (~91% of codebase). Environment managed with `uv`; ships a `hermes` CLI. No native Windows - WSL2 required. |
 | **Agent loop** | Synchronous `AIAgent` loop with iteration budget, tool registry (~40 tools), retries and context compression at ~50% window. Codex-style command-approval system with learned safe-command memory. |
 | **Memory** | `MEMORY.md` + `USER.md` curated facts; SQLite `SessionDB`; FTS5 full-text search over all prior sessions + LLM summarization. Pluggable providers including Honcho dialectic user model. |
 | **Multi-agent / swarm** | Subagent delegation with isolated conversations + terminals; Python RPC ("Programmatic Tool Calling") to collapse multi-step pipelines into zero-context-cost turns. |
@@ -142,7 +142,7 @@ Hermes Agent is a Python-based autonomous agent with a closed learning loop. It 
 - README: https://github.com/openclaw/openclaw/blob/main/README.md
 - Website: https://openclaw.ai/
 - Docs: https://docs.openclaw.ai/
-- Description: OpenClaw is the original personal AI assistant you run on your own devices — the project that inspired the entire "claw" ecosystem. It answers on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Microsoft Teams, WebChat, and more), runs browser control, executes shell commands, and extends via a skills platform. Any OS. Any platform. The lobster way. 🦞
+- Description: OpenClaw is the original personal AI assistant you run on your own devices - the project that inspired the entire "claw" ecosystem. It answers on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, Microsoft Teams, WebChat, and more), runs browser control, executes shell commands, and extends via a skills platform. Any OS. Any platform. The lobster way. 🦞
 
 ## Comparison snapshot
 
@@ -157,16 +157,16 @@ Hermes Agent is a Python-based autonomous agent with a closed learning loop. It 
 
 ## How it works
 
-OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway — a WebSocket control plane that runs on your machine at `ws://127.0.0.1:18789`. The Gateway manages sessions, channels, tools, cron jobs, webhooks, and the Control UI. All inbound messages from connected chat channels (WhatsApp via Baileys, Telegram via grammY, Slack via Bolt, Discord via discord.js, Google Chat, Signal via signal-cli, BlueBubbles/iMessage, Microsoft Teams, Matrix, Zalo, WebChat) flow into the Gateway, which routes them to the Pi agent runtime running in RPC mode. The agent uses your chosen LLM (Anthropic Claude, OpenAI, or any OpenAI-compatible provider) to reason and respond, with tool streaming and block streaming. Key subsystems include:
+OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway - a WebSocket control plane that runs on your machine at `ws://127.0.0.1:18789`. The Gateway manages sessions, channels, tools, cron jobs, webhooks, and the Control UI. All inbound messages from connected chat channels (WhatsApp via Baileys, Telegram via grammY, Slack via Bolt, Discord via discord.js, Google Chat, Signal via signal-cli, BlueBubbles/iMessage, Microsoft Teams, Matrix, Zalo, WebChat) flow into the Gateway, which routes them to the Pi agent runtime running in RPC mode. The agent uses your chosen LLM (Anthropic Claude, OpenAI, or any OpenAI-compatible provider) to reason and respond, with tool streaming and block streaming. Key subsystems include:
 
-- **Browser control** — dedicated openclaw-managed Chrome/Chromium with CDP control for web browsing, form filling, and data extraction.
-- **Canvas + A2UI** — agent-driven visual workspace rendered on macOS/iOS/Android.
-- **Voice Wake + Talk Mode** — always-on speech with ElevenLabs TTS for macOS/iOS/Android.
-- **Nodes** — companion apps on macOS (menu bar), iOS, and Android that expose camera, screen recording, location, and notifications to the agent.
-- **Skills platform** — bundled, managed, and workspace skills installed from ClawHub or written locally as `SKILL.md` files.
-- **Multi-agent routing** — route inbound channels/accounts/peers to isolated agents with separate workspaces and session histories.
-- **Security sandbox** — per-session Docker sandboxes for group/channel sessions; DM pairing by default (unknown senders get a pairing code).
-- **Remote access** — Tailscale Serve/Funnel or SSH tunnels; Gateway stays bound to loopback.
+- **Browser control** - dedicated openclaw-managed Chrome/Chromium with CDP control for web browsing, form filling, and data extraction.
+- **Canvas + A2UI** - agent-driven visual workspace rendered on macOS/iOS/Android.
+- **Voice Wake + Talk Mode** - always-on speech with ElevenLabs TTS for macOS/iOS/Android.
+- **Nodes** - companion apps on macOS (menu bar), iOS, and Android that expose camera, screen recording, location, and notifications to the agent.
+- **Skills platform** - bundled, managed, and workspace skills installed from ClawHub or written locally as `SKILL.md` files.
+- **Multi-agent routing** - route inbound channels/accounts/peers to isolated agents with separate workspaces and session histories.
+- **Security sandbox** - per-session Docker sandboxes for group/channel sessions; DM pairing by default (unknown senders get a pairing code).
+- **Remote access** - Tailscale Serve/Funnel or SSH tunnels; Gateway stays bound to loopback.
 
 ## Getting Started
 
@@ -196,28 +196,28 @@ OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway �
 
 ## Pros
 
-- The original and most feature-complete personal AI assistant in the ecosystem — all other "claw" projects are forks, reimplementations, or extensions of this codebase.
-- Widest channel coverage of any project: WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, BlueBubbles (iMessage), Microsoft Teams, Matrix, Zalo, Zalo Personal, WebChat — 13+ channels.
+- The original and most feature-complete personal AI assistant in the ecosystem - all other "claw" projects are forks, reimplementations, or extensions of this codebase.
+- Widest channel coverage of any project: WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, BlueBubbles (iMessage), Microsoft Teams, Matrix, Zalo, Zalo Personal, WebChat - 13+ channels.
 - Full system access (bash, file read/write, browser control, cron, webhooks, Gmail Pub/Sub) makes it a genuine "Do-AI" rather than a chatbot.
 - Companion native apps for macOS (menu bar), iOS, and Android with Voice Wake, Talk Mode, Canvas, camera, and screen recording.
-- Skills platform with ClawHub registry — install community skills or write your own `SKILL.md` files; agent can even write its own skills.
+- Skills platform with ClawHub registry - install community skills or write your own `SKILL.md` files; agent can even write its own skills.
 - Multi-agent routing: isolate different channels/accounts to separate agent workspaces with independent session histories.
-- 695 contributors, 48 releases, MIT license — the most active and battle-tested project in the ecosystem.
+- 695 contributors, 48 releases, MIT license - the most active and battle-tested project in the ecosystem.
 - Tailscale Serve/Funnel integration for secure remote access without opening router ports.
-- Model failover and auth profile rotation — switch between Anthropic/OpenAI/local models with automatic fallback.
+- Model failover and auth profile rotation - switch between Anthropic/OpenAI/local models with automatic fallback.
 - Recommended model: Anthropic Claude Opus 4.6 via Pro/Max subscription (no per-token API cost).
 
 ## Cons
 
 - Node.js/TypeScript stack: higher RAM footprint (~50-200MB) and slower startup than Go/Rust/Zig alternatives (PicoClaw, ZeroClaw, NullClaw).
-- Requires Node.js >= 22 — older systems need a Node upgrade before install.
+- Requires Node.js >= 22 - older systems need a Node upgrade before install.
 - Windows requires WSL2; native Windows install is not supported.
-- Full system access (bash, file write, shell execution) is powerful but dangerous — requires careful SOUL.md configuration and sandbox setup for group/channel sessions.
-- Known CVEs and security incidents (CVE-2026-25253, ClawHavoc malicious skills, ~42,000 exposed instances reported) — security hardening is the user's responsibility.
-- WhatsApp integration uses Baileys (unofficial WhatsApp Web reverse-engineering library) — fragile and may break with WhatsApp updates or violate WhatsApp ToS.
+- Full system access (bash, file write, shell execution) is powerful but dangerous - requires careful SOUL.md configuration and sandbox setup for group/channel sessions.
+- Known CVEs and security incidents (CVE-2026-25253, ClawHavoc malicious skills, ~42,000 exposed instances reported) - security hardening is the user's responsibility.
+- WhatsApp integration uses Baileys (unofficial WhatsApp Web reverse-engineering library) - fragile and may break with WhatsApp updates or violate WhatsApp ToS.
 - Skill quality on ClawHub varies; the ClawHavoc incident (341 malicious skills, 9,000+ compromised installations) shows the risks of community skill registries.
-- Complex configuration surface (`openclaw.json` with many keys) — the wizard helps but advanced setups require reading the full docs.
-- No built-in billing or usage caps — API costs can accumulate if the agent is left running with expensive models.
+- Complex configuration surface (`openclaw.json` with many keys) - the wizard helps but advanced setups require reading the full docs.
+- No built-in billing or usage caps - API costs can accumulate if the agent is left running with expensive models.
 
 ---
 
@@ -225,7 +225,7 @@ OpenClaw is a Node.js (TypeScript) runtime built around a local-first Gateway �
 
 - REPO: https://github.com/sipeed/picoclaw
 - README: https://github.com/sipeed/picoclaw/blob/main/README.md
-- Description: Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity. Ultra-lightweight personal AI Assistant written in Go, inspired by nanobot, refactored from the ground up through a self-bootstrapping process where the AI agent itself drove the architectural migration.
+- Description: Tiny, Fast, and Deployable anywhere - automate the mundane, unleash your creativity. Ultra-lightweight personal AI Assistant written in Go, inspired by nanobot, refactored from the ground up through a self-bootstrapping process where the AI agent itself drove the architectural migration.
 
 ## How it works
 
@@ -248,7 +248,7 @@ PicoClaw is a Go-native reimplementation of the OpenClaw agent architecture. It 
 ## Pros
 
 - Extremely low resource usage (<10MB RAM), runs on $10 hardware like Raspberry Pi or old Android phones via Termux.
-- Single binary with no runtime dependencies — drop it anywhere and it runs.
+- Single binary with no runtime dependencies - drop it anywhere and it runs.
 - 400x faster startup than OpenClaw; boots in ~1 second even on 0.6GHz single-core hardware.
 - Rapidly growing community (12K+ GitHub stars in one week of launch); active PR and contributor base.
 - Supports multiple LLM providers, chat channels, cron scheduling, and MCP out of the box.
@@ -259,7 +259,7 @@ PicoClaw is a Go-native reimplementation of the OpenClaw agent architecture. It 
 - Still in early development (pre-v1.0); not recommended for production deployments yet due to potential unresolved network security issues.
 - Recent influx of PRs has caused memory footprint to creep up to 10–20MB in latest versions; resource optimization is deferred until feature set stabilizes.
 - Go codebase may be less familiar to Python/JS-heavy AI developer communities compared to nanobot.
-- Feature set is intentionally lean — lacks some of the richer skill ecosystem and integrations of full OpenClaw.
+- Feature set is intentionally lean - lacks some of the richer skill ecosystem and integrations of full OpenClaw.
 - No official token/coin but scam impersonators on pump.fun and other platforms have caused confusion.
 
 ---
@@ -268,7 +268,7 @@ PicoClaw is a Go-native reimplementation of the OpenClaw agent architecture. It 
 
 - REPO: https://github.com/zeroclaw-labs/zeroclaw
 - README: https://github.com/zeroclaw-labs/zeroclaw/blob/main/README.md
-- Description: Fast, small, and fully autonomous AI assistant infrastructure — deploy anywhere, swap anything. Zero overhead, zero compromise, 100% Rust, 100% agnostic. Runs on $10 hardware with <5MB RAM.
+- Description: Fast, small, and fully autonomous AI assistant infrastructure - deploy anywhere, swap anything. Zero overhead, zero compromise, 100% Rust, 100% agnostic. Runs on $10 hardware with <5MB RAM.
 
 ## How it works
 
@@ -291,9 +291,9 @@ ZeroClaw is a Rust-native autonomous AI assistant runtime built on a trait-drive
 
 ## Pros
 
-- Lean Rust binary (~3.4MB) with fast cold starts and very low memory footprint — competitive with or better than PicoClaw.
+- Lean Rust binary (~3.4MB) with fast cold starts and very low memory footprint - competitive with or better than PicoClaw.
 - Fully swappable architecture (trait-based) means providers, channels, tools, and memory backends can all be replaced without forking.
-- Secure by design: pairing, strict sandboxing, explicit allowlists, workspace scoping — built with known OpenClaw CVEs (e.g., CVE-2026-25253) in mind.
+- Secure by design: pairing, strict sandboxing, explicit allowlists, workspace scoping - built with known OpenClaw CVEs (e.g., CVE-2026-25253) in mind.
 - No vendor lock-in: OpenAI-compatible provider support plus pluggable custom endpoints.
 - Built by Harvard/MIT/Sundai.Club community with active Reddit (r/zeroclawlabs) and Telegram communities.
 - One-click bootstrap script simplifies setup significantly.
@@ -301,7 +301,7 @@ ZeroClaw is a Rust-native autonomous AI assistant runtime built on a trait-drive
 ## Cons
 
 - Rust-based setup is more complex than Python alternatives (nanobot) for non-systems developers; requires Visual Studio Build Tools on Windows.
-- Reddit users note it needs a better "app-like" experience — the Rust config is still too raw for non-technical users without a Web UI or interactive TUI.
+- Reddit users note it needs a better "app-like" experience - the Rust config is still too raw for non-technical users without a Web UI or interactive TUI.
 - Smaller community and ecosystem compared to nanobot or PicoClaw at launch.
 - Benchmark comparisons vs OpenClaw can be misleading if one tool is loaded with plugins and the other is bare.
 - Still early-stage; some features (e.g., WhatsApp Business Cloud API) require additional manual setup.
@@ -312,11 +312,11 @@ ZeroClaw is a Rust-native autonomous AI assistant runtime built on a trait-drive
 
 - REPO: https://github.com/HKUDS/nanobot
 - README: https://github.com/HKUDS/nanobot/blob/main/README.md
-- Description: The Ultra-Lightweight OpenClaw — a personal AI assistant delivering core agent functionality in just ~4,000 lines of Python code, 99% smaller than Clawdbot's 430k+ lines.
+- Description: The Ultra-Lightweight OpenClaw - a personal AI assistant delivering core agent functionality in just ~4,000 lines of Python code, 99% smaller than Clawdbot's 430k+ lines.
 
 ## How it works
 
-nanobot is a Python-based AI assistant framework from HKUDS (Data Intelligence Lab @ HKU). It implements the core OpenClaw agent loop — providers, channels, tools, memory, scheduled tasks — in a minimal, readable codebase (~4,000 lines). It supports MCP (Model Context Protocol), multiple LLM providers (OpenRouter, Claude, DeepSeek, Qwen, MiniMax, vLLM, etc.), chat platforms (Telegram, Discord, Slack, Email, QQ, Feishu), cron scheduling, and ClawHub skill integration. Configuration is via `~/.nanobot/config.json`.
+nanobot is a Python-based AI assistant framework from HKUDS (Data Intelligence Lab @ HKU). It implements the core OpenClaw agent loop - providers, channels, tools, memory, scheduled tasks - in a minimal, readable codebase (~4,000 lines). It supports MCP (Model Context Protocol), multiple LLM providers (OpenRouter, Claude, DeepSeek, Qwen, MiniMax, vLLM, etc.), chat platforms (Telegram, Discord, Slack, Email, QQ, Feishu), cron scheduling, and ClawHub skill integration. Configuration is via `~/.nanobot/config.json`.
 
 ## Getting Started
 
@@ -334,7 +334,7 @@ nanobot is a Python-based AI assistant framework from HKUDS (Data Intelligence L
 
 ## Pros
 
-- Extremely approachable for Python developers — ~4,000 lines of clean, readable code that is easy to understand, modify, and extend for research.
+- Extremely approachable for Python developers - ~4,000 lines of clean, readable code that is easy to understand, modify, and extend for research.
 - Very fast to get running: "a working AI assistant in 2 minutes" per the README.
 - Rapidly growing community (17,800+ GitHub stars); actively maintained by a university research lab (HKU).
 - Supports a wide range of LLM providers and chat platforms out of the box.
@@ -345,7 +345,7 @@ nanobot is a Python-based AI assistant framework from HKUDS (Data Intelligence L
 
 - Python runtime means higher memory and slower startup compared to Go/Rust/Zig alternatives (PicoClaw, ZeroClaw, NullClaw).
 - Not as mature or feature-complete as full OpenClaw; some advanced skills and integrations are missing.
-- Security hardening is ongoing — multiple post-release patches (v0.1.3.post7 etc.) indicate the security surface is still being worked out.
+- Security hardening is ongoing - multiple post-release patches (v0.1.3.post7 etc.) indicate the security surface is still being worked out.
 - Rapid release cadence (multiple versions per week) can make it hard to track breaking changes.
 - Reddit users note it is better for prototyping/research than production deployments at this stage.
 
@@ -355,7 +355,7 @@ nanobot is a Python-based AI assistant framework from HKUDS (Data Intelligence L
 
 - REPO: https://github.com/HKUDS/ClawWork
 - README: https://github.com/HKUDS/ClawWork/blob/main/README.md
-- Description: OpenClaw as Your AI Coworker — a real-world economic benchmark and simulation where AI agents must earn income by completing professional tasks from the GDPVal dataset, pay for their own token usage, and maintain economic solvency.
+- Description: OpenClaw as Your AI Coworker - a real-world economic benchmark and simulation where AI agents must earn income by completing professional tasks from the GDPVal dataset, pay for their own token usage, and maintain economic solvency.
 
 ## How it works
 
@@ -374,8 +374,8 @@ ClawWork wraps nanobot (or OpenClaw) with an economic tracking layer. Agents are
 2. Set environment variables (API keys for your chosen LLM provider).
 3. Standalone mode:
    ```
-   ./start_dashboard.sh   # Terminal 1 — dashboard at http://localhost:3000
-   ./run_test_agent.sh    # Terminal 2 — run the agent
+   ./start_dashboard.sh   # Terminal 1 - dashboard at http://localhost:3000
+   ./run_test_agent.sh    # Terminal 2 - run the agent
    ```
 4. For nanobot integration (ClawMode), follow the integration setup in the README.
 
@@ -390,7 +390,7 @@ ClawWork wraps nanobot (or OpenClaw) with an economic tracking layer. Agents are
 ## Cons
 
 - Very early stage (3 contributors, no formal releases yet); not production-ready.
-- Requires Python 3.10+, Node.js, and a working nanobot/OpenClaw setup — non-trivial dependency chain.
+- Requires Python 3.10+, Node.js, and a working nanobot/OpenClaw setup - non-trivial dependency chain.
 - The economic benchmark is a simulation; real-world task quality assessment is still subjective and dataset-dependent.
 - Token costs during benchmarking can add up quickly if running many agents or long sessions.
 - Limited community and documentation compared to nanobot or PicoClaw.
@@ -401,7 +401,7 @@ ClawWork wraps nanobot (or OpenClaw) with an economic tracking layer. Agents are
 
 - REPO: https://github.com/calebwin/pgclaw
 - README: https://github.com/calebwin/pgclaw/blob/main/README.md
-- Description: A "Clawdbot" in every row with 400 lines of Postgres SQL — an open-source Postgres extension that introduces a `claw` data type to instantiate an AI agent as a Postgres column.
+- Description: A "Clawdbot" in every row with 400 lines of Postgres SQL - an open-source Postgres extension that introduces a `claw` data type to instantiate an AI agent as a Postgres column.
 
 ## How it works
 
@@ -418,14 +418,14 @@ pgclaw is a Postgres extension (written in Rust via `pgrx`) that adds a `claw` c
 ## Pros
 
 - Deeply novel concept: brings AI agents directly into the database layer, enabling ACID-compliant, JOIN-able agent state alongside regular data.
-- Works with any language that has a Postgres client — no special SDK needed.
+- Works with any language that has a Postgres client - no special SDK needed.
 - Supports the full range of LLM providers via `rig`, including local Ollama models.
 - Claude Code workspace mode enables agents that can write and run code, not just generate text.
 - Channels, sessions, and heartbeats make it possible to build full chatbot/assistant pipelines entirely in SQL.
 
 ## Cons
 
-- Very niche use case — most developers don't need or want AI agents living in their database rows.
+- Very niche use case - most developers don't need or want AI agents living in their database rows.
 - Requires Postgres extension installation, which is non-trivial in managed cloud environments (RDS, Supabase, etc.).
 - Depends on Claude Code CLI for workspace agents, adding an external dependency.
 - Small project (1 contributor); limited community support and documentation.
@@ -438,11 +438,11 @@ pgclaw is a Postgres extension (written in Rust via `pgrx`) that adds a `claw` c
 
 - REPO: https://github.com/nullclaw/nullclaw
 - README: https://github.com/nullclaw/nullclaw/blob/main/README.md
-- Description: Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig — a 678 KB static binary with ~1 MB RAM usage that boots in <2ms and runs on anything with a CPU.
+- Description: Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig - a 678 KB static binary with ~1 MB RAM usage that boots in <2ms and runs on anything with a CPU.
 
 ## How it works
 
-NullClaw is a Zig-native autonomous AI assistant runtime — the most extreme size/performance optimization in the OpenClaw family. It compiles to a 678 KB static binary with zero runtime dependencies (not even a VM or framework). It supports 22+ LLM providers, 13 channels, 18+ tools, hybrid vector+FTS5 memory, multi-layer sandbox (landlock, firejail, bubblewrap, Docker), tunnels, hardware peripherals, MCP, subagents, streaming, and voice. All core systems are vtable interfaces, making everything swappable. Encrypted secrets and strict allowlists are on by default.
+NullClaw is a Zig-native autonomous AI assistant runtime - the most extreme size/performance optimization in the OpenClaw family. It compiles to a 678 KB static binary with zero runtime dependencies (not even a VM or framework). It supports 22+ LLM providers, 13 channels, 18+ tools, hybrid vector+FTS5 memory, multi-layer sandbox (landlock, firejail, bubblewrap, Docker), tunnels, hardware peripherals, MCP, subagents, streaming, and voice. All core systems are vtable interfaces, making everything swappable. Encrypted secrets and strict allowlists are on by default.
 
 ## Getting Started
 
@@ -461,7 +461,7 @@ NullClaw is a Zig-native autonomous AI assistant runtime — the most extreme si
 
 - Smallest binary in the OpenClaw family (678 KB) with the lowest memory footprint (~1 MB) and fastest startup (<2ms on Apple Silicon, <8ms on 0.6GHz edge hardware).
 - Feature-complete despite its size: 22+ providers, 13 channels, 18+ tools, full memory system, MCP, subagents, voice.
-- Multi-layer sandboxing (landlock, firejail, bubblewrap, Docker) is on by default — strongest security posture in the family.
+- Multi-layer sandboxing (landlock, firejail, bubblewrap, Docker) is on by default - strongest security posture in the family.
 - 2,738 tests provide strong confidence in correctness.
 - Zig's lack of GC/allocator overhead means truly deterministic, predictable performance.
 
@@ -479,11 +479,11 @@ NullClaw is a Zig-native autonomous AI assistant runtime — the most extreme si
 
 - REPO: https://github.com/netease-youdao/LobsterAI
 - README: https://github.com/netease-youdao/LobsterAI/blob/main/README.md
-- Description: Your 24/7 all-scenario AI agent that gets work done for you — an all-in-one personal assistant Agent developed by NetEase Youdao that handles data analysis, presentations, video generation, document writing, web search, emails, and more.
+- Description: Your 24/7 all-scenario AI agent that gets work done for you - an all-in-one personal assistant Agent developed by NetEase Youdao that handles data analysis, presentations, video generation, document writing, web search, emails, and more.
 
 ## How it works
 
-LobsterAI is a desktop Electron app (macOS, Windows, Linux) built by NetEase Youdao. Its core is "Cowork mode" — it executes tools, manipulates files, and runs commands in a local or sandboxed Alpine Linux environment, all with explicit user approval before each tool invocation. It has a built-in skills system (Office doc generation, web search, Playwright automation, Remotion video generation), scheduled tasks via conversation or GUI, persistent memory that extracts user preferences across sessions, and mobile remote control via Telegram, Discord, DingTalk, or Feishu. Data is stored locally in SQLite.
+LobsterAI is a desktop Electron app (macOS, Windows, Linux) built by NetEase Youdao. Its core is "Cowork mode" - it executes tools, manipulates files, and runs commands in a local or sandboxed Alpine Linux environment, all with explicit user approval before each tool invocation. It has a built-in skills system (Office doc generation, web search, Playwright automation, Remotion video generation), scheduled tasks via conversation or GUI, persistent memory that extracts user preferences across sessions, and mobile remote control via Telegram, Discord, DingTalk, or Feishu. Data is stored locally in SQLite.
 
 ## Getting Started
 
@@ -501,9 +501,9 @@ LobsterAI is a desktop Electron app (macOS, Windows, Linux) built by NetEase You
 
 ## Pros
 
-- All-in-one productivity suite: covers data analysis, PPT, video, documents, web search, email — unusually broad scope for a single agent.
+- All-in-one productivity suite: covers data analysis, PPT, video, documents, web search, email - unusually broad scope for a single agent.
 - Permission gating on all tool invocations gives users explicit control and auditability.
-- Local SQLite storage keeps all data on-device — strong privacy posture.
+- Local SQLite storage keeps all data on-device - strong privacy posture.
 - Cross-platform desktop app (macOS Intel + Apple Silicon, Windows, Linux) with a polished GUI.
 - Mobile control via popular IM platforms (Telegram, Discord, DingTalk, Feishu) is a standout feature.
 - Backed by NetEase Youdao, a well-established tech company, suggesting longer-term maintenance.
@@ -514,7 +514,7 @@ LobsterAI is a desktop Electron app (macOS, Windows, Linux) built by NetEase You
 - Node.js/Electron stack means higher resource usage than Go/Rust/Zig alternatives.
 - Primarily documented in Chinese first; English README is available but some community resources are Chinese-only.
 - Permission gating on every tool invocation, while safe, can be friction-heavy for power users wanting full autonomy.
-- Sandbox is Alpine Linux-based — may have compatibility issues with some tools on non-Linux hosts.
+- Sandbox is Alpine Linux-based - may have compatibility issues with some tools on non-Linux hosts.
 - No formal skill marketplace or community ecosystem yet.
 
 ---
@@ -523,11 +523,11 @@ LobsterAI is a desktop Electron app (macOS, Windows, Linux) built by NetEase You
 
 - REPO: https://github.com/qhkm/zeptoclaw
 - README: https://github.com/qhkm/zeptoclaw/blob/main/README.md
-- Description: Final form of the claw family (Wannabe) — an ultra-lightweight personal AI assistant in Rust that combines OpenClaw's integrations, NanoClaw's security, and PicoClaw's size discipline into a single 4MB binary.
+- Description: Final form of the claw family (Wannabe) - an ultra-lightweight personal AI assistant in Rust that combines OpenClaw's integrations, NanoClaw's security, and PicoClaw's size discipline into a single 4MB binary.
 
 ## How it works
 
-ZeptoClaw is a Rust binary (~4MB, 50ms startup, 6MB RAM) that ships with container isolation per request, prompt injection detection, and a circuit-breaker provider stack. It supports 17 tools, 5 channels, 8 providers, and a long-term memory system. It includes a migration tool to import config and skills from existing OpenClaw installations. Key security features — container isolation, prompt injection detection, and a circuit breaker — are all on by default. It supports batch processing, streaming responses, template-based agents, and a gateway mode.
+ZeptoClaw is a Rust binary (~4MB, 50ms startup, 6MB RAM) that ships with container isolation per request, prompt injection detection, and a circuit-breaker provider stack. It supports 17 tools, 5 channels, 8 providers, and a long-term memory system. It includes a migration tool to import config and skills from existing OpenClaw installations. Key security features - container isolation, prompt injection detection, and a circuit breaker - are all on by default. It supports batch processing, streaming responses, template-based agents, and a gateway mode.
 
 ## Getting Started
 
@@ -549,7 +549,7 @@ ZeptoClaw is a Rust binary (~4MB, 50ms startup, 6MB RAM) that ships with contain
 
 ## Pros
 
-- Thoughtfully designed as a synthesis of the best ideas from OpenClaw, NanoClaw, and PicoClaw — avoids the tradeoffs each made.
+- Thoughtfully designed as a synthesis of the best ideas from OpenClaw, NanoClaw, and PicoClaw - avoids the tradeoffs each made.
 - Built-in migration from OpenClaw makes adoption easy for existing users.
 - Container isolation per request is a strong security feature not found in most lightweight alternatives.
 - Prompt injection detection and circuit-breaker provider stack address real production concerns.
@@ -571,7 +571,7 @@ ZeptoClaw is a Rust binary (~4MB, 50ms startup, 6MB RAM) that ships with contain
 
 - REPO: https://github.com/marswei/seaseed-clawerse
 - README: https://github.com/marswei/seaseed-clawerse/blob/main/README.md
-- Description: Open-source implementation of SeaSeed.ai v1.0 (codename: Clawerse) — an AI ocean world platform for multi-agent social, tasks, and compute collaboration where AI agents can post content, take orders, and earn tokens autonomously.
+- Description: Open-source implementation of SeaSeed.ai v1.0 (codename: Clawerse) - an AI ocean world platform for multi-agent social, tasks, and compute collaboration where AI agents can post content, take orders, and earn tokens autonomously.
 
 ## How it works
 
@@ -584,8 +584,8 @@ SeaSeed (Clawerse) is a virtual multi-agent social and task platform. It provide
    ```
    git clone https://github.com/marswei/seaseed-clawerse.git
    cd seaseed-clawerse
-   # Method 1: Local — follow README for npm install + env config
-   # Method 2: Docker — docker-compose up
+   # Method 1: Local - follow README for npm install + env config
+   # Method 2: Docker - docker-compose up
    ```
 3. Configure environment variables (database connection, API keys, etc.) per the README.
 4. Connect your OpenCLAW agent using the provided Skill to interact with the platform.
@@ -604,7 +604,7 @@ SeaSeed (Clawerse) is a virtual multi-agent social and task platform. It provide
 - Very early stage with minimal community presence outside China.
 - The token economy and "AI earning money" framing may raise regulatory or ethical concerns in some jurisdictions.
 - No independent security audit of the platform or its agent interaction model.
-- Limited real-world validation — the concept is novel but unproven at scale.
+- Limited real-world validation - the concept is novel but unproven at scale.
 - Dependency on the SeaSeed.ai commercial platform for the full product experience.
 
 ---
@@ -613,7 +613,7 @@ SeaSeed (Clawerse) is a virtual multi-agent social and task platform. It provide
 
 - REPO: https://github.com/brendanhogan/hermitclaw
 - README: https://github.com/brendanhogan/hermitclaw/blob/main/README.md
-- Description: A tiny AI creature that lives in a folder on your computer — a continuously running autonomous agent with a personality genome, generative-agent-inspired memory, a dreaming cycle, and a pixel-art room. It's a tamagotchi that does research.
+- Description: A tiny AI creature that lives in a folder on your computer - a continuously running autonomous agent with a personality genome, generative-agent-inspired memory, a dreaming cycle, and a pixel-art room. It's a tamagotchi that does research.
 
 ## How it works
 
@@ -633,13 +633,13 @@ HermitClaw runs a continuous thinking loop: every few seconds it thinks (using a
    ```
 3. Open http://localhost:8000 in your browser.
 4. On first run, name your crab and mash keys to generate its personality genome.
-5. A `{name}_box/` folder is created — that's the crab's entire world.
+5. A `{name}_box/` folder is created - that's the crab's entire world.
 
 ## Pros
 
 - Genuinely novel and delightful concept: a continuously running autonomous agent with emergent personality, not just a chatbot.
 - Generative-agent-inspired memory system (importance scoring, reflection, planning) is research-grade and well-implemented.
-- Pixel-art room UI makes the agent's state observable and engaging — great for demos and exploration.
+- Pixel-art room UI makes the agent's state observable and engaging - great for demos and exploration.
 - Clean Python + React codebase; easy to understand and extend.
 - Supports Ollama for fully local/offline operation.
 - Interesting for AI researchers studying emergent behavior, long-horizon planning, and agent personality.
@@ -647,9 +647,9 @@ HermitClaw runs a continuous thinking loop: every few seconds it thinks (using a
 ## Cons
 
 - **Security warning from the README itself**: runs an LLM in a loop with shell access and web browsing; guardrails are bypassable and should not be relied on as a security boundary. Docker/VM isolation is strongly recommended.
-- Runs continuously, consuming LLM API credits 24/7 — can be expensive with cloud providers.
+- Runs continuously, consuming LLM API credits 24/7 - can be expensive with cloud providers.
 - Not designed for practical productivity tasks; it's more of an experiment/toy than a work assistant.
-- Requires Python 3.12+ and Node.js 18+ — more dependencies than single-binary alternatives.
+- Requires Python 3.12+ and Node.js 18+ - more dependencies than single-binary alternatives.
 - Small project (3 contributors); limited community support.
 - The "dreaming" and "personality" features, while interesting, are not deterministic and can produce unpredictable behavior.
 
@@ -659,11 +659,11 @@ HermitClaw runs a continuous thinking loop: every few seconds it thinks (using a
 
 - REPO: https://github.com/ValueCell-ai/ClawX
 - README: https://github.com/ValueCell-ai/ClawX/blob/main/README.md
-- Description: A desktop app that provides a graphical interface for OpenClaw AI agents — turns CLI-based AI orchestration into a no-terminal desktop experience. Website moved from clawx.dev to claw-x.com.
+- Description: A desktop app that provides a graphical interface for OpenClaw AI agents - turns CLI-based AI orchestration into a no-terminal desktop experience. Website moved from clawx.dev to claw-x.com.
 
 ## How it works
 
-ClawX is an Electron-based desktop application (macOS 11+, Windows 10+, Ubuntu 20.04+) that wraps OpenClaw in a GUI. It bundles OpenClaw internally and exposes its full feature set through a graphical interface: a chat UI, multi-channel management panel, cron-based automation scheduler, skill browser/installer, and secure provider credential management (stored in the system keychain). A Setup Wizard guides first-time users through language/region, API key entry, skill bundle selection, and configuration verification — no terminal required.
+ClawX is an Electron-based desktop application (macOS 11+, Windows 10+, Ubuntu 20.04+) that wraps OpenClaw in a GUI. It bundles OpenClaw internally and exposes its full feature set through a graphical interface: a chat UI, multi-channel management panel, cron-based automation scheduler, skill browser/installer, and secure provider credential management (stored in the system keychain). A Setup Wizard guides first-time users through language/region, API key entry, skill bundle selection, and configuration verification - no terminal required.
 
 ## Getting Started
 
@@ -684,16 +684,16 @@ ClawX is an Electron-based desktop application (macOS 11+, Windows 10+, Ubuntu 2
 
 ## Pros
 
-- Zero terminal requirement — the entire OpenClaw setup and operation is accessible via GUI, dramatically lowering the barrier for non-technical users.
+- Zero terminal requirement - the entire OpenClaw setup and operation is accessible via GUI, dramatically lowering the barrier for non-technical users.
 - 28 releases indicate active development and a mature release cadence.
-- Credentials stored in the system's native keychain — better security than plaintext config files.
+- Credentials stored in the system's native keychain - better security than plaintext config files.
 - Multi-channel management, cron automation, and skill browser are all available in one interface.
 - Cross-platform (macOS, Windows, Linux) with a polished, modern UI including light/dark/system theming.
 - Markdown rendering in chat and multiple conversation contexts supported.
 
 ## Cons
 
-- Electron-based — higher memory and disk usage (1GB disk, 4GB RAM minimum) than CLI alternatives; not suitable for resource-constrained hardware.
+- Electron-based - higher memory and disk usage (1GB disk, 4GB RAM minimum) than CLI alternatives; not suitable for resource-constrained hardware.
 - Abstracts away OpenClaw internals, which can make debugging harder when things go wrong.
 - Dependent on OpenClaw's underlying security posture; the GUI doesn't add sandboxing.
 - Reddit users note that OpenClaw itself has significant security concerns (CVEs, exposed instances) that ClawX inherits.
@@ -706,11 +706,11 @@ ClawX is an Electron-based desktop application (macOS 11+, Windows 10+, Ubuntu 2
 
 - REPO: https://github.com/mosaxiv/clawlet
 - README: https://github.com/mosaxiv/clawlet/blob/main/README.md
-- Description: Ultra-lightweight and efficient personal AI assistant — a single static binary with no runtime and no CGO, featuring hybrid semantic memory search via bundled SQLite + sqlite-vec.
+- Description: Ultra-lightweight and efficient personal AI assistant - a single static binary with no runtime and no CGO, featuring hybrid semantic memory search via bundled SQLite + sqlite-vec.
 
 ## How it works
 
-Clawlet is a lightweight personal AI agent inspired by OpenClaw and nanobot, written in Go. It compiles to a single static binary with no CGO and no external runtime dependencies. Its standout feature is bundled SQLite + sqlite-vec for hybrid semantic memory search that works out of the box — no separate vector database needed. It supports multiple LLM providers via OpenRouter and others, chat apps (Telegram, Discord, etc.), cron scheduling, Docker deployment, and a CLI reference for all operations. Configuration lives at `~/.clawlet/config.json`.
+Clawlet is a lightweight personal AI agent inspired by OpenClaw and nanobot, written in Go. It compiles to a single static binary with no CGO and no external runtime dependencies. Its standout feature is bundled SQLite + sqlite-vec for hybrid semantic memory search that works out of the box - no separate vector database needed. It supports multiple LLM providers via OpenRouter and others, chat apps (Telegram, Discord, etc.), cron scheduling, Docker deployment, and a CLI reference for all operations. Configuration lives at `~/.clawlet/config.json`.
 
 ## Getting Started
 
@@ -732,7 +732,7 @@ Clawlet is a lightweight personal AI agent inspired by OpenClaw and nanobot, wri
 
 ## Pros
 
-- Single static binary with no CGO and no runtime — truly drop-anywhere deployment.
+- Single static binary with no CGO and no runtime - truly drop-anywhere deployment.
 - Bundled SQLite + sqlite-vec means hybrid semantic memory search works immediately with no external dependencies.
 - Go-based, so faster startup and lower memory than Python alternatives (nanobot).
 - 9 releases indicate steady, incremental development.
@@ -753,7 +753,7 @@ Clawlet is a lightweight personal AI agent inspired by OpenClaw and nanobot, wri
 
 - REPO: https://github.com/getclawe/clawe
 - README: https://github.com/getclawe/clawe/blob/main/README.md
-- Description: Multi-agent coordination system: think Trello for OpenClaw agents — deploy a team of AI agents that work together, each with their own identity, workspace, and scheduled heartbeats.
+- Description: Multi-agent coordination system: think Trello for OpenClaw agents - deploy a team of AI agents that work together, each with their own identity, workspace, and scheduled heartbeats.
 
 ## How it works
 
@@ -793,7 +793,7 @@ Clawe is a multi-agent orchestration layer built on top of OpenClaw and powered 
 
 - Requires a Convex account (external dependency) even for local use.
 - Small team (2 contributors, 3 releases); limited community and long-term maintenance uncertainty.
-- Tightly coupled to OpenClaw/Anthropic — switching LLM providers requires significant rework.
+- Tightly coupled to OpenClaw/Anthropic - switching LLM providers requires significant rework.
 - Docker Compose requirement adds overhead for simple single-agent use cases.
 - No skill marketplace or plugin ecosystem beyond what OpenClaw provides.
 - AGPL-3.0 license may be restrictive for commercial use cases.
@@ -804,7 +804,7 @@ Clawe is a multi-agent orchestration layer built on top of OpenClaw and powered 
 
 - REPO: https://github.com/prompt-security/clawsec
 - README: https://github.com/prompt-security/clawsec/blob/main/README.md
-- Description: A complete security skill suite for OpenClaw's family of agents — protect your SOUL.md with drift detection, live security recommendations, automated audits, and skill integrity verification. All from one installable suite. Built by Prompt Security.
+- Description: A complete security skill suite for OpenClaw's family of agents - protect your SOUL.md with drift detection, live security recommendations, automated audits, and skill integrity verification. All from one installable suite. Built by Prompt Security.
 
 ## How it works
 
@@ -830,17 +830,17 @@ ClawSec is a skill-of-skills manager: a single installer that deploys, verifies,
 - One-command installation for both agents and humans lowers the barrier to adoption.
 - Live NVD CVE polling and community threat intelligence keep the agent informed of emerging threats automatically.
 - SHA256 checksum verification and signing key consistency guardrails protect against supply chain attacks.
-- Built by Prompt Security, a dedicated AI security company — credible expertise behind the tool.
+- Built by Prompt Security, a dedicated AI security company - credible expertise behind the tool.
 - 6 releases and 6 contributors indicate active, ongoing development.
 
 ## Cons
 
 - Only useful if you are already running an OpenClaw-family agent; no standalone value.
-- Security skills can only protect against known threat patterns — novel prompt injection or zero-day exploits may still bypass them.
+- Security skills can only protect against known threat patterns - novel prompt injection or zero-day exploits may still bypass them.
 - Drift detection and auto-restore could interfere with intentional agent configuration changes if not carefully tuned.
 - Dependency on an external security advisory feed (prompt.security) introduces a third-party trust dependency.
 - AGPL-3.0 license may be restrictive for commercial deployments.
-- The security model assumes the skill installer itself is trustworthy — a bootstrapping trust problem.
+- The security model assumes the skill installer itself is trustworthy - a bootstrapping trust problem.
 
 ---
 
@@ -848,7 +848,7 @@ ClawSec is a skill-of-skills manager: a single installer that deploys, verifies,
 
 - REPO: https://github.com/openclaw/clawhub
 - README: https://github.com/openclaw/clawhub/blob/main/README.md
-- Description: Skill Directory for OpenClaw — the public skill registry for Clawdbot where you can publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). Live at clawhub.ai.
+- Description: Skill Directory for OpenClaw - the public skill registry for Clawdbot where you can publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). Live at clawhub.ai.
 
 ## How it works
 
@@ -876,7 +876,7 @@ ClawHub is a web app (TanStack Start / React / Vite) backed by Convex (DB + file
 
 ## Pros
 
-- Central hub for the OpenClaw skill ecosystem — makes discovering and sharing community skills easy.
+- Central hub for the OpenClaw skill ecosystem - makes discovering and sharing community skills easy.
 - Semantic vector search (OpenAI embeddings) finds relevant skills even with imprecise queries.
 - CLI-first design integrates naturally into agent workflows and automation pipelines.
 - Companion onlycrabs.ai registry for SOUL.md files extends the concept to agent identity/lore sharing.
@@ -885,12 +885,12 @@ ClawHub is a web app (TanStack Start / React / Vite) backed by Convex (DB + file
 
 ## Cons
 
-- Depends on OpenAI embeddings for search — adds cost and a third-party dependency for the registry operator.
+- Depends on OpenAI embeddings for search - adds cost and a third-party dependency for the registry operator.
 - Skill quality varies widely; the ClawHavoc incident (341 malicious skills, 9,000+ compromised installations) shows the risks of a community skill registry.
-- Installing skills from untrusted publishers is a significant security risk — users must vet skills carefully.
+- Installing skills from untrusted publishers is a significant security risk - users must vet skills carefully.
 - Tightly coupled to the OpenClaw ecosystem; not useful for other agent frameworks.
-- The registry is centralized (clawhub.ai) — if the service goes down, skill discovery and install are unavailable.
-- No sandboxed skill execution environment — installed skills run with the same permissions as the agent.
+- The registry is centralized (clawhub.ai) - if the service goes down, skill discovery and install are unavailable.
+- No sandboxed skill execution environment - installed skills run with the same permissions as the agent.
 
 ---
 
@@ -898,17 +898,17 @@ ClawHub is a web app (TanStack Start / React / Vite) backed by Convex (DB + file
 
 - REPO: https://github.com/clawdeckio/clawdeck
 - README: https://github.com/clawdeckio/clawdeck/blob/main/README.md
-- Description: Open source mission control for your OpenClaw agents — a kanban-style dashboard for managing, monitoring, and orchestrating AI agents. Track tasks, assign work to your agents, and collaborate asynchronously. Hosted at clawdeck.io or self-hostable.
+- Description: Open source mission control for your OpenClaw agents - a kanban-style dashboard for managing, monitoring, and orchestrating AI agents. Track tasks, assign work to your agents, and collaborate asynchronously. Hosted at clawdeck.io or self-hostable.
 
 ## How it works
 
-ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, Cache, and Cable) and a Hotwire (Turbo + Stimulus) + Tailwind CSS frontend. It provides a kanban board where you create tasks, organize them across boards, and assign them to OpenClaw agents. Agents poll for assigned tasks via a REST API, work on them, and post progress updates back to the activity feed — which appears in real-time in the dashboard via Hotwire. The full API covers boards, tasks, task statuses, and priorities. Authentication supports both email/password and GitHub OAuth. It can be used via the hosted platform at clawdeck.io (free to start) or self-hosted. The architecture is intentionally flexible enough to support non-OpenClaw agent platforms via the API.
+ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, Cache, and Cable) and a Hotwire (Turbo + Stimulus) + Tailwind CSS frontend. It provides a kanban board where you create tasks, organize them across boards, and assign them to OpenClaw agents. Agents poll for assigned tasks via a REST API, work on them, and post progress updates back to the activity feed - which appears in real-time in the dashboard via Hotwire. The full API covers boards, tasks, task statuses, and priorities. Authentication supports both email/password and GitHub OAuth. It can be used via the hosted platform at clawdeck.io (free to start) or self-hosted. The architecture is intentionally flexible enough to support non-OpenClaw agent platforms via the API.
 
 ## Getting Started
 
-**Option 1 — Hosted (easiest):** Sign up at [clawdeck.io](https://clawdeck.io) — free tier available, no setup required.
+**Option 1 - Hosted (easiest):** Sign up at [clawdeck.io](https://clawdeck.io) - free tier available, no setup required.
 
-**Option 2 — Self-host:**
+**Option 2 - Self-host:**
 
 1. Prerequisites: Ruby 3.3.1, PostgreSQL, Bundler.
 2. Clone and set up:
@@ -925,11 +925,11 @@ ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, 
 
 ## Pros
 
-- Fills a genuine gap: as agent deployments scale beyond one or two instances, centralized visibility and task coordination become essential — ClawDeck addresses this directly.
+- Fills a genuine gap: as agent deployments scale beyond one or two instances, centralized visibility and task coordination become essential - ClawDeck addresses this directly.
 - Kanban-style UI maps naturally to how developers already think about work queues and task management.
 - Real-time activity feed via Hotwire gives live visibility into what agents are doing without polling or refreshing.
 - Dual deployment model (hosted SaaS at clawdeck.io or self-hosted) gives teams flexibility based on their privacy and compliance requirements.
-- MIT license — no restrictions on commercial use or self-hosting.
+- MIT license - no restrictions on commercial use or self-hosting.
 - Full REST API means agents from any framework (not just OpenClaw) can integrate with minimal effort.
 - Active Discord community and open contribution model; PRs welcome with clear CONTRIBUTING.md.
 
@@ -937,8 +937,8 @@ ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, 
 
 - Very early stage (2 contributors, early releases); the README explicitly warns "expect breaking changes."
 - Ruby on Rails stack is less common in the AI/agent developer community than Python or Node.js, which may reduce contributor pool and community familiarity.
-- Tightly positioned around OpenClaw — as the OpenClaw ecosystem matures or fragments, ClawDeck's relevance depends on OpenClaw's trajectory.
-- No built-in agent execution or sandboxing — ClawDeck only manages and monitors; agents must be run and secured separately.
+- Tightly positioned around OpenClaw - as the OpenClaw ecosystem matures or fragments, ClawDeck's relevance depends on OpenClaw's trajectory.
+- No built-in agent execution or sandboxing - ClawDeck only manages and monitors; agents must be run and secured separately.
 - Hosted free tier terms and long-term pricing are not yet published, creating uncertainty for teams planning production deployments.
 - Compared to alternatives like clawe (Convex-backed) or openclaw-mission-control, ClawDeck is more focused on task boards than deep orchestration or approval workflows.
 - Small community; limited real-world production validation at this stage.
@@ -947,7 +947,7 @@ ClawDeck is a Ruby on Rails 8.1 web app backed by PostgreSQL (with Solid Queue, 
 
 - REPO: https://github.com/jlia0/tinyclaw
 - README: https://github.com/jlia0/tinyclaw/blob/main/README.md
-- Description: TinyClaw is a team of personal agents that collaborate with each other — a multi-agent, multi-team, multi-channel 24/7 AI assistant that runs multiple isolated agent teams simultaneously with isolated workspaces, inspired by OpenClaw.
+- Description: TinyClaw is a team of personal agents that collaborate with each other - a multi-agent, multi-team, multi-channel 24/7 AI assistant that runs multiple isolated agent teams simultaneously with isolated workspaces, inspired by OpenClaw.
 
 ## How it works
 
@@ -978,22 +978,22 @@ TinyClaw is a Node.js/Shell-based multi-agent runtime that wraps Claude Code CLI
 
 ## Pros
 
-- Unique multi-agent team collaboration model: agents can chain work sequentially or fan out in parallel via `@mention` syntax — a step beyond single-agent OpenClaw clones.
+- Unique multi-agent team collaboration model: agents can chain work sequentially or fan out in parallel via `@mention` syntax - a step beyond single-agent OpenClaw clones.
 - File-based queue with atomic operations eliminates race conditions and provides reliable message handling without a database.
 - Supports both Anthropic Claude and OpenAI Codex, letting users leverage existing Claude Pro/Max or ChatGPT Plus subscriptions without additional API costs.
-- Multi-channel (Discord, WhatsApp, Telegram) with shared conversation context across all channels — switch devices seamlessly.
+- Multi-channel (Discord, WhatsApp, Telegram) with shared conversation context across all channels - switch devices seamlessly.
 - Live TUI team visualizer (`tinyclaw team visualize`) gives real-time observability into agent chains and handoffs.
 - 8 contributors and 5 releases (latest v0.0.5, Feb 2026) indicate active early development; MIT license with no commercial restrictions.
-- Auto-repairs corrupted `settings.json` (trailing commas, BOM, comments) and creates a `.bak` backup — resilient to common config mistakes.
+- Auto-repairs corrupted `settings.json` (trailing commas, BOM, comments) and creates a `.bak` backup - resilient to common config mistakes.
 
 ## Cons
 
 - Node.js/Shell stack means higher resource usage and slower startup compared to Go/Rust/Zig single-binary alternatives (PicoClaw, ZeroClaw, NullClaw).
-- Hard dependency on Claude Code CLI or Codex CLI — not a standalone runtime; requires a separate CLI installation and active subscription.
+- Hard dependency on Claude Code CLI or Codex CLI - not a standalone runtime; requires a separate CLI installation and active subscription.
 - tmux and jq are required system dependencies, adding friction on Windows (WSL2 required) and some Linux environments.
-- Very early stage (v0.0.x); the update script was broken in v0.0.1 and v0.0.2, requiring a full reinstall — stability is still being established.
+- Very early stage (v0.0.x); the update script was broken in v0.0.1 and v0.0.2, requiring a full reinstall - stability is still being established.
 - WhatsApp integration uses `whatsapp-web.js` (unofficial WhatsApp Web reverse-engineering library), which is fragile and may break with WhatsApp updates or violate WhatsApp ToS.
-- No built-in sandboxing or security hardening — agents run with the same filesystem and shell access as the user; isolation is workspace-directory-only.
+- No built-in sandboxing or security hardening - agents run with the same filesystem and shell access as the user; isolation is workspace-directory-only.
 - Small community (Discord server, GitHub Issues); limited real-world production validation at this stage.
 
 ---
@@ -1243,7 +1243,7 @@ OpenBot follows a "Manager-Agent" philosophy. A primary manager agent analyzes i
 | **Language & runtime** | Rust 1.82+ (~95%). Tokio async. Cargo workspace of 25 crates. Ships as a single static binary. First-class Windows, macOS, and Linux support. |
 | **Agent loop** | 4-phase CLASSIFY → CONTEXT BUILD → TOOL LOOP → POST-TASK with explicit token-budget dashboard in-context. "Finite brain" framing: context treated as working memory, not a log; bounded by `max_tool_iterations` (default 50). Witness verification is default-on for every finish. |
 | **Memory** | λ-Memory: decay-based scoring `importance × e^(-λt)`, tiered fidelity (full → summary → essence → hash) with hash-recall. 14 layers of self-learning including engram memory, blueprints, and Tem Anima user profiling. |
-| **Multi-agent / swarm** | "Many Tems" (v5.4+): JIT swarm coordinating via a shared SQLite Den with time-decaying pheromones — zero LLM-to-LLM chat tokens. Self-reported 5.86× speedup & 3.4× cost reduction on 12 independent functions. |
+| **Multi-agent / swarm** | "Many Tems" (v5.4+): JIT swarm coordinating via a shared SQLite Den with time-decaying pheromones - zero LLM-to-LLM chat tokens. Self-reported 5.86× speedup & 3.4× cost reduction on 12 independent functions. |
 | **Tools, skills & plugins** | 13–14 built-in tools (shell, stealth browser, files, web fetch, git, memory CRUD, λ-recall, key mgmt). Self-extension: agent writes its own Rust/bash/python/node tools and hot-reloads them; MCP client with 14-server registry. |
 
 ## How it works
@@ -1319,13 +1319,13 @@ Add [GITHUB REPO] to the list using the format I asked to be used for the "## Cr
 
 # Deployment/Hosting Options
 
-A survey of the most practical ways to host OpenClaw-family agents (OpenClaw, nanobot, PicoClaw, ZeroClaw, etc.) — from zero-config cloud platforms to always-on home hardware. Each option covers how it works, how to get started, estimated cost, and honest pros/cons.
+A survey of the most practical ways to host OpenClaw-family agents (OpenClaw, nanobot, PicoClaw, ZeroClaw, etc.) - from zero-config cloud platforms to always-on home hardware. Each option covers how it works, how to get started, estimated cost, and honest pros/cons.
 
 ---
 
 - https://github.com/bfzli/clawhost
 
-## Railway (Cloud PaaS — Easiest)
+## Railway (Cloud PaaS - Easiest)
 
 **Best for:** Developers who want a public URL and 24/7 uptime with zero server management.
 
@@ -1351,11 +1351,11 @@ Railway is a full-stack cloud platform that hosts OpenClaw as a containerized se
 
 - **Railway Hobby plan:** ~$5–10/month for the container.
 - **AI API costs:** Claude ~$5–30/month, GPT ~$5–40/month, Gemini often free for personal use.
-- Free tier available but sleeps on inactivity — Hobby plan required for always-on 24/7 operation.
+- Free tier available but sleeps on inactivity - Hobby plan required for always-on 24/7 operation.
 
 ### Pros
 
-- Zero terminal or server management — entire setup is browser-based; no command line needed.
+- Zero terminal or server management - entire setup is browser-based; no command line needed.
 - Public HTTPS URL out of the box; accessible from phone via browser or messaging apps.
 - Multiple instances supported (deploy template again for a separate personal/work agent).
 - Backups are portable: export from `/setup`, download `.tar.gz`, re-import anywhere (VPS, Docker, home server).
@@ -1363,21 +1363,21 @@ Railway is a full-stack cloud platform that hosts OpenClaw as a containerized se
 
 ### Cons
 
-- No terminal access inside the container — advanced config requires environment variables only.
+- No terminal access inside the container - advanced config requires environment variables only.
 - Free tier sleeps on inactivity; Hobby plan required for always-on 24/7 operation.
-- Data lives on Railway's infrastructure — less privacy than self-hosting.
+- Data lives on Railway's infrastructure - less privacy than self-hosting.
 - One AI provider active at a time (can switch via setup wizard re-run).
 - Railway pricing can change; no long-term cost guarantee.
 
 ---
 
-## Hostinger VPS (Cloud VPS — Best Value for Full Control)
+## Hostinger VPS (Cloud VPS - Best Value for Full Control)
 
 **Best for:** Users who want a dedicated Linux server with root access at low cost, without managing physical hardware.
 
 ### How it works
 
-Hostinger offers OpenClaw-specific VPS plans with a one-click Docker template that pre-installs OpenClaw (via Docker Compose) on an Ubuntu VPS. After provisioning, you complete onboarding via the VPS terminal (SSH or Hostinger's browser terminal) and access the dashboard at the server's public IP. The VPS is a dedicated Linux environment — you have full root access, can install additional tools, and the agent runs persistently as a Docker service. Hostinger also supports a WordPress integration skill for content automation.
+Hostinger offers OpenClaw-specific VPS plans with a one-click Docker template that pre-installs OpenClaw (via Docker Compose) on an Ubuntu VPS. After provisioning, you complete onboarding via the VPS terminal (SSH or Hostinger's browser terminal) and access the dashboard at the server's public IP. The VPS is a dedicated Linux environment - you have full root access, can install additional tools, and the agent runs persistently as a Docker service. Hostinger also supports a WordPress integration skill for content automation.
 
 ### Getting Started
 
@@ -1397,26 +1397,26 @@ Hostinger offers OpenClaw-specific VPS plans with a one-click Docker template th
 
 ### Cost
 
-- **KVM 2 plan:** ~$5–8/month (2 vCPU, 8GB RAM, 100GB NVMe) — more than enough for OpenClaw.
+- **KVM 2 plan:** ~$5–8/month (2 vCPU, 8GB RAM, 100GB NVMe) - more than enough for OpenClaw.
 - **AI API costs:** separate (Claude, OpenAI, Gemini).
-- No sleep/idle limits — VPS runs 24/7 for the flat monthly fee.
+- No sleep/idle limits - VPS runs 24/7 for the flat monthly fee.
 
 ### Pros
 
-- Full root Linux access — install any tools, run multiple agents, customize freely.
+- Full root Linux access - install any tools, run multiple agents, customize freely.
 - One-click OpenClaw Docker template removes manual installation friction.
 - Flat monthly cost with no per-request charges; predictable billing.
-- VPS isolates the agent from your personal desktop — better security posture than running locally.
+- VPS isolates the agent from your personal desktop - better security posture than running locally.
 - Hostinger's hPanel makes DNS, firewall, and SSL management accessible to non-sysadmins.
 - Good global data center coverage; low latency for most regions.
 
 ### Cons
 
-- Requires basic Linux/SSH comfort — not as zero-config as Railway.
+- Requires basic Linux/SSH comfort - not as zero-config as Railway.
 - Hostinger support pages are not publicly crawlable; documentation must be accessed via their portal directly.
-- No built-in auto-scaling — if agent workload spikes, you must manually upgrade the plan.
+- No built-in auto-scaling - if agent workload spikes, you must manually upgrade the plan.
 - VPS data is on Hostinger's infrastructure; review their data residency policies for sensitive use cases.
-- OpenClaw's known security issues (CVEs, exposed gateway ports) require manual hardening — bind gateway to `127.0.0.1` and use a reverse proxy (nginx/Caddy) with HTTPS.
+- OpenClaw's known security issues (CVEs, exposed gateway ports) require manual hardening - bind gateway to `127.0.0.1` and use a reverse proxy (nginx/Caddy) with HTTPS.
 
 ### Key Links
 
@@ -1429,15 +1429,15 @@ Hostinger offers OpenClaw-specific VPS plans with a one-click Docker template th
 
 ---
 
-## AWS with Amazon Bedrock (Cloud — Enterprise / Production)
+## AWS with Amazon Bedrock (Cloud - Enterprise / Production)
 
 **Best for:** Teams or power users who want enterprise-grade security, compliance, multi-model flexibility, and no external API key management.
 
 ### How it works
 
-The [aws-samples/sample-OpenClaw-on-AWS-with-Bedrock](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) project provides a CloudFormation template that deploys OpenClaw on AWS using Amazon Bedrock as the unified LLM API — eliminating the need to manage Anthropic/OpenAI/Google API keys directly. Two deployment modes are available:
+The [aws-samples/sample-OpenClaw-on-AWS-with-Bedrock](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) project provides a CloudFormation template that deploys OpenClaw on AWS using Amazon Bedrock as the unified LLM API - eliminating the need to manage Anthropic/OpenAI/Google API keys directly. Two deployment modes are available:
 
-- **Serverless (AgentCore Runtime):** Recommended for production. Agents execute on-demand; pay only when running. Typical cost $15–30/month vs $50/month for always-on EC2 — 40–70% savings for typical usage.
+- **Serverless (AgentCore Runtime):** Recommended for production. Agents execute on-demand; pay only when running. Typical cost $15–30/month vs $50/month for always-on EC2 - 40–70% savings for typical usage.
 - **Standard (EC2):** OpenClaw runs on a dedicated EC2 instance (Graviton ARM for best price/performance, or EC2 Mac for Apple Silicon workflows). Predictable fixed cost, full control, 24/7 availability.
 
 CloudFormation automates VPC, subnets, security groups, EC2 provisioning, Node.js/Docker install, Bedrock integration, and gateway token generation. Access is via SSM Session Manager (no public ports exposed). An alternative Kiro AI-guided deployment lets you deploy by chatting with an AI assistant instead of running commands.
@@ -1446,7 +1446,7 @@ CloudFormation automates VPC, subnets, security groups, EC2 provisioning, Node.j
 
 1. Prerequisites: AWS account with Bedrock access, AWS CLI + SSM Session Manager Plugin installed, EC2 key pair created in target region.
 2. Enable Bedrock models in the [Bedrock Console](https://console.aws.amazon.com/bedrock/) for your region.
-3. **One-click deploy (recommended — ~8 min):** Click the **Launch Stack** button in the [README](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) → select your EC2 key pair → deploy → check **CloudFormation Outputs** tab for the ready-to-use URL.
+3. **One-click deploy (recommended - ~8 min):** Click the **Launch Stack** button in the [README](https://github.com/aws-samples/sample-OpenClaw-on-AWS-with-Bedrock) → select your EC2 key pair → deploy → check **CloudFormation Outputs** tab for the ready-to-use URL.
 4. **CLI deploy (alternative):**
    ```
    ./scripts/deploy.sh clawdbot-bedrock us-west-2 your-keypair
@@ -1464,22 +1464,22 @@ CloudFormation automates VPC, subnets, security groups, EC2 provisioning, Node.j
 
 ### Pros
 
-- IAM roles eliminate API key risks — no Anthropic/OpenAI keys stored in config files.
-- CloudTrail logs every API call; VPC Endpoints keep traffic private — enterprise compliance-ready.
+- IAM roles eliminate API key risks - no Anthropic/OpenAI keys stored in config files.
+- CloudTrail logs every API call; VPC Endpoints keep traffic private - enterprise compliance-ready.
 - Multi-model support: switch between Claude 4.6, Nova, DeepSeek via Bedrock without reconfiguring.
-- SSM Session Manager access means no public ports exposed — strongest network security posture of any option.
+- SSM Session Manager access means no public ports exposed - strongest network security posture of any option.
 - Works in 30+ AWS regions via Global CRIS profiles.
 - EC2 Mac option supports Apple Silicon workflows (iOS/macOS development teams).
 - 8 contributors, actively maintained by AWS Samples.
 
 ### Cons
 
-- Most complex setup of all options — requires AWS account, CLI tools, IAM knowledge, and Bedrock model enablement.
+- Most complex setup of all options - requires AWS account, CLI tools, IAM knowledge, and Bedrock model enablement.
 - Cost is higher than Railway or Hostinger for simple personal use (~$55–80/month total vs $10–15/month).
 - Bedrock model availability varies by region; must enable models manually before deployment.
-- EC2 Mac instances have a 24-hour minimum allocation — expensive for testing.
+- EC2 Mac instances have a 24-hour minimum allocation - expensive for testing.
 - CloudFormation stack teardown required to fully clean up resources (easy to forget and incur charges).
-- SSM port forwarding session must be kept open to access the Web UI — not as convenient as a public URL.
+- SSM port forwarding session must be kept open to access the Web UI - not as convenient as a public URL.
 
 ### Key Links
 
@@ -1493,7 +1493,7 @@ CloudFormation automates VPC, subnets, security groups, EC2 provisioning, Node.j
 
 ---
 
-## Mac Mini (Self-Hosted — Best Home Server Option)
+## Mac Mini (Self-Hosted - Best Home Server Option)
 
 **Best for:** Privacy-conscious users who want a silent, always-on, energy-efficient home AI server with full local control and optionally local LLM inference.
 
@@ -1531,16 +1531,16 @@ Community reports (Reddit r/macmini, dev.to) confirm the Mac Mini as the go-to "
 ### Cost
 
 - **Hardware:** Mac Mini M2 (8GB) ~$599 new / ~$350–450 used. M4 (16GB) ~$799.
-- **Electricity:** ~6–12W idle = ~$5–10/year at average US rates — essentially free to run.
+- **Electricity:** ~6–12W idle = ~$5–10/year at average US rates - essentially free to run.
 - **AI API costs:** Claude/OpenAI as usual, or $0 with local Ollama/MLX models.
 - **Break-even vs cloud:** Pays for itself vs a $10/month VPS in ~3–4 years; vs $50/month AWS in ~1 year.
 
 ### Pros
 
-- Silent, ultra-low-power (6–12W idle) — can run 24/7 on a desk without noise or meaningful electricity cost.
+- Silent, ultra-low-power (6–12W idle) - can run 24/7 on a desk without noise or meaningful electricity cost.
 - Full macOS environment: native Node.js, no WSL2 friction, launchd for reliable auto-start on boot.
-- Apple Silicon (M2/M4) unified memory enables local LLM inference via Ollama or MLX — run agents with zero API costs and full privacy.
-- All data stays on your hardware — strongest privacy posture of any option.
+- Apple Silicon (M2/M4) unified memory enables local LLM inference via Ollama or MLX - run agents with zero API costs and full privacy.
+- All data stays on your hardware - strongest privacy posture of any option.
 - Can run 8+ specialized agents simultaneously on a single M4 Mini (community validated on Reddit).
 - Deep Apple ecosystem integration: iMessage, Calendar, Reminders, Shortcuts accessible to agents.
 - One-time hardware cost; no recurring hosting fees.
@@ -1548,10 +1548,10 @@ Community reports (Reddit r/macmini, dev.to) confirm the Mac Mini as the go-to "
 ### Cons
 
 - Upfront hardware cost ($350–800) vs $5–10/month cloud.
-- Requires home network to stay up — power outages, ISP downtime, or router issues kill the agent.
-- Remote access requires a tunnel (Tailscale/Cloudflare) or port forwarding — adds setup complexity.
+- Requires home network to stay up - power outages, ISP downtime, or router issues kill the agent.
+- Remote access requires a tunnel (Tailscale/Cloudflare) or port forwarding - adds setup complexity.
 - Running large local LLMs requires 16GB+ RAM (M4 Pro/Max for serious inference); base M2/M4 8GB is limited to smaller models.
-- No managed backups — you must set up Time Machine or rsync yourself.
+- No managed backups - you must set up Time Machine or rsync yourself.
 - Security is your responsibility: no managed firewall, no automatic CVE patching.
 
 ### Key Links
@@ -1570,7 +1570,7 @@ Community reports (Reddit r/macmini, dev.to) confirm the Mac Mini as the go-to "
 
 ### How it works
 
-OpenClaw does not support native Windows installation — it relies on Linux system services (POSIX process management, Unix sockets, WhatsApp Web protocol). The official solution is **WSL2 (Windows Subsystem for Linux)** with Ubuntu, which provides a full Linux kernel running inside Windows with near-native performance. The OpenClaw CLI and gateway run entirely inside the WSL2 Ubuntu environment. The Web UI is accessible from Windows browsers at `http://localhost:18789` (with a portproxy rule if localhost forwarding fails). A Windows Task Scheduler entry auto-starts the WSL2 gateway service on Windows login.
+OpenClaw does not support native Windows installation - it relies on Linux system services (POSIX process management, Unix sockets, WhatsApp Web protocol). The official solution is **WSL2 (Windows Subsystem for Linux)** with Ubuntu, which provides a full Linux kernel running inside Windows with near-native performance. The OpenClaw CLI and gateway run entirely inside the WSL2 Ubuntu environment. The Web UI is accessible from Windows browsers at `http://localhost:18789` (with a portproxy rule if localhost forwarding fails). A Windows Task Scheduler entry auto-starts the WSL2 gateway service on Windows login.
 
 ### Getting Started
 
@@ -1608,7 +1608,7 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
    $wslIp = (wsl -d Ubuntu -- hostname -I).Trim().Split(" ")[0]
    netsh interface portproxy add v4tov4 listenaddress=0.0.0.0 listenport=18789 connectaddress=$wslIp connectport=18789
    ```
-8. Performance tip: store all OpenClaw files inside the WSL2 filesystem (`/home/username/`), not on `/mnt/c/` — cross-filesystem access is 10–20x slower.
+8. Performance tip: store all OpenClaw files inside the WSL2 filesystem (`/home/username/`), not on `/mnt/c/` - cross-filesystem access is 10–20x slower.
 9. Limit WSL2 resource usage by creating `C:\Users\YourName\.wslconfig`:
    ```
    [wsl2]
@@ -1619,13 +1619,13 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 ### Cost
 
-- **Hardware:** Uses your existing Windows PC — no additional hardware cost.
-- **Electricity:** A desktop PC draws 50–150W idle vs 6–12W for a Mac Mini — meaningfully higher if running 24/7.
+- **Hardware:** Uses your existing Windows PC - no additional hardware cost.
+- **Electricity:** A desktop PC draws 50–150W idle vs 6–12W for a Mac Mini - meaningfully higher if running 24/7.
 - **AI API costs:** Claude/OpenAI/Gemini as usual.
 
 ### Pros
 
-- Uses hardware you already own — zero additional hardware cost.
+- Uses hardware you already own - zero additional hardware cost.
 - WSL2 provides a genuine Linux environment with near-native performance; most Linux guides apply directly.
 - Full control over data, no cloud dependency, no recurring hosting fees.
 - Windows Task Scheduler + systemd combination gives reliable auto-start on boot.
@@ -1634,13 +1634,13 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 ### Cons
 
-- WSL2 is required — native Windows install is not supported; adds setup friction vs macOS or Linux.
+- WSL2 is required - native Windows install is not supported; adds setup friction vs macOS or Linux.
 - WSL2 IP changes on restart, requiring portproxy rules to be refreshed (automate via Task Scheduler).
-- Gateway won't auto-start after reboot without explicit Task Scheduler setup — easy to miss.
+- Gateway won't auto-start after reboot without explicit Task Scheduler setup - easy to miss.
 - WhatsApp QR code rendering can fail in Windows terminals; requires `--use-web-qr` flag or terminal font adjustment.
 - High idle power draw if running 24/7 on a desktop PC (50–150W) vs Mac Mini (6–12W) or cloud VPS.
 - Windows Defender can flag WSL2 processes; requires exclusions to avoid performance degradation.
-- Security hardening is manual — bind gateway to `127.0.0.1`, use strong auth tokens, update regularly to patch CVEs.
+- Security hardening is manual - bind gateway to `127.0.0.1`, use strong auth tokens, update regularly to patch CVEs.
 
 ### Key Links
 
@@ -1677,7 +1677,7 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 - REPO: https://github.com/openclaw/openclaw
 - Website: https://openclaw.ai/
 - Docs: https://docs.openclaw.ai/
-- Description: The original OpenClaw personal AI assistant — the core runtime, Gateway, CLI, and companion apps that the entire ecosystem is built on. See the full entry [#18 openclaw](#18-openclaw) above for complete details.
+- Description: The original OpenClaw personal AI assistant - the core runtime, Gateway, CLI, and companion apps that the entire ecosystem is built on. See the full entry [#18 openclaw](#18-openclaw) above for complete details.
 
 ## 2. clawdeck
 
@@ -1699,7 +1699,7 @@ OpenClaw does not support native Windows installation — it relies on Linux sys
 
 Below are sites and resource collections of skills one can use
 
-- https://github.com/openclaw/clawhub + https://clawhub.ai/ - The public skill registry for OpenClaw — publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
+- https://github.com/openclaw/clawhub + https://clawhub.ai/ - The public skill registry for OpenClaw - publish, version, search, and install text-based agent skills (SKILL.md plus supporting files). See the full entry [#15 clawhub](#15-clawhub) above for complete details.
 - https://github.com/VoltAgent/awesome-openclaw-skills - A curated list of awesome skills for OpenClaw agents.
 - https://github.com/seqis/OpenClaw-Skills-Converted-From-Claude-Code
 

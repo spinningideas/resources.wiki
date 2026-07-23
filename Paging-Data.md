@@ -15,7 +15,7 @@ Paging (or pagination) is the practice of dividing a large result set into small
 
 **Resource Protection**
 - Unbounded queries are a common cause of accidental DDoS against your own database. Paging puts a hard ceiling on the work done per request.
-- Memory pressure on API servers is reduced — the server never needs to hold an entire table in memory to serialize a response.
+- Memory pressure on API servers is reduced - the server never needs to hold an entire table in memory to serialize a response.
 - Client-side rendering (virtual lists, infinite scroll) is only tractable when data arrives in small, predictable increments.
 
 **Consistency & Predictability**
@@ -24,10 +24,10 @@ Paging (or pagination) is the practice of dividing a large result set into small
 
 ## Sources & Further Reading
 
-- **SQL paging patterns (OFFSET vs keyset):** https://use-the-index-luke.com/sql/partial-results/fetch-next-page — Use The Index, Luke — practical guide to efficient pagination in SQL with real query plans.
-- **PostgreSQL LIMIT/OFFSET performance:** https://www.postgresql.org/docs/current/queries-limit.html — official docs covering `LIMIT`, `OFFSET`, and cursor-based approaches.
-- **HTTP API design for pagination:** https://developers.google.com/apis-explorer — Google API design guide covers `pageToken`, `pageSize`, and standard pagination patterns used in production REST APIs.
-- **Web performance & payload size:** https://web.dev/performance/ — Google web performance guidance, including payload budgets and time-to-first-byte.
+- **SQL paging patterns (OFFSET vs keyset):** https://use-the-index-luke.com/sql/partial-results/fetch-next-page - Use The Index, Luke - practical guide to efficient pagination in SQL with real query plans.
+- **PostgreSQL LIMIT/OFFSET performance:** https://www.postgresql.org/docs/current/queries-limit.html - official docs covering `LIMIT`, `OFFSET`, and cursor-based approaches.
+- **HTTP API design for pagination:** https://developers.google.com/apis-explorer - Google API design guide covers `pageToken`, `pageSize`, and standard pagination patterns used in production REST APIs.
+- **Web performance & payload size:** https://web.dev/performance/ - Google web performance guidance, including payload budgets and time-to-first-byte.
 
 ## JavaScript/TypeScript Paging
 
@@ -35,7 +35,7 @@ The examples below show a complete set of type definitions and a practical examp
 
 ### Type Definitions
 
-**`ApiSearchRequest`** — sent to the server to request a page of results.
+**`ApiSearchRequest`** - sent to the server to request a page of results.
 
 ```typescript
 export default interface ApiSearchRequest {
@@ -47,7 +47,7 @@ export default interface ApiSearchRequest {
 }
 ```
 
-**`Pagination`** — returned by the server, carries all metadata needed to render pagination controls.
+**`Pagination`** - returned by the server, carries all metadata needed to render pagination controls.
 
 ```typescript
 export class Pagination {
@@ -74,7 +74,7 @@ export class Pagination {
 }
 ```
 
-**`ApiResponse<T>`** — generic wrapper for non-paged responses.
+**`ApiResponse<T>`** - generic wrapper for non-paged responses.
 
 ```typescript
 export interface ApiResponse<T> {
@@ -85,7 +85,7 @@ export interface ApiResponse<T> {
 }
 ```
 
-**`ApiResponsePaged<T>`** — generic wrapper for paged responses; extends the base response with a `pagination` field.
+**`ApiResponsePaged<T>`** - generic wrapper for paged responses; extends the base response with a `pagination` field.
 
 ```typescript
 export default interface ApiResponsePaged<T> {
@@ -131,14 +131,14 @@ async function fetchPaged<T>(
   });
 
   if (!response.ok) {
-    throw new Error(`HTTP error — status: ${response.status}`);
+    throw new Error(`HTTP error - status: ${response.status}`);
   }
 
   return response.json() as Promise<ApiResponsePaged<T[]>>;
 }
 
 // -------------------------------------------------------
-// Example 1 — Fetch the first page
+// Example 1 - Fetch the first page
 // -------------------------------------------------------
 const request: ApiSearchRequest = {
   searchTerm: "widget",
@@ -162,7 +162,7 @@ if (page1.success && page1.data) {
 }
 
 // -------------------------------------------------------
-// Example 2 — Fetch the next page (if one exists)
+// Example 2 - Fetch the next page (if one exists)
 // -------------------------------------------------------
 if (page1.pagination?.hasNextPage) {
   const page2 = await fetchPaged<Product>(
@@ -176,7 +176,7 @@ if (page1.pagination?.hasNextPage) {
 }
 
 // -------------------------------------------------------
-// Example 3 — Walk all pages automatically
+// Example 3 - Walk all pages automatically
 // -------------------------------------------------------
 async function fetchAllPages<T>(
   url: string,

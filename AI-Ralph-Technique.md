@@ -41,7 +41,7 @@ The loop operates linearly, executing one task at a time rather than attempting 
 
 ## How a Developer Can Use It
 
-To utilize a Ralph loop generally, a developer needs to set up a specific environment and file structure. This approach relies on "context engineering"—ensuring the right cargo is loaded onto the train before it leaves the station.
+To utilize a Ralph loop generally, a developer needs to set up a specific environment and file structure. This approach relies on "context engineering"-ensuring the right cargo is loaded onto the train before it leaves the station.
 
 ### 1. Preparation Phase
 Before running the loop, the developer must create the necessary artifacts:

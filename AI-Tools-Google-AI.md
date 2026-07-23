@@ -280,7 +280,7 @@ Pomelli is an experimental AI marketing tool from Google Labs and Google DeepMin
 
 ## Description
 
-Opal is a Google Labs experimental tool that lets you build and share AI "mini-apps" by chaining prompts, Gemini model calls, and tools using natural language plus a visual editor—no code required. It’s aimed at rapid prototyping and sharing workflows that turn plain-language descriptions into functional AI apps.
+Opal is a Google Labs experimental tool that lets you build and share AI "mini-apps" by chaining prompts, Gemini model calls, and tools using natural language plus a visual editor-no code required. It’s aimed at rapid prototyping and sharing workflows that turn plain-language descriptions into functional AI apps.
 
 ## How to Get Started
 
@@ -309,7 +309,7 @@ Opal is a Google Labs experimental tool that lets you build and share AI "mini-a
 ## Example Usages
 
 - **Non-Technical:** Describe “plan my weekly meals from a grocery list and output a shopping checklist,” tweak steps in the visual editor, then share with family.
-- **Technical/Team:** Prototype a lead-qualifier app that ingests form submissions, scores leads with a Gemini call, enriches via a tool step, and outputs a Google Sheet—built and iterated via natural language edits.
+- **Technical/Team:** Prototype a lead-qualifier app that ingests form submissions, scores leads with a Gemini call, enriches via a tool step, and outputs a Google Sheet-built and iterated via natural language edits.
 
 ## Youtube Videos
 
@@ -411,7 +411,7 @@ Firebase Studio is an AI-assisted workspace for full-stack, multiplatform app de
 # Project Jules
 
 **Description**
-Project Jules (jules.google) is an AI-powered asynchronous coding agent. Unlike chat interfaces, Jules lives where the code lives—integrating directly with GitHub. It explores repositories, plans changes, and executes complex tasks (like migrations, bug fixes, or feature additions) by creating pull requests with detailed implementation notes.
+Project Jules (jules.google) is an AI-powered asynchronous coding agent. Unlike chat interfaces, Jules lives where the code lives-integrating directly with GitHub. It explores repositories, plans changes, and executes complex tasks (like migrations, bug fixes, or feature additions) by creating pull requests with detailed implementation notes.
 
 **How to Get Started**
 

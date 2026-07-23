@@ -17,8 +17,8 @@ Core areas:
 
 Resources:
 
-- [MDN — Learn web development](https://developer.mozilla.org/en-US/docs/Learn)
-- [web.dev — Learn HTML, CSS, and JavaScript](https://web.dev/learn)
+- [MDN - Learn web development](https://developer.mozilla.org/en-US/docs/Learn)
+- [web.dev - Learn HTML, CSS, and JavaScript](https://web.dev/learn)
 - Internal wiki: [JavaScript](https://github.com/spinningideas/resources/wiki/Javascript)
 - Internal wiki: [Flexbox](https://github.com/spinningideas/resources/wiki/Flexbox)
 
@@ -77,8 +77,8 @@ Core areas:
 
 Resources:
 
-- [Patterns.dev — React patterns](https://www.patterns.dev/react/)
-- [React.dev — Thinking in React](https://react.dev/learn/thinking-in-react)
+- [Patterns.dev - React patterns](https://www.patterns.dev/react/)
+- [React.dev - Thinking in React](https://react.dev/learn/thinking-in-react)
 - Internal wiki: [React-JS-Hooks](https://github.com/spinningideas/resources/wiki/React-JS-Hooks)
 - Internal wiki: [React-JS-Folder-Structure](https://github.com/spinningideas/resources/wiki/React-JS-Folder-Structure)
 - Internal wiki: [Front-End-Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
@@ -151,7 +151,7 @@ Resources:
 
 - [shadcn/ui documentation](https://ui.shadcn.com/docs)
 - [The Ultimate shadcn/ui Handbook (2026)](https://shadcnspace.com/blog/shadcn-ui-handbook)
-- [shadcn/ui changelog — Base UI](https://ui.shadcn.com/docs/changelog/2026-01-base-ui)
+- [shadcn/ui changelog - Base UI](https://ui.shadcn.com/docs/changelog/2026-01-base-ui)
 - Internal wiki: [React-Tailwind-ShadCN-UI-Libraries](https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries)
 - Internal wiki: [Icons](https://github.com/spinningideas/resources/wiki/Icons)
 - Internal wiki: [React-UI-Toolkits](https://github.com/spinningideas/resources/wiki/React-UI-Toolkits)
@@ -298,9 +298,9 @@ Resources:
 - [Chrome DevTools Performance features reference](https://developer.chrome.com/docs/devtools/performance/reference)
 - [Chrome DevTools for Debugging Web Performance](https://calendar.perfplanet.com/2025/chrome-devtools-for-debugging-web-performance/)
 - [Mastering Chrome DevTools for Web Performance Optimization](https://blog.khriztianmoreno.dev/en/posts/mastering-chrome-devtools-for-web-performance-optimization/)
-- [DebugBear — Frontend Performance Monitoring](https://www.debugbear.com/docs/frontend-performance-monitoring)
+- [DebugBear - Frontend Performance Monitoring](https://www.debugbear.com/docs/frontend-performance-monitoring)
 - [SpeedCurve](https://www.speedcurve.com/)
-- [web.dev — Optimize Web Vitals](https://web.dev/optimize-vitals)
+- [web.dev - Optimize Web Vitals](https://web.dev/optimize-vitals)
 
 # Performance Optimization
 
@@ -323,7 +323,7 @@ Core areas:
 
 Resources:
 
-- [web.dev — Core Web Vitals](https://web.dev/vitals)
+- [web.dev - Core Web Vitals](https://web.dev/vitals)
 - [How to Improve Core Web Vitals in 2026](https://www.pagespeedmatters.com/resources/guides/complete-core-web-vitals-guide)
 - [Core Web Vitals in 2026: How to Actually Pass](https://mecanik.dev/en/posts/core-web-vitals-2026-how-to-pass/)
 

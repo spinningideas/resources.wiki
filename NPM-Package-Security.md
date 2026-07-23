@@ -17,7 +17,7 @@ Securing the consumption side of the supply chain requires moving away from impl
 - **SemVer Risks:** The **caret (^) operator** is considered high risk for production as it allows silent updates to any version below the next major release, potentially pulling in a poisoned update. **Exact pinning** (no range operator) is the safest method to eliminate automatic resolution.
 - **Lockfile Enforcement:** A lockfile (`package-lock.json`) records the **exact version** of every dependency in the tree. While it should be committed to version control to help teammates, npm ignores it during package publication, meaning consumers rely on `package.json` ranges unless strict install commands are used.
 - **Install Commands:** The command `npm install` may override the lockfile based on `package.json` ranges. To ensure a reproducible and secure build, developers must use **`npm ci`** (or `yarn install --frozen-lockfile`), which fails if the lockfile and manifest are out of sync.
-- **Vendoring:** For critical infrastructure, experts recommend "vendoring"—taking a frozen, audited copy of a dependency and storing it locally rather than pulling it from the internet during every build.
+- **Vendoring:** For critical infrastructure, experts recommend "vendoring"-taking a frozen, audited copy of a dependency and storing it locally rather than pulling it from the internet during every build.
 
 ### 3. Publisher Security and Identity Protection
 

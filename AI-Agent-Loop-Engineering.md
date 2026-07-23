@@ -8,7 +8,7 @@ For the last two years the dominant skill in AI-assisted coding was prompt engin
 
 ## What is a loop?
 
-A loop is a small, autonomous control system that replaces manual prompting with a closed-loop execution cycle. It starts with a specific goal and a clear definition of done. The loop manages the primary agent—keeping it running on a schedule, spawning helpers, and feeding it new work. As the agent works, the loop continuously saves progress to a durable state, evaluates the gap between the current state and the goal, and runs separate subagents to verify the results. It then retries on any remaining gaps, repeating this cycle of action, state-saving, and verification until the "done criteria" are met or the retry limit is reached.
+A loop is a small, autonomous control system that replaces manual prompting with a closed-loop execution cycle. It starts with a specific goal and a clear definition of done. The loop manages the primary agent-keeping it running on a schedule, spawning helpers, and feeding it new work. As the agent works, the loop continuously saves progress to a durable state, evaluates the gap between the current state and the goal, and runs separate subagents to verify the results. It then retries on any remaining gaps, repeating this cycle of action, state-saving, and verification until the "done criteria" are met or the retry limit is reached.
 
 The same parts are showing up in Claude Code, OpenAI Codex, Pi.dev, and in community tools like the [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) repository.
 
@@ -112,15 +112,15 @@ The model is becoming a commodity fast. What grows in value is the system you wr
 
 ## References & Resources
 
-- [Addy Osmani — Loop Engineering](https://addyosmani.com/blog/loop-engineering/)
+- [Addy Osmani - Loop Engineering](https://addyosmani.com/blog/loop-engineering/)
 - [cobusgreyling/loop-engineering on GitHub](https://github.com/cobusgreyling/loop-engineering)
 - [Loop Engineering in 9 Minutes (YouTube)](https://www.youtube.com/watch?v=nKlF15Ic78w)
 - [Loop Engineering 8-Minute Walkthrough (YouTube)](https://www.youtube.com/watch?v=4biXYSNkn9Y)
-- [YouTube — related segment at 6:50](https://youtu.be/SlGRN8jh2RI?t=410)
+- [YouTube - related segment at 6:50](https://youtu.be/SlGRN8jh2RI?t=410)
 - [pi.dev packages / pi-goal-x](https://pi.dev/packages/pi-goal-x)
 - [Michaelliv/pi-goal on GitHub](https://github.com/Michaelliv/pi-goal)
-- [OpenAI Codex Cookbook — Using Goals in Codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
-- [Lenny's Newsletter — The Codex Feature That Works While You Sleep](https://www.lennysnewsletter.com/p/the-codex-feature-that-works-while)
+- [OpenAI Codex Cookbook - Using Goals in Codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
+- [Lenny's Newsletter - The Codex Feature That Works While You Sleep](https://www.lennysnewsletter.com/p/the-codex-feature-that-works-while)
 - https://youtu.be/4biXYSNkn9Y?si=gt8eca-AlvZM-zvt - Loop Engineering explained in 8min by
   [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode)
 
@@ -147,11 +147,11 @@ Pi.dev supports long-running goals through extensions such as `pi-goal`, `Pi-Age
 
 Common commands:
 
-- `/goal <objective>` — start a goal; review the agent's draft, then approve
-- `/goal status` — show objective, criteria, constraints, progress, and blockers
-- `/goal import <path>` — pull in a PRD or docs folder as goal context
-- `/goal pause` / `/goal resume` — control execution
-- `/goal complete` / `/goal clear` — finish or remove the goal
+- `/goal <objective>` - start a goal; review the agent's draft, then approve
+- `/goal status` - show objective, criteria, constraints, progress, and blockers
+- `/goal import <path>` - pull in a PRD or docs folder as goal context
+- `/goal pause` / `/goal resume` - control execution
+- `/goal complete` / `/goal clear` - finish or remove the goal
 
 Example: `/goal refactor the auth service so all unit tests pass and no public API signatures change`, review the draft, then run `/goal start` (or approve in the UI) and let Pi iterate.
 
