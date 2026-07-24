@@ -19,7 +19,7 @@ Below is a directory of these solutions and agent platforms that run locally, se
   - [AFKBOT](#afkbot)
   - [AICoworker](#aicoworker)
   - [Alook](#alook)
-  - [EzCoworker](#ezcoworker)
+  - [Devin](#devin)
   - [OpenBridge](#openbridge)
   - [Goose](#goose)
   - [OpenCode](#opencode)
@@ -112,13 +112,13 @@ OpenClaw is a local-first, multi-channel AI agent gateway. You install it locall
 - **Hosted / SaaS:** Yes - claim agent email addresses and hosted relay via alook.ai
 - **Notes:** Collaborative AI workforce with email-native agents, kanban, calendar, and role-based coordination.
 
-## EzCoworker
+## Devin
 
-- **URLs:** [ezinsights.ai/ai-coworker](https://ezinsights.ai/ai-coworker/) | [GitHub](https://github.com/EzinsightsInc/EzCoworker)
-- **Cost:** Community Edition free for internal business use; Enterprise Cloud plans start around $0/$19/$99 per month
-- **Self-hosted / local:** Yes - one-command Docker Compose deploy on your own servers
-- **Hosted / SaaS:** Yes - EzInsights Enterprise Cloud and on-prem options
-- **Notes:** Multi-user Claude Code CLI-based coworker with Docker-isolated agents, MCP tools, and an admin dashboard.
+- **URLs:** [devin.ai](https://devin.ai/) | [Pricing](https://devin.ai/pricing) | [Docs](https://docs.devin.ai/)
+- **Cost:** Free plan available; Pro $20/mo, Max $200/mo, Teams $80/mo + $40/mo per full seat; on-demand credits for usage beyond plan quota
+- **Self-hosted / local:** Self-hosted deployment is in maintenance mode and not open to new customers; Devin is primarily a hosted service
+- **Hosted / SaaS:** Yes - fully managed and single-tenant hosted options via [app.devin.ai](https://app.devin.ai)
+- **Notes:** Devin is an autonomous AI software engineer that plans, writes, debugs, and deploys code from natural-language tasks, with integrations for GitHub, Slack, Linear, and MCP.
 
 ## OpenBridge
 
