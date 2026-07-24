@@ -44,6 +44,7 @@ Articles with general guides and high level overviews
 - https://www.philschmid.de/agent-harness-2026 - Phil Schmid's guide on agent harness engineering in 2026
 - https://medium.com/@bijit211987/agent-harness-b1f6d5a7a1d1 (contains example python code for a basic harness)
 - https://www.decodingai.com/p/agentic-harness-engineering
+- https://github.com/FareedKhan-dev/all-agentic-architectures + https://www.youtube.com/watch?v=PZsJfBVDZZc
 
 ### Repositories
 

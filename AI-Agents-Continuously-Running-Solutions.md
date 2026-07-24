@@ -1,16 +1,58 @@
 # AI Agents - Continuously Running Solutions
 
-A survey of the emerging movement to run agents or **coworker agents** locally or on hosted platforms. These systems let users or companies keep an always-on AI assistant that can work with everyday tools, chat over common channels, and act alongside human teams or a single user.
+There is an emerging landscape of solutions that allow running agents or **coworker agents** locally or on hosted platforms. These systems let users or companies keep an "always-on" (or AFK - Away From Keyboard) AI assistant that can use a set of skills, work with tools, chat over common channels, and act alongside human teams or a single user.
+
+Below is a directory of these solutions and agent platforms that run locally, self-hosted, or on a hosted platform. Each entry notes the main URLs, cost model, and whether a self-hosted/local option and a hosted/SaaS option exist.
+
 
 ## Table of Contents
-
+  
 - [AI Agents - Continuously Running Solutions](#ai-agents---continuously-running-solutions)
   - [Table of Contents](#table-of-contents)
+  - [Claude Code](#claude-code)
+  - [Codex CLI](#codex-cli)
+  - [Cursor](#cursor)
   - [Hermes Agent](#hermes-agent)
   - [OpenClaw](#openclaw)
   - [Buzz](#buzz)
   - [OpenWorker](#openworker)
+  - [AFKBOT](#afkbot)
+  - [AICoworker](#aicoworker)
+  - [Alook](#alook)
+  - [EzCoworker](#ezcoworker)
+  - [OpenBridge](#openbridge)
+  - [Goose](#goose)
+  - [OpenCode](#opencode)
+  - [Cline](#cline)
+  - [Aider](#aider)
+  - [OpenHands](#openhands)
   - [General Hosting Options](#general-hosting-options)
+
+---
+
+## Claude Code
+
+- **URLs:** [docs.anthropic.com](https://docs.anthropic.com/en/docs/claude-code)
+- **Cost:** Free to install; requires Anthropic API access (Pro/Team/API pricing)
+- **Self-hosted / local:** Client runs locally, but closed-source and uses a cloud-hosted model
+- **Hosted / SaaS:** No dedicated SaaS; relies on Anthropic API
+- **Notes:** Anthropic's terminal agent for coding and system tasks.
+
+## Codex CLI
+
+- **URLs:** [GitHub](https://github.com/openai/codex)
+- **Cost:** Free to install; requires OpenAI API or ChatGPT Pro/Team
+- **Self-hosted / local:** Client runs locally and is open-source; model is cloud-hosted
+- **Hosted / SaaS:** No
+- **Notes:** OpenAI's research-release terminal coding agent.
+
+## Cursor
+
+- **URLs:** [cursor.com](https://www.cursor.com/)
+- **Cost:** Pro from around $20/month per user; usage limits apply
+- **Self-hosted / local:** No - closed-source IDE with cloud models
+- **Hosted / SaaS:** Yes - Cursor-hosted service
+- **Notes:** AI-first IDE with composer/agent features; not open-source or self-hostable.
 
 ## Hermes Agent
 
@@ -46,15 +88,95 @@ OpenClaw is a local-first, multi-channel AI agent gateway. You install it locall
 - **Hosted:** No official cloud/hosted offering; it is local-first.
 - **Description:** Andrew Ng's open-source desktop AI coworker that returns finished deliverables across everyday tools, not just chat. Bring your own model key or run local models with Ollama.
 
+## AFKBOT
+
+- **URLs:** [afkbot.io](https://afkbot.io/) | [GitHub](https://github.com/afkbot-io/afkbotio)
+- **Cost:** Free for personal/non-commercial use; commercial hosted/cloud requires separate permission
+- **Self-hosted / local:** Yes - terminal/CLI runtime on your own machine
+- **Hosted / SaaS:** Optional `afkbot-cloud-runtime` extension for managed remote bots; not a public SaaS by default
+- **Notes:** Local agent runtime with memory, MCP, browser control, subagents, and durable task flows. Source-available under the Sustainable Use License 1.0.
+
+## AICoworker
+
+- **URLs:** [GitHub](https://github.com/Neurons-AI/aicoworker)
+- **Cost:** Free for personal or internal commercial use; SaaS/hosting redistribution requires a commercial license
+- **Self-hosted / local:** Yes - runs 24/7 on your personal computer
+- **Hosted / SaaS:** No public hosted offering; source-available under PolyForm Perimeter License 1.0.0
+- **Notes:** Autonomous coworker that delegates goals, uses tools, automates the browser, and reaches you on messaging apps.
+
+## Alook
+
+- **URLs:** [alook.ai](https://alook.ai/) | [GitHub](https://github.com/alookai/alook)
+- **Cost:** Open-source self-hosted is free; hosted `@alook.ai` email/agent addresses may have pricing
+- **Self-hosted / local:** Yes - `npx @alook/app onboard` runs locally
+- **Hosted / SaaS:** Yes - claim agent email addresses and hosted relay via alook.ai
+- **Notes:** Collaborative AI workforce with email-native agents, kanban, calendar, and role-based coordination.
+
+## EzCoworker
+
+- **URLs:** [ezinsights.ai/ai-coworker](https://ezinsights.ai/ai-coworker/) | [GitHub](https://github.com/EzinsightsInc/EzCoworker)
+- **Cost:** Community Edition free for internal business use; Enterprise Cloud plans start around $0/$19/$99 per month
+- **Self-hosted / local:** Yes - one-command Docker Compose deploy on your own servers
+- **Hosted / SaaS:** Yes - EzInsights Enterprise Cloud and on-prem options
+- **Notes:** Multi-user Claude Code CLI-based coworker with Docker-isolated agents, MCP tools, and an admin dashboard.
+
+## OpenBridge
+
+- **URLs:** [openbridge.bridge.surf](https://openbridge.bridge.surf/) | [GitHub](https://github.com/AFK-surf/OpenBridge)
+- **Cost:** Free and open-source; bring your own model/API
+- **Self-hosted / local:** Yes - macOS-first desktop app
+- **Hosted / SaaS:** No
+- **Notes:** Local-first macOS agent chat app with SwiftUI shell, sandbox VM review, skills, and computer-use workflows.
+
+## Goose
+
+- **URLs:** [goose-docs.ai](https://goose-docs.ai/) | [GitHub](https://github.com/block/goose)
+- **Cost:** Free and open-source; bring your own model/API
+- **Self-hosted / local:** Yes - desktop app, CLI, and local API
+- **Hosted / SaaS:** No
+- **Notes:** General-purpose local-first AI agent from Block; supports 15+ providers and 70+ MCP extensions.
+
+## OpenCode
+
+- **URLs:** [opencode.ai](https://opencode.ai/) | [GitHub](https://github.com/anomalyco/opencode)
+- **Cost:** Free and open-source; you pay for cloud infra if using Render/Railway templates
+- **Self-hosted / local:** Yes - terminal, desktop app, and package-manager installs
+- **Hosted / SaaS:** Deployable on Render/Railway via official templates (self-managed)
+- **Notes:** Model-agnostic coding agent with 75+ providers, build/plan agents, LSP integration, and MCP.
+
+## Cline
+
+- **URLs:** [cline.bot](https://cline.bot/) | [GitHub](https://github.com/Cline/Cline)
+- **Cost:** Free and open-source (Apache 2.0); model/API costs are separate
+- **Self-hosted / local:** Yes - VS Code extension, CLI, and local Kanban board
+- **Hosted / SaaS:** No official fully-managed SaaS; runs locally or in self-managed CI
+- **Notes:** Open-source coding agent that lives in your IDE and terminal; works with many providers including Ollama.
+
+## Aider
+
+- **URLs:** [aider.chat](https://aider.chat/) | [GitHub](https://github.com/paul-gauthier/aider)
+- **Cost:** Free and open-source; model/API costs are separate
+- **Self-hosted / local:** Yes - terminal CLI on your own machine
+- **Hosted / SaaS:** No
+- **Notes:** Terminal pair programmer that edits files and creates git commits with any LLM.
+
+## OpenHands
+
+- **URLs:** [all-hands.dev](https://all-hands.dev/) | [GitHub](https://github.com/All-Hands-AI/OpenHands)
+- **Cost:** Free and open-source (MIT); self-host on Docker
+- **Self-hosted / local:** Yes - Docker-based coding agent
+- **Hosted / SaaS:** No official SaaS; community can host its own instance
+- **Notes:** Autonomous coding agent that writes code, runs commands, and browses the web in a sandbox.
+
 ## General Hosting Options
 
 Options that can host any of the above local/coworker agents. Each row notes whether the option is self-hosted (you control the box) or hosted (the provider manages it).
 
-| Option | Self-hosted | Hosted | URL |
-|---|---|---|---|
-| Railway | No | Yes | https://railway.com |
-| Hostinger VPS | Yes | No | https://www.hostinger.com/vps/openclaw-hosting |
-| AWS EC2 / Bedrock | Yes | No | https://aws.amazon.com/ec2/ |
-| Mac Mini | Yes | No | https://www.apple.com/mac-mini/ |
-| Windows PC with WSL2 | Yes | No | https://learn.microsoft.com/windows/wsl/ |
-| Docker / Linux VPS | Yes | No | https://www.docker.com/ |
+| Option               | Self-hosted | Hosted | URL                                            |
+| -------------------- | ----------- | ------ | ---------------------------------------------- |
+| Railway              | No          | Yes    | https://railway.com                            |
+| Hostinger VPS        | Yes         | No     | https://www.hostinger.com/vps/openclaw-hosting |
+| AWS EC2 / Bedrock    | Yes         | No     | https://aws.amazon.com/ec2/                    |
+| Mac Mini             | Yes         | No     | https://www.apple.com/mac-mini/                |
+| Windows PC with WSL2 | Yes         | No     | https://learn.microsoft.com/windows/wsl/       |
+| Docker / Linux VPS   | Yes         | No     | https://www.docker.com/                        |
