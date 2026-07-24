@@ -75,6 +75,10 @@ Instant UI Components - Just Copy, Paste & Done
 - https://dotmatrix.zzzzshawn.cloud (animated loaders)
 - https://www.fancycomponents.dev/docs/components
 
+## React Tailwind/ShadCN UI Libraries - Loaders/Animations
+
+- https://github.com/Jakubantalik/thinking-orbs
+
 ## React Tailwind/ShadCN UI Libraries - Charts
 
 - https://ui.bklit.com/

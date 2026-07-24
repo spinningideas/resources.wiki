@@ -131,6 +131,11 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - https://github.com/conorbronsdon/avoid-ai-writing - helps avoid AI writing patterns
 - [directional-prompting](https://github.com/kingbootoshi/directional-prompting) - Two-layer skill for writing prompts and agent directives with outcome-first and directional language.
 
+# Content Scrapping
+
+- https://github.com/d4vinci/Scrapling
+- https://www.firecrawl.dev/skills
+
 # Research, Learning & Knowledge Management Skills
 
 - Autoresearch - https://github.com/karpathy/autoresearch
@@ -187,6 +192,9 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 
 - https://github.com/bradautomates/claude-video + https://www.youtube.com/watch?v=QZMljuD10sU
 - calesthio/OpenMontage - https://github.com/calesthio/OpenMontage
+- https://github.com/Vincentwei1021/video-shotcraft
+- https://github.com/xiejunjie524/handdraw-story-video
+- https://github.com/pireel/pireel
 
 # Specialized / Niche Skills
 
@@ -205,7 +213,7 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 
 # Self-Hosted Tools & Platforms
 
-_The items below are self-hosted applications and platforms, not agent skills. They were previously in `# Under Review` and are grouped here by domain. Consider moving them to a dedicated self-hosted tools page._
+_The items below are self-hosted applications and platforms, not agent skills. They are grouped here by domain._
 
 ## Business & Operations
 

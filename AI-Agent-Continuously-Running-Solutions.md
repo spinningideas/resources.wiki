@@ -24,7 +24,7 @@ Below is a directory of these solutions and agent platforms that run locally, se
   - [Goose](#goose)
   - [OpenCode](#opencode)
   - [Cline](#cline)
-  - [Aider](#aider)
+  - [Orca](#orca)
   - [OpenHands](#openhands)
   - [General Hosting Options](#general-hosting-options)
 
@@ -66,7 +66,7 @@ Hermes Agent is a self-improving Python autonomous agent with persistent memory,
 ## OpenClaw
 
 - **Website:** https://openclaw.ai/
-- **Detailed Documentation:** [AI-Agents-Tools-OpenClaw.md](https://github.com/spinningideas/resources/wiki/AI-Agents-Tools-OpenClaw)
+- **Detailed Documentation:** [AI-Agent-Tools-OpenClaw.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-OpenClaw)
 - **Self-hosted:** Yes - run the Gateway on your own machine, VPS, or server. Source: https://github.com/openclaw/openclaw; Docs: https://docs.openclaw.ai/
 - **Hosted:** No official fully-managed SaaS. Managed deployments are available through third-party providers (see [General Hosting Options](#general-hosting-options)).
 
@@ -152,13 +152,13 @@ OpenClaw is a local-first, multi-channel AI agent gateway. You install it locall
 - **Hosted / SaaS:** No official fully-managed SaaS; runs locally or in self-managed CI
 - **Notes:** Open-source coding agent that lives in your IDE and terminal; works with many providers including Ollama.
 
-## Aider
+## Orca
 
-- **URLs:** [aider.chat](https://aider.chat/) | [GitHub](https://github.com/paul-gauthier/aider)
-- **Cost:** Free and open-source; model/API costs are separate
-- **Self-hosted / local:** Yes - terminal CLI on your own machine
+- **URLs:** [onorca.dev](https://www.onorca.dev/) | [GitHub](https://github.com/stablyai/orca)
+- **Cost:** Free and open-source (MIT); model/API costs are separate
+- **Self-hosted / local:** Yes - cross-platform desktop app, CLI, and SSH worktrees; runs on your own machine
 - **Hosted / SaaS:** No
-- **Notes:** Terminal pair programmer that edits files and creates git commits with any LLM.
+- **Notes:** Agent Development Environment (ADE) for running Claude Code, Codex, Cursor CLI, Gemini, OpenCode, and other CLI agents in parallel across isolated git worktrees with diff review, terminal splits, native GitHub/Linear, and a mobile companion app.
 
 ## OpenHands
 
