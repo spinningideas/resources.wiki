@@ -58,6 +58,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 
 - https://tolaria.md/
 - https://github.com/Lumen-Labs/brainapi2
+- https://docs.foam.md/ - VSCode extension - see https://marketplace.visualstudio.com/items?itemName=foam.foam-vscode
 
 ---
 
@@ -71,10 +72,16 @@ This guide outlines the process of building a lightweight, compounding knowledge
 
 Before beginning, ensure you have the following core tools installed:
 
+##### Obsidian+Claude 
+
 - **Obsidian:** Download from [obsidian.md](https://obsidian.md). It serves as your "frontend" or IDE to view markdown files and graph relationships.
 - **Claude Code:** Install via terminal (`npm install -g @anthropic-ai/claude-code`). This is the "conductor" or agent that writes and maintains the brain.
 - **Git:** Essential for version control. It acts as a safety net if the AI makes a mistake or corrupts files.
 - **Obsidian Web Clipper:** A browser extension used to send clean markdown versions of web articles directly into your system.
+
+##### VSCode+Foam+Your Agent 
+
+You can VSCode and https://marketplace.visualstudio.com/items?itemName=foam.foam-vscode in place of claude code and obsidian
 
 #### **2. Initialize Your Workspace**
 
