@@ -13,5 +13,5 @@ Below are a list of tools that allow creating and running a business or organiza
 
 ## Agentic Harnesses (Solutions)
 
-See also https://github.com/spinningideas/resources/wiki/AI-Agents-Continuously-Running-Solutions
+See also https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions
 

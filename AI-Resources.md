@@ -13,7 +13,7 @@ Below is a categorized list of the AI related resources
 * [AI Agent Skills - Best Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
 * [AI Agent Skills - Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design)
 * [AI Agent Skills](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills)
-* [AI Agents Continuously Running Solutions](https://github.com/spinningideas/resources/wiki/AI-Agents-Continuously-Running-Solutions)
+* [AI Agents Continuously Running Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 * [AI MCP Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
 
 ### AI Development & Coding Tools
