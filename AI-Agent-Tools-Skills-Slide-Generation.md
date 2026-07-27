@@ -57,6 +57,12 @@
 - **URL:** https://fliki.ai/features/ai-presentation-maker
 - AI presentation maker that generates slides and converts them into narrated videos. Includes AI-written copy, on-brand visuals, neural voiceover, AI avatars, burn-in captions, and 80+ languages. Exports PPTX, PDF, slide images, or MP4.
 
+## hyperframes HeyGen AI
+
+- **URL:** https://github.com/heygen-com/hyperframes
+- Write HTML. Render video. Built for agents.
+
+
 ## HeyGen AI Slideshow Maker
 
 - **URL:** https://www.heygen.com/en-gb/tool/ai-slide-show-maker

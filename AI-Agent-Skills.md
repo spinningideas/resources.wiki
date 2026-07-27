@@ -130,6 +130,9 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - [plain-writing-skill](https://github.com/shreyashankar/plain-writing-skill) - Plain-language writing skill for AI agents with a revision view that shows what changed.
 - https://github.com/conorbronsdon/avoid-ai-writing - helps avoid AI writing patterns
 - [directional-prompting](https://github.com/kingbootoshi/directional-prompting) - Two-layer skill for writing prompts and agent directives with outcome-first and directional language.
+- https://github.com/mikiarlo3/ai-copywriter
+- https://github.com/mattpocock/skills/tree/main/skills/personal/edit-article
+
 
 # Content Scrapping
 
