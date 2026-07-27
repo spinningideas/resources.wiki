@@ -30,14 +30,6 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - Hobby plan with limited slow requests and 2 weeks Pro trial.
 - **Paid:** Pro ~$20/mo; Business ~$40/user/mo; Ultra ~$200/mo.
 
-#### Continue
-
-- **Description:** Open-source AI code assistant extension for VS Code and JetBrains. Plug in any model (OpenAI, Anthropic, local Ollama, etc.) with full customization of rules, context providers, and slash commands.
-- **URL:** https://continue.dev
-- **VS Code integration:** Native extension. Install [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue) from the Marketplace, or run `code --install-extension Continue.continue`. Configure providers/models in `config.yaml`.
-- **Free tier:** Yes - fully free and open source (you pay only for the underlying model API).
-- **Paid:** Continue Hub Teams/Enterprise plans for shared assistants (custom pricing).
-
 #### OpenAI Codex
 
 - **Description:** OpenAI's coding agent integrated directly into VS Code, Cursor, Windsurf, JetBrains, and other VS Code-compatible editors. Provides an inline panel for chat, multi-file edits, and previews using context from opened files; can also delegate larger tasks to Codex in the cloud and review results without leaving the editor.
@@ -74,7 +66,6 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **URL:** https://zed.dev
 - **Free tier:** Yes - free to use; AI features available via BYO API keys or Zed Pro.
 - **Paid:** Zed Pro $20/mo for hosted model access.
-
 
 ---
 
@@ -137,7 +128,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **URL:** https://roocode.com
 - **VS Code integration:** Built specifically for VS Code. Install [Roo Code](https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline) or run `code --install-extension RooVeterinaryInc.roo-cline`. Configure model providers in the side panel.
 - **Free tier:** Yes - free and open source; BYO model API key.
-- **Paid:** None.
+- **Paid:** [roomote](https://roomote.dev/). Roomote runs your actual dev environment, verifies its work, reviews the code with a different model, and hands back PRs with live previews for you to approve.
 
 #### Replit Agent
 
