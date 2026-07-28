@@ -5,6 +5,10 @@
 - https://www.kaggle.com/whitepaper-prompt-engineering
 
 ---
+## System Prompt Directories
+
+https://leaked-system-prompts.com/
+
 
 ## Anthropic's Claude Prompt
 
