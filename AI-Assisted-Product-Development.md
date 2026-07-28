@@ -24,7 +24,7 @@ See also https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses
 
 - https://tryhamster.com/product/taskmaster
 - https://www.chatprd.ai/
-- https://www.buildwithai.io/braindumper
+- https://www.braindumper.ai/
 - https://www.botstradamus.app/
 - https://www.vibeguide.dev/ + https://www.youtube.com/watch?v=4fElaPJnVl8
 
