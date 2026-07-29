@@ -6,18 +6,17 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI Agents, Frameworks & Agentic Development Systems
 
+- [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
 - [AI-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
+- [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
+- [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
-- [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
-- [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
-- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
+- [AI-First-Business](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)
 - [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
-- [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
-- [AI-Enabled-Business](https://github.com/spinningideas/resources/wiki/AI-Enabled-Business)
-- [Software-Ontologies](https://github.com/spinningideas/resources/wiki/Software-Ontologies)
+- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
 
 ### AI Tools - Skills & Plugins & MCPs
 
@@ -56,12 +55,12 @@ A curated index of all pages in this wiki, grouped by category.
 ### AI Applications, Media & General Resources
 
 - [AI-Automation-Tools-List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
-- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
+- [AI-First-Business-(aka-AI-Enabled-Company)](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company))
 - [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki))
 - [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
@@ -73,7 +72,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AIML-Papers](https://github.com/spinningideas/resources/wiki/AIML-Papers)
 - [AIML-Resources](https://github.com/spinningideas/resources/wiki/AIML-Resources)
 - [Analytics](https://github.com/spinningideas/resources/wiki/Analytics)
-- [Large-Language-Models-(LLMs)-Locally](<https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally>)
+- [Large-Language-Models-(LLMs)-Locally](https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally)
 - [Machine-Learning-101](https://github.com/spinningideas/resources/wiki/Machine-Learning-101)
 - [Machine-Learning-Data-Sets](https://github.com/spinningideas/resources/wiki/Machine-Learning-Data-Sets)
 - [Machine-Learning-Learning-Path](https://github.com/spinningideas/resources/wiki/Machine-Learning-Learning-Path)
@@ -82,7 +81,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Machine-Learning-Use-Cases](https://github.com/spinningideas/resources/wiki/Machine-Learning-Use-Cases)
 - [Machine-Learning-Workbenches](https://github.com/spinningideas/resources/wiki/Machine-Learning-Workbenches)
 - [MLOps](https://github.com/spinningideas/resources/wiki/MLOps)
-- [Natural-Language-Processing-(NLP)](<https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)>)
+- [Natural-Language-Processing-(NLP)](https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP))
 - [PyTorch](https://github.com/spinningideas/resources/wiki/PyTorch)
 - [Tensor-Flow](https://github.com/spinningideas/resources/wiki/Tensor-Flow)
 - [Vector-Databases](https://github.com/spinningideas/resources/wiki/Vector-Databases)
@@ -100,6 +99,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Coding-Standards](https://github.com/spinningideas/resources/wiki/Coding-Standards)
 - [DaaS](https://github.com/spinningideas/resources/wiki/DaaS)
 - [Data](https://github.com/spinningideas/resources/wiki/Data)
+- [Device-View-Port-Test-Matrix](https://github.com/spinningideas/resources/wiki/Device-View-Port-Test-Matrix)
 - [Developer-Metrics](https://github.com/spinningideas/resources/wiki/Developer-Metrics)
 - [Developer-Setup-Guides](https://github.com/spinningideas/resources/wiki/Developer-Setup-Guides)
 - [Feature-Toggles](https://github.com/spinningideas/resources/wiki/Feature-Toggles)
@@ -108,23 +108,23 @@ A curated index of all pages in this wiki, grouped by category.
 - [Javascript](https://github.com/spinningideas/resources/wiki/Javascript)
 - [Javascript-Algorithms](https://github.com/spinningideas/resources/wiki/Javascript-Algorithms)
 - [Javascript-App-Core-Concerns](https://github.com/spinningideas/resources/wiki/Javascript-App-Core-Concerns)
-- [JavaScript-App-Folder-Structure](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
 - [Javascript-Beginner-Open-Source](https://github.com/spinningideas/resources/wiki/Javascript-Beginner-Open-Source)
+- [JavaScript-App-Folder-Structure](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
 - [JavaScript-Databases](https://github.com/spinningideas/resources/wiki/JavaScript-Databases)
 - [JavaScript-Quote-Usage](https://github.com/spinningideas/resources/wiki/JavaScript-Quote-Usage)
 - [JavaScript-Searching](https://github.com/spinningideas/resources/wiki/JavaScript-Searching)
 - [Node](https://github.com/spinningideas/resources/wiki/Node)
 - [Node-ORMs](https://github.com/spinningideas/resources/wiki/Node-ORMs)
 - [Online-Code-Editors](https://github.com/spinningideas/resources/wiki/Online-Code-Editors)
-- [Python](https://github.com/spinningideas/resources/wiki/Python)
-- [Software-Engineering](https://github.com/spinningideas/resources/wiki/Software-Engineering)
-- [Typescript](https://github.com/spinningideas/resources/wiki/Typescript)
-- [Useful-Programming-Info](https://github.com/spinningideas/resources/wiki/Useful-Programming-Info)
-- [Repositories](https://github.com/spinningideas/resources/wiki/Repositories)
-- [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
-- [Device-View-Port-Test-Matrix](https://github.com/spinningideas/resources/wiki/Device-View-Port-Test-Matrix)
 - [PagedList](https://github.com/spinningideas/resources/wiki/PagedList)
 - [Paging-Data](https://github.com/spinningideas/resources/wiki/Paging-Data)
+- [Python](https://github.com/spinningideas/resources/wiki/Python)
+- [Repositories](https://github.com/spinningideas/resources/wiki/Repositories)
+- [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
+- [Software-Engineering](https://github.com/spinningideas/resources/wiki/Software-Engineering)
+- [Software-Ontologies](https://github.com/spinningideas/resources/wiki/Software-Ontologies)
+- [Typescript](https://github.com/spinningideas/resources/wiki/Typescript)
+- [Useful-Programming-Info](https://github.com/spinningideas/resources/wiki/Useful-Programming-Info)
 
 ## UI/UX Design
 
@@ -138,12 +138,20 @@ A curated index of all pages in this wiki, grouped by category.
 ## Frontend Development
 
 - [Audio-Instrument-App-Examples](https://github.com/spinningideas/resources/wiki/Audio-Instrument-App-Examples)
+- [Browserlist-Notes](https://github.com/spinningideas/resources/wiki/Browserlist-Notes)
 - [D3](https://github.com/spinningideas/resources/wiki/D3)
+- [Electron](https://github.com/spinningideas/resources/wiki/Electron)
 - [Flexbox](https://github.com/spinningideas/resources/wiki/Flexbox)
+- [Flutter](https://github.com/spinningideas/resources/wiki/Flutter)
+- [Front-End-Development](https://github.com/spinningideas/resources/wiki/Front-End-Development)
+- [Front-End-Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
 - [Icons](https://github.com/spinningideas/resources/wiki/Icons)
-- [React-Tailwind-ShadCN-UI-Libraries](https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries)
 - [Tailwind](https://github.com/spinningideas/resources/wiki/Tailwind)
 - [UI-Frameworks](https://github.com/spinningideas/resources/wiki/UI-Frameworks)
+- [Vue-JS](https://github.com/spinningideas/resources/wiki/Vue-JS)
+
+### React
+
 - [React-Forms](https://github.com/spinningideas/resources/wiki/React-Forms)
 - [React-Graph-and-Node-UIs](https://github.com/spinningideas/resources/wiki/React-Graph-and-Node-UIs)
 - [React-JS](https://github.com/spinningideas/resources/wiki/React-JS)
@@ -154,11 +162,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [React-JS-State-Management](https://github.com/spinningideas/resources/wiki/React-JS-State-Management)
 - [React-Native](https://github.com/spinningideas/resources/wiki/React-Native)
 - [React-UI-Toolkits](https://github.com/spinningideas/resources/wiki/React-UI-Toolkits)
-- [Flutter](https://github.com/spinningideas/resources/wiki/Flutter)
-- [Front-End-Development](https://github.com/spinningideas/resources/wiki/Front-End-Development)
-- [Front-End-Frameworks](https://github.com/spinningideas/resources/wiki/Front-End-Frameworks)
-- [Electron](https://github.com/spinningideas/resources/wiki/Electron)
-- [Vue-JS](https://github.com/spinningideas/resources/wiki/Vue-JS)
+- [React-Tailwind-ShadCN-UI-Libraries](https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries)
 
 ## Databases & Storage
 
@@ -178,11 +182,9 @@ A curated index of all pages in this wiki, grouped by category.
 - [Saas-Starter-Kits](https://github.com/spinningideas/resources/wiki/Saas-Starter-Kits)
 - [Subscriptions-Solutions](https://github.com/spinningideas/resources/wiki/Subscriptions-Solutions)
 
-
 ## Tools, Services & Platforms
 
 - [AWS](https://github.com/spinningideas/resources/wiki/AWS)
-- [Browserlist-Notes](https://github.com/spinningideas/resources/wiki/Browserlist-Notes)
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
 - [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-(IDM)>)
 - [Optimization-Tools](https://github.com/spinningideas/resources/wiki/Optimization-Tools)
@@ -205,17 +207,15 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## Geospatial
 
-Geography and geospatial related information
-
 - [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
-- [Geo-Data-Visualization](https://github.com/spinningideas/resources/wiki/Geo-Data-Visualization)
 - [Geo-Data-Gaussian-Splatting](https://github.com/spinningideas/resources/wiki/Geo-Data-Gaussian-Splatting)
+- [Geo-Data-Visualization](https://github.com/spinningideas/resources/wiki/Geo-Data-Visualization)
 - [Geo-Data-WAMI](https://github.com/spinningideas/resources/wiki/Geo-Data-WAMI)
 
 ## Security
 
-- [OSINT](https://github.com/spinningideas/resources/wiki/OSINT)
 - [NPM Package Security](https://github.com/spinningideas/resources/wiki/NPM-Package-Security)
+- [OSINT](https://github.com/spinningideas/resources/wiki/OSINT)
 
 ## Other Resources
 
