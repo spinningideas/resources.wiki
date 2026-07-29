@@ -12,15 +12,18 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
 - [AI Development Run LLMs Locally](https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally)
+- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
+
+### AI-First Business & Agentic Organization
+
+- [AI-First-Business](https://github.com/spinningideas/resources/wiki/AI-First-Business-aka-AI-Enabled-Company)
+- [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
 
 ### AI Agents, Frameworks & Agentic Development Systems
 
 - [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
 - [AI-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
-- [AI-First-Business](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)
-- [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
-- [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
 
 ### AI Tools - Skills & Plugins & MCPs
 
@@ -64,7 +67,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-aka-AI-LLM-Wiki>)
 - [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
