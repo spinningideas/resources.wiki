@@ -1,6 +1,6 @@
 Learning Workbenches
 
-- https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally
+- https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally
 
 ## Google Colab
 

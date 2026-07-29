@@ -4,16 +4,20 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## AI & Agentic Tools
 
-### AI Agents, Frameworks & Agentic Development Systems
+## AI Development
 
-- [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
-- [AI-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
 - [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
-- [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
+- [AI Development Run LLMs Locally](https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally)
+
+### AI Agents, Frameworks & Agentic Development Systems
+
+- [AI-AutoResearch](https://github.com/spinningideas/resources/wiki/AI-AutoResearch)
+- [AI-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
+- [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 - [AI-First-Business](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)
 - [AI-Tools-Agentic-Organization](https://github.com/spinningideas/resources/wiki/AI-Tools-Agentic-Organization)
 - [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
@@ -29,7 +33,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI-Assisted Coding & Developer Tools
 
-- [AI-Assisted-Coding-Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
+- [AI-Assisted-Coding-Tools]`(https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
 - [AI-Assisted-Product-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development)
 - [AI-Assisted-UI-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
 - [AI-Context-Engineering](https://github.com/spinningideas/resources/wiki/AI-Context-Engineering)
@@ -55,12 +59,12 @@ A curated index of all pages in this wiki, grouped by category.
 ### AI Applications, Media & General Resources
 
 - [AI-Automation-Tools-List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
-- [AI-First-Business-(aka-AI-Enabled-Company)](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company))
+- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
 - [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki))
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-(aka-AI-LLM-Wiki)>)
 - [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
@@ -72,7 +76,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AIML-Papers](https://github.com/spinningideas/resources/wiki/AIML-Papers)
 - [AIML-Resources](https://github.com/spinningideas/resources/wiki/AIML-Resources)
 - [Analytics](https://github.com/spinningideas/resources/wiki/Analytics)
-- [Large-Language-Models-(LLMs)-Locally](https://github.com/spinningideas/resources/wiki/Large-Language-Models-(LLMs)-Locally)
+- [AI-Development-Run-LLMs-Locally](https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally)
 - [Machine-Learning-101](https://github.com/spinningideas/resources/wiki/Machine-Learning-101)
 - [Machine-Learning-Data-Sets](https://github.com/spinningideas/resources/wiki/Machine-Learning-Data-Sets)
 - [Machine-Learning-Learning-Path](https://github.com/spinningideas/resources/wiki/Machine-Learning-Learning-Path)
@@ -81,7 +85,8 @@ A curated index of all pages in this wiki, grouped by category.
 - [Machine-Learning-Use-Cases](https://github.com/spinningideas/resources/wiki/Machine-Learning-Use-Cases)
 - [Machine-Learning-Workbenches](https://github.com/spinningideas/resources/wiki/Machine-Learning-Workbenches)
 - [MLOps](https://github.com/spinningideas/resources/wiki/MLOps)
-- [Natural-Language-Processing-(NLP)](https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP))
+- [LLM-Model-Optimization-Techniques](https://github.com/spinningideas/resources/wiki/LLM-Model-Optimization-Techniques)
+- [Natural-Language-Processing-(NLP)](<https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)>)
 - [PyTorch](https://github.com/spinningideas/resources/wiki/PyTorch)
 - [Tensor-Flow](https://github.com/spinningideas/resources/wiki/Tensor-Flow)
 - [Vector-Databases](https://github.com/spinningideas/resources/wiki/Vector-Databases)
