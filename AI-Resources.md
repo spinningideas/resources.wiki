@@ -7,7 +7,6 @@ Below is a categorized list of the AI related resources
 
 ### AI Agents & Frameworks
 
-* [AI Agent Automation Frameworks](https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks)
 * [AI Agent Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 * [AI Agent Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 * [AI Agent Skills - Best Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
@@ -15,6 +14,7 @@ Below is a categorized list of the AI related resources
 * [AI Agent Skills](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills)
 * [AI Agents Continuously Running Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 * [AI MCP Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
+* [AI Automation Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
 
 ### AI Development & Coding Tools
 * [AI Assisted Coding Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)

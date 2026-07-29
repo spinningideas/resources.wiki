@@ -4,7 +4,7 @@
 Various providers of platforms that generate content using AI
 
 - https://github.com/spinningideas/resources/wiki/AI-Video-Resources
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks#solution-providersframeworks
+- https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks#solution-providersframeworks
 
 ## API Providers
 

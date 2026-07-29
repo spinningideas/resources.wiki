@@ -6,7 +6,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI Agents, Frameworks & Agentic Development Systems
 
-- [AI-Agent-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Agent-Automation-Frameworks)
+- [AI-Automation-Frameworks](https://github.com/spinningideas/resources/wiki/AI-Automation-Frameworks)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
 - [AI-Agent-Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)

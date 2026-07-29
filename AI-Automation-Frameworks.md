@@ -1,4 +1,4 @@
-AI Agent Automation Frameworks enable composing solutions that utilize one or more AI Agents (that themselves use tools) along with various integrations to drive solutions that automate workflows and solve problems.
+AI Automation Frameworks enable composing workflows and solutions that utilize one or more AI Agents (that themselves use tools) along and LLM models and with various integrations to drive solutions that automate workflows and solve problems.
 
 ## Solution Providers/Frameworks
 

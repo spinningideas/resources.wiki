@@ -9,6 +9,7 @@ Below is the list of YouTube videos and GitHub repositories involved in building
 - https://github.com/BuildGreatProducts/SimpleBrain
 - https://github.com/atomicstrata/llm-wiki-compiler
 - https://github.com/jaredrhod/ai-memory-vault/tree/main/templates
+- https://github.com/tonbistudio/llm-wiki
 
 ---
 

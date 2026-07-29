@@ -9,3 +9,6 @@ Below are links to various Claude.md or Agent level instruction files
 
 - https://gist.github.com/spinningideas/1a6a31c2aa6b5e2e73e974513e72e814
 
+# Github Searches
+
+
