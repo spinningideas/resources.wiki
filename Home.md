@@ -36,7 +36,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI-Assisted Coding & Developer Tools
 
-- [AI-Assisted-Coding-Tools]`(https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
+- [AI-Assisted-Coding-Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
 - [AI-Assisted-Product-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development)
 - [AI-Assisted-UI-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
 - [AI-Context-Engineering](https://github.com/spinningideas/resources/wiki/AI-Context-Engineering)
