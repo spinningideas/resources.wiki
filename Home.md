@@ -9,7 +9,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
-- [AI-Agent-Markdown-(eg-Claude.md)](<https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-(eg-Claude.md)>)
+- [AI-Agent-Markdown-Claude.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-Claude-md)
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
 - [AI Development Run LLMs Locally](https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally)
 - [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
