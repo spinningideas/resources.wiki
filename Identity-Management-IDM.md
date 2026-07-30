@@ -21,10 +21,16 @@ IDM is the common industry term for Identity Management Services.
 
 - https://www.okta.com/
 
-## IdentityServer
+## Clerk
 
-- https://github.com/IdentityServer
+- https://clerk.com/
 
 ## Others
+
+### Duende IdentityServer
+
+- https://github.com/duendesoftware
+
+### Kanidm
 
 - https://github.com/kanidm/kanidm
