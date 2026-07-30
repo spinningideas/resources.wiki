@@ -6,6 +6,7 @@ A curated list of YouTube channels focused on AI, machine learning, and AI-assis
 
 | Channel | Focus |
 |---------|-------|
+| [TheAIAutomators](https://www.youtube.com/@TheAIAutomators) | AI agents, agentic coding, MCP, and game dev vibe coding tutorials |
 | [AICodeKing](https://www.youtube.com/@AICodeKing) | AI tools and coding content that is useful and often free |
 | [AILABS](https://www.youtube.com/@AILABS-393) | AI tools and models for coding and full-stack development |
 | [AdrianViralAIMarketing](https://www.youtube.com/@AdrianViralAIMarketing) | AI tools for online marketing, automations, and video creation |
@@ -32,6 +33,7 @@ A curated list of YouTube channels focused on AI, machine learning, and AI-assis
 | [Greg Isenberg](https://www.youtube.com/@GregIsenberg) | General programming content |
 | [Henry AI Labs](https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw) | AI research and discussions |
 | [howiaipodcast](https://www.youtube.com/@howiaipodcast) | How I AI podcast interviews with AI builders and innovators |
+| [Hyperautomation Labs](https://www.youtube.com/@hyperautomationlabs1045) | AI coding tools, agentic workflows, and developer automation that save you hours every week. |
 | [In the World of AI](https://www.youtube.com/@intheworldofai) | Creative AI applications, tips, tricks, and guides for everyday tasks |
 | [Indy Dev Dan](https://www.youtube.com/@indydevdan) | Think, plan, and build with agentic engineering |
 | [Leon van Zyl](https://www.youtube.com/@leonvanzyl) | Programming tutorials and full-stack development trends |
