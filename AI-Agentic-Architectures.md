@@ -2,7 +2,7 @@
 
 35 agentic AI architectures to learn from.
 
-The 35 agentic design patterns are production-grade architectures categorized into eight families: **Reasoning & Reflection, Sampling & Search, Retrieval (RAG), Memory, Tools & Actions, Multi-Agent, Safety & Routing, and Specialty**. These patterns are designed as "workflow shapes"—graphs of nodes where control flows, often utilizing loops where an agent acts, checks results, and iterates until a task is complete.
+The 35 agentic design patterns are production-grade architectures categorized into eight families: **Reasoning & Reflection, Sampling & Search, Retrieval (RAG), Memory, Tools & Actions, Multi-Agent, Safety & Routing, and Specialty**. These patterns are designed as "workflow shapes" - graphs of nodes where control flows, often utilizing loops where an agent acts, checks results, and iterates until a task is complete.
 
 Below is a comprehensive list of the 35 patterns, organized by family, with descriptions and links to their example implementations (Jupyter notebooks).
 
