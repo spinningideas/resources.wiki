@@ -196,7 +196,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 - [AWS](https://github.com/spinningideas/resources/wiki/AWS)
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
-- [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-(IDM)>)
+- [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-IDM>)
 - [Optimization-Tools](https://github.com/spinningideas/resources/wiki/Optimization-Tools)
 - [Useful-Online-Tools](https://github.com/spinningideas/resources/wiki/Useful-Online-Tools)
 - [Useful-Programs](https://github.com/spinningideas/resources/wiki/Useful-Programs)
