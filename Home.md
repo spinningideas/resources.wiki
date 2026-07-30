@@ -133,6 +133,8 @@ A curated index of all pages in this wiki, grouped by category.
 - [Software-Ontologies](https://github.com/spinningideas/resources/wiki/Software-Ontologies)
 - [Typescript](https://github.com/spinningideas/resources/wiki/Typescript)
 - [Useful-Programming-Info](https://github.com/spinningideas/resources/wiki/Useful-Programming-Info)
+- [General Programming Notes](https://github.com/ahkarami/MyGeneralProgrammingNotes)
+- [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know)
 
 ## UI/UX Design
 
@@ -201,11 +203,13 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## Career, Interviews & Professional
 
+- [Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 - [Employment](https://github.com/spinningideas/resources/wiki/Employment)
 - [Freelance](https://github.com/spinningideas/resources/wiki/Freelance)
 - [Interview-Coding-Examples](https://github.com/spinningideas/resources/wiki/Interview-Coding-Examples)
 - [Interview-Preparation](https://github.com/spinningideas/resources/wiki/Interview-Preparation)
 - [Interview-Questions](https://github.com/spinningideas/resources/wiki/Interview-Questions)
+- [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 
 ## Knowledge, Media & Discovery
 
