@@ -122,7 +122,8 @@ The model is becoming a commodity fast. What grows in value is the system you wr
 - [OpenAI Codex Cookbook - Using Goals in Codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
 - [Lenny's Newsletter - The Codex Feature That Works While You Sleep](https://www.lennysnewsletter.com/p/the-codex-feature-that-works-while)
 - https://youtu.be/4biXYSNkn9Y?si=gt8eca-AlvZM-zvt - Loop Engineering explained in 8min by
-  [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode)
+- [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode)
+- https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/
 
 # Goal Examples
 

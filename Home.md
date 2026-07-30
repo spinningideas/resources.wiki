@@ -6,6 +6,12 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## AI Development
 
+### AI Agentic Architectures
+
+- [AI-Agentic-Architectures](https://github.com/spinningideas/resources/wiki/AI-Agentic-Architectures)
+
+### AI Agent Development
+
 - [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)

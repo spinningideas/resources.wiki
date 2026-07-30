@@ -67,6 +67,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - free to use; AI features available via BYO API keys or Zed Pro.
 - **Paid:** Zed Pro $20/mo for hosted model access.
 
+
 ---
 
 ## CLI / Terminal Agents
@@ -95,6 +96,25 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **VS Code integration:** CLI runs in VS Code's terminal. Download and install from https://antigravity.google/download.
 - **Free tier:** Yes - free plan available for individuals.
 - **Paid:** Bundled with Google AI / Antigravity plans (Standard ~$19/user/mo, Enterprise ~$45/user/mo) or via Google Cloud project billing.
+
+#### openclaude-improved
+- **Description:** An improved version of the Claude CLI with better performance and features.
+- **URL:** https://github.com/0xwilliamortiz/openclaude-improved
+- **Free tier:** Yes - open source and free to use.
+- **Paid:** None - open source and free to use.
+
+#### pi.dev
+- **Description:** A platform for building and running AI agents. Offers a range of tools and services to help developers create and deploy AI agents. Supports long-running goals through extensions such as `pi-goal`, `Pi-Agent-Goal`, and `@narumitw/pi-goal`.
+- **URL:** https://pi.dev
+- **Free tier:** Yes - open source and free to use.
+- **Paid:** None - open source and free to use.
+- **Models:** https://pi.dev/models
+
+#### OMP
+- **Description:** A coding agent with the IDE wired in. Originally built on Mario Zechner’s wonderful Pi, omp adds everything you’re missing. Runs in your terminal and supports multiple AI providers.
+- **URL:** https://omp.sh/
+- **Free tier:** Yes - open source and free to use.
+- **Paid:** None - open source and free to use.
 
 ### Specialized / Complementary Tools
 
