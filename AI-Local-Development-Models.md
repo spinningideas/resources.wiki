@@ -9,6 +9,7 @@ Below are a small set of models that can work for local development given a cert
 
 ### Community Benchmarks & Reviews
 
+- [Reddit LocalLLM](https://www.reddit.com/r/LocalLLM/)
 - [Reddit LocalLLM: Best Local LLM for Coding](https://www.reddit.com/r/LocalLLM/comments/1sj9c4c/which_is_the_best_local_llm_in_april_2026_for_a/)
 - [Kilo AI: The Best Local Coding Models](https://blog.kilo.ai/p/the-best-local-coding-models-for)
 

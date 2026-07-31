@@ -4,8 +4,6 @@ A curated index of all pages in this wiki, grouped by category.
 
 ## AI & Agentic Tools
 
-## AI Development
-
 ### AI Agentic Architectures
 
 - [AI-Agentic-Architectures](https://github.com/spinningideas/resources/wiki/AI-Agentic-Architectures)
@@ -55,15 +53,21 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI Models, Platforms & Providers
 
+#### Providers
+
 - [AI-Tools-Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)
 - [AI-Tools-Anthropic-Claude](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude)
 - [AI-Tools-Anthropic-Claude-Cowork](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Claude-Cowork)
 - [AI-Tools-Anthropic-Solution-Offerings](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic-Solution-Offerings)
-- [AI-Tools-Comparision](https://github.com/spinningideas/resources/wiki/AI-Tools-Comparision)
 - [AI-Tools-Google-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Google-AI)
-- [AI-Tools-Models](https://github.com/spinningideas/resources/wiki/AI-Tools-Models)
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
+- 
+#### Comparisons & Evaluations
+
+- [AI-Tools-Comparision](https://github.com/spinningideas/resources/wiki/AI-Tools-Comparision)
+- [AI-Tools-Model-Eval-Comparison](https://github.com/spinningideas/resources/wiki/AI-Tools-Model-Eval-Comparison)
+- [AI-Models-In-Browser](https://github.com/spinningideas/resources/wiki/AI-Models-In-Browser)
 
 ### AI Applications, Media & General Resources
 

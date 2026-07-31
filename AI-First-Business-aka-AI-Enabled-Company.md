@@ -81,6 +81,8 @@ The dividing line between modern companies is not which company has access to th
 
 Companies that provide solutions for AI-first businesses:
 
+These tools and projects approach different parts of the AI-first operating model, including the Business Brain, closed-loop workflows, and software-factory patterns.
+
 - https://github.com/block/buzz - A workspace where humans and agents build together,
 - https://withbase.ai/ - Base sets up your business and runs it for you. So you can focus on building it.
 - https://paperclip.ing/ - Paperclip is the app people use
