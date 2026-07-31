@@ -9,9 +9,6 @@ A machine learning model is a file that contains the result of training that uti
 
 - https://www.simplilearn.com/machine-learning-models-article
 
-
-
-
 ## First Generation Models
 
 - https://github.com/spinningideas/resources/wiki/AIML-%E2%80%90-Anthropic-%E2%80%90-Claude
