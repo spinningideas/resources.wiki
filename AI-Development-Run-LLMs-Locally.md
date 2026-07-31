@@ -16,7 +16,9 @@ The Best/Better/Good labels are practical setup recommendations, not universal m
 
 ## Hardware Criteria: 16GB GPU + 64GB RAM
 
-A machine with a **16GB VRAM NVIDIA GPU** (for example, an RTX 4080, RTX 5080, RTX 4070 Ti Super, or RTX 3090) and **64GB system RAM** is an ideal workstation tier for local AI coding. The important criteria are:
+### Windows
+
+A machine with a **16GB VRAM NVIDIA GPU** (for example, an RTX 4080, RTX 5080, RTX 4070 Ti Super, or RTX 3090) and **64GB system RAM** is somewhat workable workstation tier for local AI coding. The important criteria are:
 
 - **VRAM capacity:** Determines how much of the model and KV cache can remain on the GPU. More VRAM generally improves latency and context capacity.
 - **System RAM:** 64GB provides room for model files, CPU layers, KV cache, operating-system overhead, and quantized offload when a model does not fit entirely in VRAM.
@@ -24,6 +26,20 @@ A machine with a **16GB VRAM NVIDIA GPU** (for example, an RTX 4080, RTX 5080, R
 - **Storage:** Use fast SSD storage for model files and leave enough space for multiple quantizations. Models can consume many gigabytes each.
 - **Thermals and power:** Sustained inference is a long-running workload. Adequate cooling and power delivery help maintain consistent performance.
 - **Context budget:** Larger context windows consume additional VRAM through the KV cache. Start conservatively and increase the context only after confirming that the model remains fully usable.
+
+### Mac
+
+The closest Mac equivalent is an **Apple Silicon Mac with 64GB of unified memory**, such as a **Mac Studio or MacBook Pro with an M4 Max, 16-core CPU, 40-core GPU, and 64GB unified memory**. Apple’s unified memory is shared by the CPU and GPU, so it does not map directly to a separate 16GB VRAM plus 64GB system RAM configuration. See Apple’s [Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/) and [MLX for Apple Silicon](https://developer.apple.com/videos/play/wwdc2025/298/).
+
+This is a **somewhat workable equivalent for local LLM development**, especially when using [MLX](https://github.com/ml-explore/mlx), [MLX-LM](https://github.com/ml-explore/mlx-lm), [Ollama](https://ollama.com/), or [LM Studio](https://lmstudio.ai/) with Metal acceleration. A 64GB unified-memory Mac can run larger quantized models than a 16GB discrete GPU, but it generally generates tokens more slowly than a comparable NVIDIA CUDA workstation because Apple Silicon has lower memory bandwidth and does not support CUDA-specific runtimes.
+
+For a Mac local-AI setup, prioritize:
+
+- **64GB unified memory:** Treat this as the main equivalent to the Windows machine’s combined GPU and system memory. Leave headroom for macOS, the IDE, and the KV cache; do not assume all 64GB is available to the model.
+- **Max-class Apple Silicon:** Prefer an M4 Max or newer Max-class chip with the highest available GPU core count and memory bandwidth. Ultra-class chips are preferable when running multiple models or larger models is more important than cost.
+- **Fast internal SSD:** Use at least 1TB when possible because quantized model files can consume many gigabytes.
+- **Native Apple Silicon software:** Prefer MLX/MLX-LM for maximum Apple hardware efficiency, or Ollama and LM Studio for easier model management and OpenAI-compatible endpoints.
+- **Thermals and sustained power:** A Mac Studio is generally better for long-running inference than a fanless MacBook Air. A MacBook Pro is useful when portability matters.
 
 ### What Fits in This Hardware Tier
 
