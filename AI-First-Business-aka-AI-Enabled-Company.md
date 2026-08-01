@@ -79,21 +79,7 @@ The dividing line between modern companies is not which company has access to th
 
 ### Solutions/Products
 
-Companies that provide solutions for AI-first businesses:
-
-These tools and projects approach different parts of the AI-first operating model, including the Business Brain, closed-loop workflows, and software-factory patterns.
-
-- https://github.com/block/buzz - A workspace where humans and agents build together,
-- https://withbase.ai/ - Base sets up your business and runs it for you. So you can focus on building it.
-- https://paperclip.ing/ - Paperclip is the app people use
-  to manage AI agents for work.
-- https://www.result.dev/ + https://www.ycombinator.com/launches/QkS-result-where-businesses-get-built
-- https://www.crewlet.io/
-- https://gethouston.ai/
-- https://multica.ai/
-- https://www.glean.com/ - Work AI that understands your company
-- https://github.com/superdesigndev/loopany - Loopany: AI agent workflow automation
-- https://www.conductor.build/ - Conductor: Development & automation environment
+See [AI-Enabled Company Solutions](https://github.com/spinningideas/resources/wiki/AI-Enabled-Company-Solutions)
 
 #### High Level
 

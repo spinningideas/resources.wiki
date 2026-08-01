@@ -34,6 +34,8 @@ Sites with collections of skills that are searchable
 - https://github.com/danielvm-git/bigpowers - 72 agent skills synthesizing 17 years of software engineering discipline into a prescriptive methodology for solo developers
 - https://github.com/coreyhaines31/makerskills - personal operator's craft skills for decisions, research, second-brain, content rotation, scenario modeling
 - https://github.com/mattpocock/skills/tree/main/skills
+- https://github.com/BehiSecc/awesome-claude-skills
+- https://github.com/AI-Builder-Club/skills
 
 # Best Of Skills
 
@@ -99,6 +101,8 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills) - Claude Code plugin marketplace of skills for building autonomous loop engineers that trigger, work, ship, verify, and compound knowledge.
 - [fablize](https://github.com/fivetaku/fablize) - Claude Code plugin that makes Opus behave like Fable with completion, evidence, and verification enforced as procedure.
 - [dmmulroy/skills](https://github.com/dmmulroy/skills) - Personal coding-agent skills for TypeScript engineering, architecture, Cloudflare composition, and agent workflows.
+- https://github.com/AI-Builder-Club/skills - AI-Builder-Club/skills via AI Jason
+- https://github.com/BehiSecc/awesome-claude-skills
 
 # Design, UI/UX & Branding Skills
 

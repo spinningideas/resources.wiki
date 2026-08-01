@@ -4,6 +4,7 @@ There is an emerging landscape of solutions that allow running agents or **cowor
 
 Below is a directory of these solutions and agent platforms that run locally, self-hosted, or on a hosted platform. Each entry notes the main URLs, cost model, and whether a self-hosted/local option and a hosted/SaaS option exist.
 
+See also [AI-Enabled Company Solutions](https://github.com/spinningideas/resources/wiki/AI-Enabled-Company-Solutions)
 
 ## Table of Contents
   
