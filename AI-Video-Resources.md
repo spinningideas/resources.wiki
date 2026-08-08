@@ -11,7 +11,6 @@
 
 # Secondary
 
-- https://openai.com/index/sora/
 - https://www.midjourney.com/showcase
 - https://stability.ai/stable-artisan
 - https://lumalabs.ai/dream-machine
@@ -19,10 +18,6 @@
 - https://aitestkitchen.withgoogle.com/tools/image-fx
 - https://mangatv.shop/stories/featured
 - https://lumen5.com/
-
-# AI-Video-Resources
-
-- https://github.com/spinningideas/resources/wiki/AI-Video-Resources
 
 ## YouTube Channels Focused on AI Video Generation
 

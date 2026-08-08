@@ -1,9 +1,13 @@
+## AI Learning
+
+- https://github.com/MarcosSete/awesome-free-ai-course-notes - A curated collection of machine learning and AI lecture notes from the world's leading universities. This repository gives you access to the same lecture notes used by students at top institutions such as MIT, helping you learn from the very best educational resources available.
+
 ## Machine Learning - Learning Path
 
-1. Youtube: [3b1b](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) videos on [Neural Networks](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi), [Calculus](https://youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) and [Linear Algebra](https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) 
-2. Coursera: [Andrew Ng's Machine Learning course](https://www.coursera.org/learn/machine-learning) 
-3. Book: [Deep Learning with Python by Francois Chollet](https://www.amazon.com/dp/1617294438/ref=cm_sw_em_r_mt_dp_AV4DHT7CVE95D1SR2JJ8) 
-4. Book: [Reinforcement Learning: An Introduction, by Richard S. Sutton and Andrew G. Barto](https://www.amazon.com/dp/0262193981/ref=cm_sw_em_r_mt_dp_10B6J4MDB7QE3YHBQF4X) 
+1. Youtube: [3b1b](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) videos on [Neural Networks](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi), [Calculus](https://youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) and [Linear Algebra](https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+2. Coursera: [Andrew Ng's Machine Learning course](https://www.coursera.org/learn/machine-learning)
+3. Book: [Deep Learning with Python by Francois Chollet](https://www.amazon.com/dp/1617294438/ref=cm_sw_em_r_mt_dp_AV4DHT7CVE95D1SR2JJ8)
+4. Book: [Reinforcement Learning: An Introduction, by Richard S. Sutton and Andrew G. Barto](https://www.amazon.com/dp/0262193981/ref=cm_sw_em_r_mt_dp_10B6J4MDB7QE3YHBQF4X)
 5. [Free Course](https://e2eml.school/how_neural_networks_work.html)
 
 See also: https://github.com/louisfb01/start-machine-learning-in-2020
@@ -15,7 +19,7 @@ See also: https://github.com/louisfb01/start-machine-learning-in-2020
 
 ## Use Cases
 
-- https://github.com/spinningideas/resources/wiki/Machine-Learning-Use-Cases 
+- https://github.com/spinningideas/resources/wiki/Machine-Learning-Use-Cases
 
 ## Python Libraries
 
@@ -65,7 +69,7 @@ Video Lectures for Machine Learning
 
 - Applied Machine Learning Cornell CS5787: https://www.youtube.com/playlist?list=PL2UML_KCiC0UlY7iCQDSiGDMovaupqc83
 
--  Caltech's Machine Learning Course (CS 156 by Professor Yaser Abu-Mostafa): https://www.youtube.com/playlist?list=PL41qI9AD63BMXtmes0upOcPA5psKqVkgS
+- Caltech's Machine Learning Course (CS 156 by Professor Yaser Abu-Mostafa): https://www.youtube.com/playlist?list=PL41qI9AD63BMXtmes0upOcPA5psKqVkgS
 
 - StatQuest (Best resource for revision and visualization): https://www.youtube.com/user/joshstarmer?app=desktop
 
@@ -85,7 +89,7 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 
 ### Computer Vision(Deep Learning)
 
--  Michigan University: https://youtube.com/playlist?list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r
+- Michigan University: https://youtube.com/playlist?list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r
 
 (This Michigan university course is the updated version of Stanford’s CS231n CV course and includes all the content covered by that as well)
 
@@ -97,11 +101,11 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 
 - Natural Language Understanding Stanford CS 224u: https://www.youtube.com/playlist?list=PLoROMvodv4rObpMCir6rNNUlFAn56Js20
 
--  Deep Learning for NLP at Oxford with Deep Mind 2017: https://www.youtube.com/playlist?list=PL613dYIGMXoZBtZhbyiBqb0QtgK6oJbpm
+- Deep Learning for NLP at Oxford with Deep Mind 2017: https://www.youtube.com/playlist?list=PL613dYIGMXoZBtZhbyiBqb0QtgK6oJbpm
 
--  NLP CMU 11-411/11-611: https://www.youtube.com/playlist?list=PL4YhK0pT0ZhXteJ2OTzg4vgySjxTU_QUs
+- NLP CMU 11-411/11-611: https://www.youtube.com/playlist?list=PL4YhK0pT0ZhXteJ2OTzg4vgySjxTU_QUs
 
--  CMU CS11-737 Multilingual Natural Language Processing: https://www.youtube.com/playlist?list=PL8PYTP1V4I8CHhppU6n1Q9-04m96D9gt5
+- CMU CS11-737 Multilingual Natural Language Processing: https://www.youtube.com/playlist?list=PL8PYTP1V4I8CHhppU6n1Q9-04m96D9gt5
 
 ### Reinforcement Learning
 
@@ -137,7 +141,7 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 - [dive into deep learning](https://d2l.ai/index.html)
 - https://www.deeplearningbook.org/
 - [Andrew Ng's courses](https://www.coursera.org/instructor/andrewng)
-- http://neuralnetworksanddeeplearning.com 
+- http://neuralnetworksanddeeplearning.com
 - [aladdin persson](https://www.youtube.com/channel/UCkzW5JSFwvKRjXABI-UTAkQ)
 - [abhishek thakur](https://www.youtube.com/c/AbhishekThakurAbhi/playlists)
 - [venelin valkov](https://www.youtube.com/user/VulkovVenelin)
@@ -153,7 +157,7 @@ Course link for slides and references: http://www.cse.iitm.ac.in/~miteshk/CS7015
 - https://www.oreilly.com/library/view/programming-pytorch-for/9781492045342/
 - https://github.com/changwookjun/StudyBook
 
-## Machine Learning  - Papers
+## Machine Learning - Papers
 
 - https://github.com/minhlong94/must-read-ai-papers
 
@@ -172,6 +176,3 @@ In this tutorial you will learn:
 - Downloading large datasets in Colab
 - Training a Deep learning model in Colab
 - Using TensorBoard in Colab
-
-
-

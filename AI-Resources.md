@@ -5,6 +5,10 @@ Below is a categorized list of the AI related resources
 - https://github.com/louisfb01/start-ai-engineering
 - https://aipath.buynao.com/
 
+# AI Learning Books
+
+- https://github.com/MarcosSete/awesome-free-ai-books
+
 ### AI Agents & Frameworks
 
 - [AI Agent Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
@@ -70,6 +74,6 @@ Below is a categorized list of the AI related resources
 - [AI Automation Assistants](https://github.com/spinningideas/resources/wiki/AI-Automation-Assistants)
 - [AI Automation Tools List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
 
-### General Resources
+### YouTube Channels
 
 - [AI Focused YouTube Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)

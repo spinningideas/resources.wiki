@@ -77,18 +77,10 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 
 # Coding & Software Engineering Skills
 
-- https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
-- https://github.com/addyosmani/agent-skills
-- https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
-- https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
-- https://github.com/nikhilvallishayee/universal-pattern-space
-- https://github.com/doorscomputers/nextjspos/tree/master/.claude/skills
-- https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
-- https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2
-- https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
-- https://github.com/MiniMax-AI/skills
-- https://github.com/Agents365-ai?tab=repositories
-- https://github.com/danielvm-git/bigpowers
+## Specific Coding Skills
+
+Single file skills that target specific use cases
+
 - Ponytail - https://github.com/DietrichGebert/ponytail
 - caveman - https://github.com/JuliusBrussee/caveman
 - compound-engineering - https://github.com/EveryInc/compound-engineering-plugin
@@ -96,13 +88,38 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - No Mistakes - https://github.com/kunchenguid/no-mistakes
 - Code Review - https://github.com/coderabbitai/skills/tree/main/skills/code-review
 - Feature Dev - https://claude.com/plugins/feature-dev
-- Code Simplifier - https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md
-- Superpowers - https://github.com/obra/superpowers
-- [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills) - Claude Code plugin marketplace of skills for building autonomous loop engineers that trigger, work, ship, verify, and compound knowledge.
+- Code Simplifier - https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/
+
+## General Collections
+
+- https://github.com/BehiSecc/awesome-claude-skills
+- https://github.com/addyosmani/agent-skills
+- https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
+- https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
+- https://github.com/nikhilvallishayee/universal-pattern-space
+- https://github.com/doorscomputers/nextjspos/tree/master/.claude/skills
+- https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
+- https://github.com/MiniMax-AI/skills
+- https://github.com/Agents365-ai?tab=repositories
 - [fablize](https://github.com/fivetaku/fablize) - Claude Code plugin that makes Opus behave like Fable with completion, evidence, and verification enforced as procedure.
 - [dmmulroy/skills](https://github.com/dmmulroy/skills) - Personal coding-agent skills for TypeScript engineering, architecture, Cloudflare composition, and agent workflows.
-- https://github.com/AI-Builder-Club/skills - AI-Builder-Club/skills via AI Jason
-- https://github.com/BehiSecc/awesome-claude-skills
+
+# Agentic Software Factory
+
+Skills geared specifically to software development factories powered by skills that can be used to build an agentic software factory.
+
+- https://github.com/mattpocock/skills
+- https://github.com/danielvm-git/bigpowers - Agent skills synthesizing years of software engineering discipline into a prescriptive methodology for solo developers
+- https://github.com/disler/super-simple-software-factory
+  - Repeatable agents-plus-code workflows, packaged as one skill, stamped into any repo. Deterministic Python owns the graph; coding agents are bounded nodes inside it.
+- https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
+- https://github.com/obra/superpowers - An agentic skills framework & software development methodology that works.
+- https://github.com/AI-Builder-Club/skills - Claude Code plugin marketplace of skills for building autonomous loop engineers that trigger, work, ship, verify, and compound knowledge.
+- https://github.com/DannyMac180/sol-advisor
+
+# Software Security
+
+- https://github.com/0xwilliamortiz/claude-red - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
 # Design, UI/UX & Branding Skills
 
@@ -137,7 +154,6 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - https://github.com/mikiarlo3/ai-copywriter
 - https://github.com/mattpocock/skills/tree/main/skills/personal/edit-article
 
-
 # Content Scrapping
 
 - https://github.com/d4vinci/Scrapling
@@ -159,7 +175,7 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills
 - [Brand-building-skills](https://github.com/arnabbagxd/Brand-building-skills) - Brand building skills for Claude Code and AI agents covering strategy, naming, identity, voice, positioning, messaging, and launch.
 - [codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill) - Codex skill that turns a startup URL or product idea into a qualified shortlist of potential first customers.
-- [gauss314/skills](https://github.com/gauss314/skills) - Financial market data consumption skills for Claude Code and AI agents.
+- [awesome-growth-hacking-skills](https://github.com/mikiarlo3/awesome-growth-hacking-skills) - agentic growth hacking skills
 
 # Productivity, Workflow & Agentic Harnesses
 
@@ -176,6 +192,11 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - [handoff](https://github.com/openclaw/agent-skills/blob/main/skills/handoff/SKILL.md) - Path-free prompt handoff workflow for delegating a task to another agent.
 - [session-viewer](https://github.com/openclaw/agent-skills/blob/main/skills/session-viewer/SKILL.md) - Local searchable HTML viewer for agent session JSONL.
 - [dzhng/skills](https://github.com/dzhng/skills) - Skills for building software factories.
+
+# Finance
+
+- https://github.com/anthropics/claude-cookbooks/tree/main/skills/custom_skills
+- [gauss314/skills](https://github.com/gauss314/skills) - Financial market data consumption skills for Claude Code and AI agents.
 
 # HR and Hiring
 
