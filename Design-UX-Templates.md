@@ -1,4 +1,4 @@
-Below are various sites for design inspiration and build out
+Below are various sites for UX design inspiration and build out
 
 # Sites With Inspiring UX
 
@@ -36,24 +36,3 @@ https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools
 - https://magicui.design/
 - https://tweakcn.com/
 
-## Product Management (PRD)
-
-- https://github.com/bmadcode/BMAD-METHOD
-- https://www.promptengine.cc/free-tools/bolt-prompt-generator
-- https://www.ideabrowser.com/
-- https://www.chatprd.ai/
-- https://github.com/eyaltoledano/claude-task-master
-- https://www.botstradamus.app/
-- https://www.vibeguide.dev/
-
-## Product Management (PRD) Prompts
-
-- https://github.com/snarktank/ai-dev-tasks
-- https://github.com/bmadcode/BMAD-METHOD
-
-# System Prompts
-
-- https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
-- https://github.com/jujumilk3/leaked-system-prompts/tree/main
-- https://github.com/asgeirtj/system_prompts_leaks
-- https://leaked-system-prompts.com/

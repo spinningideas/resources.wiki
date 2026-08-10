@@ -2,6 +2,27 @@
 
 A curated collection of high-quality, open-source icon libraries for web development.
 
+- https://lucide.dev/icons/
+- https://fonts.google.com/icons
+- https://material-ui.com/components/material-icons/ + https://fonts.google.com/icons?selected=Material+Icons
+- https://materialdesignicons.com/
+- https://www.flaticon.com/icons
+- https://feathericons.com/
+- https://heroicons.com/
+- https://fontawesome.com/
+- https://iconoir.com/
+- https://tabler-icons.io/
+- https://iconsax.io/
+- https://icons.radix-ui.com/
+- https://iconify.design/
+- https://thenounproject.com/
+
+## Map Icons
+
+- https://mapglyphs.com/
+- https://thenounproject.com/browse/creator/freevectormaps/icons/?p=1
+- https://freevectormaps.com/
+
 ## Icon Directories
 
 - https://icons0.dev/ - icon search with 200k+ icons and 150+ collections·

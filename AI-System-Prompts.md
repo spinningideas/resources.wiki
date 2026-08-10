@@ -1,23 +1,26 @@
 # AI System Prompts Collections
 
+- https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+- https://github.com/jujumilk3/leaked-system-prompts/tree/main
+- https://github.com/asgeirtj/system_prompts_leaks
+- https://leaked-system-prompts.com/
+
 ## Prompt Engineering
 
 - https://www.kaggle.com/whitepaper-prompt-engineering
 
 ---
-## System Prompt Directories
-
-https://leaked-system-prompts.com/
-
 
 ## Anthropic's Claude Prompt
 
 - https://github.com/chris17453/claude_prompt
 
 ## Anthropic's Interactive Prompt Engineering Tutorial
+
 Comprehensive 9-chapter course with hands-on exercises for mastering Claude prompt engineering.
 
 **Key Features:**
+
 - Interactive exercises and practice opportunities
 - Example Playground areas for experimentation
 - Covers common failure modes and solutions
@@ -32,6 +35,7 @@ Comprehensive 9-chapter course with hands-on exercises for mastering Claude prom
 Comprehensive learning resource with research-backed techniques for prompt engineering, covering basic to advanced strategies.
 
 **Key Features:**
+
 - Academic approach with 14,000+ GitHub stars
 - Theory and practical application focus
 - Papers, lectures, and notebooks included
@@ -42,9 +46,11 @@ Comprehensive learning resource with research-backed techniques for prompt engin
 ---
 
 ### Mastering GitHub Copilot for Paired Programming
+
 Microsoft's official 12-lesson curriculum for effective AI pair programming with GitHub Copilot.
 
 **Key Features:**
+
 - Structured course from Copilot creators
 - Hands-on Python projects and scenarios
 - Coding-specific prompt engineering techniques
@@ -59,19 +65,22 @@ Microsoft's official 12-lesson curriculum for effective AI pair programming with
 Reverse-engineered system prompts from various AI services and applications in production.
 
 **Key Features:**
+
 - Authentic prompts from major AI services
 - Timestamped versions showing prompt evolution
 - Community-driven discoveries and updates
 - Organized by service and application type
 
-**Repo:**  https://github.com/jujumilk3/leaked-system-prompts
+**Repo:** https://github.com/jujumilk3/leaked-system-prompts
 
 ---
 
 ## Awesome ChatGPT Prompts Collection
+
 150+ tested prompts that transform ChatGPT into specialized tools for various roles and tasks.
 
 **Key Features:**
+
 - Role-based prompts for specific professionals
 - Works across multiple AI models (ChatGPT, Claude, Gemini)
 - Community-maintained with regular updates
@@ -82,9 +91,11 @@ Reverse-engineered system prompts from various AI services and applications in p
 ---
 
 ## System Prompts and Models Collection
+
 Curated collection of 6,500+ system prompts from mainstream AI tools including v0, Cursor, Devin, and Windsurf.
 
 **Key Features:**
+
 - Real production prompts from major AI companies
 - Organized by specific tools and use cases
 - Behind-the-scenes look at enterprise prompt structures
@@ -95,9 +106,11 @@ Curated collection of 6,500+ system prompts from mainstream AI tools including v
 ---
 
 ## Awesome AI System Prompts
+
 Curated system prompts from top AI platforms including ChatGPT, Claude, Perplexity, and v0.
 
 **Key Features:**
+
 - Organized by specific AI tools and platforms
 - Production-level system prompts
 - Quality-focused curation
@@ -121,8 +134,3 @@ Structured task management system for managing AI development agents through a s
 - Reduces AI confusion on large development projects
 
 **Repo:** https://github.com/snarktank/ai-dev-tasks
-
-
-
-
-
