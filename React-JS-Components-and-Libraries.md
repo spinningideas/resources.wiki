@@ -1,6 +1,6 @@
 # React Libraries
 
-See also: 
+See also:
 
 - https://github.com/spinningideas/resources/wiki/React-JS
 - https://github.com/anubhavsrivastava/awesome-ui-component-library
@@ -8,6 +8,15 @@ See also:
 ## UI Kits
 
 - https://github.com/spinningideas/resources/wiki/React-UI-Toolkits
+
+## Charts
+
+- https://tanstack.com/charts/catalog - new in 2026
+- https://recharts.github.io/en-US/
+- https://react-chartjs-2.js.org/
+- https://www.chartjs.org/docs/latest/
+- https://nivo.rocks/ (seems to be less active as of mid 2026) - see https://github.com/plouc/nivo
+- https://blog.logrocket.com/best-react-chart-libraries-2026/
 
 ## State Management
 
@@ -21,7 +30,7 @@ See also:
 
 https://github.com/christopher-caldwell/mui-form-generator
 
-# React Components 
+# React Components
 
 https://reactjsexample.com/
 
@@ -29,7 +38,7 @@ https://reactjsexample.com/
 
 - https://szhsin.github.io/react-menu
 
-## react-vector-maps 
+## react-vector-maps
 
 React Vector Maps
 
@@ -37,7 +46,7 @@ https://react-vector-maps.netlify.app/maps
 
 https://mapsvg.com/maps
 
-## react-dnd 
+## react-dnd
 
 Drap and Drop for React - https://react-dnd.github.io/react-dnd/docs/overview
 
@@ -52,8 +61,8 @@ SVG powered component to easily create skeleton loadings(like Facebook’s card 
 Comes with many presets to use and you can use the create-content-loader to create your own loaders easily.
 
 Less than 2KB and 0 dependencies for the web version.
- 
-## react-helmet 
+
+## react-helmet
 
 https://github.com/nfl/react-helmet
 
@@ -76,4 +85,3 @@ https://github.com/ysulyma/ractive-player
 ## Range Slider
 
 https://github.com/tajo/react-range
-

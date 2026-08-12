@@ -6,7 +6,7 @@ Below are various sites for UX design inspiration and build out
 
 ## General Tools
 
-- https://www.notsobrightideas.com/
+- https://www.notsobrightideas.com/F
 - https://www.ninjatools.ai/playground
 
 ## Agent Assisted Development (AI Assisted UX Build Out Tools)
