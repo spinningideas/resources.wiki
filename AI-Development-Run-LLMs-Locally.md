@@ -6,11 +6,11 @@ For specific model recommendations, see [AI-Local-Development-Models](https://gi
 
 ## Quick Decision Guide
 
-| Path | Recommended setup | Choose this when |
-|---|---|---|
-| **Best** | Ollama or Unsloth + OpenCode or Cline + a separate autocomplete model | You want the strongest agentic coding workflow, repeatable configuration, and the best use of a 16GB GPU. |
-| **Better** | LM Studio + VS Code Continue or Cline | You prefer a desktop interface, visual model discovery, and simple hardware offload controls. |
-| **Good** | Jan AI or Ollama + the official VS Code Ollama extension, or Aider from the CLI | You want a straightforward local setup with minimal configuration. |
+| Path       | Recommended setup                                                               | Choose this when                                                                                          |
+| ---------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Best**   | Ollama or Unsloth + OpenCode or Cline + a separate autocomplete model           | You want the strongest agentic coding workflow, repeatable configuration, and the best use of a 16GB GPU. |
+| **Better** | LM Studio + VS Code Continue or Cline                                           | You prefer a desktop interface, visual model discovery, and simple hardware offload controls.             |
+| **Good**   | Jan AI or Ollama + the official VS Code Ollama extension, or Aider from the CLI | You want a straightforward local setup with minimal configuration.                                        |
 
 The Best/Better/Good labels are practical setup recommendations, not universal model-quality rankings. The best choice depends on operating system, GPU backend, model format, context length, and whether the workload is chat, coding, autocomplete, or autonomous tool use.
 
@@ -46,7 +46,7 @@ For a Mac local-AI setup, prioritize:
 Memory allocation and performance vary by model architecture and quantization:
 
 - **Fully in-VRAM models (8B–16B at Q4/Q8):** Models such as _Qwen 2.5/3.0 Coder 14B_, _DeepSeek-Coder-V2 Lite 16B MoE_, _Qwythos-9B_, _Gemma 4 12B_, and _LFM 2.5-8B_ occupy approximately 6–10GB of VRAM. This can leave 6GB or more for the **KV cache**, enabling 32k–64k context windows and fast generation (>60–120+ tokens/sec) for autocomplete and refactoring.
-- **Dense 22B–24B models:** _Devstral Small 2 (24B)_ uses approximately 14.5GB at Q4_K_M and _Codestral 22B_ uses approximately 12.5GB at Q4_K_M. These use most of the 16GB VRAM, so keep context limits conservative (2k–8k tokens) to avoid spilling into system memory.
+- **Dense 22B–24B models:** _Devstral Small 2 (24B)_ uses approximately 14.5GB at Q4*K_M and \_Codestral 22B* uses approximately 12.5GB at Q4_K_M. These use most of the 16GB VRAM, so keep context limits conservative (2k–8k tokens) to avoid spilling into system memory.
 - **MoE and quantized-offload models (27B–33B total parameters):** Models such as _Laguna XS 2.1 (33B total / 3B active)_ and _Qwen 3.6 27B A3B Coder_ execute only approximately 2.4B–3B active parameters per token. They can keep active weights in VRAM while using 64GB system RAM for layer offloading and larger context buffers without catastrophic speed drops.
 
 ### Recommended Dual-Model Strategy
@@ -62,15 +62,15 @@ Choose one runtime or inference engine before configuring your editor. All of th
 
 ### Best: Full-Control and Agent-Ready Options
 
-- [Ollama](https://ollama.com/) - De facto CLI and background engine for local LLMs; provides a native REST API and OpenAI-compatible server at `http://localhost:11434/v1`.
 - [Unsloth Studio & Engine](https://unsloth.ai/) ([GitHub](https://github.com/unslothai/unsloth)) - Advanced local AI environment with dynamic 4-bit quantization, hardware acceleration, and the **`unsloth start [agent]`** CLI for connecting local LLMs directly to coding agents.
+- [LM Studio](https://lmstudio.ai/) - Desktop interface and server at `http://localhost:1234/v1` for GGUF model discovery, visual context monitoring, and hardware offload configuration.
+- [Ollama](https://ollama.com/) - CLI and background engine for local LLMs; provides a native REST API and OpenAI-compatible server at `http://localhost:11434/v1`.
 - [llama.cpp Server](https://github.com/ggerganov/llama.cpp) - Raw C++ inference engine (`llama-server`) for maximum hardware control, custom layer offloading, and low memory overhead.
 - [vLLM](https://vllm.ai/) - High-throughput and memory-efficient inference and serving engine for LLMs.
-- [OpenWebUI](https://docs.openwebui.com/) ([GitHub](https://github.com/open-webui/open-webui)) - Feature-rich web interface with deep Ollama integration, multi-model chat, RAG, and web search.
 
 ### Better: Desktop and Flexible Developer Options
 
-- [LM Studio](https://lmstudio.ai/) - Desktop interface and server at `http://localhost:1234/v1` for GGUF model discovery, visual context monitoring, and hardware offload configuration.
+- [OpenWebUI](https://docs.openwebui.com/) ([GitHub](https://github.com/open-webui/open-webui)) - Feature-rich web interface with deep Ollama integration, multi-model chat, RAG, and web search.
 - [Jan AI](https://jan.ai/) ([GitHub](https://github.com/janhq/jan)) - Fully offline, open-source Tauri desktop ChatGPT alternative with a local OpenAI-compatible API server at `http://localhost:1337/v1` and Model Context Protocol (MCP) support.
 - [Text-Generation-WebUI](https://github.com/oobabooga/text-generation-webui) - Flexible engine supporting GGUF, EXL2, Hugging Face Transformers, and extensive plugin ecosystems.
 - [LocalAI](https://github.com/mudler/LocalAI) - Developer-focused drop-in OpenAI API replacement for text, audio, and vision.

@@ -2,6 +2,12 @@
 
 Below are a small set of models that can work for local development given a certain hardware configuration
 
+## LLM Model Selection Tools
+
+Tools to help you pick the models that will work on your available local hardware
+
+- https://modelfit.io/
+
 ## LLM Model Directories
 
 - [Unsloth Models](https://unsloth.ai/docs/models/tutorials)  
