@@ -8,8 +8,9 @@ A curated index of all pages in this wiki, grouped by category.
 
 - [AI-Agentic-Architectures](https://github.com/spinningideas/resources/wiki/AI-Agentic-Architectures)
 
-### AI Agent Development
+### AI Enabled/Agentic Development
 
+- [AI-Software-Foundries-aka-Factories](https://github.com/spinningideas/resources/wiki/AI-Software-Foundries-aka-Factories)
 - [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
@@ -62,7 +63,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Tools-Google-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Google-AI)
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
-- 
+
 #### Comparisons & Evaluations
 
 - [AI-Tools-Comparision](https://github.com/spinningideas/resources/wiki/AI-Tools-Comparision)
@@ -77,7 +78,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
-- [AI-Second-Brain-(aka-AI-LLM-Wiki)](<https://github.com/spinningideas/resources/wiki/AI-Second-Brain-aka-AI-LLM-Wiki>)
+- [AI-Second-Brain-(aka-AI-LLM-Wiki)](https://github.com/spinningideas/resources/wiki/AI-Second-Brain-aka-AI-LLM-Wiki)
 - [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
@@ -123,20 +124,11 @@ A curated index of all pages in this wiki, grouped by category.
 - [Feature-Toggles](https://github.com/spinningideas/resources/wiki/Feature-Toggles)
 - [GitFlow](https://github.com/spinningideas/resources/wiki/GitFlow)
 - [Java](https://github.com/spinningideas/resources/wiki/Java)
-- [Javascript](https://github.com/spinningideas/resources/wiki/Javascript)
-- [Javascript-Algorithms](https://github.com/spinningideas/resources/wiki/Javascript-Algorithms)
-- [Javascript-App-Core-Concerns](https://github.com/spinningideas/resources/wiki/Javascript-App-Core-Concerns)
-- [Javascript-Beginner-Open-Source](https://github.com/spinningideas/resources/wiki/Javascript-Beginner-Open-Source)
-- [JavaScript-App-Folder-Structure](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
-- [JavaScript-Databases](https://github.com/spinningideas/resources/wiki/JavaScript-Databases)
-- [JavaScript-Quote-Usage](https://github.com/spinningideas/resources/wiki/JavaScript-Quote-Usage)
-- [JavaScript-Searching](https://github.com/spinningideas/resources/wiki/JavaScript-Searching)
-- [Node](https://github.com/spinningideas/resources/wiki/Node)
-- [Node-ORMs](https://github.com/spinningideas/resources/wiki/Node-ORMs)
 - [Online-Code-Editors](https://github.com/spinningideas/resources/wiki/Online-Code-Editors)
 - [PagedList](https://github.com/spinningideas/resources/wiki/PagedList)
 - [Paging-Data](https://github.com/spinningideas/resources/wiki/Paging-Data)
 - [Python](https://github.com/spinningideas/resources/wiki/Python)
+- [RBAC-RoleBasedSecurity](https://github.com/spinningideas/resources/wiki/RBAC-RoleBasedSecurity)
 - [Repositories](https://github.com/spinningideas/resources/wiki/Repositories)
 - [Repository-Interfaces](https://github.com/spinningideas/resources/wiki/Repository-Interfaces)
 - [Software-Engineering](https://github.com/spinningideas/resources/wiki/Software-Engineering)
@@ -184,6 +176,19 @@ A curated index of all pages in this wiki, grouped by category.
 - [React-UI-Toolkits](https://github.com/spinningideas/resources/wiki/React-UI-Toolkits)
 - [React-Tailwind-ShadCN-UI-Libraries](https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries)
 
+### Javascript
+
+- [Javascript](https://github.com/spinningideas/resources/wiki/Javascript)
+- [Javascript-Algorithms](https://github.com/spinningideas/resources/wiki/Javascript-Algorithms)
+- [Javascript-App-Core-Concerns](https://github.com/spinningideas/resources/wiki/Javascript-App-Core-Concerns)
+- [Javascript-Beginner-Open-Source](https://github.com/spinningideas/resources/wiki/Javascript-Beginner-Open-Source)
+- [JavaScript-App-Folder-Structure](https://github.com/spinningideas/resources/wiki/JavaScript-App-Folder-Structure)
+- [JavaScript-Databases](https://github.com/spinningideas/resources/wiki/JavaScript-Databases)
+- [JavaScript-Quote-Usage](https://github.com/spinningideas/resources/wiki/JavaScript-Quote-Usage)
+- [JavaScript-Searching](https://github.com/spinningideas/resources/wiki/JavaScript-Searching)
+- [Node](https://github.com/spinningideas/resources/wiki/Node)
+- [Node-ORMs](https://github.com/spinningideas/resources/wiki/Node-ORMs)
+
 ## Databases & Storage
 
 - [Database-Development](https://github.com/spinningideas/resources/wiki/Database-Development)
@@ -206,7 +211,7 @@ A curated index of all pages in this wiki, grouped by category.
 
 - [AWS](https://github.com/spinningideas/resources/wiki/AWS)
 - [Diagramming](https://github.com/spinningideas/resources/wiki/Diagramming)
-- [Identity-Management-(IDM)](<https://github.com/spinningideas/resources/wiki/Identity-Management-IDM>)
+- [Identity-Management-(IDM)](https://github.com/spinningideas/resources/wiki/Identity-Management-IDM)
 - [Optimization-Tools](https://github.com/spinningideas/resources/wiki/Optimization-Tools)
 - [Useful-Online-Tools](https://github.com/spinningideas/resources/wiki/Useful-Online-Tools)
 - [Useful-Programs](https://github.com/spinningideas/resources/wiki/Useful-Programs)
