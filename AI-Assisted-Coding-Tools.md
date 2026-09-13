@@ -34,7 +34,6 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 - **Free tier:** Yes - 7-day free trial with 100 credits, support for BYOK, and free cloud preview resources (1 Cloud app, 10 GB storage).
 - **Paid:** Lite $5/mo (Eco Mode and low-cost models); Starter $19/mo (480 credits/mo); Pro $59/mo (1,500 credits/mo); Max $179/mo (4,500 credits/mo); Teams $20/user/mo; Enterprise custom. Flexible credit top-ups available with no markup on model provider costs.
 
-
 #### OpenCode
 
 - **Description:** Open-source, provider-agnostic AI coding agent that runs in the terminal, IDE, or desktop. Supports 75+ LLM providers via Models.dev (Claude, GPT, Gemini, local Ollama, etc.), includes LSP integration, multi-session parallel agents, and shareable session links. Privacy-first: no code or context stored by default.
@@ -102,6 +101,8 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 ## CLI / Terminal Agents
 
 #### Claude Code
+
+- https://github.com/techjarves/ClaudeCode-Portable
 
 - **Description:** Anthropic's official terminal-based agentic coding tool. Runs in your shell, reads/edits files, executes commands, and integrates with VS Code, JetBrains, and GitHub Actions. Excellent for long-horizon agentic work driven by Claude Sonnet/Opus.
 - **URL:** https://www.anthropic.com/claude-code
