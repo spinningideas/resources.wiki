@@ -2,6 +2,10 @@
 
 There are several projects that allow running AI models directly in the browser using WebGPU.
 
+## Model Agnostic Setups
+
+- https://labstudio.tech/
+
 ## Gemma Gem
 
 - https://github.com/kessler/gemma-gem

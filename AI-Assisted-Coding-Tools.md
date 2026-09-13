@@ -6,6 +6,35 @@ Below are an ever changing list of tools that are AI Assisted Development Tools 
 
 A curated list of top IDE and CLI tools for AI-assisted software development. Pricing reflects publicly listed individual/pro tiers as of April-2026 and can change; always verify pricing and details on the vendor site.
 
+#### Orca (onorca)
+
+- **Description:** Open-source Agent Development Environment (ADE) and worktree-first desktop application designed to run and orchestrate multiple CLI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor CLI, OpenCode) in parallel across isolated Git worktrees.
+- **URL:** https://www.onorca.dev/
+- **GitHub:** https://github.com/stablyai/orca
+- **Platform & Integration:** Desktop application for macOS, Windows, and Linux, with built-in remote SSH development and companion mobile applications (iOS and Android).
+- **Key Features:**
+  - Worktree-first architecture: Runs each agent in its own isolated git worktree so separate agents can build features concurrently without branch or merge conflicts.
+  - Ghostty-inspired terminal: Multi-pane terminal with horizontal, vertical, and nested splits for inspecting logs and running test commands alongside agent activity.
+  - Built-in review tooling: In-app diff review, merge conflict resolver, pull request creator, and continuous integration pipeline status checks.
+  - Embedded browser: In-app browser for immediate live UI testing and preview verification.
+- **Free tier:** Yes - completely free and open-source under the MIT license.
+- **Paid:** Custom pricing for enterprise management and support.
+
+#### Verdent AI
+
+- **Description:** Agentic coding suite and IDE that coordinates multiple parallel agents to plan, implement, and review software from natural language product goals. Includes Plan Mode, Eco Mode (unlimited lower-cost models without consuming credits), and Bring Your Own Key (BYOK) support.
+- **URL:** https://www.verdent.ai/
+- **Platform & Integration:** Standalone desktop IDE for macOS and Windows, plus extensions for VS Code and JetBrains IDEs.
+- **Key Features:**
+  - Parallel agent orchestration: Breaks high-level requirements into prioritized tasks and dispatches multiple agents to implement them concurrently.
+  - Plan Mode & Autonomous Loop: Formulates architectural plans before editing code, handles testing and execution loops, and surfaces only critical decisions to the developer.
+  - Multi-model frontier access: Supports Claude Opus/Sonnet, GPT-5.6, Gemini 3.1 Pro, Kimi K3, GLM-5.3, and DeepSeek-V4.
+  - Eco Mode & BYOK: Unmetered usage on low-cost models without burning credits, plus options to bring custom API keys (BYOK) or bring custom agents (BYOA).
+  - Remote dispatch: Integration with messaging platforms (Slack, Telegram) to assign coding tasks and receive progress updates on the go.
+- **Free tier:** Yes - 7-day free trial with 100 credits, support for BYOK, and free cloud preview resources (1 Cloud app, 10 GB storage).
+- **Paid:** Lite $5/mo (Eco Mode and low-cost models); Starter $19/mo (480 credits/mo); Pro $59/mo (1,500 credits/mo); Max $179/mo (4,500 credits/mo); Teams $20/user/mo; Enterprise custom. Flexible credit top-ups available with no markup on model provider costs.
+
+
 #### OpenCode
 
 - **Description:** Open-source, provider-agnostic AI coding agent that runs in the terminal, IDE, or desktop. Supports 75+ LLM providers via Models.dev (Claude, GPT, Gemini, local Ollama, etc.), includes LSP integration, multi-session parallel agents, and shareable session links. Privacy-first: no code or context stored by default.
@@ -25,7 +54,7 @@ A curated list of top IDE and CLI tools for AI-assisted software development. Pr
 
 #### Cursor
 
-- **Description:** AI-first code editor (VS Code fork) with deep agent mode, multi-file edits, codebase indexing, and tab-completion powered by frontier models (Claude, GPT, Gemini). Industry-leading agentic coding experience inside an editor.
+- **Description:** AI-first code editor (VS Code fork) acquired by xAI / Grok. Features deep agent mode, multi-file edits, codebase indexing, and tab-completion powered by Grok models alongside other frontier providers (Claude, GPT, Gemini). Offers an agentic coding environment with native reasoning and tool-use capabilities.
 - **URL:** https://cursor.com
 - **Free tier:** Yes - Hobby plan with limited slow requests and 2 weeks Pro trial.
 - **Paid:** Pro ~$20/mo; Business ~$40/user/mo; Ultra ~$200/mo.
