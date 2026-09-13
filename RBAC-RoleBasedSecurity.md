@@ -1,6 +1,6 @@
 # Role-based access control (RBAC)
 
-Role-based access control (RBAC) is an authorization approach that assigns permissions to roles rather than directly to individual users. Users receive permissions by being assigned to one or more roles. This document describes the database schema, relational structure, and UI navigation integration for an enterprise RBAC system.
+Role-based access control (RBAC) is an authorization approach that assigns permissions to roles rather than directly to individual users. Users receive permissions by being assigned to one or more roles. This document describes the database schema, relational structure, and UI navigation integration for an enterprise RBAC system using universally unique identifiers (UUIDs) for primary and foreign keys.
 
 ---
 
@@ -30,7 +30,7 @@ erDiagram
     APPLICATION_RIGHT ||--o{ PRIVILEGE_RIGHT : "scoped to"
 
     ACCOUNT {
-        int account_id PK
+        uuid account_id PK
         string email_alias
         string first_name
         string last_name
@@ -41,7 +41,7 @@ erDiagram
     }
 
     ACCOUNT_ROLE {
-        int account_id FK, PK
+        uuid account_id FK, PK
         string role_code FK, PK
         boolean is_active
         timestamp created_at
@@ -86,9 +86,12 @@ erDiagram
 ### Core SQL DDL
 
 ```sql
+-- Enable pgcrypto or uuid-ossp for gen_random_uuid() in PostgreSQL
+CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+
 -- 1. Account Table
 CREATE TABLE account (
-    account_id SERIAL PRIMARY KEY,
+    account_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     email_alias VARCHAR(255) NOT NULL UNIQUE,
     first_name VARCHAR(100) NOT NULL,
     last_name VARCHAR(100) NOT NULL,
@@ -140,7 +143,7 @@ CREATE TABLE application_right (
 
 -- 5. User to Role Assignment
 CREATE TABLE account_role (
-    account_id INT NOT NULL REFERENCES account(account_id) ON DELETE CASCADE,
+    account_id UUID NOT NULL REFERENCES account(account_id) ON DELETE CASCADE,
     role_code VARCHAR(50) NOT NULL REFERENCES application_role(role_code) ON DELETE CASCADE,
     description VARCHAR(255),
     is_active BOOLEAN NOT NULL DEFAULT TRUE,
@@ -204,49 +207,49 @@ erDiagram
     APPLICATION_PRIVILEGE ||--o{ APPLICATION_MENU_MODULE : "secures"
 
     APPLICATION {
-        int application_id PK
+        uuid application_id PK
         string application_code
         string application_name
         string application_description
-        int parent_application_id FK
+        uuid parent_application_id FK
         int display_order
         boolean is_active
     }
 
     APPLICATION_MENU_MODULE {
-        int application_menu_module_id PK
-        int application_id FK
+        uuid application_menu_module_id PK
+        uuid application_id FK
         string module_code
         string module_name
         string module_description
         string required_privilege_code FK
-        int parent_module_id FK
+        uuid parent_module_id FK
         int display_order
         boolean is_active
     }
 
     APPLICATION_MENU_ITEM_GROUP {
-        int menu_item_group_id PK
-        int application_menu_module_id FK
+        uuid menu_item_group_id PK
+        uuid application_menu_module_id FK
         string group_link
         string group_text
         string group_description
         string required_privilege_code FK
-        int parent_group_id FK
+        uuid parent_group_id FK
         int group_depth
         int display_order
         boolean is_active
     }
 
     APPLICATION_MENU_ITEM {
-        int menu_item_id PK
-        int menu_item_group_id FK
+        uuid menu_item_id PK
+        uuid menu_item_group_id FK
         string item_link
         string item_text
         string item_description
         string item_onclick_event
         string required_privilege_code FK
-        int parent_item_id FK
+        uuid parent_item_id FK
         int item_depth
         int display_order
         boolean expanded_by_default
@@ -259,64 +262,64 @@ erDiagram
 ```sql
 -- 1. Application Table
 CREATE TABLE application (
-    application_id SERIAL PRIMARY KEY,
+    application_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     application_code VARCHAR(50) NOT NULL UNIQUE,
     application_name VARCHAR(100) NOT NULL,
     application_description TEXT,
-    parent_application_id INT REFERENCES application(application_id),
+    parent_application_id UUID REFERENCES application(application_id),
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_active BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT TRUE
 );
 
 -- 2. Menu Module Table
 CREATE TABLE application_menu_module (
-    application_menu_module_id SERIAL PRIMARY KEY,
-    application_id INT NOT NULL REFERENCES application(application_id) ON DELETE CASCADE,
+    application_menu_module_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    application_id UUID NOT NULL REFERENCES application(application_id) ON DELETE CASCADE,
     module_code VARCHAR(50) NOT NULL,
     module_name VARCHAR(100) NOT NULL,
     module_description TEXT,
     required_privilege_code VARCHAR(50) REFERENCES application_privilege(privilege_code),
-    parent_module_id INT REFERENCES application_menu_module(application_menu_module_id),
+    parent_module_id UUID REFERENCES application_menu_module(application_menu_module_id),
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_active BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT TRUE
 );
 
 -- 3. Menu Item Group Table
 CREATE TABLE application_menu_item_group (
-    menu_item_group_id SERIAL PRIMARY KEY,
-    application_menu_module_id INT NOT NULL REFERENCES application_menu_module(application_menu_module_id) ON DELETE CASCADE,
+    menu_item_group_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    application_menu_module_id UUID NOT NULL REFERENCES application_menu_module(application_menu_module_id) ON DELETE CASCADE,
     group_link VARCHAR(255),
     group_text VARCHAR(100) NOT NULL,
     group_description TEXT,
     required_privilege_code VARCHAR(50) REFERENCES application_privilege(privilege_code),
-    parent_group_id INT REFERENCES application_menu_item_group(menu_item_group_id),
+    parent_group_id UUID REFERENCES application_menu_item_group(menu_item_group_id),
     group_depth INT DEFAULT 1,
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_active BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT TRUE
 );
 
 -- 4. Menu Item Table
 CREATE TABLE application_menu_item (
-    menu_item_id SERIAL PRIMARY KEY,
-    menu_item_group_id INT NOT NULL REFERENCES application_menu_item_group(menu_item_group_id) ON DELETE CASCADE,
+    menu_item_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    menu_item_group_id UUID NOT NULL REFERENCES application_menu_item_group(menu_item_group_id) ON DELETE CASCADE,
     item_link VARCHAR(255) NOT NULL,
     item_text VARCHAR(100) NOT NULL,
     item_description TEXT,
     item_onclick_event VARCHAR(100),
     required_privilege_code VARCHAR(50) REFERENCES application_privilege(privilege_code),
-    parent_item_id INT REFERENCES application_menu_item(menu_item_id),
+    parent_item_id UUID REFERENCES application_menu_item(menu_item_id),
     item_depth INT DEFAULT 1,
     display_order INT DEFAULT 0,
     expanded_by_default BOOLEAN NOT NULL DEFAULT FALSE,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_active BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT TRUE
 );
 ```
 
@@ -324,11 +327,11 @@ CREATE TABLE application_menu_item (
 
 ## TypeScript types for the UI navigation system
 
-These TypeScript interfaces model the menu data in frontend applications:
+These TypeScript interfaces model the menu data in frontend applications using string representations of UUIDs:
 
 ```typescript
 export interface UserPermissionContext {
-  accountId: number;
+  accountId: string;
   emailAlias: string;
   roles: string[];
   privileges: string[];
@@ -336,7 +339,7 @@ export interface UserPermissionContext {
 }
 
 export interface MenuItem {
-  menuItemId: number;
+  menuItemId: string;
   itemText: string;
   itemLink: string;
   itemDescription?: string;
@@ -348,7 +351,7 @@ export interface MenuItem {
 }
 
 export interface MenuItemGroup {
-  menuItemGroupId: number;
+  menuItemGroupId: string;
   groupText: string;
   groupLink?: string;
   groupDescription?: string;
@@ -358,7 +361,7 @@ export interface MenuItemGroup {
 }
 
 export interface MenuModule {
-  menuModuleId: number;
+  menuModuleId: string;
   moduleCode: string;
   moduleName: string;
   moduleDescription?: string;
@@ -368,7 +371,7 @@ export interface MenuModule {
 }
 
 export interface ApplicationMenu {
-  applicationId: number;
+  applicationId: string;
   applicationCode: string;
   applicationName: string;
   modules: MenuModule[];
@@ -397,7 +400,7 @@ WITH user_privileges AS (
     JOIN application_privilege p 
         ON (rp.privilege_code = p.privilege_code OR r.all_privileges_ind = TRUE OR p.all_roles_ind = TRUE)
         AND p.is_active = TRUE
-    WHERE a.account_id = :target_account_id
+    WHERE a.account_id = :target_account_id::uuid
       AND a.is_active = TRUE
 )
 SELECT 
@@ -411,14 +414,14 @@ SELECT
 FROM application app
 JOIN application_menu_module mod 
     ON app.application_id = mod.application_id 
-    AND mod.is_active = FALSE
+    AND mod.is_active = TRUE
 JOIN application_menu_item_group grp 
     ON mod.application_menu_module_id = grp.application_menu_module_id 
-    AND grp.is_active = FALSE
+    AND grp.is_active = TRUE
 JOIN application_menu_item item 
     ON grp.menu_item_group_id = item.menu_item_group_id 
-    AND item.is_active = FALSE
-WHERE app.is_active = FALSE
+    AND item.is_active = TRUE
+WHERE app.is_active = TRUE
   -- Filter by required privileges if specified
   AND (mod.required_privilege_code IS NULL OR mod.required_privilege_code IN (SELECT privilege_code FROM user_privileges))
   AND (grp.required_privilege_code IS NULL OR grp.required_privilege_code IN (SELECT privilege_code FROM user_privileges))
