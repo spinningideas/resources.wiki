@@ -210,7 +210,7 @@ erDiagram
         string application_description
         int parent_application_id FK
         int display_order
-        boolean is_inactive
+        boolean is_active
     }
 
     APPLICATION_MENU_MODULE {
@@ -222,7 +222,7 @@ erDiagram
         string required_privilege_code FK
         int parent_module_id FK
         int display_order
-        boolean is_inactive
+        boolean is_active
     }
 
     APPLICATION_MENU_ITEM_GROUP {
@@ -235,7 +235,7 @@ erDiagram
         int parent_group_id FK
         int group_depth
         int display_order
-        boolean is_inactive
+        boolean is_active
     }
 
     APPLICATION_MENU_ITEM {
@@ -250,7 +250,7 @@ erDiagram
         int item_depth
         int display_order
         boolean expanded_by_default
-        boolean is_inactive
+        boolean is_active
     }
 ```
 
@@ -267,7 +267,7 @@ CREATE TABLE application (
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_inactive BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT FALSE
 );
 
 -- 2. Menu Module Table
@@ -282,7 +282,7 @@ CREATE TABLE application_menu_module (
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_inactive BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT FALSE
 );
 
 -- 3. Menu Item Group Table
@@ -298,7 +298,7 @@ CREATE TABLE application_menu_item_group (
     display_order INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_inactive BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT FALSE
 );
 
 -- 4. Menu Item Table
@@ -316,7 +316,7 @@ CREATE TABLE application_menu_item (
     expanded_by_default BOOLEAN NOT NULL DEFAULT FALSE,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
-    is_inactive BOOLEAN NOT NULL DEFAULT FALSE
+    is_active BOOLEAN NOT NULL DEFAULT FALSE
 );
 ```
 
@@ -411,14 +411,14 @@ SELECT
 FROM application app
 JOIN application_menu_module mod 
     ON app.application_id = mod.application_id 
-    AND mod.is_inactive = FALSE
+    AND mod.is_active = FALSE
 JOIN application_menu_item_group grp 
     ON mod.application_menu_module_id = grp.application_menu_module_id 
-    AND grp.is_inactive = FALSE
+    AND grp.is_active = FALSE
 JOIN application_menu_item item 
     ON grp.menu_item_group_id = item.menu_item_group_id 
-    AND item.is_inactive = FALSE
-WHERE app.is_inactive = FALSE
+    AND item.is_active = FALSE
+WHERE app.is_active = FALSE
   -- Filter by required privileges if specified
   AND (mod.required_privilege_code IS NULL OR mod.required_privilege_code IN (SELECT privilege_code FROM user_privileges))
   AND (grp.required_privilege_code IS NULL OR grp.required_privilege_code IN (SELECT privilege_code FROM user_privileges))
