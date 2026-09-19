@@ -82,21 +82,9 @@ export interface ApiResponse<T> {
   message?: string;
   data?: T;
   status?: number;
-}
-```
-
-**`ApiResponsePaged<T>`** - generic wrapper for paged responses; extends the base response with a `pagination` field.
-
-```typescript
-export default interface ApiResponsePaged<T> {
-  success: boolean;
-  message?: string;
-  data?: T;
-  status?: number;
   pagination?: Pagination;
 }
 ```
-
 ---
 
 ### Example: Paginated Fetch Client
@@ -106,7 +94,7 @@ The example below shows a typed fetch helper and a small set of calls demonstrat
 ```typescript
 // types.ts  (all definitions above combined)
 import type ApiSearchRequest from "./types";
-import type ApiResponsePaged from "./types";
+import type ApiResponse from "./types";
 
 // -------------------------------------------------------
 // Domain type for this example
@@ -123,7 +111,7 @@ interface Product {
 async function fetchPaged<T>(
   url: string,
   request: ApiSearchRequest,
-): Promise<ApiResponsePaged<T[]>> {
+): Promise<ApiResponse<T[]>> {
   const response = await fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -134,7 +122,7 @@ async function fetchPaged<T>(
     throw new Error(`HTTP error - status: ${response.status}`);
   }
 
-  return response.json() as Promise<ApiResponsePaged<T[]>>;
+  return response.json() as Promise<ApiResponse<T[]>>;
 }
 
 // -------------------------------------------------------
@@ -215,11 +203,11 @@ console.log(`Fetched ${allProducts.length} products across all pages`);
 
 ### Example: Server-Side Response Shape
 
-Below is a reference showing how a server would construct a properly shaped `ApiResponsePaged` response (e.g. in an Express route handler):
+Below is a reference showing how a server would construct a properly shaped `ApiResponse` response (e.g. in an Express route handler):
 
 ```typescript
 import { Pagination } from "./types";
-import type ApiResponsePaged from "./types";
+import type ApiResponse from "./types";
 
 // Simulated route handler
 app.post("/products/search", async (req, res) => {
@@ -233,7 +221,7 @@ app.post("/products/search", async (req, res) => {
     take: pageSize,
   });
 
-  const response: ApiResponsePaged<Product[]> = {
+  const response: ApiResponse<Product[]> = {
     success: true,
     data: products,
     status: 200,

@@ -10,8 +10,10 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
 
 - **Technique:** Extract brand identity from existing websites or reference materials to create a "source of truth". There are tools that allow putting in the url of existing sites if you have them, or you can use screenshots and other reference materials.
 - **Tools:**
-  - https://www.design-extractor.com/
-  - **[Firecrawl Branding Mode](https://www.firecrawl.dev):** Extracts primary colors, border radii, fonts, and spacing from any URL.
+  - https://www.context.dev/free-tools/design-md-generator
+  - https://designmd.me/
+  - https://www.design-extractor.com/ (NOT FREE)
+  - https://docs.firecrawl.dev/developer-guides/cookbooks/brand-style-guide-generator-cookbook   Extracts primary colors, border radii, fonts, and spacing from any URL.
   - **Go Full Page:** Chrome extension to capture full-page reference screenshots.
   - **Dribbble:** For visual inspiration and "vibe" selection.
   - https://www.aligndev.dev/ + https://github.com/razr001/align-dev
