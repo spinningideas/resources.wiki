@@ -63,6 +63,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Tools-Google-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Google-AI)
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
+- [AI-Models-Jev](https://github.com/spinningideas/resources/wiki/AI-Models-Jev)
 
 #### Comparisons & Evaluations
 
@@ -73,7 +74,7 @@ A curated index of all pages in this wiki, grouped by category.
 ### AI Applications, Media & General Resources
 
 - [AI-Automation-Tools-List](https://github.com/spinningideas/resources/wiki/AI-Automation-Tools-List)
-- [AI-First-Business-(aka-AI-Enabled-Company)](<https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company)>)
+- [AI-First-Business-(aka-AI-Enabled-Company)](https://github.com/spinningideas/resources/wiki/AI-First-Business-(aka-AI-Enabled-Company))
 - [AI-Focused-YouTube-Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
 - [AI-ML-OPS-and-Data-Integration-API-Management-Startups](https://github.com/spinningideas/resources/wiki/AI-ML-OPS-and-Data-Integration-API-Management-Startups)
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
@@ -100,7 +101,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Machine-Learning-Workbenches](https://github.com/spinningideas/resources/wiki/Machine-Learning-Workbenches)
 - [MLOps](https://github.com/spinningideas/resources/wiki/MLOps)
 - [LLM-Model-Optimization-Techniques](https://github.com/spinningideas/resources/wiki/LLM-Model-Optimization-Techniques)
-- [Natural-Language-Processing-(NLP)](<https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP)>)
+- [Natural-Language-Processing-(NLP)](https://github.com/spinningideas/resources/wiki/Natural-Language-Processing-(NLP))
 - [PyTorch](https://github.com/spinningideas/resources/wiki/PyTorch)
 - [Tensor-Flow](https://github.com/spinningideas/resources/wiki/Tensor-Flow)
 - [Vector-Databases](https://github.com/spinningideas/resources/wiki/Vector-Databases)
@@ -188,6 +189,8 @@ A curated index of all pages in this wiki, grouped by category.
 - [JavaScript-Searching](https://github.com/spinningideas/resources/wiki/JavaScript-Searching)
 - [Node](https://github.com/spinningideas/resources/wiki/Node)
 - [Node-ORMs](https://github.com/spinningideas/resources/wiki/Node-ORMs)
+- [Node-ORM-MikroOrm](https://github.com/spinningideas/resources/wiki/Node-ORM-MikroOrm)
+- [Node-Dependency-Injection](https://github.com/spinningideas/resources/wiki/Node-Dependency-Injection)
 
 ## Databases & Storage
 

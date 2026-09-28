@@ -3,6 +3,7 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 # Comparisons
 
 - [drizzle](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM for SQL database
+- [MikroORM](https://mikro-orm.io/) - TypeScript ORM for Node.js based on Data Mapper, Unit of Work, and Identity Map patterns. See [Node-ORM-MikroOrm](./Node-ORM-MikroOrm.md) and the [spinningideas/mikro-orm-poc](https://github.com/spinningideas/mikro-orm-poc).
 * sequelize
 * prisma
 * typeorm
@@ -14,7 +15,6 @@ Below is a comparison of the major ORMs (Object Relational Mappers) available in
 
 Below are other ORMs that are noteworthy but are not yet evaluated in the set below
 
-- [mikro-orm](https://mikro-orm.io/) - TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns.
 - [objection](https://vincit.github.io/objection.js/)
 - https://kysely.dev/ - The type-safe SQL
 query builder for TypeScript
@@ -32,6 +32,8 @@ query builder for TypeScript
 - https://orm.drizzle.team/
 
 Drizzle is a TypeScript ORM for SQL databases that provides a type-safe and flexible way to interact with your database.
+
+
 
 ---
 # Sequelize
