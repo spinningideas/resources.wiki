@@ -18,6 +18,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Development-Flow](https://github.com/spinningideas/resources/wiki/AI-Development-Flow)
 - [AI Development Run LLMs Locally](https://github.com/spinningideas/resources/wiki/AI-Development-Run-LLMs-Locally)
 - [AI-Ralph-Technique](https://github.com/spinningideas/resources/wiki/AI-Ralph-Technique)
+- [Claude-Karpathy](https://github.com/spinningideas/resources/wiki/Claude-Karpathy)
 
 ### AI-First Business & Agentic Organization
 
@@ -64,6 +65,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Tools-Open-AI](https://github.com/spinningideas/resources/wiki/AI-Tools-Open-AI)
 - [Ollama-OpenWebUI](https://github.com/spinningideas/resources/wiki/Ollama-OpenWebUI)
 - [AI-Models-Jev](https://github.com/spinningideas/resources/wiki/AI-Models-Jev)
+- [Decision Models](https://github.com/spinningideas/resources/wiki/AI-Models-Decision-Models)
 
 #### Comparisons & Evaluations
 
