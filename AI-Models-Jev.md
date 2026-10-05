@@ -96,12 +96,30 @@ This approach can make an AI-enabled workflow more observable and testable than 
 - [TypeSafe AI Console](https://console.typesafe.ai/)
 - [TypeSafe AI workflow evaluations](https://evals.typesafe.ai/)
 
+## General Resources
+
+- https://github.com/theaiautomators/jev-arena
+- https://systemonemodels.org/
+- https://www.shipwithjev.com/
+- https://jevlist.ai
+
 ### Community projects and collections
 
 - [wuyoscar/jev-skill](https://github.com/wuyoscar/jev-skill) — An awesome collection of Jev use cases, workflows, and agent skills.
 - [yibie/awesome-jev](https://github.com/yibie/awesome-jev) — A curated list of public projects, integrations, and discussions built on Jev, TypeSafe AI's System One model for typed decisions.
+- [hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) — A collection of Jev skills for Hermes AI.
+- 
+## Example Projects
 
-The `jev-skill` collection focuses on demos, workflows, scenarios, tests, and reusable skills for coding agents. `awesome-jev` provides a broader directory of projects, integrations, and discussions in the Jev ecosystem.
+- https://github.com/jkudish/jev-mcp    
+- https://jevlist.ai/projects/jevmeter
+- https://github.com/anishfn/shapeshift  + https://shapeshiftui.vercel.app/
+- https://github.com/moritzkremb/jev-voice-browser
+- https://github.com/browser-use/jev-ultrafast — A Jev model for browser automation.
+- [jevbox](https://github.com/extend-hq/jevbox) — A production-ready API for Jev decision models with FastAPI, Pydantic, and Docker.
+- [jev-automation](https://github.com/yatharth1706/jev-automation) — An automation framework for Jev decision models.
+- [Jeff-Gemma4-E2B](https://huggingface.co/mstrasser/Jeff-Gemma4-E2B) — A Jev model for E2B sandbox automation.
+
 
 ## Evaluation considerations
 
