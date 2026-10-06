@@ -62,14 +62,14 @@ This makes Jev complementary to traditional software logic. The application stil
 
 ## Jev compared with general-purpose LLMs
 
-| Dimension | General-purpose LLM | Jev / System One approach |
-| --- | --- | --- |
-| Primary output | Generated strings | Typed structured values |
-| Sampling | Sequential token generation | Parallel decision sampling |
-| Integration | Parse and validate model text | Consume the defined result type |
-| Uncertainty | Often inconsistent when prompted for confidence | Confidence and probabilities are part of the result |
-| Best fit | Chat, writing, code, open-ended reasoning | Classification, scoring, routing, verification, branching |
-| Human role | Often review generated output | Configure thresholds, rules, and escalation policies |
+| Dimension      | General-purpose LLM                             | Jev / System One approach                                 |
+| -------------- | ----------------------------------------------- | --------------------------------------------------------- |
+| Primary output | Generated strings                               | Typed structured values                                   |
+| Sampling       | Sequential token generation                     | Parallel decision sampling                                |
+| Integration    | Parse and validate model text                   | Consume the defined result type                           |
+| Uncertainty    | Often inconsistent when prompted for confidence | Confidence and probabilities are part of the result       |
+| Best fit       | Chat, writing, code, open-ended reasoning       | Classification, scoring, routing, verification, branching |
+| Human role     | Often review generated output                   | Configure thresholds, rules, and escalation policies      |
 
 This is not a replacement for every LLM workload. It is better understood as a specialized decision model for tasks where predictable structure, speed, and uncertainty estimates matter more than free-form generation.
 
@@ -98,28 +98,28 @@ This approach can make an AI-enabled workflow more observable and testable than 
 
 ## General Resources
 
-- https://github.com/theaiautomators/jev-arena
+- https://jevable.com/
 - https://systemonemodels.org/
 - https://www.shipwithjev.com/
 - https://jevlist.ai
+- - https://github.com/theaiautomators/jev-arena
 
 ### Community projects and collections
 
 - [wuyoscar/jev-skill](https://github.com/wuyoscar/jev-skill) — An awesome collection of Jev use cases, workflows, and agent skills.
 - [yibie/awesome-jev](https://github.com/yibie/awesome-jev) — A curated list of public projects, integrations, and discussions built on Jev, TypeSafe AI's System One model for typed decisions.
 - [hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) — A collection of Jev skills for Hermes AI.
-- 
+
 ## Example Projects
 
-- https://github.com/jkudish/jev-mcp    
+- https://github.com/jkudish/jev-mcp
 - https://jevlist.ai/projects/jevmeter
-- https://github.com/anishfn/shapeshift  + https://shapeshiftui.vercel.app/
+- https://github.com/anishfn/shapeshift + https://shapeshiftui.vercel.app/
 - https://github.com/moritzkremb/jev-voice-browser
 - https://github.com/browser-use/jev-ultrafast — A Jev model for browser automation.
 - [jevbox](https://github.com/extend-hq/jevbox) — A production-ready API for Jev decision models with FastAPI, Pydantic, and Docker.
 - [jev-automation](https://github.com/yatharth1706/jev-automation) — An automation framework for Jev decision models.
 - [Jeff-Gemma4-E2B](https://huggingface.co/mstrasser/Jeff-Gemma4-E2B) — A Jev model for E2B sandbox automation.
-
 
 ## Evaluation considerations
 
