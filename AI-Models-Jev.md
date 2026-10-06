@@ -102,7 +102,7 @@ This approach can make an AI-enabled workflow more observable and testable than 
 - https://systemonemodels.org/
 - https://www.shipwithjev.com/
 - https://jevlist.ai
-- - https://github.com/theaiautomators/jev-arena
+- https://github.com/theaiautomators/jev-arena
 
 ### Community projects and collections
 
