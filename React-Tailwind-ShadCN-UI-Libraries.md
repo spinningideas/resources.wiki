@@ -21,6 +21,7 @@ Below are React Tailwind/ShadCN UI Libraries
 
 # React Tailwind/ShadCN UI Libraries
 
+- [Solid Glass](https://deeplethe.github.io/solid-glass/) Form with substance — shadcn/ui-based glass design system for AI apps (agent workspaces, chat UIs); install via `npx shadcn add` registry.
 - https://shadcnspace.com/
 - https://shark.vini.one (Build your own
   component library)
@@ -74,6 +75,7 @@ Below are React Tailwind/ShadCN UI Libraries
 - https://neonbladeui.neuronrush.com
 - https://dotmatrix.zzzzshawn.cloud (animated loaders)
 - https://www.fancycomponents.dev/docs/components
+
 
 ## React Tailwind/ShadCN UI Libraries - Loaders/Animations
 

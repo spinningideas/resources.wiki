@@ -3,6 +3,7 @@
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills
 
 ---
+
 # Agent Markdown (eg Claude.md)
 
 Below is an agent markdown file that can be used as a template for global agent level configuration:
@@ -10,6 +11,7 @@ Below is an agent markdown file that can be used as a template for global agent 
 - https://gist.github.com/spinningideas/1a6a31c2aa6b5e2e73e974513e72e814
 
 ---
+
 ## CLI Skills
 
 - Playwright CLI - https://playwright.dev/agent-cli/intro
@@ -19,6 +21,7 @@ Below is an agent markdown file that can be used as a template for global agent 
 - Stripe CLI - https://github.com/stripe/stripe-cli
 
 ---
+
 ## General Skills
 
 - Autoresearch - https://github.com/karpathy/autoresearch
@@ -61,6 +64,7 @@ Below is an agent markdown file that can be used as a template for global agent 
 - https://github.com/JCodesMore/ai-website-cloner-template
 
 ---
+
 ## Agentic Harnesses
 
 - https://github.com/ChristopherKahler/skillsmith
@@ -79,7 +83,14 @@ Below is an agent markdown file that can be used as a template for global agent 
 - https://github.com/nghiahsgs/skills-slides
 
 ---
-## Video 
+
+## Video
 
 - https://github.com/bradautomates/claude-video + https://www.youtube.com/watch?v=QZMljuD10sU
 - calesthio/OpenMontage - https://github.com/calesthio/OpenMontage
+
+---
+
+# Finance
+
+- https://github.com/anthropics/financial-services

@@ -45,6 +45,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Assisted-Coding-Tools](https://github.com/spinningideas/resources/wiki/AI-Assisted-Coding-Tools)
 - [AI-Assisted-Product-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-Product-Development)
 - [AI-Assisted-UI-Development](https://github.com/spinningideas/resources/wiki/AI-Assisted-UI-Development)
+- [Dynamic-UI-Generation-AI-Assistants](https://github.com/spinningideas/resources/wiki/Dynamic-UI-Generation-AI-Assistants)
 - [AI-Context-Engineering](https://github.com/spinningideas/resources/wiki/AI-Context-Engineering)
 - [AI-Developer-Tools](https://github.com/spinningideas/resources/wiki/AI-Developer-Tools)
 - [AI-System-Prompts](https://github.com/spinningideas/resources/wiki/AI-System-Prompts)
