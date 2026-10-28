@@ -10,8 +10,11 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI Enabled/Agentic Development
 
+- [AI-Software-Factory](https://github.com/spinningideas/resources/wiki/AI-Software-Factory)
 - [AI-Software-Foundries-aka-Factories](https://github.com/spinningideas/resources/wiki/AI-Software-Foundries-aka-Factories)
 - [AI-Agent-Continuously-Running-Solutions](https://github.com/spinningideas/resources/wiki/AI-Agent-Continuously-Running-Solutions)
+- [AI-Agent-Durable](https://github.com/spinningideas/resources/wiki/AI-Agent-Durable)
+- [AI-Agent-Durable-Pi-Durable](https://github.com/spinningideas/resources/wiki/AI-Agent-Durable-Pi-Durable)
 - [AI-Agent-Harnesses](https://github.com/spinningideas/resources/wiki/AI-Agent-Harnesses)
 - [AI-Agent-Loop-Engineering](https://github.com/spinningideas/resources/wiki/AI-Agent-Loop-Engineering)
 - [AI-Agent-Markdown-Claude.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Markdown-Claude-md)
