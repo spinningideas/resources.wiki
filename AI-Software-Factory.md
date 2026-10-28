@@ -418,6 +418,8 @@ When an agent plans a feature, it queries Port's MCP server to retrieve system d
 ### Option 3: Warp Factories
 * **Category:** Cloud-Native "Factories as Code" Infrastructure
 * **Primary Resource:** [Warp Factories Overview](https://www.warp.dev/factories) | [Warp Documentation](https://docs.warp.dev/factories/)
+* **Video Demo:** [Warp Factories Demo](https://www.youtube.com/watch?v=x-PK3yx_MJg) + [Warp Factories Talk](https://www.youtube.com/watch?v=tUPPVhBBcoM)
+
 * **Author / Maintainer:** Warp.dev
 
 #### Overview & Usage
