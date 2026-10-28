@@ -2,7 +2,7 @@
 
 **Pi Durable** (`@earendil-works/pi-durable`) is an open-source, lightweight TypeScript framework for building long-running, crash-resilient, and malleable AI agents. Released alongside Pi 1.0 by **Earendil**, Pi Durable represents a fundamental architectural departure from conventional ephemeral chatbots and simple transcript-resuming scripts.
 
-In a Pi Durable system, **conversations, model turns, tool executions, task ownership trees, and structured application state are committed to persistent transactional storage before anything is rendered to the user**. If a process crashes, an operating system reboots, or a network connection drops mid-flight, reopening storage resumes execution precisely where it stopped—without duplicating hazardous real-world side effects.
+In a Pi Durable system, **conversations, model turns, tool executions, task ownership trees, and structured application state are committed to persistent transactional storage before anything is rendered to the user**. If a process crashes, an operating system reboots, or a network connection drops mid-flight, reopening storage resumes execution precisely where it stopped - without duplicating hazardous real-world side effects.
 
 This definitive guide synthesizes all principles, architectural primitives, setup procedures, and real-world implementations of Pi Durable. It incorporates deep technical insights from Earendil, operational analyses from MindStudio, and video demonstrations from Scott Tolinski (Syntax) and Nathan Disler.
 
@@ -167,7 +167,7 @@ When an agent dies mid-execution, re-running unconfirmed tools blindly can cause
 #### The Breakdown
 Scott Tolinski details how he transformed an unpredictable coding assistant into an autonomous, self-healing system that fixes software bugs overnight:
 
-> *"Last night, my code fixed itself. A Sentry error started my agent while I was asleep. It diagnosed the bug, wrote a reproduction test, patched the source code, ran the test suite, and submitted a pull request—all running through Pi Durable."*
+> *"Last night, my code fixed itself. A Sentry error started my agent while I was asleep. It diagnosed the bug, wrote a reproduction test, patched the source code, ran the test suite, and submitted a pull request - all running through Pi Durable."*
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -573,12 +573,12 @@ When deploying Pi Durable in production environments, take note of the following
 ## 7. Video Resources, Citations & Further Reading
 
 ### Official Earendil Releases & Technical Articles
-1. **Earendil Engineering:** [Pi Durable Announcement & Tour](https://earendil.com/posts/pi-durable/) — Complete introductory RFC on the architecture of durable agents.
-2. **Earendil Engineering:** [Pi 1.0 Release Announcement](https://earendil.com/posts/pi-1-0/) — Principles of minimalism, malleability, and core agent design.
-3. **Earendil Engineering:** [What is a Harness?](https://earendil.com/posts/what-is-a-harness/) — Detailed exploration of storage, execution machinery, and model interfaces.
-4. **Earendil Engineering:** [How Compaction Works in Pi](https://earendil.com/posts/how-compaction-works-in-pi/) — Deep dive into non-destructive background summarization.
-5. **Earendil Engineering:** [Pi Durable on Cloudflare](https://earendil.com/posts/pi-durable-on-cloudflare/) — Running durable agent harnesses on Cloudflare Durable Objects.
-6. **MindStudio Engineering:** [Pi Durable: What It Is and Why It Matters for Agent Apps](https://www.mindstudio.ai/blog/pi-durable-long-running-agents) — Architectural analysis of transcript persistence vs run state.
+1. **Earendil Engineering:** [Pi Durable Announcement & Tour](https://earendil.com/posts/pi-durable/)  -  Complete introductory RFC on the architecture of durable agents.
+2. **Earendil Engineering:** [Pi 1.0 Release Announcement](https://earendil.com/posts/pi-1-0/)  -  Principles of minimalism, malleability, and core agent design.
+3. **Earendil Engineering:** [What is a Harness?](https://earendil.com/posts/what-is-a-harness/)  -  Detailed exploration of storage, execution machinery, and model interfaces.
+4. **Earendil Engineering:** [How Compaction Works in Pi](https://earendil.com/posts/how-compaction-works-in-pi/)  -  Deep dive into non-destructive background summarization.
+5. **Earendil Engineering:** [Pi Durable on Cloudflare](https://earendil.com/posts/pi-durable-on-cloudflare/)  -  Running durable agent harnesses on Cloudflare Durable Objects.
+6. **MindStudio Engineering:** [Pi Durable: What It Is and Why It Matters for Agent Apps](https://www.mindstudio.ai/blog/pi-durable-long-running-agents)  -  Architectural analysis of transcript persistence vs run state.
 
 ### Video Demonstrations & Code Walkthroughs
 1. **Scott Tolinski (Syntax):** [You need to check out Pi Durable](https://www.youtube.com/watch?v=BLRReTwV8Fc)
@@ -587,5 +587,5 @@ When deploying Pi Durable in production environments, take note of the following
    - *Key Topic:* Transitioning from reactive prompt loops to proactive background workers with multi-device TUI and Web Hub steering.
 
 ### Open-Source Repositories
-1. **Earendil Works Core Monorepo:** [github.com/earendil-works/pi](https://github.com/earendil-works/pi) — Source code for `@earendil-works/pi-durable`, `@earendil-works/pi-ai`, and `@earendil-works/chord`.
-2. **Nathan Disler's Durable Pi Network:** [github.com/disler/durable-pi](https://github.com/disler/durable-pi) — Distributed agent network template with Web Hub and Terminal TUI.
+1. **Earendil Works Core Monorepo:** [github.com/earendil-works/pi](https://github.com/earendil-works/pi)  -  Source code for `@earendil-works/pi-durable`, `@earendil-works/pi-ai`, and `@earendil-works/chord`.
+2. **Nathan Disler's Durable Pi Network:** [github.com/disler/durable-pi](https://github.com/disler/durable-pi)  -  Distributed agent network template with Web Hub and Terminal TUI.

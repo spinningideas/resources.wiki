@@ -8,7 +8,7 @@
 
 A **Durable AI Agent** is an autonomous software system capable of executing multi-step, long-running, and stateful workflows whose lifecycle, state, reasoning processes, and execution environment **survive process terminations, infrastructure restarts, network dropouts, human intervention pauses, and software upgrades**.
 
-Unlike conventional conversational agents or simple API-based LLM chains—which reside purely in volatile memory and die when their execution thread terminates—a durable agent treats **state, context, tool invocations, queued submissions, and domain data as persistent transactional artifacts**.
+Unlike conventional conversational agents or simple API-based LLM chains - which reside purely in volatile memory and die when their execution thread terminates - a durable agent treats **state, context, tool invocations, queued submissions, and domain data as persistent transactional artifacts**.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -456,7 +456,7 @@ export async function durableAgentWorkflow(goal: string): Promise<string> {
 
 #### Caveats & Shortcomings
 
-* **Determinism Constraints**: Workflow code must be 100% deterministic (no random UUIDs, direct `Date.now()`, or direct network calls inside the workflow function itself—all non-determinism must live in Activities).
+* **Determinism Constraints**: Workflow code must be 100% deterministic (no random UUIDs, direct `Date.now()`, or direct network calls inside the workflow function itself - all non-determinism must live in Activities).
 * **Steep Learning Curve**: Requires understanding distributed event sourcing, replay mechanics, and activity separation.
 * **History Size Limits**: Temporal limits single workflow execution histories to 50,000 events or 50MB, necessitating `continueAsNew` patterns for perpetual agent loops.
 
@@ -899,22 +899,22 @@ export class DurableAgentService {
 
 #### Overview & Architecture
 
-[Deep Agents](https://www.langchain.com/deep-agents) is LangChain's open-source "agent harness"—an opinionated, batteries-included agent loop built directly on top of LangGraph's durable execution primitives. Rather than designing a custom state graph, you get a production-oriented agent tuned for long-horizon, multi-step work (research, coding, autonomous workflows) out of the box.
+[Deep Agents](https://www.langchain.com/deep-agents) is LangChain's open-source "agent harness" - an opinionated, batteries-included agent loop built directly on top of LangGraph's durable execution primitives. Rather than designing a custom state graph, you get a production-oriented agent tuned for long-horizon, multi-step work (research, coding, autonomous workflows) out of the box.
 
 * **Key Architectural Components**:
   * **Planning Middleware (`write_todos`)**: The `TodoListMiddleware` gives agents a structured tool to decompose objectives, track progress, and adapt plans mid-run.
   * **Subagent Delegation**: Spawn general-purpose or specialized subagents, each running in an isolated context window, to parallelize independent subtasks without polluting the main thread.
-  * **Virtual Filesystem**: Read, write, edit, and search over pluggable local, sandboxed, or remote filesystem backends—used both as a working surface and to offload large tool results out of the context window.
+  * **Virtual Filesystem**: Read, write, edit, and search over pluggable local, sandboxed, or remote filesystem backends - used both as a working surface and to offload large tool results out of the context window.
   * **Context Management Middleware**: Automatically summarizes long threads, offloads tool outputs to disk, and applies prompt caching to control cost and latency across long runs.
   * **Persistent Memory & Skills**: Pluggable `BaseStore` backends provide cross-session recall; on-demand "skills" let the agent load reusable behaviors.
   * **Inherited LangGraph Durability**: Because the harness compiles to a LangGraph graph, it natively supports checkpointer persistence, streaming, thread resumption, and `interrupt()`-style human-in-the-loop approval of tool calls.
 
 #### Note: Comparison to LangGraph & LangGraph Platform (Solution 7)
 
-Deep Agents is **not a competitor to LangGraph—it is a layer on top of it**:
+Deep Agents is **not a competitor to LangGraph - it is a layer on top of it**:
 
 * **LangGraph (framework)**: The low-level orchestration engine. You design the state schema, nodes, edges, reducers, and checkpointer wiring yourself. Maximum control, maximum effort.
-* **Deep Agents (harness)**: A pre-built, opinionated agent that *runs on LangGraph internally*. It reuses LangGraph's checkpointers, stores, streaming, and interrupts, but ships the "deep agent" pattern—planning, filesystem, subagents, context management—as ready-made middleware.
+* **Deep Agents (harness)**: A pre-built, opinionated agent that *runs on LangGraph internally*. It reuses LangGraph's checkpointers, stores, streaming, and interrupts, but ships the "deep agent" pattern - planning, filesystem, subagents, context management - as ready-made middleware.
 * **LangGraph Platform / LangSmith (infrastructure)**: The managed deployment and observability layer. Both raw LangGraph graphs and Deep Agents can be deployed there, self-hosted via Docker, or run on LangSmith-managed infrastructure.
 
 **Rule of thumb**: choose raw LangGraph when you need bespoke control flow or nonstandard agent topologies; choose Deep Agents when the standard plan→delegate→execute→persist pattern fits and you want durability without assembling the harness by hand.
@@ -960,12 +960,12 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
 * **Software**: 100% Free and Open Source (MIT License); ~30k GitHub stars.
 * **Compute**: Self-hosted on your own infrastructure (VPS, containers, serverless) or via managed LangSmith / LangGraph Platform deployment.
 * **Model Tokens**: Pay-per-token directly to whichever provider you configure (model-agnostic).
-* **LangSmith**: Optional observability—free developer tier, paid plans for team tracing and evaluation.
+* **LangSmith**: Optional observability - free developer tier, paid plans for team tracing and evaluation.
 
 #### Caveats & Shortcomings
 
-* **Harness, Not Turnkey Platform**: You still supply orchestration triggers, external schedulers, and governance—the SDK is the agent loop, not a full factory.
-* **Checkpoint-Granularity Durability**: Durability is inherited from LangGraph checkpointers (snapshot-at-step-boundary), not event-sourced replay like Temporal or journaled RPC like Restate—non-deterministic tool side effects still need your own idempotency handling.
+* **Harness, Not Turnkey Platform**: You still supply orchestration triggers, external schedulers, and governance - the SDK is the agent loop, not a full factory.
+* **Checkpoint-Granularity Durability**: Durability is inherited from LangGraph checkpointers (snapshot-at-step-boundary), not event-sourced replay like Temporal or journaled RPC like Restate - non-deterministic tool side effects still need your own idempotency handling.
 * **Ecosystem Coupling**: Deeply embedded in LangChain/LangGraph idioms; teams outside that stack face additional ramp-up.
 
 #### Key Resources & Links
