@@ -98,6 +98,10 @@ Getting started with ontologies does not require building from scratch:
 
 The [Ontology Playground on GitHub](https://github.com/microsoft/Ontology-Playground) provides examples and patterns for building and querying ontologies. Teams can use it to explore ontology-oriented development in practice.
 
+### NVIDIA's Auto-Ontology
+
+[NVIDIA's Auto-Ontology](https://github.com/NVIDIA/auto-ontology) is a tool that automatically generates ontologies from unstructured text. It is a great way to get started with ontologies without having to manually define them.
+
 ### Established ontologies
 
 **FIBO**, **SNOMED CT**, and **Schema.org** are all freely available as starting points for domain-specific work. Reusing an established ontology is almost always faster and more interoperable than building one from scratch.
