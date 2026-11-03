@@ -5,6 +5,31 @@ Below are resources related to AI Design Skills and systems to produce better re
 - https://impeccable.style/
 - https://github.com/pixel-point/toolcraft
 - https://getdesign.md
+- https://github.com/nutlope/hallmark + https://www.usehallmark.com/
+- https://github.com/emilkowalski/skills
+- https://github.com/ConardLi/garden-skills
+- https://github.com/elayadesign/ai-design-skills
+- https://github.com/MengTo/Skills  
+- https://github.com/jakubkrehel/skills
+- https://github.com/Owl-Listener/designer-skills 
+- https://github.com/Nutlope/inspo
+- https://www.ui-skills.com/skills
+- https://github.com/responsively-org/responsively-app
+- https://github.com/dembrandt/dembrandt-skills
+- https://github.com/latent-spaces/brag
+- https://github.com/AThevon/genjutsu
+
+See also: https://www.youtube.com/watch?v=Ysr7oNDajJI
+
+# AI Agent Design System Extraction
+
+- https://github.com/dembrandt/dembrandt
+- https://www.context.dev/free-tools/design-md-generator
+- https://designmd.me/
+- https://www.design-extractor.com/ (NOT FREE)
+- https://docs.firecrawl.dev/developer-guides/cookbooks/brand-style-guide-generator-cookbook
+- https://www.aligndev.dev/ + https://github.com/razr001/align-dev
+- https://getdesign.md/design-md + https://www.design-extractor.com/
 
 # AI Agent Design Skills - Directories
 
@@ -13,17 +38,15 @@ Below are resources related to AI Design Skills and systems to produce better re
 - https://www.typeui.sh/
 - https://github.com/voltagent/awesome-design-md
 
-## AI Agent Design Skills - Specific Skills 
+## AI Agent Design Skills - Specific Skills
 
 - https://github.com/Dammyjay93/interface-design
 - https://github.com/rohitg00/awesome-claude-design
 - https://impeccable.style/ + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
 - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - https://github.com/leonxlnx/taste-skill - Bans purple and blue "ai aesthetic", bans centered hero sections, bans the font "inter" for anything creative. Tunable dials for design variance, motion, and density.
-- https://github.com/nutlope/hallmark - ANTI AI SLOP skill, has a different rule set to the taste skill, so you can run it alongside the taste skill 
+- https://github.com/nutlope/hallmark - ANTI AI SLOP skill, has a different rule set to the taste skill, so you can run it alongside the taste skill
 - https://github.com/ZeroZ-lab/cc-design
-
-
 
 ## Design Systems and Tools
 
@@ -33,6 +56,3 @@ Applications that help with design systems and tools
 - https://stitch.withgoogle.com/ + https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/
 - https://github.com/nexu-io/open-design
 - https://github.com/OpenCoworkAI/open-codesign
-
-
-
