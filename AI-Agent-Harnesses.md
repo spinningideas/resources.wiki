@@ -4,7 +4,7 @@ Below is a collection of information about "AI Agent" orchestration systems that
 
 ## TLDR
 
-High Level TLDR: 
+High Level TLDR:
 
 - https://addyosmani.com/blog/agent-harness-engineering/ + https://ai.gopubby.com/harness-engineering-what-every-ai-engineer-needs-to-know-in-2026-0ab649e5686a
 
@@ -50,6 +50,7 @@ Articles with general guides and high level overviews
 
 Various repositories with harness implementations and examples
 
+- [github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
 - https://github.com/walkinglabs/awesome-harness-engineering - Comprehensive collection of harness engineering resources
 - https://github.com/RUCAIBox/awesome-agent-harness - Great high level overview of agentic harness and its history/evolution
 - https://github.com/lopopolo/harness-engineering - Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering
