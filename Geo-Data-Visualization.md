@@ -230,3 +230,9 @@ Live global lightning map fed by the community-run Blitzortung.org detector netw
 Data specific resources
 
 - [Geo-Data](https://github.com/spinningideas/resources/wiki/Geo-Data)
+
+## Three JS
+
+Geo-relevant three.js resources including three-geospatial (atmosphere/terrain rendering), globe.gl, three-geojson, earth-view (satellite imagery globe) and the three.js Gaussian Splatting renderers.
+
+- [Three-JS](https://github.com/spinningideas/resources/wiki/Three-JS)
