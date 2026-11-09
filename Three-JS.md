@@ -48,6 +48,7 @@ Standalone three.js demos and example projects:
 - https://github.com/ScottieFox/chordscope - single-HTML-file MIDI chord visualizer: names chords live, writes a grand-staff score, and renders a playable three.js 3D keyboard with player-piano MIDI/MusicXML playback
 - https://github.com/xr843/insect-world - interactive 3D insect field guide: 63 species across 14 orders, every body procedurally generated with TypeScript + three.js (zero model/texture files); 8 species run full life cycles
 - https://github.com/ektogamat/threejs-conference - walkable rainy cyberpunk alley on WebGPU + TSL: neon billboards, wet pavement, GPU rain that respects rooftops/props, cinematic post-processing, first-person BVH collision
+- https://github.com/Khalidabdi1/factory - live isometric world in the browser: seaside town, city, farming village and Starship launch site simulated in real time; built with Claude Opus 5.5 (three.js + Next.js)
 
 # Three.js - Learning
 

@@ -197,6 +197,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [Node-ORMs](https://github.com/spinningideas/resources/wiki/Node-ORMs)
 - [Node-ORM-MikroOrm](https://github.com/spinningideas/resources/wiki/Node-ORM-MikroOrm)
 - [Node-Dependency-Injection](https://github.com/spinningideas/resources/wiki/Node-Dependency-Injection)
+- [Three-JS](https://github.com/spinningideas/resources/wiki/Three-JS)
 
 ## Databases & Storage
 
