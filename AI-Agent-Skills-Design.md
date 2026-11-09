@@ -2,7 +2,7 @@ Below are resources related to AI Design Skills and systems to produce better re
 
 # AI Agent Design Skills - Tools
 
-- https://impeccable.style/
+- https://impeccable.style/ + https://github.com/pbakaus/impeccable
 - https://github.com/pixel-point/toolcraft
 - https://getdesign.md
 - https://github.com/nutlope/hallmark + https://www.usehallmark.com/
@@ -42,7 +42,7 @@ See also: https://www.youtube.com/watch?v=Ysr7oNDajJI
 
 - https://github.com/Dammyjay93/interface-design
 - https://github.com/rohitg00/awesome-claude-design
-- https://impeccable.style/ + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
+- https://impeccable.style/ + https://github.com/pbakaus/impeccable + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
 - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - https://github.com/leonxlnx/taste-skill - Bans purple and blue "ai aesthetic", bans centered hero sections, bans the font "inter" for anything creative. Tunable dials for design variance, motion, and density.
 - https://github.com/nutlope/hallmark - ANTI AI SLOP skill, has a different rule set to the taste skill, so you can run it alongside the taste skill
@@ -56,3 +56,19 @@ Applications that help with design systems and tools
 - https://stitch.withgoogle.com/ + https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/
 - https://github.com/nexu-io/open-design
 - https://github.com/OpenCoworkAI/open-codesign
+- https://github.com/google-labs-code/design.md - Google Labs format for describing a visual identity to agents in a single DESIGN.md file
+
+## UI Component Libraries & Effects
+
+Component libraries and effect repos an agent can pull from so generated UI doesn't look generic. See also: https://github.com/spinningideas/resources/wiki/React-Tailwind-ShadCN-UI-Libraries
+
+- https://github.com/DavidHDev/react-bits - animated, interactive React and Next.js components
+- https://github.com/magicuidesign/magicui - copy-paste animated components and effects
+- https://github.com/DavidHDev/canvas-ui - WebGL effects rendered over real, clickable HTML
+
+## Motion & Visual Detail Skills
+
+- https://github.com/emilkowalski/skills - animation and small UI details (from Emil Kowalski)
+- https://github.com/greensock/gsap-skills - official GSAP skills that teach agents to use GSAP correctly
+- https://github.com/oso95/scroll-world - turns a brand into a scrollable 3D landing page
+- https://github.com/enesozturk/dimensional-drawing - Apple-style dimensional drawings of UI components

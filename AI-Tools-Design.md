@@ -15,6 +15,20 @@ Below are AI tools focused just on creating designs and UX.
 - https://github.com/google-labs-code/design.md
 - https://youtu.be/W1gWIQp9k1Y?si=zGBuocnInKMjIqp8
 
+# AI Agent Design Skills (Anti-Generic-AI-UI)
+
+Repos that stop AI-generated UI from looking generic - they give coding agents design rules, component libraries, motion skills and anti-slop review passes.
+
+Highlights:
+
+- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill - design rules for professional web and mobile UI
+- https://github.com/leonxlnx/taste-skill - art direction and taste rules
+- https://github.com/pbakaus/impeccable - design critique and audit commands that catch AI slop
+- https://github.com/greensock/gsap-skills - official skills that teach agents to use GSAP correctly
+- https://github.com/DavidHDev/react-bits - animated, interactive React and Next.js components
+
+Full list grouped by job (rules & taste, design system files, workspace, components, motion, review): https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
+
 ---
 
 ## AI Tools - Design - YouTube Channels
