@@ -5,3 +5,6 @@
 - https://github.com/Tonejs/Tone.js/tree/dev/examples
 - https://www.jamesccole.com/posts/react-drum-machine + https://jamescoledesign.github.io/DrumMachine/index.html
 - https://argonsynth.netlify.app/
+- [github.com/fltman/soundwerk](https://github.com/fltman/soundwerk)
+- [github.com/fltman/patchwerk](https://github.com/fltman/patchwerk)
+- [github.com/fltman/owl-creek-radio](https://github.com/fltman/owl-creek-radio)

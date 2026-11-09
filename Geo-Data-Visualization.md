@@ -102,72 +102,58 @@ Tech creator, TED technology curator/host, and a16z venture scout. Former Google
 ## Microsoft Planetary Explorer
 
 - AI-powered geospatial app for exploring and visualizing Earth science data using natural language. Multi-agent architecture built on Microsoft Agent Framework, Azure AI Agent Service, and Semantic Kernel. Supports 130+ STAC collections, MCP server, Teams/M365 Copilot integration.
-
 - REPO: https://github.com/microsoft/Planetary-Explorer
 
 ## Microsoft Earth Copilot
 
 - AI-powered geospatial application to explore and visualize Earth science data using natural language. Generates STAC API queries, renders satellite data on Azure Maps. Inspired by NASA/Microsoft Earth Copilot prototype.
-
 - REPO: https://github.com/microsoft/Earth-Copilot
 
 ## Microsoft GeoFaham
 
 - AI-powered geospatial analysis platform using Microsoft AutoGen multi-agent architecture. Natural language queries for satellite imagery (Sentinel-2, Landsat, SAR), OpenStreetMap features, PostGIS spatial queries, and raster analysis with automated Python code generation. Interactive map visualization via Leaflet.js.
-
 - REPO: https://github.com/microsoft/GeoFaham
 
 ## CARTO Builder
 
 - Cloud-native maps & data visualization with AI Agents. Translates natural-language prompts into map actions. Handles billions of points, polygons, and lines inside your cloud data lakehouse. No-code drag-and-drop interface with SQL Parameters for advanced users.
-
 - WEB: https://carto.com/builder/
 
 ## Felt
 
 - Cloud-native GIS platform with Felt AI. Build interactive map dashboards in seconds with no code. Supports all vector formats (up to 5GB), live connections to Postgres/PostGIS, Snowflake, Databricks, BigQuery, Redshift. H3 visualization support. Embeddable in Tableau, Power BI, Retool.
-
 - WEB: https://felt.com/
-
 
 ## Kepler.gl
 
 - Open source, WebGL-powered geospatial data visualization tool for large-scale datasets. Built on deck.gl and Mapbox GL. Now includes AI-powered assistance and DuckDB-enabled in-browser spatial analytics. Data-agnostic, can render millions of points. Jupyter notebook integration available.
-
 - WEB: https://kepler.gl/
 - REPO: https://github.com/keplergl/kepler.gl
 
 ## HEAVY.AI
 
 - GPU-accelerated geospatial data platform with HeavyIQ AI-powered conversational analytics. Visualize and cross-filter billions of data points with zero latency. Native OGC compliant SQL, multi-layer geo charts, supports shapefile, GDB, KML, GeoJSON, WKT CSV, PostGIS. Server-side rendering via Vega engine.
-
 - WEB: https://www.heavy.ai/
 
 ## ELEMNT
 
 - AI-native geospatial data platform with native Model Context Protocol (MCP) support. Built for Claude, ChatGPT, and Gemini. Unified datastore (vector, raster, tile) via one OGC API. DuckDB + Apache Sedona for planetary-scale analytics. OpenStreetMap and Overture data built in.
-
 - WEB: https://elemnt.earth/
 
 ## FlyPix AI
 
 - AI agent-based geospatial analytics platform for satellite, aerial, and drone imagery analysis. Smart annotation toolkit for training AI models on your data. Object detection, change/anomaly detection, topographic analysis. Desktop app available for Mac and Windows.
-
 - WEB: https://flypix.ai/
 
 ## Google Earth Engine
 
 - Planetary-scale geospatial analysis platform with 90+ petabytes of satellite imagery and 1,000+ curated datasets. Now features AlphaEarth Foundations (Google DeepMind) - AI-powered Satellite Embedding dataset with 64-dimensional geospatial embeddings at 10m resolution. Python API with geemap library for visual workflows. Vertex AI model integration for predictions.
-
 - WEB: https://earthengine.google.com/
-
 
 ## Esri ArcGIS AI Assistants
 
 - AI-powered assistants across ArcGIS products: Arcade assistant (generate expressions from natural language), Business Analyst assistant (reports, color-coded maps, site comparison), Hub assistant (natural language open data queries), Pro assistant (conversational GIS, SQL/graph query generation), StoryMaps assistant (summaries, alt text, theme generation). Integrates Microsoft Azure OpenAI Service. 90+ pretrained deep learning models in GeoAI toolbox.
-
 - WEB: https://www.esri.com/
-
 
 ## mazzap
 
@@ -178,9 +164,33 @@ Mazzap v2 turns a patch of real ground into a VEIL - a Virtually Embodied Intell
 ## Mapbox
 
 - Mapping platform with Mapbox Location AI for equipping AI agents and LLMs with geospatial skills. Mapbox MCP DevKit integrates with AI coding tools for Mapbox development. 3D Globe View, extensive customization, Snowflake integration for geospatial analysis.
-
 - WEB: https://www.mapbox.com/
 - WEB: https://www.mapbox.com/location-ai
+
+
+## Lightings
+
+Live global lightning map fed by the community-run Blitzortung.org detector network via a small Node relay (Blitzortung has no REST API - strikes stream over a WebSocket that the relay decodes). Vite + MapLibre GL frontend on a dark CARTO basemap (no API key needed), plus a rotating d3-geo orthographic 3D globe. MIT license; Blitzortung data free for non-commercial use.
+
+- REPO: https://github.com/fltman/lightings
+
+### Lightings Features
+
+- Speed-of-sound thunder rings - each strike expands at the real 343 m/s, fading out ~30 km where thunder goes inaudible
+- Procedural WebAudio thunder synced to your located pin; NWS 30/30 lightning safety badge and per-strike thunder-ETA countdown
+- Storm-cell tracking - server-side clustering turns the strike firehose into named, moving cells with drift cones and rising/falling state
+- "How We Know" - click a strike to replay the multilateration: the real detector stations that heard the bolt light up and converge on it
+- GPU heatmap, true day/night terminator, and confidence halos from each strike's detector-station geometry
+- Built-in storm simulator for offline demos (`BLITZ_MODE=sim`)
+- AI analysis via Claude/OpenRouter (`OPENROUTER_API_KEY`): "Storm Desk" narrator that speaks only when data changes, "Ask the Planet" NL queries that drive the map, personal storm-ETA - deterministic stats compute the truth, the LLM only phrases it
+
+### Lightings Data Sources
+
+- https://www.blitzortung.org - live lightning strikes (community detector network)
+- https://earthquake.usgs.gov/ - USGS earthquakes
+- https://www.rainviewer.com/ - RainViewer animated precipitation radar with time scrubber
+- https://opensky-network.org/ - OpenSky live flights; planes turning away from a storm cell glow amber
+- https://firms.modaps.eosdis.nasa.gov/ - NASA FIRMS fires/thermal detections (needs `FIRMS_MAP_KEY`); a fire on an active cell flags a possible lightning ignition
 
 ## 3D Visualization Tools
 
