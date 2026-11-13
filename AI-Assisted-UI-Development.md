@@ -1,10 +1,10 @@
 # UI Design Coding Summary
 
-This document provides a high-level summary of the sequenced process and professional techniques for AI-driven UI development.
+This document provides a high-level summary of the sequenced workflow and techniques for AI-driven UI development.
 
 ## 1. Process Overview: The PIVI Loop
 
-Successful development follows the **PIVI Model (Plan, Implement, Validate, and Iterate)**.
+This development workflow follows the **PIVI Model (Plan, Implement, Validate, and Iterate)**.
 
 ### Phase 1: Research & Branding Extraction
 
@@ -13,7 +13,7 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
   - https://www.context.dev/free-tools/design-md-generator
   - https://designmd.me/
   - https://www.design-extractor.com/ (NOT FREE)
-  - https://docs.firecrawl.dev/developer-guides/cookbooks/brand-style-guide-generator-cookbook   Extracts primary colors, border radii, fonts, and spacing from any URL.
+  - https://docs.firecrawl.dev/developer-guides/cookbooks/brand-style-guide-generator-cookbook Extracts primary colors, border radii, fonts, and spacing from any URL.
   - **Go Full Page:** Chrome extension to capture full-page reference screenshots.
   - **Dribbble:** For visual inspiration and "vibe" selection.
   - https://www.aligndev.dev/ + https://github.com/razr001/align-dev
@@ -64,6 +64,7 @@ Successful development follows the **PIVI Model (Plan, Implement, Validate, and 
 Below are some good design skills and tools that can be used for UI/UX design:
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
+- https://github.com/Leonxlnx/cook
 
 ### cc-design
 
