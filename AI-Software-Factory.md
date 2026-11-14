@@ -896,3 +896,5 @@ For engineering teams looking to implement an AI software factory, the recommend
    - [Encore AI Software Factory](https://encore.dev/articles/what-is-an-ai-software-factory): Cloud backend framework with preview environments.
    - [Cortex Solutions](https://www.cortex.io/solutions/ai-software-factory): Enterprise scorecards and developer portals.
    - [Mastra AI](https://mastra.ai/blog/software-factory): TypeScript agent framework with built-in LibSQL storage.
+7. **Community Implementations:**
+   - [zazencodes-season-3 / software-factory-claude-code-v2](https://github.com/zazencodes/zazencodes-season-3/tree/main/src/software-factory-claude-code-v2): Claude Code–based software factory reference implementation from the Zazencodes channel.

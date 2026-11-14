@@ -63,8 +63,9 @@ This development workflow follows the **PIVI Model (Plan, Implement, Validate, a
 
 Below are some good design skills and tools that can be used for UI/UX design:
 
-- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
+- https://github.com/leonxlnx/taste-skill
 - https://github.com/Leonxlnx/cook
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
 
 ### cc-design
 

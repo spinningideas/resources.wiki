@@ -2,10 +2,15 @@ Below are resources related to AI Design Skills and systems to produce better re
 
 # AI Agent Design Skills - Tools
 
+## Best Overall
+- https://github.com/leonxlnx/taste-skill + https://www.tasteskill.com/
+- https://github.com/Leonxlnx/cook
 - https://impeccable.style/ + https://github.com/pbakaus/impeccable
+- https://github.com/nutlope/hallmark + https://www.usehallmark.com/
+
+## Other Good Design Skills
 - https://github.com/pixel-point/toolcraft
 - https://getdesign.md
-- https://github.com/nutlope/hallmark + https://www.usehallmark.com/
 - https://github.com/emilkowalski/skills
 - https://github.com/ConardLi/garden-skills
 - https://github.com/elayadesign/ai-design-skills
