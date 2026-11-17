@@ -2,6 +2,18 @@
 
 Below is a list of geospatial data tools that allow visualizing geographic data sets. Some tools leverage AI and various providers. The top tools are open source and have a wide set of data sources and also provide modern UI/UX and highly interactive features to allow exploration and analysis of global datasets and events.
 
+## "WorldView" - Bilawal Sidhu
+
+Tech creator, TED technology curator/host, and a16z venture scout. Former Google Senior PM (6 years) who worked on 3D Maps, ARCore, and YouTube VR for 1B+ users. Re-mapped the world in 3D using satellite, aerial & ground-level sensors, and shipped Google Maps Immersive View. 1.6M+ subscribers and 500M+ views across platforms. Covers AI, spatial computing, geospatial 3D mapping, AR/VR, and robotics. Built "WorldView" / "God's Eye View" - a Palantir-like geospatial intelligence dashboard using AI agents, Google 3D tiles, live satellite tracking, ADS-B flight data, CCTV, and maritime tracking.
+
+- REPO: https://github.com/bilawalsidhu/gods-eye-view
+- WEB: https://bilawal.ai/
+- WEB: https://www.spatialintelligence.ai/ - Substack: "Map the World"
+- WEB: https://www.youtube.com/@bilawalsidhu - YouTube channel (1.6M+ subscribers)
+- VIDEO: https://www.youtube.com/watch?v=0p8o7AeHDzg
+- VIDEO: https://www.youtube.com/watch?v=rXvU7bPJ8n4 - Ex-Google Maps PM Vibe Coded Palantir In a Weekend (WorldView demo)
+- VIDEO: https://www.youtube.com/watch?v=ccZzOGnT4Cg - Ex-Google PM Uses God's Eye to Reveal Iran's Chokehold on the World's Oil
+
 ## OSIRIS AI
 
 Open source solution that has a wide set of data sources
@@ -81,18 +93,6 @@ About 65+ external providers and APIs across geopolitics, finance, energy, clima
 - VIDEO: https://www.youtube.com/watch?v=I-ibd3Hki00&t=1004s
 - https://x.com/pankajkumar_dev/status/2075292795557040391
 
-## "WorldView" - Bilawal Sidhu
-
-Tech creator, TED technology curator/host, and a16z venture scout. Former Google Senior PM (6 years) who worked on 3D Maps, ARCore, and YouTube VR for 1B+ users. Re-mapped the world in 3D using satellite, aerial & ground-level sensors, and shipped Google Maps Immersive View. 1.6M+ subscribers and 500M+ views across platforms. Covers AI, spatial computing, geospatial 3D mapping, AR/VR, and robotics. Built "WorldView" / "God's Eye View" - a Palantir-like geospatial intelligence dashboard using AI agents, Google 3D tiles, live satellite tracking, ADS-B flight data, CCTV, and maritime tracking.
-
-- REPO: https://github.com/bilawalsidhu/gods-eye-view (pre-release placeholder as of July 2026)
-- WEB: https://bilawal.ai/
-- WEB: https://www.spatialintelligence.ai/ - Substack: "Map the World"
-- WEB: https://www.youtube.com/@bilawalsidhu - YouTube channel (1.6M+ subscribers)
-- VIDEO: https://www.youtube.com/watch?v=0p8o7AeHDzg
-- VIDEO: https://www.youtube.com/watch?v=rXvU7bPJ8n4 - Ex-Google Maps PM Vibe Coded Palantir In a Weekend (WorldView demo)
-- VIDEO: https://www.youtube.com/watch?v=ccZzOGnT4Cg - Ex-Google PM Uses God's Eye to Reveal Iran's Chokehold on the World's Oil
-
 ## GeoAI
 
 - REPO: https://github.com/opengeos/geoai
@@ -166,7 +166,6 @@ Mazzap v2 turns a patch of real ground into a VEIL - a Virtually Embodied Intell
 - Mapping platform with Mapbox Location AI for equipping AI agents and LLMs with geospatial skills. Mapbox MCP DevKit integrates with AI coding tools for Mapbox development. 3D Globe View, extensive customization, Snowflake integration for geospatial analysis.
 - WEB: https://www.mapbox.com/
 - WEB: https://www.mapbox.com/location-ai
-
 
 ## Lightings
 
