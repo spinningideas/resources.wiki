@@ -100,7 +100,7 @@ The [Ontology Playground on GitHub](https://github.com/microsoft/Ontology-Playgr
 
 ### NVIDIA's Auto-Ontology
 
-[NVIDIA's Auto-Ontology](https://github.com/NVIDIA/auto-ontology) is a tool that automatically generates ontologies from unstructured text. It is a great way to get started with ontologies without having to manually define them.
+[NVIDIA&#39;s Auto-Ontology](https://github.com/NVIDIA/auto-ontology) is a tool that automatically generates ontologies from unstructured text. It is a great way to get started with ontologies without having to manually define them.
 
 ### Established ontologies
 
