@@ -1,3 +1,7 @@
+# Product Design and AI Agent Design using CIRCLES Framework
+
+Below is a summary and explanation of the CIRCLES framework for product design, with example usage for AI agent design.
+
 ## Summary
 
 **CIRCLES** is a seven-step framework for answering product design questions, created by Lewis C. Lin in *Decode and Conquer*. It's used both in PM interviews and as a real thinking tool: it forces you to understand the problem, the user and their needs *before* jumping to features - the most common failure mode in product design.
