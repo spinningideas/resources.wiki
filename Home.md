@@ -53,6 +53,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-System-Prompts](https://github.com/spinningideas/resources/wiki/AI-System-Prompts)
 - [AI-Tools-Claude-Code-Setup](https://github.com/spinningideas/resources/wiki/AI-Tools-Claude-Code-Setup)
 - [AI-Tools-Design](https://github.com/spinningideas/resources/wiki/AI-Tools-Design)
+- [AI-Tools-Reverse-Engineering](https://github.com/spinningideas/resources/wiki/AI-Tools-Reverse-Engineering)
 - [AI-Tools-Team-Development](https://github.com/spinningideas/resources/wiki/AI-Tools-Team-Development)
 - [Prompt-Engineering](https://github.com/spinningideas/resources/wiki/Prompt-Engineering)
 
@@ -85,6 +86,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Music-Generation](https://github.com/spinningideas/resources/wiki/AI-Music-Generation)
 - [AI-Resources](https://github.com/spinningideas/resources/wiki/AI-Resources)
 - [AI-Second-Brain-(aka-AI-LLM-Wiki)](https://github.com/spinningideas/resources/wiki/AI-Second-Brain-aka-AI-LLM-Wiki)
+- [AI-Tools-3D-World-Models](https://github.com/spinningideas/resources/wiki/AI-Tools-3D-World-Models)
 - [AI-Tools-Finance](https://github.com/spinningideas/resources/wiki/AI-Tools-Finance)
 - [AI-Tools-Legal](https://github.com/spinningideas/resources/wiki/AI-Tools-Legal)
 - [AI-Video-Generation](https://github.com/spinningideas/resources/wiki/AI-Video-Generation)
