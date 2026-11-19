@@ -59,6 +59,8 @@ A curated index of all pages in this wiki, grouped by category.
 
 ### AI Models, Platforms & Providers
 
+- [AI-Models-Transformers](https://github.com/spinningideas/resources/wiki/AI-Models-Transformers)
+
 #### Providers
 
 - [AI-Tools-Anthropic](https://github.com/spinningideas/resources/wiki/AI-Tools-Anthropic)
@@ -154,6 +156,11 @@ A curated index of all pages in this wiki, grouped by category.
 - [Design-Resources](https://github.com/spinningideas/resources/wiki/Design-Resources)
 - [Design-Sites-With-Inspiring-UX](https://github.com/spinningideas/resources/wiki/Design-Sites-With-Inspiring-UX)
 - [Design-UX-Templates](https://github.com/spinningideas/resources/wiki/Design-UX-Templates)
+
+## Product Design
+
+- [Product-Design-Frameworks](https://github.com/spinningideas/resources/wiki/Product-Design-Frameworks)
+- [Product-Design-CIRCLES-AI-Agent](https://github.com/spinningideas/resources/wiki/Product-Design-CIRCLES-AI-Agent)
 
 ## Frontend Development
 
