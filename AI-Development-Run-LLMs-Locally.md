@@ -62,8 +62,9 @@ Choose one runtime or inference engine before configuring your editor. All of th
 
 ### Best: Full-Control and Agent-Ready Options
 
-- [Unsloth Studio & Engine](https://unsloth.ai/) ([GitHub](https://github.com/unslothai/unsloth)) - Advanced local AI environment with dynamic 4-bit quantization, hardware acceleration, and the **`unsloth start [agent]`** CLI for connecting local LLMs directly to coding agents.
+- [Unsloth Studio & Engine](https://unsloth.ai/) ([GitHub](https://github.com/unslothai/unsloth), [installation guide](https://unsloth.ai/docs/new/studio/install#windows)) - Advanced local AI environment with dynamic 4-bit quantization, hardware acceleration, and the **`unsloth start [agent]`** CLI for connecting local LLMs directly to coding agents.
 - [LM Studio](https://lmstudio.ai/) - Desktop interface and server at `http://localhost:1234/v1` for GGUF model discovery, visual context monitoring, and hardware offload configuration.
+- [LM Studio Bionic](https://lmstudio.ai/) - LM Studio's agent for work and code, running on local models.
 - [Ollama](https://ollama.com/) - CLI and background engine for local LLMs; provides a native REST API and OpenAI-compatible server at `http://localhost:11434/v1`.
 - [llama.cpp Server](https://github.com/ggerganov/llama.cpp) - Raw C++ inference engine (`llama-server`) for maximum hardware control, custom layer offloading, and low memory overhead.
 - [vLLM](https://vllm.ai/) - High-throughput and memory-efficient inference and serving engine for LLMs.
@@ -72,6 +73,7 @@ Choose one runtime or inference engine before configuring your editor. All of th
 
 - [OpenWebUI](https://docs.openwebui.com/) ([GitHub](https://github.com/open-webui/open-webui)) - Feature-rich web interface with deep Ollama integration, multi-model chat, RAG, and web search.
 - [Jan AI](https://jan.ai/) ([GitHub](https://github.com/janhq/jan)) - Fully offline, open-source Tauri desktop ChatGPT alternative with a local OpenAI-compatible API server at `http://localhost:1337/v1` and Model Context Protocol (MCP) support.
+- [Linger](https://github.com/simplexai-labs/linger) - Open-source personal agent that runs fully on your PC, built around model and harness co-design so everyday computers can run local AI.
 - [Text-Generation-WebUI](https://github.com/oobabooga/text-generation-webui) - Flexible engine supporting GGUF, EXL2, Hugging Face Transformers, and extensive plugin ecosystems.
 - [LocalAI](https://github.com/mudler/LocalAI) - Developer-focused drop-in OpenAI API replacement for text, audio, and vision.
 - [AnythingLLM / UseAnything](https://useanything.com/) - All-in-one desktop application with document RAG and local model support.

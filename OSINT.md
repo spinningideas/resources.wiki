@@ -77,6 +77,7 @@ Example: site:example.com filetype:pdf "confidential"
 Tools: theHarvester, Shodan, Maltego
 
 - [theHarvester](https://github.com/laramies/theHarvester)
+- [District 4 Labs](https://www.district4labs.com/) - OSINT data for investigations and intelligence, including dark web and breach datasets
 
 ### Tool Install
 ```

@@ -41,6 +41,10 @@ Sites with collections of skills that are searchable
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of
 
+# Coding & Product Building Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Coding
+
 # Design/UX Skills
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
@@ -75,75 +79,9 @@ There are alot of repositories that contain SKILLS or AGENTS folders. These can 
 - https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills
 - https://github.com/affaan-m/ECC (Everything Claude Code)
 
-# Coding & Software Engineering Skills
-
-## Specific Coding Skills
-
-Single file skills that target specific use cases
-
-- Ponytail - https://github.com/DietrichGebert/ponytail
-- caveman - https://github.com/JuliusBrussee/caveman
-- compound-engineering - https://github.com/EveryInc/compound-engineering-plugin
-- Codebase Memory - https://github.com/DeusData/codebase-memory-mcp
-- No Mistakes - https://github.com/kunchenguid/no-mistakes
-- Code Review - https://github.com/coderabbitai/skills/tree/main/skills/code-review
-- Feature Dev - https://claude.com/plugins/feature-dev
-- Code Simplifier - https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/
-
-## General Collections
-
-- https://github.com/BehiSecc/awesome-claude-skills
-- https://github.com/addyosmani/agent-skills
-- https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples
-- https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills
-- https://github.com/nikhilvallishayee/universal-pattern-space
-- https://github.com/doorscomputers/nextjspos/tree/master/.claude/skills
-- https://github.com/jimmymalhan/codereview-pilot/tree/main/.claude/skills
-- https://github.com/MiniMax-AI/skills
-- https://github.com/Agents365-ai?tab=repositories
-- [fablize](https://github.com/fivetaku/fablize) - Claude Code plugin that makes Opus behave like Fable with completion, evidence, and verification enforced as procedure.
-- [dmmulroy/skills](https://github.com/dmmulroy/skills) - Personal coding-agent skills for TypeScript engineering, architecture, Cloudflare composition, and agent workflows.
-
-# Agentic Software Factory
-
-Skills geared specifically to software development factories powered by skills that can be used to build an agentic software factory.
-
-- https://github.com/mattpocock/skills
-- https://github.com/danielvm-git/bigpowers - Agent skills synthesizing years of software engineering discipline into a prescriptive methodology for solo developers
-- https://github.com/disler/super-simple-software-factory
-  - Repeatable agents-plus-code workflows, packaged as one skill, stamped into any repo. Deterministic Python owns the graph; coding agents are bounded nodes inside it.
-- https://github.com/christinoleo/BMAD-METHOD/tree/main/.claude/skills/bmad
-- https://github.com/obra/superpowers - An agentic skills framework & software development methodology that works.
-- https://github.com/AI-Builder-Club/skills - Claude Code plugin marketplace of skills for building autonomous loop engineers that trigger, work, ship, verify, and compound knowledge.
-- https://github.com/DannyMac180/sol-advisor
-
 # Software Security
 
 - https://github.com/0xwilliamortiz/claude-red - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
-
-# Design, UI/UX & Branding Skills
-
-### Design Directories & Curated Lists
-
-- https://github.com/bergside/awesome-design-skills
-- https://www.typeui.sh/
-- https://getdesign.md
-- https://github.com/VoltAgent/awesome-design-md
-- https://github.com/rohitg00/awesome-claude-design
-
-### Design Skills
-
-- Taste Skill - https://github.com/leonxlnx/taste-skill
-- Impeccable - https://github.com/pbakaus/impeccable + https://impeccable.style/ + https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx
-- https://github.com/nexu-io/open-design
-- https://github.com/ZeroZ-lab/cc-design
-- https://github.com/ferdinandobons/brand-docs
-- https://github.com/JCodesMore/ai-website-cloner-template
-- https://github.com/Dammyjay93/interface-design
-- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- https://github.com/OpenCoworkAI/open-codesign
-- https://stitch.withgoogle.com/ + https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/
-- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - Set of agent skills that help improve product details from animations and typography to layout and colors.
 
 # Writing, Content & Communication Skills
 

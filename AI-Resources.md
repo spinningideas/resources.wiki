@@ -77,3 +77,7 @@ Below is a categorized list of the AI related resources
 ### YouTube Channels
 
 - [AI Focused YouTube Channels](https://github.com/spinningideas/resources/wiki/AI-Focused-YouTube-Channels)
+
+### Standalone Projects
+
+- [lastbook](https://github.com/Immortal-Protocols/lastbook) - offline knowledge AI with maps and videos for survival and rebuilding

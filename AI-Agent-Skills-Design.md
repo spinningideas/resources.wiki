@@ -1,5 +1,12 @@
 Below are resources related to AI Design Skills and systems to produce better results via AI enabled UX design processes
 
+## Spotlight
+
+The two strongest taste skills for making agent-generated UI look designed rather than default.
+
+- **[Taste Skill](https://github.com/leonxlnx/taste-skill)** ([tasteskill.com](https://www.tasteskill.com/)) - an anti-"AI aesthetic" skill for generated UI. It bans the usual tells: purple and blue gradients, centered hero sections, and the Inter font for anything creative. It also exposes tunable dials for design variance, motion, and density.
+- **[Impeccable](https://impeccable.style/)** ([GitHub](https://github.com/pbakaus/impeccable), [demo video](https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx)) - a deep craft guide that teaches agents professional-grade taste across typography, color, layout, and motion, so output doesn't look generic.
+
 # AI Agent Design Skills - Tools
 
 ## Best Overall
@@ -18,7 +25,6 @@ Below are resources related to AI Design Skills and systems to produce better re
 - https://github.com/ConardLi/garden-skills
 - https://github.com/elayadesign/ai-design-skills
 - https://github.com/MengTo/Skills
-- https://github.com/jakubkrehel/skills
 - https://github.com/Owl-Listener/designer-skills
 - https://github.com/Nutlope/inspo
 - https://www.ui-skills.com/skills
@@ -55,6 +61,9 @@ See also: https://www.youtube.com/watch?v=Ysr7oNDajJI
 - https://github.com/leonxlnx/taste-skill - Bans purple and blue "ai aesthetic", bans centered hero sections, bans the font "inter" for anything creative. Tunable dials for design variance, motion, and density.
 - https://github.com/nutlope/hallmark - ANTI AI SLOP skill, has a different rule set to the taste skill, so you can run it alongside the taste skill
 - https://github.com/ZeroZ-lab/cc-design
+- https://github.com/ferdinandobons/brand-docs - brand documentation skills
+- https://github.com/JCodesMore/ai-website-cloner-template - template for cloning website designs with an agent
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - agent skills that improve product details from animations and typography to layout and colors
 
 ## Design Systems and Tools
 

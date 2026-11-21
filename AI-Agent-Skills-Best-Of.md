@@ -29,7 +29,7 @@ Below is an agent markdown file that can be used as a template for global agent 
 - Obsidian - https://github.com/kepano/obsidian-skills
 - LightRAG - https://github.com/hkuds/lightrag
 - https://github.com/Kulaxyz/self-learning-skills
-- https://github.com/mvanhorn/last30days-skill
+- [last30days](https://github.com/mvanhorn/last30days-skill) - researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web, then synthesizes a grounded summary
 - [grill-me](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md)
 - [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills/blob/main/CLAUDE.md)
 - https://github.com/plugtheliam/ai-employee-starter-pack/tree/master/employees
