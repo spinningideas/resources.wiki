@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>9 AI Concepts That Put You Ahead of 99% in 2027 — Interactive</title>
+<title>9 AI Concepts - Interactive</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,7 +23,9 @@
 <div id="root"></div>
 
 <script type="text/babel" data-presets="react">
-const { motion, useReducedMotion } = window.Motion;
+const { motion, useReducedMotion, useAnimation } = window.Motion;
+const { useState, useEffect, useContext, createContext } = React;
+const AnimPaused = createContext(false);
 
 /* ---------- helpers ---------- */
 
@@ -40,7 +42,8 @@ function pathTimes(points) {
 // a dot that travels along a %-coordinate polyline forever
 function Dot({points, duration=3, delay=0, color="#f97316", size=7, fadeOut=false}) {
   const reduce = useReducedMotion();
-  if (reduce) return null;
+  const paused = useContext(AnimPaused);
+  const controls = useAnimation();
   const left = points.map(p => p[0]+"%");
   const top  = points.map(p => p[1]+"%");
   const anim = { left, top };
@@ -49,11 +52,19 @@ function Dot({points, duration=3, delay=0, color="#f97316", size=7, fadeOut=fals
     anim.opacity = [1, 1, 0];
     tr.opacity = { duration, times: [0, 0.82, 1], repeat: Infinity, ease: "linear", delay };
   }
+  useEffect(() => {
+    if (reduce) return;
+    if (paused) { controls.stop(); return; }           // freeze in place
+    controls.set({ left: left[0], top: top[0], ...(fadeOut ? {opacity:1} : {}) });
+    controls.start({ ...anim, transition: tr });     // restart from the beginning
+    return () => controls.stop();
+  }, [paused, reduce]);
+  if (reduce) return null;
   return (
     <motion.div className="absolute z-10 pointer-events-none"
       style={{ width: size, height: size }}
       initial={{ left: left[0], top: top[0] }}
-      animate={anim} transition={tr}>
+      animate={controls}>
       <div className="w-full h-full rounded-full"
         style={{ background: color, boxShadow: `0 0 6px 1px ${color}99`, transform: "translate(-50%,-50%)" }} />
     </motion.div>
@@ -88,6 +99,8 @@ function Node({x, y, w, children, z=20}) {
 // pulsing "working right now" glow wrapper
 function Pulse({children, color="#f97316", delay=0, duration=5, className="", style, breath=false, scale=1.06}) {
   const reduce = useReducedMotion();
+  const paused = useContext(AnimPaused);
+  const controls = useAnimation();
   const off = "0 0 0 0 rgba(0,0,0,0)";
   const on  = `0 0 0 3px ${color}55, 0 0 16px 2px ${color}55`;
   const anim = breath
@@ -96,8 +109,14 @@ function Pulse({children, color="#f97316", delay=0, duration=5, className="", st
   const tr = breath
     ? { duration, times: [0, 0.5, 1], repeat: Infinity, ease: "easeInOut", delay }
     : { duration, times: [0, 0.12, 0.24, 1], repeat: Infinity, ease: "easeInOut", delay };
+  useEffect(() => {
+    if (reduce) return;
+    if (paused) { controls.set({ boxShadow: off, scale: 1 }); return; } // settle to neutral
+    controls.start({ ...anim, transition: tr });
+    return () => controls.stop();
+  }, [paused, reduce]);
   if (reduce) return <div className={className} style={style}>{children}</div>;
-  return <motion.div className={className} style={style} animate={anim} transition={tr}>{children}</motion.div>;
+  return <motion.div className={className} style={style} animate={controls}>{children}</motion.div>;
 }
 
 const chip = "node-chip bg-white border rounded-lg text-center font-semibold leading-tight";
@@ -466,72 +485,72 @@ function D9() {
 /* ---------- data + card ---------- */
 
 const CONCEPTS = [
-  { n:"01", icon:"🔁", title:"Agentic Loops", tag:"Plan, act, observe, reflect, improve.",
-    desc:"Agents work in cycles: plan a step, act on it, observe the result, reflect, then repeat until the job is done.",
+  { n:"01", icon:"🔁", title:"Agentic Loops",
+    description:"Agents work in cycles — plan a step, act on it, observe the result, reflect — repeating until the job is done.",
     links:[
       {u:"https://www.anthropic.com/engineering/building-effective-agents", s:"Anthropic"},
       {u:"https://arxiv.org/abs/2210.03629", s:"arXiv · ReAct paper"},
       {u:"https://addyosmani.com/blog/loop-engineering/", s:"Addy Osmani"},
     ],
     bg:"bg-orange-50/70", border:"border-orange-200", accent:"#f97316", diagram:<D1/> },
-  { n:"02", icon:"🔌", title:"MCP", tag:"One interface, many tools.",
-    desc:"A standard protocol that lets agents plug into any tool — Gmail, GitHub, databases, browsers — via one interface.",
+  { n:"02", icon:"🔌", title:"MCP",
+    description:"One interface, many tools: a standard protocol that lets agents plug into Gmail, GitHub, databases, browsers and more.",
     links:[
       {u:"https://modelcontextprotocol.io/introduction", s:"MCP docs"},
       {u:"https://modelcontextprotocol.io/specification", s:"MCP spec"},
       {u:"https://www.anthropic.com/news/model-context-protocol", s:"Anthropic"},
     ],
     bg:"bg-violet-50/70", border:"border-violet-200", accent:"#8b5cf6", diagram:<D2/> },
-  { n:"03", icon:"👥", title:"Subagents & Multi-Agent Systems", tag:"Delegate work to specialist agents, then merge results.",
-    desc:"An orchestrator delegates work to specialist agents, each with its own tools and context, then merges results.",
+  { n:"03", icon:"👥", title:"Subagents & Multi-Agent Systems",
+    description:"An orchestrator delegates work to specialist agents, each with its own tools and context, then merges the results.",
     links:[
       {u:"https://www.anthropic.com/research/multi-agent-research-system", s:"Anthropic"},
       {u:"https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf", s:"OpenAI guide (PDF)"},
       {u:"https://langchain-ai.github.io/langgraph/concepts/multi_agent/", s:"LangGraph"},
     ],
     bg:"bg-sky-50/70", border:"border-sky-200", accent:"#0ea5e9", diagram:<D3/> },
-  { n:"04", icon:"🏛️", title:"AI Gateway", tag:"One control plane, many models.",
-    desc:"One control plane between your apps and model providers, handling auth, routing, rate limits, caching, logs.",
+  { n:"04", icon:"🏛️", title:"AI Gateway",
+    description:"One control plane between your apps and many model providers, handling auth, routing, rate limits, caching and logs.",
     links:[
       {u:"https://langfuse.com/resources/engineering/llm-gateway", s:"Langfuse explainer"},
       {u:"https://docs.litellm.ai/", s:"LiteLLM docs"},
       {u:"https://portkey.ai/docs/introduction/what-is-portkey", s:"Portkey docs"},
     ],
     bg:"bg-slate-100/80", border:"border-slate-300", accent:"#64748b", diagram:<D4/> },
-  { n:"05", icon:"🪙", title:"Inference Economics", tag:"Tokens, caching, and model choice drive cost.",
-    desc:"Every token costs money and latency; caching, reuse, and right-sized models are how you control the bill.",
+  { n:"05", icon:"🪙", title:"Inference Economics",
+    description:"Every token costs money and latency — caching, reuse, and right-sized model choice are how you control the bill.",
     links:[
       {u:"https://kipp.ly/transformer-inference-arithmetic/", s:"Kipply"},
       {u:"https://developers.openai.com/api/docs/guides/prompt-caching", s:"OpenAI caching"},
       {u:"https://artificialanalysis.ai/", s:"Artificial Analysis"},
     ],
     bg:"bg-yellow-50/80", border:"border-yellow-200", accent:"#f59e0b", diagram:<D5/> },
-  { n:"06", icon:"📋", title:"Evals", tag:"Automated tests that score model output.",
-    desc:"Automated tests that score model output on accuracy, safety, and task success before it ever reaches users.",
+  { n:"06", icon:"📋", title:"Evals",
+    description:"Automated tests that score model output on accuracy, safety, and task success before it reaches users.",
     links:[
       {u:"https://hamel.dev/blog/posts/evals/index.html", s:"Hamel Husain"},
       {u:"https://www.anthropic.com/research/demystifying-evals-for-ai-agents", s:"Anthropic"},
       {u:"https://www.promptfoo.dev/docs/intro/", s:"promptfoo docs"},
     ],
     bg:"bg-emerald-50/70", border:"border-emerald-200", accent:"#10b981", diagram:<D6/> },
-  { n:"07", icon:"🛡️", title:"Guardrails", tag:"Safety filters on model input and output.",
-    desc:"Filters on both sides of the model that block PII leaks, prompt injection, jailbreaks, and policy-violating output.",
+  { n:"07", icon:"🛡️", title:"Guardrails",
+    description:"Safety filters on both sides of the model that block PII leaks, prompt injection, jailbreaks, and policy-violating output.",
     links:[
       {u:"https://genai.owasp.org/llmrisk/llm01-prompt-injection/", s:"OWASP"},
       {u:"https://docs.nvidia.com/nemo/guardrails/latest/about-nemo-guardrails-library/overview", s:"NVIDIA NeMo"},
       {u:"https://aws.amazon.com/bedrock/guardrails/", s:"AWS Bedrock"},
     ],
     bg:"bg-rose-50/70", border:"border-rose-200", accent:"#f43f5e", diagram:<D7/> },
-  { n:"08", icon:"🔎", title:"Observability", tag:"Traces, logs, and metrics on every step.",
-    desc:"Traces, logs, metrics, and feedback that show what the agent did at every step, so failures get found and fixed.",
+  { n:"08", icon:"🔎", title:"Observability",
+    description:"Traces, logs, metrics, and feedback on every step the agent takes, so failures get found and fixed.",
     links:[
       {u:"https://opentelemetry.io/blog/2024/llm-observability/", s:"OpenTelemetry"},
       {u:"https://langfuse.com/docs", s:"Langfuse docs"},
       {u:"https://github.com/Arize-ai/phoenix", s:"Arize Phoenix"},
     ],
     bg:"bg-teal-50/70", border:"border-teal-200", accent:"#14b8a6", diagram:<D8/> },
-  { n:"09", icon:"🧰", title:"Agent Harness", tag:"The vendor ships the model. You own the loop.",
-    desc:"The scaffolding you own around the model — planning, memory, tools, state, guardrails, evals — that makes it a product.",
+  { n:"09", icon:"🧰", title:"Agent Harness",
+    description:"The vendor ships the model; you own the scaffolding around it — planning, memory, tools, state, guardrails, evals.",
     links:[
       {u:"https://www.anthropic.com/research/harness-design-long-running-apps", s:"Anthropic"},
       {u:"https://addyosmani.com/blog/agent-harness-engineering/", s:"Addy Osmani"},
@@ -555,12 +574,21 @@ function LearnMore({links, accent}) {
 }
 
 function Card({c, i}) {
+  const [paused, setPaused] = useState(false);
   return (
     <motion.section id={`concept-${i+1}`}
       initial={{opacity:0, y:28}} whileInView={{opacity:1, y:0}}
       viewport={{once:true, margin:"-40px"}} transition={{duration:0.5, ease:"easeOut"}}
       whileHover={{y:-4}}
       className={`relative rounded-2xl border ${c.border} ${c.bg} p-4 sm:p-5 shadow-sm hover:shadow-lg transition-shadow overflow-hidden`}>
+      <button type="button" onClick={() => setPaused(p => !p)}
+        title={paused ? "Restart animation" : "Pause animation"}
+        aria-label={paused ? "Restart animation" : "Pause animation"}
+        className="absolute top-3 right-3 z-30 w-7 h-7 inline-flex items-center justify-center rounded-full border border-slate-200 bg-white/80 text-slate-500 hover:text-slate-700 hover:border-slate-400 shadow-sm transition-colors">
+        {paused
+          ? <svg viewBox="0 0 16 16" className="w-3 h-3" fill="currentColor"><path d="M4 2.5l9 5.5-9 5.5z"/></svg>
+          : <svg viewBox="0 0 16 16" className="w-3 h-3" fill="currentColor"><rect x="3.5" y="2.5" width="3.5" height="11" rx="1"/><rect x="9" y="2.5" width="3.5" height="11" rx="1"/></svg>}
+      </button>
       <div className="flex items-start gap-3">
         <div className="relative shrink-0">
           <div className="w-11 h-11 rounded-xl bg-white border flex items-center justify-center text-xl"
@@ -570,11 +598,10 @@ function Card({c, i}) {
         </div>
         <div className="min-w-0">
           <h2 className="font-extrabold tracking-tight text-slate-800 text-sm sm:text-base uppercase">{c.title}</h2>
-          <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5">{c.tag}</p>
-          <p className="text-[11px] sm:text-xs text-slate-400 italic mt-1">{c.desc}</p>
+          <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5">{c.description}</p>
         </div>
       </div>
-      <div className="mt-3">{c.diagram}</div>
+      <div className="mt-3"><AnimPaused.Provider value={paused}>{c.diagram}</AnimPaused.Provider></div>
       <div className="mt-3 flex items-center justify-between">
         <LearnMore links={c.links} accent={c.accent}/>
         <a href="#top" className="text-[10px] text-slate-300 hover:text-slate-500 transition-colors">↑ top</a>

@@ -1,4 +1,3 @@
-
 # AI Video Generation How Tos
 
 - https://www.youtube.com/watch?v=1w4-mRF1njI
@@ -21,6 +20,7 @@
 - https://meme-gen.ai/
 - https://faceless.video/
 - https://videoinu.com/
+- [github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman)
 
 # AI Video Generation Models
 

@@ -1,4 +1,3 @@
-
 # AI Video Generation Tools
 
 # Best
@@ -19,6 +18,7 @@
 - https://mangatv.shop/stories/featured
 - https://lumen5.com/
 - [Vidu](https://www.vidu.com/) - AI video generator for text, image, and reference videos
+- [github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman)
 
 ## YouTube Channels Focused on AI Video Generation
 
