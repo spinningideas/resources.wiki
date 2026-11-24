@@ -132,38 +132,37 @@ function D1() {
   );
 }
 
-// 02 MCP — agent → MCP hub → fan out to 6 tools
+// 02 MCP — agent → MCP hub → fan out to 6 tools → results return to agent
 function D2() {
   const tools = [["📧","Gmail",56],["🐙","GitHub",73],["🗄️","Database",90],["🌐","Browser",56],["💬","Slack",73],["📁","Files",90]];
   const ys = [24,24,24,76,76,76], edge = [50,67,84,50,67,84];
-  const T = 2.2, ST = 0.5;
+  const T = 4.4, ST = 0.55; // each dot makes a full round trip; tool arrival is at ~half of T
   return (
     <div className="relative h-44 sm:h-48">
       <Pipes>
         <L x1={14} y1={50} x2={23} y2={50} c="#c4b5fd"/>
         {tools.map((t,i) => <L key={i} x1={33} y1={50} x2={edge[i]+3} y2={ys[i]} c="#c4b5fd"/>)}
       </Pipes>
-      <Dot points={[[14,50],[23,50]]} duration={0.8} color="#8b5cf6" size={6}/>
       {tools.map((t,i) => (
-        <Dot key={"d"+i} points={[[33,50],[edge[i]+3,ys[i]]]} duration={T} delay={i*ST} color="#8b5cf6" size={6}/>
+        <Dot key={"d"+i} points={[[14,50],[23,50],[33,50],[edge[i]+3,ys[i]],[33,50],[23,50],[14,50]]} duration={T} delay={i*ST} color="#8b5cf6" size={6}/>
       ))}
       <Node x={9} y={50} w={14}>
         <div className={`${chip} border-violet-200 px-1 py-1.5 text-[9px] sm:text-xs`}>👤 Agent</div>
       </Node>
       <Node x={28} y={50} w={15}>
-        <Pulse color="#8b5cf6" breath duration={2.4} className={`${chip} border-violet-500 bg-violet-600 text-white px-1 py-2 text-[9px] sm:text-xs`}>
-          🔌 MCP
+        <Pulse color="#8b5cf6" breath duration={2.4} className={`${chip} border-violet-500 bg-violet-50 text-slate-600 px-1 py-2 text-[9px] sm:text-xs`}>
+          🔌<br/>MCP
         </Pulse>
       </Node>
       {tools.map(([ic,label,x],i) => (
         <Node key={label} x={x} y={ys[i]} w={12}>
-          <Pulse color="#8b5cf6" duration={T} delay={i*ST + T*0.88} className={`${chip} border-violet-200 px-0.5 py-1 text-[8px] sm:text-[10px]`}>
+          <Pulse color="#8b5cf6" duration={T} delay={i*ST + T*0.5} className={`${chip} border-violet-200 px-0.5 py-1 text-[8px] sm:text-[10px]`}>
             {ic} {label}
           </Pulse>
         </Node>
       ))}
       <div className="absolute bottom-0 w-full text-center text-[9px] sm:text-[11px] italic text-slate-400">
-        standard tool protocol
+        one protocol · every call returns a result
       </div>
     </div>
   );
@@ -186,7 +185,7 @@ function D3() {
         <Dot key={"dm"+i} points={[[65.5,a[2]],[82,50]]} duration={T} delay={1.6 + i*ST} color="#22c55e" size={6}/>
       ))}
       <Node x={13} y={50} w={20}>
-        <Pulse color="#3b82f6" breath duration={2.6} className={`${chip} border-sky-400 bg-sky-500 text-white px-1 py-2.5 text-[9px] sm:text-xs`}>
+        <Pulse color="#3b82f6" breath duration={2.6} className={`${chip} border-sky-400 bg-sky-50 text-slate-600 px-1 py-2.5 text-[9px] sm:text-xs`}>
           ⚙️ Orchestrator
         </Pulse>
       </Node>
@@ -469,40 +468,89 @@ function D9() {
 const CONCEPTS = [
   { n:"01", icon:"🔁", title:"Agentic Loops", tag:"Plan, act, observe, reflect, improve.",
     desc:"Agents work in cycles: plan a step, act on it, observe the result, reflect, then repeat until the job is done.",
+    links:[
+      {u:"https://www.anthropic.com/engineering/building-effective-agents", s:"Anthropic"},
+      {u:"https://arxiv.org/abs/2210.03629", s:"arXiv · ReAct paper"},
+      {u:"https://addyosmani.com/blog/loop-engineering/", s:"Addy Osmani"},
+    ],
     bg:"bg-orange-50/70", border:"border-orange-200", accent:"#f97316", diagram:<D1/> },
   { n:"02", icon:"🔌", title:"MCP", tag:"One interface, many tools.",
     desc:"A standard protocol that lets agents plug into any tool — Gmail, GitHub, databases, browsers — via one interface.",
+    links:[
+      {u:"https://modelcontextprotocol.io/introduction", s:"MCP docs"},
+      {u:"https://modelcontextprotocol.io/specification", s:"MCP spec"},
+      {u:"https://www.anthropic.com/news/model-context-protocol", s:"Anthropic"},
+    ],
     bg:"bg-violet-50/70", border:"border-violet-200", accent:"#8b5cf6", diagram:<D2/> },
   { n:"03", icon:"👥", title:"Subagents & Multi-Agent Systems", tag:"Delegate work to specialist agents, then merge results.",
     desc:"An orchestrator delegates work to specialist agents, each with its own tools and context, then merges results.",
+    links:[
+      {u:"https://www.anthropic.com/research/multi-agent-research-system", s:"Anthropic"},
+      {u:"https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf", s:"OpenAI guide (PDF)"},
+      {u:"https://langchain-ai.github.io/langgraph/concepts/multi_agent/", s:"LangGraph"},
+    ],
     bg:"bg-sky-50/70", border:"border-sky-200", accent:"#0ea5e9", diagram:<D3/> },
   { n:"04", icon:"🏛️", title:"AI Gateway", tag:"One control plane, many models.",
     desc:"One control plane between your apps and model providers, handling auth, routing, rate limits, caching, logs.",
+    links:[
+      {u:"https://langfuse.com/resources/engineering/llm-gateway", s:"Langfuse explainer"},
+      {u:"https://docs.litellm.ai/", s:"LiteLLM docs"},
+      {u:"https://portkey.ai/docs/introduction/what-is-portkey", s:"Portkey docs"},
+    ],
     bg:"bg-slate-100/80", border:"border-slate-300", accent:"#64748b", diagram:<D4/> },
   { n:"05", icon:"🪙", title:"Inference Economics", tag:"Tokens, caching, and model choice drive cost.",
     desc:"Every token costs money and latency; caching, reuse, and right-sized models are how you control the bill.",
+    links:[
+      {u:"https://kipp.ly/transformer-inference-arithmetic/", s:"Kipply"},
+      {u:"https://developers.openai.com/api/docs/guides/prompt-caching", s:"OpenAI caching"},
+      {u:"https://artificialanalysis.ai/", s:"Artificial Analysis"},
+    ],
     bg:"bg-yellow-50/80", border:"border-yellow-200", accent:"#f59e0b", diagram:<D5/> },
   { n:"06", icon:"📋", title:"Evals", tag:"Automated tests that score model output.",
     desc:"Automated tests that score model output on accuracy, safety, and task success before it ever reaches users.",
+    links:[
+      {u:"https://hamel.dev/blog/posts/evals/index.html", s:"Hamel Husain"},
+      {u:"https://www.anthropic.com/research/demystifying-evals-for-ai-agents", s:"Anthropic"},
+      {u:"https://www.promptfoo.dev/docs/intro/", s:"promptfoo docs"},
+    ],
     bg:"bg-emerald-50/70", border:"border-emerald-200", accent:"#10b981", diagram:<D6/> },
   { n:"07", icon:"🛡️", title:"Guardrails", tag:"Safety filters on model input and output.",
     desc:"Filters on both sides of the model that block PII leaks, prompt injection, jailbreaks, and policy-violating output.",
+    links:[
+      {u:"https://genai.owasp.org/llmrisk/llm01-prompt-injection/", s:"OWASP"},
+      {u:"https://docs.nvidia.com/nemo/guardrails/latest/about-nemo-guardrails-library/overview", s:"NVIDIA NeMo"},
+      {u:"https://aws.amazon.com/bedrock/guardrails/", s:"AWS Bedrock"},
+    ],
     bg:"bg-rose-50/70", border:"border-rose-200", accent:"#f43f5e", diagram:<D7/> },
   { n:"08", icon:"🔎", title:"Observability", tag:"Traces, logs, and metrics on every step.",
     desc:"Traces, logs, metrics, and feedback that show what the agent did at every step, so failures get found and fixed.",
+    links:[
+      {u:"https://opentelemetry.io/blog/2024/llm-observability/", s:"OpenTelemetry"},
+      {u:"https://langfuse.com/docs", s:"Langfuse docs"},
+      {u:"https://github.com/Arize-ai/phoenix", s:"Arize Phoenix"},
+    ],
     bg:"bg-teal-50/70", border:"border-teal-200", accent:"#14b8a6", diagram:<D8/> },
   { n:"09", icon:"🧰", title:"Agent Harness", tag:"The vendor ships the model. You own the loop.",
     desc:"The scaffolding you own around the model — planning, memory, tools, state, guardrails, evals — that makes it a product.",
+    links:[
+      {u:"https://www.anthropic.com/research/harness-design-long-running-apps", s:"Anthropic"},
+      {u:"https://addyosmani.com/blog/agent-harness-engineering/", s:"Addy Osmani"},
+      {u:"https://github.blog/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/", s:"GitHub Blog"},
+    ],
     bg:"bg-amber-50/80", border:"border-amber-300", accent:"#f59e0b", diagram:<D9/> },
 ];
 
-function LearnMore({accent}) {
+function LearnMore({links, accent}) {
   return (
-    <a href="#" onClick={e => e.preventDefault()} title="Link placeholder — add a resource URL later"
-      className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-slate-300 bg-white/70 px-3 py-1 text-[11px] font-semibold text-slate-500 hover:text-slate-700 hover:border-slate-400 transition-colors">
-      Learn more <span style={{color:accent}}>→</span>
-      <span className="text-[9px] font-normal text-slate-300">(link TBD)</span>
-    </a>
+    <div className="flex flex-wrap items-center gap-1.5">
+      <span className="text-[9px] font-bold uppercase tracking-wider text-slate-400">Learn more:</span>
+      {links.map((l,i) => (
+        <a key={i} href={l.u} target="_blank" rel="noreferrer" title={l.s}
+          className="inline-flex items-center gap-1 rounded-full border border-dashed border-slate-300 bg-white/70 px-2.5 py-0.5 text-[10px] font-semibold text-slate-500 hover:text-slate-700 hover:border-slate-400 transition-colors">
+          {l.s} <span style={{color:accent}}>→</span>
+        </a>
+      ))}
+    </div>
   );
 }
 
@@ -528,7 +576,7 @@ function Card({c, i}) {
       </div>
       <div className="mt-3">{c.diagram}</div>
       <div className="mt-3 flex items-center justify-between">
-        <LearnMore accent={c.accent}/>
+        <LearnMore links={c.links} accent={c.accent}/>
         <a href="#top" className="text-[10px] text-slate-300 hover:text-slate-500 transition-colors">↑ top</a>
       </div>
     </motion.section>
