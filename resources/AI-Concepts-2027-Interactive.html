@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>9 AI Concepts That Put You Ahead of 99% in 2027 — Interactive</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','ui-sans-serif','system-ui'] } } } };
+</script>
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/framer-motion@10.18.0/dist/framer-motion.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
+<style>
+  body { background: #f8fafc; }
+  .node-chip { box-shadow: 0 1px 2px rgba(15,23,42,.06); }
+</style>
+</head>
+<body class="font-sans text-slate-800 antialiased">
+<div id="root"></div>
+
+<script type="text/babel" data-presets="react">
+const { motion, useReducedMotion } = window.Motion;
+
+/* ---------- helpers ---------- */
+
+// constant-speed keyframe times for a polyline (points in % coords)
+function pathTimes(points) {
+  const d = [0];
+  for (let i = 1; i < points.length; i++) {
+    d.push(d[i-1] + Math.hypot(points[i][0]-points[i-1][0], points[i][1]-points[i-1][1]));
+  }
+  const t = d[d.length-1];
+  return d.map(v => v/t);
+}
+
+// a dot that travels along a %-coordinate polyline forever
+function Dot({points, duration=3, delay=0, color="#f97316", size=7, fadeOut=false}) {
+  const reduce = useReducedMotion();
+  if (reduce) return null;
+  const left = points.map(p => p[0]+"%");
+  const top  = points.map(p => p[1]+"%");
+  const anim = { left, top };
+  const tr = { duration, times: pathTimes(points), repeat: Infinity, ease: "linear", delay };
+  if (fadeOut) {
+    anim.opacity = [1, 1, 0];
+    tr.opacity = { duration, times: [0, 0.82, 1], repeat: Infinity, ease: "linear", delay };
+  }
+  return (
+    <motion.div className="absolute z-10 pointer-events-none"
+      style={{ width: size, height: size }}
+      initial={{ left: left[0], top: top[0] }}
+      animate={anim} transition={tr}>
+      <div className="w-full h-full rounded-full"
+        style={{ background: color, boxShadow: `0 0 6px 1px ${color}99`, transform: "translate(-50%,-50%)" }} />
+    </motion.div>
+  );
+}
+
+// svg overlay for connector lines/paths drawn in 100x100 space
+function Pipes({children}) {
+  return (
+    <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100"
+      preserveAspectRatio="none" style={{ zIndex: 0 }}>{children}</svg>
+  );
+}
+const L = ({x1,y1,x2,y2,c="#cbd5e1",w=1.4,dash}) => (
+  <line x1={x1} y1={y1} x2={x2} y2={y2} stroke={c} strokeWidth={w}
+    strokeDasharray={dash} vectorEffect="non-scaling-stroke" strokeLinecap="round" />
+);
+const P = ({d,c="#cbd5e1",w=1.4,dash}) => (
+  <path d={d} fill="none" stroke={c} strokeWidth={w}
+    strokeDasharray={dash} vectorEffect="non-scaling-stroke" strokeLinecap="round" strokeLinejoin="round" />
+);
+
+// absolutely-positioned node centered at (x,y) in % — keeps its own translate
+function Node({x, y, w, children, z=20}) {
+  return (
+    <div className="absolute" style={{ left: x+"%", top: y+"%", width: w?w+"%":"auto", transform: "translate(-50%,-50%)", zIndex: z }}>
+      {children}
+    </div>
+  );
+}
+
+// pulsing "working right now" glow wrapper
+function Pulse({children, color="#f97316", delay=0, duration=5, className="", style, breath=false, scale=1.06}) {
+  const reduce = useReducedMotion();
+  const off = "0 0 0 0 rgba(0,0,0,0)";
+  const on  = `0 0 0 3px ${color}55, 0 0 16px 2px ${color}55`;
+  const anim = breath
+    ? { boxShadow: [off, on, off], scale: [1, scale, 1] }
+    : { boxShadow: [off, on, off, off], scale: [1, scale, 1, 1] };
+  const tr = breath
+    ? { duration, times: [0, 0.5, 1], repeat: Infinity, ease: "easeInOut", delay }
+    : { duration, times: [0, 0.12, 0.24, 1], repeat: Infinity, ease: "easeInOut", delay };
+  if (reduce) return <div className={className} style={style}>{children}</div>;
+  return <motion.div className={className} style={style} animate={anim} transition={tr}>{children}</motion.div>;
+}
+
+const chip = "node-chip bg-white border rounded-lg text-center font-semibold leading-tight";
+const tiny = "text-[8px] sm:text-[10px] font-normal text-slate-400 block mt-0.5";
+
+/* ---------- diagrams ---------- */
+
+// 01 AGENTIC LOOPS — dot loops Plan→Act→Observe→Reflect→back
+function D1() {
+  const nodes = [["📋","Plan",14],["⚡","Act",38],["👁️","Observe",62],["💭","Reflect",86]];
+  const T = 7, times = [0, 0.1, 0.2, 0.3]; // arrival fraction at each node
+  return (
+    <div className="relative h-40 sm:h-44">
+      <Pipes>
+        <L x1={21} y1={30} x2={31} y2={30} c="#fdba74"/>
+        <L x1={45} y1={30} x2={55} y2={30} c="#fdba74"/>
+        <L x1={69} y1={30} x2={79} y2={30} c="#fdba74"/>
+        <P d="M86 34 L86 76 L14 76 L14 28" c="#fdba74"/>
+      </Pipes>
+      <Dot points={[[14,30],[38,30],[62,30],[86,30],[86,76],[14,76],[14,30]]} duration={T} color="#f97316"/>
+      {nodes.map(([ic,label,x],i) => (
+        <Node key={label} x={x} y={30} w={17}>
+          <Pulse color="#f97316" duration={T} delay={T*(times[i]-0.12)} className={`${chip} border-orange-300 px-1 py-1.5 text-[9px] sm:text-xs`}>
+            <span className="mr-0.5">{ic}</span>{label}
+          </Pulse>
+        </Node>
+      ))}
+      <div className="absolute bottom-0 w-full text-center text-[9px] sm:text-[11px] italic text-slate-400">
+        memory / feedback · repeat until done
+      </div>
+    </div>
+  );
+}
+
+// 02 MCP — agent → MCP hub → fan out to 6 tools
+function D2() {
+  const tools = [["📧","Gmail",56],["🐙","GitHub",73],["🗄️","Database",90],["🌐","Browser",56],["💬","Slack",73],["📁","Files",90]];
+  const ys = [24,24,24,76,76,76], edge = [50,67,84,50,67,84];
+  const T = 2.2, ST = 0.5;
+  return (
+    <div className="relative h-44 sm:h-48">
+      <Pipes>
+        <L x1={14} y1={50} x2={23} y2={50} c="#c4b5fd"/>
+        {tools.map((t,i) => <L key={i} x1={33} y1={50} x2={edge[i]+3} y2={ys[i]} c="#c4b5fd"/>)}
+      </Pipes>
+      <Dot points={[[14,50],[23,50]]} duration={0.8} color="#8b5cf6" size={6}/>
+      {tools.map((t,i) => (
+        <Dot key={"d"+i} points={[[33,50],[edge[i]+3,ys[i]]]} duration={T} delay={i*ST} color="#8b5cf6" size={6}/>
+      ))}
+      <Node x={9} y={50} w={14}>
+        <div className={`${chip} border-violet-200 px-1 py-1.5 text-[9px] sm:text-xs`}>👤 Agent</div>
+      </Node>
+      <Node x={28} y={50} w={15}>
+        <Pulse color="#8b5cf6" breath duration={2.4} className={`${chip} border-violet-500 bg-violet-600 text-white px-1 py-2 text-[9px] sm:text-xs`}>
+          🔌 MCP
+        </Pulse>
+      </Node>
+      {tools.map(([ic,label,x],i) => (
+        <Node key={label} x={x} y={ys[i]} w={12}>
+          <Pulse color="#8b5cf6" duration={T} delay={i*ST + T*0.88} className={`${chip} border-violet-200 px-0.5 py-1 text-[8px] sm:text-[10px]`}>
+            {ic} {label}
+          </Pulse>
+        </Node>
+      ))}
+      <div className="absolute bottom-0 w-full text-center text-[9px] sm:text-[11px] italic text-slate-400">
+        standard tool protocol
+      </div>
+    </div>
+  );
+}
+
+// 03 SUBAGENTS — orchestrator fans out to 4 agents → merged result
+function D3() {
+  const agents = [["🔍","Research Agent",15],["💻","Coding Agent",38.5],["✅","Reviewer Agent",62],["📊","Data Agent",85.5]];
+  const T = 1.7, ST = 0.45;
+  return (
+    <div className="relative h-48 sm:h-52">
+      <Pipes>
+        {agents.map((a,i) => <L key={"o"+i} x1={21} y1={50} x2={37} y2={a[2]} c="#93c5fd"/>)}
+        {agents.map((a,i) => <L key={"m"+i} x1={65.5} y1={a[2]} x2={82} y2={50} c="#86efac"/>)}
+      </Pipes>
+      {agents.map((a,i) => (
+        <Dot key={"do"+i} points={[[21,50],[37,a[2]]]} duration={T} delay={i*ST} color="#3b82f6" size={6}/>
+      ))}
+      {agents.map((a,i) => (
+        <Dot key={"dm"+i} points={[[65.5,a[2]],[82,50]]} duration={T} delay={1.6 + i*ST} color="#22c55e" size={6}/>
+      ))}
+      <Node x={13} y={50} w={20}>
+        <Pulse color="#3b82f6" breath duration={2.6} className={`${chip} border-sky-400 bg-sky-500 text-white px-1 py-2.5 text-[9px] sm:text-xs`}>
+          ⚙️ Orchestrator
+        </Pulse>
+      </Node>
+      {agents.map(([ic,label,y],i) => (
+        <Node key={label} x={51} y={y} w={35}>
+          <Pulse color="#3b82f6" duration={T} delay={i*ST + T*0.88} className={`${chip} border-sky-200 px-1.5 py-1 text-[8px] sm:text-[11px] text-left`}>
+            {ic} <span className="text-sky-700">{label}</span>
+            <span className={tiny}>own tools · own context</span>
+          </Pulse>
+        </Node>
+      ))}
+      <Node x={88} y={50} w={18}>
+        <Pulse color="#22c55e" duration={4} delay={3.2} className={`${chip} border-emerald-300 bg-emerald-50 px-1 py-2 text-[8px] sm:text-[11px] text-emerald-700`}>
+          ✅ Merged Result
+        </Pulse>
+      </Node>
+    </div>
+  );
+}
+
+// 04 AI GATEWAY — apps → one control plane → many models
+function D4() {
+  const apps = [["App A",20,38],["App B",50,50],["App C",80,62]]; // [label, appY, entryY into gateway]
+  const models = [["OpenAI",14],["Anthropic",38],["Gemini",62],["Open Source",86]];
+  const pills = ["auth","routing","rate limit","cache","logs"];
+  return (
+    <div className="relative h-48 sm:h-52">
+      <Pipes>
+        {apps.map((a,i) => <L key={"a"+i} x1={14} y1={a[1]} x2={37} y2={a[2]} c="#cbd5e1"/>)}
+        {models.map((m,i) => <L key={"m"+i} x1={57} y1={50} x2={82} y2={m[1]} c="#cbd5e1"/>)}
+      </Pipes>
+      {apps.map((a,i) => (
+        <Dot key={"da"+i} points={[[14,a[1]],[37,a[2]]]} duration={1.4} delay={i*0.6} color="#64748b" size={6}/>
+      ))}
+      {models.map((m,i) => (
+        <Dot key={"dm"+i} points={[[57,50],[82,m[1]]]} duration={1.8} delay={1.6 + i*0.55} color="#64748b" size={6}/>
+      ))}
+      {apps.map(([label,y]) => (
+        <Node key={label} x={9} y={y} w={13}>
+          <div className={`${chip} border-slate-300 px-1 py-1.5 text-[9px] sm:text-[11px]`}>▦ {label}</div>
+        </Node>
+      ))}
+      <Node x={47} y={50} w={27}>
+        <Pulse color="#64748b" breath duration={3} className={`${chip} border-slate-300 px-2 py-2`}>
+          <div className="text-[9px] sm:text-xs font-bold text-slate-600 mb-1.5">🛡️ AI Gateway</div>
+          <div className="grid grid-cols-2 gap-1">
+            {pills.map((p,i) => (
+              <Pulse key={p} color="#0ea5e9" duration={2.6} delay={i*0.35}
+                className={`rounded border border-slate-200 bg-slate-50 px-1 py-0.5 text-[7px] sm:text-[9px] font-medium text-slate-500 ${i===4?"col-span-2":""}`}>
+                {p}
+              </Pulse>
+            ))}
+          </div>
+        </Pulse>
+      </Node>
+      {models.map(([label,y],i) => (
+        <Node key={label} x={88} y={y} w={18}>
+          <Pulse color="#64748b" duration={2.4} delay={3.2 + i*0.55} className={`${chip} border-slate-300 px-1 py-1.5 text-[8px] sm:text-[10px]`}>
+            {label}
+          </Pulse>
+        </Node>
+      ))}
+    </div>
+  );
+}
+
+// 05 INFERENCE ECONOMICS — tokens in → cache hit/miss → out → bill
+function D5() {
+  return (
+    <div className="relative h-44 sm:h-48">
+      <Pipes>
+        <L x1={14} y1={50} x2={30} y2={22} c="#fcd34d"/>
+        <L x1={14} y1={50} x2={30} y2={78} c="#fcd34d"/>
+        <L x1={50} y1={22} x2={61} y2={50} c="#fcd34d"/>
+        <L x1={50} y1={78} x2={61} y2={50} c="#fcd34d"/>
+        <L x1={75} y1={50} x2={86} y2={50} c="#fcd34d"/>
+      </Pipes>
+      <Dot points={[[14,50],[30,22],[50,22],[61,50],[75,50],[86,50]]} duration={5.5} color="#22c55e"/>
+      <Dot points={[[14,50],[30,78],[50,78],[61,50],[75,50],[86,50]]} duration={5.5} delay={2.7} color="#ef4444"/>
+      <Node x={9} y={50} w={14}>
+        <div className={`${chip} border-amber-300 bg-amber-50 px-1 py-1.5 text-[9px] sm:text-[11px]`}>⚡ Tokens In</div>
+      </Node>
+      <Node x={40} y={22} w={24}>
+        <div className={`${chip} border-emerald-300 bg-emerald-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-emerald-700`}>✅ Cache HIT</div>
+      </Node>
+      <Node x={40} y={78} w={24}>
+        <div className={`${chip} border-rose-300 bg-rose-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-rose-600`}>❌ Cache MISS</div>
+      </Node>
+      <div className="absolute text-center text-[8px] sm:text-[10px] text-emerald-600" style={{left:"28%", width:"24%", top:"35%"}}>~10% cost</div>
+      <div className="absolute text-center text-[8px] sm:text-[10px] text-rose-500" style={{left:"28%", width:"24%", top:"90%"}}>full cost</div>
+      <Node x={68} y={50} w={18}>
+        <div className={`${chip} border-amber-300 px-1 py-1.5 text-[9px] sm:text-[11px]`}>🪙 Output Tokens</div>
+      </Node>
+      <Node x={91} y={50} w={15}>
+        <Pulse color="#f59e0b" duration={5.5} delay={4.9} className={`${chip} border-amber-400 bg-amber-50 px-1 py-1.5 text-[9px] sm:text-[11px]`}>
+          💰 Total Bill
+        </Pulse>
+      </Node>
+      <div className="absolute bottom-0 text-center text-[9px] sm:text-[11px] italic text-slate-400" style={{left:"58%", width:"42%"}}>
+        latency + quality + cost
+      </div>
+    </div>
+  );
+}
+
+// 06 EVALS — test cases → model → judge → pass/fail → metrics
+function D6() {
+  return (
+    <div className="relative h-44 sm:h-48">
+      <Pipes>
+        <L x1={15} y1={50} x2={24} y2={50} c="#86efac"/>
+        <L x1={38} y1={50} x2={47} y2={50} c="#86efac"/>
+        <L x1={63} y1={50} x2={74} y2={18} c="#86efac"/>
+        <L x1={63} y1={50} x2={74} y2={82} c="#fca5a5"/>
+        <L x1={85} y1={18} x2={90} y2={44} c="#86efac"/>
+      </Pipes>
+      <Dot points={[[15,50],[47,50],[63,50],[74,18],[85,18],[90,44]]} duration={6} color="#22c55e" size={6}/>
+      <Dot points={[[63,50],[74,82]]} duration={2.4} delay={3} color="#ef4444" size={6}/>
+      <Node x={9} y={50} w={15}>
+        <div className={`${chip} border-emerald-200 px-1 py-1.5 text-[9px] sm:text-[11px]`}>🧪 Test Cases</div>
+      </Node>
+      <Node x={31} y={50} w={17}>
+        <div className={`${chip} border-emerald-200 px-1 py-1.5 text-[9px] sm:text-[11px]`}>🧠 Model Output</div>
+      </Node>
+      <Node x={55} y={50} w={20}>
+        <Pulse color="#22c55e" breath duration={3} className={`${chip} border-emerald-400 bg-emerald-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-emerald-700`}>
+          ⚖️ Judge LLM / Rubric
+        </Pulse>
+      </Node>
+      <Node x={79} y={18} w={15}>
+        <Pulse color="#22c55e" duration={6} delay={5} className={`${chip} border-emerald-400 bg-emerald-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-emerald-700`}>✔ PASS</Pulse>
+      </Node>
+      <Node x={79} y={82} w={15}>
+        <Pulse color="#ef4444" duration={2.4} delay={5.1} className={`${chip} border-rose-300 bg-rose-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-rose-600`}>✘ FAIL</Pulse>
+      </Node>
+      <Node x={94} y={50} w={12}>
+        <Pulse color="#22c55e" duration={6} delay={5.6} className={`${chip} border-emerald-200 px-0.5 py-1.5 text-[8px] sm:text-[10px]`}>📊 Metrics</Pulse>
+      </Node>
+      <div className="absolute bottom-0 w-full text-center text-[9px] sm:text-[11px] italic text-slate-400">
+        accuracy · safety · task success
+      </div>
+    </div>
+  );
+}
+
+// 07 GUARDRAILS — input filter → model → output filter, threats get blocked
+function D7() {
+  return (
+    <div className="relative h-44 sm:h-48">
+      <Pipes>
+        <L x1={2} y1={38} x2={98} y2={38} c="#fca5a5"/>
+      </Pipes>
+      <Dot points={[[2,38],[98,38]]} duration={5.5} color="#22c55e"/>
+      <Dot points={[[2,38],[21.5,38]]} duration={1.7} delay={0.8} color="#ef4444" size={6} fadeOut/>
+      <Dot points={[[58.5,38],[63.5,38]]} duration={1.5} delay={3.4} color="#ef4444" size={6} fadeOut/>
+      <Node x={9} y={38} w={14}>
+        <div className={`${chip} border-rose-200 px-1 py-1.5 text-[9px] sm:text-[11px]`}>👤 User Input</div>
+      </Node>
+      <Node x={30} y={38} w={16}>
+        <Pulse color="#ef4444" duration={1.7} delay={2.1} className={`${chip} border-rose-400 bg-rose-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-rose-600`}>
+          🛡️ Input Filter
+        </Pulse>
+      </Node>
+      <Node x={51} y={38} w={14}>
+        <Pulse color="#f43f5e" duration={5.5} delay={2.6} className={`${chip} border-rose-300 px-1 py-1.5 text-[9px] sm:text-[11px]`}>🧠 Model</Pulse>
+      </Node>
+      <Node x={72} y={38} w={16}>
+        <Pulse color="#ef4444" duration={1.5} delay={4.2} className={`${chip} border-rose-400 bg-rose-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-rose-600`}>
+          🛡️ Output Filter
+        </Pulse>
+      </Node>
+      <Node x={92} y={38} w={15}>
+        <div className={`${chip} border-emerald-300 bg-emerald-50 px-1 py-1.5 text-[9px] sm:text-[11px] text-emerald-700`}>✅ Safe Output</div>
+      </Node>
+      <div className="absolute text-center text-[8px] sm:text-[10px] leading-tight text-rose-400" style={{left:"22%", top:"66%", width:"16%"}}>
+        blocks PII /<br/>prompt injection
+      </div>
+      <div className="absolute text-center text-[8px] sm:text-[10px] leading-tight text-rose-400" style={{left:"64%", top:"66%", width:"16%"}}>
+        blocks jailbreak /<br/>toxicity / policy risk
+      </div>
+    </div>
+  );
+}
+
+// 08 OBSERVABILITY — workflow steps → traces/logs/metrics/feedback → dashboard
+function D8() {
+  const steps = [[28,"#3b82f6"],[40,"#22c55e"],[52,"#f59e0b"],[64,"#f97316"]];
+  const feeds = [["📈","Traces",14],["🧾","Logs",38],["📊","Metrics",62],["💬","Feedback",86]];
+  const arrive = [0.68, 1.4, 2.11, 2.83]; // main-dot arrival at each step (T=3)
+  return (
+    <div className="relative h-48 sm:h-52">
+      <Pipes>
+        <L x1={15} y1={50} x2={67} y2={50} c="#5eead4"/>
+        {feeds.map((f,i) => <L key={"f"+i} x1={66} y1={50} x2={74} y2={f[2]} c="#5eead4"/>)}
+        {feeds.map((f,i) => <L key={"d"+i} x1={85} y1={f[2]} x2={91} y2={42 + i*5.3} c="#5eead4"/>)}
+      </Pipes>
+      <Dot points={[[15,50],[67,50]]} duration={3} color="#14b8a6" size={6}/>
+      {feeds.map((f,i) => (
+        <Dot key={"df"+i} points={[[66,50],[74,f[2]]]} duration={0.8} delay={3.05 + i*0.3} color="#14b8a6" size={6}/>
+      ))}
+      {feeds.map((f,i) => (
+        <Dot key={"dd"+i} points={[[85,f[2]],[91,42 + i*5.3]]} duration={0.8} delay={4.1 + i*0.3} color="#14b8a6" size={6}/>
+      ))}
+      <Node x={9} y={50} w={15}>
+        <div className={`${chip} border-teal-200 px-1 py-2 text-[8px] sm:text-[11px]`}>⚙️ Agent Workflow</div>
+      </Node>
+      {steps.map(([x,c],i) => (
+        <Node key={i} x={x} y={50} w={6.5}>
+          <Pulse color={c} duration={3} delay={arrive[i]-0.35}
+            className="rounded-full aspect-square flex items-center justify-center text-[9px] sm:text-xs font-bold text-white">
+            <span className="w-full h-full rounded-full flex items-center justify-center" style={{background:c}}>{i+1}</span>
+          </Pulse>
+        </Node>
+      ))}
+      {feeds.map(([ic,label,y],i) => (
+        <Node key={label} x={79} y={y} w={15}>
+          <Pulse color="#14b8a6" duration={2} delay={3.75 + i*0.3} className={`${chip} border-teal-200 px-1 py-1 text-[8px] sm:text-[10px]`}>
+            {ic} {label}
+          </Pulse>
+        </Node>
+      ))}
+      <Node x={94.5} y={50} w={11}>
+        <Pulse color="#14b8a6" breath duration={2.6} delay={4.6} className={`${chip} border-teal-400 bg-teal-50 px-0.5 py-2.5 text-[8px] sm:text-[10px] text-teal-700`}>
+          📉 Dashboard
+        </Pulse>
+      </Node>
+    </div>
+  );
+}
+
+// 09 AGENT HARNESS — the owned loop around the model
+function D9() {
+  const inner = [["📋","Planner"],["🧠","Memory"],["🔧","Tools"],["🗃️","State"],["🛡️","Guardrails"],["✅","Evals"]];
+  return (
+    <div className="relative h-48 sm:h-52">
+      <Pipes>
+        <L x1={11} y1={50} x2={17} y2={50} c="#fdba74"/>
+        <L x1={57} y1={36} x2={69} y2={28} c="#fdba74"/>
+        <L x1={57} y1={64} x2={68} y2={72} c="#fdba74"/>
+        <L x1={80} y1={28} x2={89} y2={44} c="#fdba74"/>
+        <L x1={81} y1={72} x2={89} y2={56} c="#fdba74"/>
+      </Pipes>
+      <Dot points={[[11,50],[17,50]]} duration={1} color="#f97316" size={6}/>
+      <Dot points={[[57,36],[69,28]]} duration={1.5} delay={1.2} color="#f97316" size={6}/>
+      <Dot points={[[57,64],[68,72]]} duration={1.5} delay={1.5} color="#f97316" size={6}/>
+      <Dot points={[[80,28],[89,44]]} duration={1.5} delay={2.8} color="#f97316" size={6}/>
+      <Dot points={[[81,72],[89,56]]} duration={1.5} delay={3.1} color="#f97316" size={6}/>
+      <Node x={7} y={50} w={11}>
+        <div className={`${chip} border-orange-200 px-1 py-1.5 text-[8px] sm:text-[10px]`}>👤 User / App</div>
+      </Node>
+      <Pulse color="#f59e0b" breath duration={3.4} className="absolute rounded-xl border-2 border-amber-300 bg-amber-50/60"
+        style={{left:"15%", width:"44%", top:"6%", height:"88%", zIndex:5}}>
+        <div className="text-center text-[8px] sm:text-[10px] font-bold tracking-widest text-amber-600 mt-1">AGENT HARNESS</div>
+        <div className="grid grid-cols-3 gap-1 px-1.5 mt-1.5">
+          {inner.map(([ic,label],i) => (
+            <Pulse key={label} color="#f59e0b" duration={3} delay={i*0.3}
+              className={`${chip} border-amber-200 bg-white px-0.5 py-1 text-[7px] sm:text-[9px]`}>
+              {ic}<br className="sm:hidden"/>{label}
+            </Pulse>
+          ))}
+        </div>
+      </Pulse>
+      <Node x={74} y={28} w={15}>
+        <div className={`${chip} border-violet-200 px-1 py-1.5 text-[8px] sm:text-[10px]`}>🧠 Models</div>
+      </Node>
+      <Node x={74} y={72} w={17}>
+        <div className={`${chip} border-violet-200 px-1 py-1.5 text-[8px] sm:text-[10px]`}>🧰 External Tools</div>
+      </Node>
+      <Node x={94} y={50} w={13}>
+        <Pulse color="#22c55e" duration={3} delay={4} className={`${chip} border-emerald-300 bg-emerald-50 px-0.5 py-2 text-[8px] sm:text-[10px] text-emerald-700`}>
+          ✅ Trusted Output
+        </Pulse>
+      </Node>
+    </div>
+  );
+}
+
+/* ---------- data + card ---------- */
+
+const CONCEPTS = [
+  { n:"01", icon:"🔁", title:"Agentic Loops", tag:"Plan, act, observe, reflect, improve.",
+    desc:"Agents work in cycles: plan a step, act on it, observe the result, reflect, then repeat until the job is done.",
+    bg:"bg-orange-50/70", border:"border-orange-200", accent:"#f97316", diagram:<D1/> },
+  { n:"02", icon:"🔌", title:"MCP", tag:"One interface, many tools.",
+    desc:"A standard protocol that lets agents plug into any tool — Gmail, GitHub, databases, browsers — via one interface.",
+    bg:"bg-violet-50/70", border:"border-violet-200", accent:"#8b5cf6", diagram:<D2/> },
+  { n:"03", icon:"👥", title:"Subagents & Multi-Agent Systems", tag:"Delegate work to specialist agents, then merge results.",
+    desc:"An orchestrator delegates work to specialist agents, each with its own tools and context, then merges results.",
+    bg:"bg-sky-50/70", border:"border-sky-200", accent:"#0ea5e9", diagram:<D3/> },
+  { n:"04", icon:"🏛️", title:"AI Gateway", tag:"One control plane, many models.",
+    desc:"One control plane between your apps and model providers, handling auth, routing, rate limits, caching, logs.",
+    bg:"bg-slate-100/80", border:"border-slate-300", accent:"#64748b", diagram:<D4/> },
+  { n:"05", icon:"🪙", title:"Inference Economics", tag:"Tokens, caching, and model choice drive cost.",
+    desc:"Every token costs money and latency; caching, reuse, and right-sized models are how you control the bill.",
+    bg:"bg-yellow-50/80", border:"border-yellow-200", accent:"#f59e0b", diagram:<D5/> },
+  { n:"06", icon:"📋", title:"Evals", tag:"Automated tests that score model output.",
+    desc:"Automated tests that score model output on accuracy, safety, and task success before it ever reaches users.",
+    bg:"bg-emerald-50/70", border:"border-emerald-200", accent:"#10b981", diagram:<D6/> },
+  { n:"07", icon:"🛡️", title:"Guardrails", tag:"Safety filters on model input and output.",
+    desc:"Filters on both sides of the model that block PII leaks, prompt injection, jailbreaks, and policy-violating output.",
+    bg:"bg-rose-50/70", border:"border-rose-200", accent:"#f43f5e", diagram:<D7/> },
+  { n:"08", icon:"🔎", title:"Observability", tag:"Traces, logs, and metrics on every step.",
+    desc:"Traces, logs, metrics, and feedback that show what the agent did at every step, so failures get found and fixed.",
+    bg:"bg-teal-50/70", border:"border-teal-200", accent:"#14b8a6", diagram:<D8/> },
+  { n:"09", icon:"🧰", title:"Agent Harness", tag:"The vendor ships the model. You own the loop.",
+    desc:"The scaffolding you own around the model — planning, memory, tools, state, guardrails, evals — that makes it a product.",
+    bg:"bg-amber-50/80", border:"border-amber-300", accent:"#f59e0b", diagram:<D9/> },
+];
+
+function LearnMore({accent}) {
+  return (
+    <a href="#" onClick={e => e.preventDefault()} title="Link placeholder — add a resource URL later"
+      className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-slate-300 bg-white/70 px-3 py-1 text-[11px] font-semibold text-slate-500 hover:text-slate-700 hover:border-slate-400 transition-colors">
+      Learn more <span style={{color:accent}}>→</span>
+      <span className="text-[9px] font-normal text-slate-300">(link TBD)</span>
+    </a>
+  );
+}
+
+function Card({c, i}) {
+  return (
+    <motion.section id={`concept-${i+1}`}
+      initial={{opacity:0, y:28}} whileInView={{opacity:1, y:0}}
+      viewport={{once:true, margin:"-40px"}} transition={{duration:0.5, ease:"easeOut"}}
+      whileHover={{y:-4}}
+      className={`relative rounded-2xl border ${c.border} ${c.bg} p-4 sm:p-5 shadow-sm hover:shadow-lg transition-shadow overflow-hidden`}>
+      <div className="flex items-start gap-3">
+        <div className="relative shrink-0">
+          <div className="w-11 h-11 rounded-xl bg-white border flex items-center justify-center text-xl"
+            style={{borderColor: c.accent+"55"}}>{c.icon}</div>
+          <div className="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-md text-[10px] font-bold text-white flex items-center justify-center"
+            style={{background: c.accent}}>{c.n}</div>
+        </div>
+        <div className="min-w-0">
+          <h2 className="font-extrabold tracking-tight text-slate-800 text-sm sm:text-base uppercase">{c.title}</h2>
+          <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5">{c.tag}</p>
+          <p className="text-[11px] sm:text-xs text-slate-400 italic mt-1">{c.desc}</p>
+        </div>
+      </div>
+      <div className="mt-3">{c.diagram}</div>
+      <div className="mt-3 flex items-center justify-between">
+        <LearnMore accent={c.accent}/>
+        <a href="#top" className="text-[10px] text-slate-300 hover:text-slate-500 transition-colors">↑ top</a>
+      </div>
+    </motion.section>
+  );
+}
+
+/* ---------- header / legend / app ---------- */
+
+function Legend() {
+  return (
+    <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-500">
+      <span className="inline-flex items-center gap-2">
+        <span className="relative inline-block w-10 h-0.5 rounded bg-orange-200">
+          <motion.span className="absolute -top-[3px] w-2 h-2 rounded-full bg-orange-500"
+            style={{boxShadow:"0 0 6px 1px #f9731699"}}
+            animate={{left:["0%","100%"]}} transition={{duration:1.6, repeat:Infinity, ease:"linear"}}/>
+        </span>
+        Moving dot = information traveling
+      </span>
+      <span className="inline-flex items-center gap-2">
+        <Pulse color="#3b82f6" breath duration={2} className="w-4 h-4 rounded border border-blue-300 bg-white"/>
+        Glowing box = working right now
+      </span>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <div id="top" className="max-w-3xl mx-auto px-3 sm:px-6 py-8 sm:py-12">
+      <header className="mb-8">
+        <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.05]">
+          9 AI Concepts 
+        </h1>
+        <p className="mt-3 text-sm sm:text-base text-slate-500">
+          Nine core areas, illustrated so you can follow along and learn more.
+        </p>
+        <div className="mt-4"><Legend/></div>
+      </header>
+
+      <main className="space-y-5">
+        {CONCEPTS.map((c,i) => <Card key={c.n} c={c} i={i}/>)}
+      </main>
+
+      <footer className="mt-10 text-center space-y-1.5">
+        <p className="text-xs text-slate-400">Tip: follow the dots from left to right, one row at a time.</p>
+        <p className="text-[11px] text-slate-300">
+          Interactive version inspired by Brij Kishore Pandey's infographic · 2027 EDITION
+        </p>
+      </footer>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script>
+</body>
+</html>
