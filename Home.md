@@ -164,10 +164,13 @@ A curated index of all pages in this wiki, grouped by category.
 - [Design-Sites-With-Inspiring-UX](https://github.com/spinningideas/resources/wiki/Design-Sites-With-Inspiring-UX)
 - [Design-UX-Templates](https://github.com/spinningideas/resources/wiki/Design-UX-Templates)
 
-## Product Design
+## Product Management
 
-- [Product-Design-Frameworks](https://github.com/spinningideas/resources/wiki/Product-Design-Frameworks)
+- [AI-Agent-Skills-ProductManagement](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-ProductManagement)
 - [Product-Design-CIRCLES-AI-Agent](https://github.com/spinningideas/resources/wiki/Product-Design-CIRCLES-AI-Agent)
+- [Product-Design-Frameworks](https://github.com/spinningideas/resources/wiki/Product-Design-Frameworks)
+- [product-management-glossary](https://github.com/spinningideas/resources/wiki/product-management-glossary)
+- [product-operating-model](https://github.com/spinningideas/resources/wiki/product-operating-model)
 
 ## Frontend Development
 
