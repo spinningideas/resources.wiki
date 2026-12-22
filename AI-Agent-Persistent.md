@@ -1,6 +1,8 @@
 # Persistent AI Agents and Practical Solutions
 
-This page consolidates persistent-agent execution frameworks and always-on/coworker agent platforms. "Persistent agents" is the umbrella term for agents whose state, lifecycle, and availability survive restarts, disconnects, and long-running execution. Official product, protocol, library, and code identifiers that use "durable"—such as Temporal durable execution, Pi Durable, and durable-pi—retain their proper names.
+This page covers   persistent-agent execution frameworks and always-on/coworker agent platforms. "Persistent agents" is the umbrella term for agents whose state, lifecycle, and availability survive restarts, disconnects, and long-running execution. Official product, protocol, library, and code identifiers that use "durable" -such as Temporal durable execution, Pi Durable, and durable-pi - retain their proper names.
+
+See also [Hermes Agent vs OpenClaw, Claude Code, Codex and more](https://hermesagent.com/compare)
 
 ---
 
