@@ -89,6 +89,7 @@ Claude Code is a prime example of this emerging category, but there are a number
 
 Specific toolkits and libraries to help build harnesses
 
+- https://github.com/microsoft/FreeHand - Minimal frontier-model agent harness; see [Freehand details](#freehand) below.
 - https://github.com/kdlbs/kandev
 - https://www.onorca.dev/ - Run Claude Code, Codex, OpenCode, and more side by side in isolated worktrees.
 - https://www.glean.com/ - Work AI that understands your company
@@ -98,6 +99,30 @@ Specific toolkits and libraries to help build harnesses
 - https://github.com/yzddp/harnesscode - ( code toolkit that leverages OpenCode or Claude Code)
 - https://gist.github.com/amazingvince/52158d00fb8b3ba1b8476bc62bb562e3 - contains full recipe with example code
 - LangChain DeepAgents - https://github.com/langchain-ai/langchain/tree/master/libs/langchain/langchain/deepagents
+
+### Freehand
+
+[Freehand](https://microsoft.github.io/FreeHand/) is Microsoft's minimal agent harness, built around the argument that frontier models need fewer presets, not more. It is designed to be used with frontier models; the project reports that weaker models still benefit more from first-party harness presets.
+
+- **URLs:** [project page](https://microsoft.github.io/FreeHand/) · [GitHub](https://github.com/microsoft/FreeHand) · [paper](https://arxiv.org/abs/2612.02442) · [PyPI](https://pypi.org/project/freehand-ai/)
+- **Core design:** a roughly 200-word descriptive runtime prompt, one `bash` tool, model-set command timeouts, model-managed context, and a meter showing context size, tokens, cost, and elapsed time. It avoids preset workflows, large tool suites, runtime reminders, and fixed-threshold auto-compaction by default.
+- **Interfaces:** interactive terminal, `freehand web`, a beta desktop app, `freehand acp` for ACP-compatible clients, and headless execution with `freehand -p`.
+- **Install and run:**
+
+  ```bash
+  curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh
+  # or: pip install freehand-ai / uv tool install freehand-ai
+
+  freehand login
+  freehand                  # interactive session in the current directory
+  freehand -c               # continue the last session here
+  freehand -p "fix the failing test"
+  freehand web              # browser interface
+  ```
+
+- **Providers:** OpenAI via ChatGPT Plus/Pro or API key, Anthropic, experimental GitHub Copilot, Amazon Bedrock, Azure OpenAI/Foundry, Google Vertex AI, OpenAI-compatible Chat Completions endpoints, and gateways such as LiteLLM.
+- **Reported results:** across 11 benchmark/model settings, Freehand claims the highest score and lowest cost in every setting, averaging about 5.1 points above first-party harnesses at roughly 45% lower cost and faster average runtime. Lower-tier models reverse the result, with Codex, Claude Code, and DeepSeek Harness performing better.
+- **Important caveats:** alpha software; no sandbox and no approval prompts, so commands run with the user's permissions; use a container or VM for untrusted code; native Windows support is preview-only and the published PyPI 0.1.6 does not include it. License: MIT.
 
 ## Additional Agentic "Frameworks"
 

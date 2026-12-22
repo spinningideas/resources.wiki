@@ -1,14 +1,16 @@
-# Durable AI Agents and Practical Solutions
+# Persistent AI Agents and Practical Solutions
+
+This page consolidates persistent-agent execution frameworks and always-on/coworker agent platforms. "Persistent agents" is the umbrella term for agents whose state, lifecycle, and availability survive restarts, disconnects, and long-running execution. Official product, protocol, library, and code identifiers that use "durable"—such as Temporal durable execution, Pi Durable, and durable-pi—retain their proper names.
 
 ---
 
 ## 1. Summary & Foundational Concepts
 
-### What Is a Durable AI Agent?
+### What Is a Persistent AI Agent?
 
-A **Durable AI Agent** is an autonomous software system capable of executing multi-step, long-running, and stateful workflows whose lifecycle, state, reasoning processes, and execution environment **survive process terminations, infrastructure restarts, network dropouts, human intervention pauses, and software upgrades**.
+A **Persistent AI Agent** is an autonomous software system capable of executing multi-step, long-running, and stateful workflows whose lifecycle, state, reasoning processes, and execution environment **survive process terminations, infrastructure restarts, network dropouts, human intervention pauses, and software upgrades**.
 
-Unlike conventional conversational agents or simple API-based LLM chains - which reside purely in volatile memory and die when their execution thread terminates - a durable agent treats **state, context, tool invocations, queued submissions, and domain data as persistent transactional artifacts**.
+Unlike conventional conversational agents or simple API-based LLM chains - which reside purely in volatile memory and die when their execution thread terminates - a persistent agent treats **state, context, tool invocations, queued submissions, and domain data as persistent transactional artifacts**.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -26,7 +28,7 @@ Unlike conventional conversational agents or simple API-based LLM chains - which
                                       VS
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                           DURABLE AI AGENT                                  │
+│                           PERSISTENT AI AGENT                               │
 │                                                                             │
 │  External Events ──► [Client Thin Layer] (Web, TUI, Slack, Webhook, Cron)   │
 │                                │ (Watch & Steer via HTTP/Socket)            │
@@ -65,16 +67,16 @@ When an ephemeral agent crashes mid-task, several critical failures occur:
 
 ---
 
-### Chat History `/resume` vs. True Durable Execution
+### Chat History `/resume` vs. True Persistent Execution
 
-Most developers assume adding chat persistence (e.g., storing the conversation array in MongoDB or Redis) makes an agent "durable." As highlighted by both [MindStudio](https://www.mindstudio.ai/blog/pi-durable-long-running-agents) and [Earendil](https://earendil.com/posts/pi-durable/), **transcript history is not run state**:
+Most developers assume adding chat persistence (e.g., storing the conversation array in MongoDB or Redis) makes an agent "persistent." As highlighted by both [MindStudio](https://www.mindstudio.ai/blog/pi-durable-long-running-agents) and [Earendil](https://earendil.com/posts/pi-durable/), **transcript history is not run state**:
 
-| Dimension                          | Naive Transcript`/resume`                             | True Durable Execution                                                                                                        |
+| Dimension                          | Naive Transcript`/resume`                             | True Persistent Execution                                                                                                        |
 | :--------------------------------- | :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------- |
 | **What is Stored**           | Text array of user and assistant messages               | Event journals, execution checkpoints, pending queues, active task ownership trees, and structured application state          |
 | **Tool Crash Recovery**      | Blindly re-runs the entire prompt or fails completely   | Identifies interrupted tool calls; re-executes only replay-safe tools; passes interrupted output to agent for dangerous tools |
 | **Duplicate Prevention**     | None (risk of repeating side effects)                   | Request idempotency keys + atomic transaction commits                                                                         |
-| **Subagent Lifecycles**      | Subagents are ephemeral threads that vanish on restart  | Hierarchical task trees where subagents are first-class durable tasks with their own rollback/abort policies                  |
+| **Subagent Lifecycles**      | Subagents are ephemeral threads that vanish on restart  | Hierarchical task trees where subagents are first-class persistent tasks with their own rollback/abort policies                  |
 | **Context Window Overflows** | Crashes with provider`context_length_exceeded` errors | Non-destructive background compaction summarizes active turns while preserving full searchable history on disk                |
 | **Client Decoupling**        | Tied directly to the client connection                  | The agent runs on a server/device; clients can disconnect, reconnect, watch, and steer from multiple surfaces                 |
 
@@ -82,7 +84,7 @@ Most developers assume adding chat persistence (e.g., storing the conversation a
 
 ### Key Takeaways from MindStudio & Earendil's Analysis
 
-Based on the groundbreaking analyses by [MindStudio](https://www.mindstudio.ai/blog/pi-durable-long-running-agents) and [Earendil](https://earendil.com/posts/pi-durable/), several design truths define modern durable agent architecture:
+Based on the groundbreaking analyses by [MindStudio](https://www.mindstudio.ai/blog/pi-durable-long-running-agents) and [Earendil](https://earendil.com/posts/pi-durable/), several design truths define modern persistent agent architecture:
 
 1. **A Harness is Not Just a Wrapper, It is an Operating System for LLMs**:
    A harness consists of storage, model interfaces, tool registries, and execution environments. It coordinates parallel conversations, manages tasks, and bounds memory usage.
@@ -91,13 +93,13 @@ Based on the groundbreaking analyses by [MindStudio](https://www.mindstudio.ai/b
 3. **Documents Must Commit Atomically with Transcripts**:
    Application state (such as task boards, issue status, and cart details) cannot live in a disconnected database from the LLM transcript. If the agent updates domain data, both the transcript entry and the typed domain document must commit inside the **same atomic transaction**.
 4. **Proactive Over Reactive ("Works for you, then waits")**:
-   Durable agents shift the paradigm from reactive chatbots to proactive background workers. They monitor logs, queues, or webhooks, triage and execute long investigations autonomously, and pause at a human-in-the-loop checkpoint only when an irreversible action requires sign-off.
+   Persistent agents shift the paradigm from reactive chatbots to proactive background workers. They monitor logs, queues, or webhooks, triage and execute long investigations autonomously, and pause at a human-in-the-loop checkpoint only when an irreversible action requires sign-off.
 5. **Multiplayer Steering**:
    Because agent state is committed to a persistent store, multiple clients (different team members, Slack bots, web dashboards, terminal TUIs) can connect to the running harness concurrently, observe live streaming tokens, and inject steering messages without breaking the agent loop.
 
 ---
 
-## 2. Core Challenges & Engineering Dilemmas of Durable Agents
+## 2. Core Challenges & Engineering Dilemmas of Persistent Agents
 
 ### 1. Tool Replay & Side-Effect Non-Determinism
 
@@ -109,23 +111,23 @@ When an agent dies while executing an external API call, did the call succeed on
 
 ### 2. Context Window Physics & Compaction
 
-Durable agents can run for days, weeks, or indefinitely, accumulating millions of tokens. However:
+Persistent agents can run for days, weeks, or indefinitely, accumulating millions of tokens. However:
 
 * LLMs have hard context limits (e.g., 128k, 200k, 1M, or 2M tokens).
 * Attention degrades over ultra-long contexts ("needle-in-a-haystack" degradation).
-* **The Compaction Pattern**: Durable agents run **background compaction tasks** before hitting context thresholds. The harness summarizes older turns into a clean system briefing placed at turn boundaries, while storing raw historical turns in cold database storage with vector/keyword indexing (`search_history` tool).
+* **The Compaction Pattern**: Persistent agents run **background compaction tasks** before hitting context thresholds. The harness summarizes older turns into a clean system briefing placed at turn boundaries, while storing raw historical turns in cold database storage with vector/keyword indexing (`search_history` tool).
 
 ### 3. Execution Sandboxing and Environment Portability
 
-Durable agents execute terminal commands, edit code, and browse the web.
+Persistent agents execute terminal commands, edit code, and browse the web.
 
 * If the agent runs directly on the host, a rogue command can brick the host.
 * If the agent runs in a cloud container, restarting or redeploying the container must not delete the working filesystem or browser profile.
 * **Solution**: Persistent volume mounts, Docker supervisors (e.g., OpenBot), or lightweight microVMs (e.g., Firecracker, Fly Machines, modal/e2b sandboxes).
 
-### 4. Frontier Foundation Models for Durable Agents (Claude 5.5 & GPT-6 Generations)
+### 4. Frontier Foundation Models for Persistent Agents (Claude 5.5 & GPT-6 Generations)
 
-Durable agents require significantly more rigorous capabilities from underlying foundation models than ephemeral chatbots:
+Persistent agents require significantly more rigorous capabilities from underlying foundation models than ephemeral chatbots:
 
 * **Anthropic Frontier Models (Claude 5.5 Family)**:
   * **Claude Sonnet 5.5 (`claude-sonnet-5-5`)**: The primary workhorse for agentic coding and knowledge workflows. Delivers 70.6% on Terminal-Bench 4.0, runs 30%+ faster than previous generations, includes 1M token context windows, and uses adaptive thinking to reason through multi-step failures without getting stuck in infinite loops.
@@ -133,7 +135,7 @@ Durable agents require significantly more rigorous capabilities from underlying 
   * **Claude Fable 5.1 (`claude-fable-5-1`)**: Purpose-built for extreme long-horizon autonomous tasks and formal verification.
 * **OpenAI Frontier Models (GPT-6 Family)**:
   * **GPT-6.1 Sol (`gpt-6.1-sol`) / GPT-6 Sol (`gpt-6-sol`)**: OpenAI's flagship agentic reasoning models succeeding the older GPT-4o, GPT-5, and o3 lines. Engineered with native computer-use capabilities, robust schema adherence, and native support for asynchronous checkpoint resumes.
-  * **GPT-6 Luna (`gpt-6-luna`)**: Ultra-fast, cost-efficient model optimized for log triage, real-time telemetry classification, and fast routing within durable harnesses.
+  * **GPT-6 Luna (`gpt-6-luna`)**: Ultra-fast, cost-efficient model optimized for log triage, real-time telemetry classification, and fast routing within persistent harnesses.
 * **Why These Models Eclipse Older Generations (Claude 3.7 / GPT-4o / o3-mini)**:
   * **Deterministic Structured Tool Calling**: Older models frequently hallucinate optional tool parameters on resumption. The 5.5/6.x generation enforces strict schema determinism.
   * **Adaptive Thinking**: Rather than spending fixed token budgets on trivial steps, adaptive reasoning scales thinking tokens based on task difficulty.
@@ -141,9 +143,9 @@ Durable agents require significantly more rigorous capabilities from underlying 
 
 ---
 
-## 3. Directory of Available Solutions to Power Durable Agents in Practice
+## 3. Directory of Available Solutions to Power Persistent Agents in Practice
 
-Here is a detailed breakdown of the premier open-source and enterprise frameworks powering durable AI agents in practice today.
+Here is a detailed breakdown of the premier open-source and enterprise frameworks powering persistent AI agents in practice today.
 
 ---
 
@@ -151,7 +153,7 @@ Here is a detailed breakdown of the premier open-source and enterprise framework
 
 #### Overview & Architecture
 
-[Pi Durable](https://earendil.com/posts/pi-durable/) is an experimental, lightweight, zero-dependency framework released alongside Pi 1.0 by Earendil. Built on minimalism and malleability (~15,000 lines of TypeScript), it provides the foundational primitives for durable agent harnesses.
+[Pi Durable](https://earendil.com/posts/pi-durable/) is an experimental, lightweight, zero-dependency framework released alongside Pi 1.0 by Earendil. Built on minimalism and malleability (~15,000 lines of TypeScript), it provides the foundational primitives for persistent agent harnesses.
 
 [Durable Pi](https://github.com/disler/durable-pi) by Nathan Disler operationalizes Pi Durable into a distributed, multi-device agent network with proactive capabilities, web interfaces, and terminal TUIs.
 
@@ -279,7 +281,7 @@ const root = await harness.root(context, {
 * **Key Architectural Components**:
   * **Specialist Dots**: Isolated agents configured with custom instructions, distinct roles, tool restrictions, and persistent memory.
   * **Dedicated Computer Environments (OpenBot)**: Each Dot has its own isolated containerized environment (Docker supervisor) with persistent browser profiles, virtual desktop displays, and filesystem storage that survive agent restarts.
-  * **Spaces (Living Document Workspaces)**: Durable documents stored in SQLite/Postgres. Dots write notes, revise pages, and organize drafts.
+  * **Spaces (Living Document Workspaces)**: Persistent documents stored in SQLite/Postgres. Dots write notes, revise pages, and organize drafts.
   * **Human-in-the-Loop Review Cards**: Destructive or side-effecting operations (e.g., executing shell scripts, saving pages, modifying remote services) trigger CopilotKit interactive review cards in chat, pausing execution until the user clicks **Approve & Run** or **Decline**.
   * **Ecosystem Connectivity**: Integrates with [Composio](https://composio.dev) (for Gmail, Google Calendar, GitHub, Salesforce) and MCP (Model Context Protocol) servers.
 
@@ -335,7 +337,7 @@ pnpm dev
 
 #### Overview & Architecture
 
-[Devin](https://devin.ai) is the industry benchmark for autonomous, durable software engineering agents. Built from the ground up for multi-hour and multi-day workloads, Devin is fundamentally architected as a persistent cloud environment rather than a transient chat wrapper.
+[Devin](https://devin.ai) is the industry benchmark for autonomous, persistent software engineering agents. Built from the ground up for multi-hour and multi-day workloads, Devin is fundamentally architected as a persistent cloud environment rather than a transient chat wrapper.
 
 * **Key Architectural Components**:
   * **Persistent Cloud MicroVM Sandboxes**: Every Devin session spins up a dedicated, isolated cloud VM with an active terminal, shell environment, code editor, and sandboxed Chromium browser.
@@ -357,7 +359,7 @@ devin login
 cd /path/to/my-project
 devin init
 
-# 4. Start an asynchronous durable task
+# 4. Start an asynchronous persistent task
 devin run "Refactor authentication layer to use OAuth2 PKCE and add unit tests"
 
 # 5. Detach and let Devin execute in the cloud background
@@ -414,7 +416,7 @@ npm init -y
 npm install @temporalio/workflow @temporalio/activity @temporalio/client @temporalio/worker openai
 ```
 
-#### Code Implementation Example (Temporal Durable Agent)
+#### Code Implementation Example (Temporal Persistent Agent)
 
 ```typescript
 // workflow.ts
@@ -433,10 +435,10 @@ export async function durableAgentWorkflow(goal: string): Promise<string> {
   setHandler(humanApprovalSignal, (status) => { approved = status; });
 
   let state = { goal, stepsCompleted: [] as string[] };
-  
+
   // Step 1: Query LLM (Activity is checkpointed in Temporal history)
   const plan = await callLLM(`Plan for: ${goal}`);
-  
+
   // Step 2: Require Human Approval via Signal if plan involves high-risk actions
   if (plan.requiresApproval) {
     await condition(() => approved); // Sleeps durably in Temporal event history without burning CPU
@@ -488,7 +490,7 @@ npm install inngest @inngest/agent-kit
 # 2. Run the local Inngest Dev Server
 npx inngest-cli@latest dev
 
-# 3. Create your durable agent endpoint
+# 3. Create your persistent agent endpoint
 # (e.g. app/api/inngest/route.ts in Next.js)
 ```
 
@@ -576,7 +578,7 @@ npm install workflow ai @ai-sdk/openai
 # 2. Configure environment variables in .env.local
 OPENAI_API_KEY="your-openai-api-key"
 
-# 3. Create your durable agent workflow (e.g. app/workflows/incident-agent.ts)
+# 3. Create your persistent agent workflow (e.g. app/workflows/incident-agent.ts)
 
 # 4. Trigger the workflow from an API Route or Server Action
 # (e.g. app/api/triage/route.ts)
@@ -585,7 +587,7 @@ OPENAI_API_KEY="your-openai-api-key"
 vercel deploy
 ```
 
-#### Code Implementation Example (Durable Agent Workflow with Vercel AI SDK)
+#### Code Implementation Example (Persistent Agent Workflow with Vercel AI SDK)
 
 ```typescript
 // app/workflows/incident-agent.ts
@@ -727,7 +729,7 @@ builder.add_edge("triage", END)
 with SqliteSaver.from_conn_string("checkpoints.db") as memory:
     # interrupt_before enables human-in-the-loop intervention
     app = builder.compile(checkpointer=memory, interrupt_before=["triage"])
-  
+
     # Run with a stable thread_id for state resumption across process restarts
     config = {"configurable": {"thread_id": "session-customer-42"}}
     events = app.stream({"messages": [("user", "Cancel my order")], "order_id": "1001"}, config)
@@ -930,7 +932,7 @@ npm install deepagents       # JavaScript / TypeScript
 uv add langgraph-checkpoint-postgres psycopg-pool
 ```
 
-#### Code Implementation Example (Durable Deep Agent with Postgres Checkpointer)
+#### Code Implementation Example (Persistent Deep Agent with Postgres Checkpointer)
 
 ```python
 from deepagents import create_deep_agent
@@ -943,7 +945,7 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
 
     agent = create_deep_agent(
         model="anthropic:claude-sonnet-4-5",
-        system_prompt="You are a durable autonomous research engineer.",
+        system_prompt="You are a persistent autonomous research engineer.",
         checkpointer=checkpointer,
         # Optional: store=..., subagents=[...], tools=[...], interrupt_on={...}
     )
@@ -989,7 +991,7 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
 | **LangGraph**               | Cyclic graph state checkpointers                  | SQLite, Postgres, Memory             | Custom Python / Node environment             | `interrupt()` and state editing            | Manual node transaction control                  | Medium                 | AI developers using the LangChain ecosystem who need state machines          |
 | **Restate**                 | Durable RPC journaling & Virtual Objects          | Restate Log Engine (Rust)            | Microservice HTTP / Lambda Handlers          | Durable Suspensions & Signals                | Journaled invocation deduplication               | Medium                 | Distributed systems engineers and microservice architectures                 |
 | **DBOS**                    | Transactional Postgres-backed workflow state      | PostgreSQL                           | Lightweight Node / Python runtime            | Workflow signals & SQL queries               | Transactional exactly-once guarantees            | Low to Medium          | Backend developers prioritizing minimal overhead and unified SQL storage     |
-| **Deep Agents**             | LangGraph checkpointer snapshots (inherited)      | SQLite, Postgres, Memory + pluggable Store | Custom Python / Node env; sandboxed or remote filesystems | `interrupt()`-style tool approval            | Snapshot-at-step-boundary (not event-sourced)    | Medium                 | Teams wanting a batteries-included durable agent harness on the LangChain stack |
+| **Deep Agents**             | LangGraph checkpointer snapshots (inherited)      | SQLite, Postgres, Memory + pluggable Store | Custom Python / Node env; sandboxed or remote filesystems | `interrupt()`-style tool approval            | Snapshot-at-step-boundary (not event-sourced)    | Medium                 | Teams wanting a batteries-included persistent agent harness on the LangChain stack |
 
 ---
 
@@ -1021,14 +1023,14 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
 
 ---
 
-## 6. Synthesis: The Future of Durable Agent Systems
+## 6. Synthesis: The Future of Persistent Agent Systems
 
 1. **Shift to Proactive Autonomous Execution**:
    As showcased in the [Durable Pi proactive incident demo](https://youtu.be/DNDYYHsypZg?si=zHDa64vLo_h2xQy9), agents will no longer remain idle waiting for human chat prompts. They will observe telemetry, judge events using fast deterministic classifiers, perform deep multi-step diagnostic investigations in the background, commit checkpoints safely, and only alert human operators when ready for deployment sign-off.
 2. **Standardization of Replay Protocols**:
    The industry is converging toward the design pattern highlighted in Pi Durable and Vercel Workflows: external side effects must be decoupled from prompt replays. Tool definitions must specify replay safety, and harness engines must enforce idempotency keys across restarts.
 3. **Infinite Memory via Multi-Tier Storage**:
-   Durable agents bridge the gap between volatile context windows and infinite operational lifespans. By combining non-blocking compaction at turn boundaries with cold transactional message archives, agents can operate continuously for months while retaining instantaneous recall of critical historical artifacts.
+   Persistent agents bridge the gap between volatile context windows and infinite operational lifespans. By combining non-blocking compaction at turn boundaries with cold transactional message archives, agents can operate continuously for months while retaining instantaneous recall of critical historical artifacts.
 
 ---
 
@@ -1046,7 +1048,7 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
 * **Devin & Cognition**:
   * [Cognition AI Official Site](https://devin.ai)
   * [Devin Architecture &amp; Documentation](https://devin.ai/support)
-* **Enterprise Durable Engines**:
+* **Enterprise Persistent Execution Engines**:
   * [Vercel Workflows Official Platform](https://vercel.com/workflows)
   * [Vercel Workflows Documentation](https://vercel.com/docs/workflows)
   * [Temporal: Building Reliable AI Agents](https://temporal.io/blog/reliable-ai-agents)
@@ -1054,3 +1056,189 @@ with PostgresSaver.from_conn_string("postgresql://localhost:5432/agents") as che
   * [LangGraph Persistence Overview](https://python.langchain.com/docs/langgraph/)
   * [Restate AI Workflow Engine](https://restate.dev)
   * [DBOS Transactional Workflows](https://docs.dbos.dev)
+
+---
+
+## 8. Always-On and Coworker Agent Platforms
+
+There is an emerging landscape of solutions that allow running persistent agents or **coworker agents** locally or on hosted platforms. These systems let users or companies keep an "always-on" (or AFK - Away From Keyboard) AI assistant that can use a set of skills, work with tools, chat over common channels, and act alongside human teams or a single user.
+
+Below is the directory of these solutions and agent platforms that run locally, self-hosted, or on a hosted platform. This directory is part of the broader Persistent AI Agents resource. Each entry notes the main URLs, cost model, and whether a self-hosted/local option and a hosted/SaaS option exist.
+
+See also [AI-Enabled Company Solutions](https://github.com/spinningideas/resources/wiki/AI-Enabled-Company-Solutions)
+
+### Table of Contents
+
+- [Persistent AI Agents and Practical Solutions](#persistent-ai-agents-and-practical-solutions)
+  - [Table of Contents](#table-of-contents)
+  - [Claude Code](#claude-code)
+  - [Codex CLI](#codex-cli)
+  - [Cursor](#cursor)
+  - [Hermes Agent](#hermes-agent)
+  - [OpenClaw](#openclaw)
+  - [Buzz](#buzz)
+  - [OpenWorker](#openworker)
+  - [AFKBOT](#afkbot)
+  - [AICoworker](#aicoworker)
+  - [Alook](#alook)
+  - [Devin](#devin)
+  - [OpenBridge](#openbridge)
+  - [Goose](#goose)
+  - [OpenCode](#opencode)
+  - [Cline](#cline)
+  - [Orca](#orca)
+  - [OpenHands](#openhands)
+  - [General Hosting Options](#general-hosting-options)
+
+---
+
+### Claude Code
+
+- **URLs:** [docs.anthropic.com](https://docs.anthropic.com/en/docs/claude-code)
+- **Cost:** Free to install; requires Anthropic API access (Pro/Team/API pricing)
+- **Self-hosted / local:** Client runs locally, but closed-source and uses a cloud-hosted model
+- **Hosted / SaaS:** No dedicated SaaS; relies on Anthropic API
+- **Notes:** Anthropic's terminal agent for coding and system tasks.
+
+### Codex CLI
+
+- **URLs:** [GitHub](https://github.com/openai/codex)
+- **Cost:** Free to install; requires OpenAI API or ChatGPT Pro/Team
+- **Self-hosted / local:** Client runs locally and is open-source; model is cloud-hosted
+- **Hosted / SaaS:** No
+- **Notes:** OpenAI's research-release terminal coding agent.
+
+### Cursor
+
+- **URLs:** [cursor.com](https://www.cursor.com/)
+- **Cost:** Pro from around $20/month per user; usage limits apply
+- **Self-hosted / local:** No - closed-source IDE with cloud models
+- **Hosted / SaaS:** Yes - Cursor-hosted service
+- **Notes:** AI-first IDE with composer/agent features; not open-source or self-hostable.
+
+### Hermes Agent
+
+- **Website:** https://hermes-agent.nousresearch.com/
+- **Detailed Documentation:** [AI-Agent-Tools-Hermes-Agent.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Hermes-Agent)
+- **Self-hosted:** Yes - install on your own server/VPS from source or curl. Repo: https://github.com/NousResearch/hermes-agent; Docs: https://hermes-agent.nousresearch.com/docs/
+- **Hosted:** No dedicated managed service; designed to run on your own infrastructure.
+
+Hermes Agent is a self-improving Python autonomous agent with persistent memory, scheduled automations, and messaging-platform reach.
+
+### OpenClaw
+
+- **Website:** https://openclaw.ai/
+- **Detailed Documentation:** [AI-Agent-Tools-OpenClaw.md](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-OpenClaw)
+- **Self-hosted:** Yes - run the Gateway on your own machine, VPS, or server. Source: https://github.com/openclaw/openclaw; Docs: https://docs.openclaw.ai/
+- **Hosted:** No official fully-managed SaaS. Managed deployments are available through third-party providers (see [General Hosting Options](#general-hosting-options)).
+
+OpenClaw is a local-first, multi-channel AI agent gateway. You install it locally and it becomes the bridge between messaging apps and your personal AI assistant.
+
+### Buzz
+
+- **Website:** https://buzz.xyz/
+- **Repository:** https://github.com/block/buzz
+- **Self-hosted:** Yes - build and run the open-source relay on your own infrastructure. Repo: https://github.com/block/buzz
+- **Hosted:** Yes - sign up for a hosted community at https://buzz.xyz/
+- **Description:** A workspace where humans and AI agents build together in shared rooms. Buzz is built on an open, signed-event protocol (Nostr) and supports both self-hosted relays and Block-managed hosting.
+
+### OpenWorker
+
+- **Website:** https://openworker.com/
+- **Repository:** https://github.com/andrewyng/openworker
+- **Self-hosted:** Yes - run the local desktop/server stack on macOS, Windows, or from source. Repo: https://github.com/andrewyng/openworker; Download: https://openworker.com/
+- **Hosted:** No official cloud/hosted offering; it is local-first.
+- **Description:** Andrew Ng's open-source desktop AI coworker that returns finished deliverables across everyday tools, not just chat. Bring your own model key or run local models with Ollama.
+
+### AFKBOT
+
+- **URLs:** [afkbot.io](https://afkbot.io/) | [GitHub](https://github.com/afkbot-io/afkbotio)
+- **Cost:** Free for personal/non-commercial use; commercial hosted/cloud requires separate permission
+- **Self-hosted / local:** Yes - terminal/CLI runtime on your own machine
+- **Hosted / SaaS:** Optional `afkbot-cloud-runtime` extension for managed remote bots; not a public SaaS by default
+- **Notes:** Local agent runtime with memory, MCP, browser control, subagents, and persistent task flows. Source-available under the Sustainable Use License 1.0.
+
+### AICoworker
+
+- **URLs:** [GitHub](https://github.com/Neurons-AI/aicoworker)
+- **Cost:** Free for personal or internal commercial use; SaaS/hosting redistribution requires a commercial license
+- **Self-hosted / local:** Yes - runs 24/7 on your personal computer
+- **Hosted / SaaS:** No public hosted offering; source-available under PolyForm Perimeter License 1.0.0
+- **Notes:** Autonomous coworker that delegates goals, uses tools, automates the browser, and reaches you on messaging apps.
+
+### Alook
+
+- **URLs:** [alook.ai](https://alook.ai/) | [GitHub](https://github.com/alookai/alook)
+- **Cost:** Open-source self-hosted is free; hosted `@alook.ai` email/agent addresses may have pricing
+- **Self-hosted / local:** Yes - `npx @alook/app onboard` runs locally
+- **Hosted / SaaS:** Yes - claim agent email addresses and hosted relay via alook.ai
+- **Notes:** Collaborative AI workforce with email-native agents, kanban, calendar, and role-based coordination.
+
+### Devin
+
+- **URLs:** [devin.ai](https://devin.ai/) | [Pricing](https://devin.ai/pricing) | [Docs](https://docs.devin.ai/)
+- **Cost:** Free plan available; Pro $20/mo, Max $200/mo, Teams $80/mo + $40/mo per full seat; on-demand credits for usage beyond plan quota
+- **Self-hosted / local:** Self-hosted deployment is in maintenance mode and not open to new customers; Devin is primarily a hosted service
+- **Hosted / SaaS:** Yes - fully managed and single-tenant hosted options via [app.devin.ai](https://app.devin.ai)
+- **Notes:** Devin is an autonomous AI software engineer that plans, writes, debugs, and deploys code from natural-language tasks, with integrations for GitHub, Slack, Linear, and MCP.
+
+### OpenBridge
+
+- **URLs:** [openbridge.bridge.surf](https://openbridge.bridge.surf/) | [GitHub](https://github.com/AFK-surf/OpenBridge)
+- **Cost:** Free and open-source; bring your own model/API
+- **Self-hosted / local:** Yes - macOS-first desktop app
+- **Hosted / SaaS:** No
+- **Notes:** Local-first macOS agent chat app with SwiftUI shell, sandbox VM review, skills, and computer-use workflows.
+
+### Goose
+
+- **URLs:** [goose-docs.ai](https://goose-docs.ai/) | [GitHub](https://github.com/block/goose)
+- **Cost:** Free and open-source; bring your own model/API
+- **Self-hosted / local:** Yes - desktop app, CLI, and local API
+- **Hosted / SaaS:** No
+- **Notes:** General-purpose local-first AI agent from Block; supports 15+ providers and 70+ MCP extensions.
+
+### OpenCode
+
+- **URLs:** [opencode.ai](https://opencode.ai/) | [GitHub](https://github.com/anomalyco/opencode)
+- **Cost:** Free and open-source; you pay for cloud infra if using Render/Railway templates
+- **Self-hosted / local:** Yes - terminal, desktop app, and package-manager installs
+- **Hosted / SaaS:** Deployable on Render/Railway via official templates (self-managed)
+- **Notes:** Model-agnostic coding agent with 75+ providers, build/plan agents, LSP integration, and MCP.
+
+### Cline
+
+- **URLs:** [cline.bot](https://cline.bot/) | [GitHub](https://github.com/Cline/Cline)
+- **Cost:** Free and open-source (Apache 2.0); model/API costs are separate
+- **Self-hosted / local:** Yes - VS Code extension, CLI, and local Kanban board
+- **Hosted / SaaS:** No official fully-managed SaaS; runs locally or in self-managed CI
+- **Notes:** Open-source coding agent that lives in your IDE and terminal; works with many providers including Ollama.
+
+### Orca
+
+- **URLs:** [onorca.dev](https://www.onorca.dev/) | [GitHub](https://github.com/stablyai/orca)
+- **Cost:** Free and open-source (MIT); model/API costs are separate
+- **Self-hosted / local:** Yes - cross-platform desktop app, CLI, and SSH worktrees; runs on your own machine
+- **Hosted / SaaS:** No
+- **Notes:** Agent Development Environment (ADE) for running Claude Code, Codex, Cursor CLI, Gemini, OpenCode, and other CLI agents in parallel across isolated git worktrees with diff review, terminal splits, native GitHub/Linear, and a mobile companion app.
+
+### OpenHands
+
+- **URLs:** [all-hands.dev](https://all-hands.dev/) | [GitHub](https://github.com/All-Hands-AI/OpenHands)
+- **Cost:** Free and open-source (MIT); self-host on Docker
+- **Self-hosted / local:** Yes - Docker-based coding agent
+- **Hosted / SaaS:** No official SaaS; community can host its own instance
+- **Notes:** Autonomous coding agent that writes code, runs commands, and browses the web in a sandbox.
+
+### General Hosting Options
+
+Options that can host any of the above local/coworker agents. Each row notes whether the option is self-hosted (you control the box) or hosted (the provider manages it).
+
+| Option               | Self-hosted | Hosted | URL                                            |
+| -------------------- | ----------- | ------ | ---------------------------------------------- |
+| Railway              | No          | Yes    | https://railway.com                            |
+| Hostinger VPS        | Yes         | No     | https://www.hostinger.com/vps/openclaw-hosting |
+| AWS EC2 / Bedrock    | Yes         | No     | https://aws.amazon.com/ec2/                    |
+| Mac Mini             | Yes         | No     | https://www.apple.com/mac-mini/                |
+| Windows PC with WSL2 | Yes         | No     | https://learn.microsoft.com/windows/wsl/       |
+| Docker / Linux VPS   | Yes         | No     | https://www.docker.com/                        |

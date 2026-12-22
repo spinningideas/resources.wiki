@@ -25,6 +25,7 @@ For explainer videos where factual text, diagrams, numbers, source code, and rev
 | Long, researched, source-backed technical explainer | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Research, narration, storyboard, parallel Remotion build agents, frame QC, English/Chinese |
 | Technical paper, math, or computer-science explanation | [manoletre/explainer-video](https://github.com/manoletre/explainer-video) | Picks among Remotion, Motion Canvas, three.js, ManimGX, Manim Community, and Blender |
 | Short explainer with several visual styles | [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | Motion, illustrated, and 3D styles; browser review page; HyperFrames rendering |
+| Interactive HTML explanations, slide decks, or short narrated MP4s | [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | Figure-first visual explanations with hand-drawn diagrams, slide mode, video-deck rendering, and web-app walkthrough recording |
 | Corporate/brand-matched explainer | [baskb/explainer-video](https://github.com/baskb/explainer-video) | Extracts colors, fonts, and logo direction from a company website |
 | Character-led animated explainer | [lubomier/explainer-video-skill](https://github.com/lubomier/explainer-video-skill) | AI-drawn consistent characters, Remotion animation, lip sync, audio quality gates |
 | Broad agentic production studio | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Multi-pipeline production system covering explainers, documentaries, demos, localization, and editing |
@@ -351,6 +352,99 @@ The core voice, timing, music, and rendering run locally with no account, key, t
 ---
 
 ## Additional GitHub Agent Skills for Explainer Videos
+
+### nicobailon/visual-explainer
+
+- **URL:** https://github.com/nicobailon/visual-explainer
+- **License:** MIT
+- **Type:** broad visual-explanation agent skill with slide-deck and video-export capabilities, rather than a video-only pipeline.
+- **Best for:** architecture diagrams, visual diff reviews, implementation-plan audits, data tables, project recaps, comparisons, fact-checks, state-machine walkthroughs, interactive HTML explanations, slide decks, short narrated MP4 explainers, and recorded web-app walkthroughs.
+
+#### Why it is relevant to explainer videos
+
+The core skill turns complex terminal output or technical material into a figure-first, self-contained HTML page. Its `/generate-video` command then uses the same visual-explanation model to produce a video deck and render it frame by frame as a 1080p MP4. This makes it useful when the explainer needs strong diagrams and technical accuracy but does not require a long multi-agent film-production pipeline.
+
+#### Feature set
+
+- Generates polished HTML pages instead of ASCII diagrams or hard-to-read terminal tables.
+- Uses hand-drawn inline SVG diagrams, linked text/figure highlighting, status-chip tables, bars, sparklines, small multiples, animated steppers, scene players, replays, live figures, and optional three.js scenes.
+- Follows four visual registers: **Instrument** for reviews and metrics, **Blueprint** for architecture, **Paper** for concepts, and **Editorial** for recaps and decks.
+- Includes 11 palettes, optional live theme/font pickers, and shared project or personal configuration.
+- Automatically upgrades complex terminal tables (4+ rows or 3+ columns) into HTML pages.
+- Produces interactive output where readers can select words or figure parts, comment or answer questions, and paste or send a structured reply back to the agent.
+- Can write an optional AI-readable Markdown companion beside the HTML output.
+
+#### Commands
+
+| Command | Purpose |
+|---|---|
+| `/generate-web-diagram` | Figure-first page for a topic, diagram, data, or concept |
+| `/generate-visual-plan` | Interactive implementation-plan page with decisions and post-build recap |
+| `/generate-slides` | Magazine-quality HTML slide deck |
+| `/generate-video` | Narrated MP4 explainer or recorded live-web-app walkthrough |
+| `/diff-review` | Visual diff review with architecture comparison and code review |
+| `/plan-review` | Checks a plan against the codebase with evidence and accept/reject fixes |
+| `/project-recap` | Mental-model snapshot for returning to a project |
+| `/compare` | Side-by-side options, recommendation, and reader selection |
+| `/fact-check` | Verifies a document against actual code |
+| `/state-machine` | Draws and replays a state machine derived from code, including missing states, dead ends, and broken rules |
+
+Any scrollable-page command can use `--slides` for deck output. PPTX export is available, but it is deliberately static and best-effort: animations, reader navigation, responsive layout, custom fonts, live diagrams, and JavaScript behavior remain HTML-only.
+
+#### Video generation workflow
+
+`/generate-video` uses a **video deck**: one HTML file whose scenes carry narration in `data-say` attributes. The `visual-explainer-video` renderer plays that deck on a virtual clock, sets beat attributes and events, captures every frame, and muxes the result with ffmpeg.
+
+The documented video contract includes:
+
+- typical length of 45-120 seconds across 6-12 scenes
+- one claim per scene and usually 1-3 sentences per scene
+- visual changes synchronized to sentence beats
+- 1280x720 CSS-pixel scene canvas recorded as 1920x1080 MP4
+- support for CSS animations, Web Animations API, timers, `requestAnimationFrame`, canvas, SVG, and three.js on the renderer clock
+- caption rendering through `p.ve-caption`
+- still-frame scene review before final rendering
+- narration clips keyed by sentence hash, so only edited lines need regenerated voice audio
+
+If no speech API key is configured, the renderer can produce a silent video with burned-in captions. Documented narration providers include ElevenLabs, Seed Audio through fal, OpenAI, and xAI; keys remain user-supplied environment variables.
+
+The same tool can record a tutorial of a live web application through Playwright: perform one action per step, move a visible cursor, time each narration clip to the action, and mux the voice with ffmpeg. It avoids asking for credentials; the user creates reusable browser storage state separately when needed.
+
+#### Agent and host support
+
+The repository documents several installation paths:
+
+- Claude Code marketplace plugin
+- Pi package with a native `visual_explainer` tool
+- local stdio MCP server (`visual-explainer-mcp`)
+- Antigravity CLI
+- Codex CLI
+- OpenCode/opencode
+- Cursor
+- Agent Plugins clients
+- OpenClaw and VS Code Copilot/Copilot CLI through guidance/configuration files
+
+For normal HTML generation, there is no build step and no dependency beyond a browser. Video rendering additionally needs ffmpeg, Chrome or Chromium, and `playwright-core`. The video renderer can also be invoked through `npx -y -p visual-explainer -p playwright-core visual-explainer-video`.
+
+#### Output and QA model
+
+Generated files default to `~/.agents/diagrams/`, although native Pi and MCP installations can configure a different output directory. The renderer creates a compact `.src.html` source, builds the final HTML, checks it in a browser when Chrome and Playwright are available, and writes a contact sheet covering the first screen, figures, and steps. That sheet gives the agent visual evidence for revision without ad-hoc screenshot scripting.
+
+#### Strengths
+
+- Strongest choice here for interactive technical explanations that may later become slides or a short video.
+- Especially good at codebase-centered material: diffs, plans, architecture, state machines, comparisons, and fact-checking against implementation.
+- Figure-first design rules are more sophisticated than generic "make slides" prompting.
+- Broad host support, including MCP and multiple coding-agent skill systems.
+- HTML remains portable and editable; video is an optional output rather than the only output.
+
+#### Limitations and cautions
+
+- Not a long-form multi-chapter video production system like `anything2explainer` or OpenMontage; video output is best suited to short deck-style explainers.
+- Narration is not fully local by default: the documented voice paths use external speech APIs unless the user supplies audio another way.
+- PPTX output is static and lossy; use the HTML deck when fidelity matters.
+- Results depend on model capability and on the host harness's ability to open browser output.
+- MCP rendering is intentionally confined to an output-directory jail; review the security model before exposing it to a broader agent environment.
 
 ### petergyang/video-explainer
 
