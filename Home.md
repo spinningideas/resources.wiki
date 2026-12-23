@@ -38,6 +38,7 @@ A curated index of all pages in this wiki, grouped by category.
 - [AI-Agent-Skills-Best-Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
 - [AI-Agent-Skills-Coding](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Coding)
 - [AI-Agent-Skills-Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design)
+- [AI-Agent-Skills-3D-Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-3D-Design)
 - [AI-Agent-Skills-Directories](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Directories)
 - [AI-Agent-Skills-ProductManagement](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-ProductManagement)
 - [AI-Agent-Tools-Skills-Slide-Generation](https://github.com/spinningideas/resources/wiki/AI-Agent-Tools-Skills-Slide-Generation)

@@ -49,6 +49,10 @@ Sites with collections of skills that are searchable
 
 - https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design
 
+# 3D Design & Scene Creation Skills
+
+- https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-3D-Design
+
 ### GitHub Skills Searches
 
 There are alot of repositories that contain SKILLS or AGENTS folders. These can be searched for to find useful skills.

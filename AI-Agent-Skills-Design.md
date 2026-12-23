@@ -6,6 +6,7 @@ The two strongest taste skills for making agent-generated UI look designed rathe
 
 - **[Taste Skill](https://github.com/leonxlnx/taste-skill)** ([tasteskill.com](https://www.tasteskill.com/)) - an anti-"AI aesthetic" skill for generated UI. It bans the usual tells: purple and blue gradients, centered hero sections, and the Inter font for anything creative. It also exposes tunable dials for design variance, motion, and density.
 - **[Impeccable](https://impeccable.style/)** ([GitHub](https://github.com/pbakaus/impeccable), [demo video](https://youtu.be/82Eo0ZR9aOk?si=5R1Ui5GFF9ljwRgx)) - a deep craft guide that teaches agents professional-grade taste across typography, color, layout, and motion, so output doesn't look generic.
+- Extract Taste - [github.com/ibelick/skills/blob/main/skills/extract-taste](https://github.com/ibelick/skills/blob/main/skills/extract-taste/) - Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build "in the style of" something
 
 # AI Agent Design Skills - Tools
 
@@ -19,6 +20,7 @@ The two strongest taste skills for making agent-generated UI look designed rathe
 
 ## Other Good Design Skills
 
+- https://github.com/ibelick/skills
 - https://github.com/pixel-point/toolcraft
 - https://getdesign.md
 - https://github.com/emilkowalski/skills

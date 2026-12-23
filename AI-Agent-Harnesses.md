@@ -119,7 +119,6 @@ Specific toolkits and libraries to help build harnesses
   freehand -p "fix the failing test"
   freehand web              # browser interface
   ```
-
 - **Providers:** OpenAI via ChatGPT Plus/Pro or API key, Anthropic, experimental GitHub Copilot, Amazon Bedrock, Azure OpenAI/Foundry, Google Vertex AI, OpenAI-compatible Chat Completions endpoints, and gateways such as LiteLLM.
 - **Reported results:** across 11 benchmark/model settings, Freehand claims the highest score and lowest cost in every setting, averaging about 5.1 points above first-party harnesses at roughly 45% lower cost and faster average runtime. Lower-tier models reverse the result, with Codex, Claude Code, and DeepSeek Harness performing better.
 - **Important caveats:** alpha software; no sandbox and no approval prompts, so commands run with the user's permissions; use a container or VM for untrusted code; native Windows support is preview-only and the published PyPI 0.1.6 does not include it. License: MIT.
@@ -139,6 +138,7 @@ There are a number of efforts that could also be considered some form of an "Age
 - https://github.com/enmanuelmag/agent-harness-kit
 - https://www.builder-os.dev/
 - https://github.com/garrytan/gstack
+- [khang99kl.github.io/orca](https://khang99kl.github.io/orca/)
 
 ## AI-Assisted-Product-Development
 

@@ -15,6 +15,7 @@ Below is a categorized list of the AI related resources
 - [AI Agent Monitoring](https://github.com/spinningideas/resources/wiki/AI-Agent-Monitoring)
 - [AI Agent Skills - Best Of](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Best-Of)
 - [AI Agent Skills - Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-Design)
+- [AI Agent Skills - 3D Design](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills-3D-Design)
 - [AI Agent Skills](https://github.com/spinningideas/resources/wiki/AI-Agent-Skills)
 - [Persistent AI Agents](https://github.com/spinningideas/resources/wiki/AI-Agent-Persistent)
 - [AI MCP Servers](https://github.com/spinningideas/resources/wiki/AI-MCP-Servers)
